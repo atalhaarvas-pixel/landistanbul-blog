@@ -9,6 +9,27 @@ Rules for picking the next topic:
 2. Prefer a timely topic when there is real news (new law, fee change, Resmi Gazete decision, market data) — check news first.
 3. Never repeat a topic already in `posts/`. Mark a topic `[x]` here when it is published (and add the date).
 4. Each topic targets one primary search phrase (below). Use it in the title, first paragraph, one H2 and the meta description.
+5. Do not compete with our own tool pages. `/tax-calculator/` owns *capital gains tax Turkey property*,
+   `/turkey-property-tax-calculator/` owns *property tax calculator Turkey* and buying costs,
+   `/turkish-citizenship-eligibility/` owns *Turkish citizenship eligibility*. Articles on those subjects target a narrower
+   question, link the tool in their first section and send readers there for the calculation.
+
+## Clusters (SEO, updated 2026-11-28)
+
+Each money page needs 4–6 supporting articles that link to it and to each other. Published → planned (next picks first).
+
+- **Citizenship** — money page: `/blog/turkish-citizenship-by-investment-2026/` + eligibility check.
+  Published: residence $150k, citizenship revoked. Next: *Turkish citizenship valuation report 2026* (SPK firms, Web Tapu),
+  off-plan for citizenship, selling after the 3-year lock, bank deposit vs property.
+- **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Next: *closed neighbourhoods residence
+  permit Istanbul* (current list from goc.gov.tr), renewing a property-based permit.
+- **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Next: *title deed fee Turkey 2026*,
+  *tax number Turkey foreigner*, full cost of buying.
+- **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü.
+  Next: *tax on selling property in Turkey as a non-resident*, documents to sell, inherited property, sell from abroad.
+- **Land** — Published: buy land in Istanbul, agricultural land. Next: *can foreigners buy land in Turkey* (area limits),
+  emsal/zoning, Arnavutköy.
+- **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
 ## Queue
 
@@ -19,7 +40,7 @@ Rules for picking the next topic:
 - [x] land — Buying land in Istanbul: zoning (imar), title types and red flags — *buy land in Istanbul* (2026-11-26)
 - [x] citizenship — Turkey's new $150,000 investor residence permit vs $200,000 property residence vs citizenship — *Turkey residence permit 150000* (2026-11-24)
 - [x] citizenship — (news) Turkish citizenship revoked: why 6,134 people lost it in 2026 and how to buy safely — *Turkish citizenship revoked* (2026-11-27)
-- [ ] sell — Capital gains tax when selling property in Turkey: the 5-year rule explained — *capital gains tax Turkey property*
+- [ ] sell — Tax on selling property in Turkey as a non-resident: the 15-day return, which tax office, paying from abroad (5-year rule and calculation → link `/tax-calculator/`, do not duplicate it) — *tax on selling property in Turkey non-resident*
 - [ ] apartment — Best Istanbul districts for foreign buyers in 2026 (by budget and goal) — *best areas to buy property in Istanbul*
 - [ ] land — Arnavutköy and the airport corridor: what land buyers should check — *Arnavutköy land for sale*
 - [ ] citizenship — Off-plan property for Turkish citizenship: rules and risks — *off-plan property Turkish citizenship*
@@ -33,7 +54,11 @@ Rules for picking the next topic:
 - [ ] apartment — Rental yields in Istanbul in 2026: where renting out works — *Istanbul rental yield*
 - [ ] land — Urban transformation (kentsel dönüşüm): opportunities for owners and investors — *urban transformation Istanbul*
 - [ ] sell — Selling after citizenship: what happens when the 3-year lock ends — *sell property after Turkish citizenship*
-- [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras — *cost of buying property in Turkey*
+- [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
+- [ ] apartment — Title deed fee in Turkey 2026: 4%, the minimum base (emlak vergisi değeri) and who pays — *title deed fee Turkey 2026*
+- [ ] apartment — Getting a Turkish tax number and bank account as a foreign buyer — *tax number Turkey foreigner*
+- [ ] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu, 12-month validity — *Turkish citizenship valuation report*
+- [ ] citizenship — Closed neighbourhoods for residence permits in Istanbul: how to check an address in 2026 — *closed areas residence permit Istanbul*
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
 - [ ] apartment — Buying property in Istanbul remotely with a power of attorney — *buy property in Turkey remotely*
 - [ ] land — Zoning and floor-area ratio (emsal): how developers value land in Istanbul — *emsal zoning Turkey*
