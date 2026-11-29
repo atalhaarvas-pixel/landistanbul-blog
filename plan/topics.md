@@ -25,8 +25,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   permit Istanbul* (current list from goc.gov.tr), renewing a property-based permit.
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Next: *title deed fee Turkey 2026*,
   *tax number Turkey foreigner*, full cost of buying.
-- **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü.
-  Next: *tax on selling property in Turkey as a non-resident*, documents to sell, inherited property, sell from abroad.
+- **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return).
+  Next: documents to sell, inherited property, sell from abroad.
 - **Land** — Published: buy land in Istanbul, agricultural land. Next: *can foreigners buy land in Turkey* (area limits),
   emsal/zoning, Arnavutköy.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
@@ -40,7 +40,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] land — Buying land in Istanbul: zoning (imar), title types and red flags — *buy land in Istanbul* (2026-11-26)
 - [x] citizenship — Turkey's new $150,000 investor residence permit vs $200,000 property residence vs citizenship — *Turkey residence permit 150000* (2026-11-24)
 - [x] citizenship — (news) Turkish citizenship revoked: why 6,134 people lost it in 2026 and how to buy safely — *Turkish citizenship revoked* (2026-11-27)
-- [ ] sell — Tax on selling property in Turkey as a non-resident: the 15-day return, which tax office, paying from abroad (5-year rule and calculation → link `/tax-calculator/`, do not duplicate it) — *tax on selling property in Turkey non-resident*
+- [x] sell — Tax on selling property in Turkey as a non-resident: the 15-day return, which tax office, paying from abroad (5-year rule and calculation → link `/tax-calculator/`, do not duplicate it) — *tax on selling property in Turkey non-resident* (2026-11-29)
 - [ ] apartment — Best Istanbul districts for foreign buyers in 2026 (by budget and goal) — *best areas to buy property in Istanbul*
 - [ ] land — Arnavutköy and the airport corridor: what land buyers should check — *Arnavutköy land for sale*
 - [ ] citizenship — Off-plan property for Turkish citizenship: rules and risks — *off-plan property Turkish citizenship*
