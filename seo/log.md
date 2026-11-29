@@ -17,3 +17,22 @@
     re-targeted to non-residents, + title deed fee 2026, tax number, citizenship valuation report, closed neighbourhoods.
   - Next runs: refresh oldest posts against sources (citizenship-2026, Başakşehir); proptax page worked example;
     Monday 30 Nov: technical check.
+- 2026-11-29 (afternoon run, commit f57e279, deployed, status ok, IndexNow 66 URLs): jobs 1 + 3 + 2.
+  - Refresh `/blog/turkish-citizenship-by-investment-2026/` (EN/AR/RU, `updated` → 2026-11-29: real changes):
+    excerpt now answers "is it still available in 2026" in the first sentence; primary phrase added to all three meta
+    descriptions; new FAQ "Is Turkish citizenship by investment still available in 2026?"; cost example corrected to the
+    CBRT USD *buying* rate of 23 Oct 2026 (49.5647 → USD 400k ≈ ₺19.83M, 2% ≈ ₺396,500; old text used 49.654);
+    links to eligibility check, property tax calculator, buy-land guide, non-resident tax guide. Re-checked: USD 400k
+    unchanged (Serka Law 11 Nov 2026, Mondaq 22 Sep 2026); valuation by any SPK firm + 12-month validity from
+    28 Sep 2026 (Serka; Turkish Riviera Homes 23 Oct 2026); Secure Payment still 1 Dec 2026 (Karar 19 Nov, Mynet 18 Nov).
+  - `/turkey-property-tax-calculator/` (EN/AR/RU): intro gives the 0.2% / 4% answer; static worked examples computed
+    from PT_DATA (tax value ₺5M → ₺10,000/yr; price ₺10M → deed fee ₺400k + ₺6,681 TKGM fee; ₺20M home → DKV ≈ ₺6,867);
+    2 FAQ: instalment periods 1 Mar–31 May / 1–30 Nov and paying from abroad (Akbank 10 Feb 2026, Timeturk 27 Oct 2026);
+    seller pays the year of sale, buyer from next year + notifies municipality, Art. 30 joint liability (Akbank;
+    GİB özelge 14 Aug 2012 via Muhasebenews); related-guides block (citizenship, buy land, secure payment, non-resident tax).
+  - Internal links: non-resident tax guide (had 0 incoming) now linked from `/tax-calculator/` related guides, Esenyurt
+    guide, Secure Payment guide and citizenship-2026; tax-calculator anchor no longer claims a VAT calculation.
+  - Mock installer run outside the repo: ok, 0 broken internal links (only server-side assets / 2 old posts, which exist live).
+  - Next runs: Monday 30 Nov technical check; then refresh residence-permit-$150k and Başakşehir posts; inbound links for
+    Iraqi/Saudi guides (1 each); 1 Dec: confirm Secure Payment actually started and update posts if postponed again;
+    3 Dec: November Yİ-ÜFE for the capital gains tool.
