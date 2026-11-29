@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-29",
+  "slug": "buy-from-abroad-power-of-attorney",
+  "pillar": "smart-buyer",
+  "topic": "Buying a home in Istanbul without flying in: how a power of attorney (vekaletname) works for foreign buyers, the two ways to sign it, what it should cover, and the 1 December 2026 Secure Payment System",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kick": "Smart buyer · Nov 2026",
+      "title": "Buy in\n*Istanbul*\nwithout\nflying in",
+      "lead": "How a power of attorney works, step by step.",
+      "chips": [
+        "Power of attorney",
+        "Consulate or apostille",
+        "Deed in your name"
+      ],
+      "say": "Can you buy a home in Istanbul without flying in? Yes. Here's how a power of attorney works."
+    },
+    {
+      "type": "vs",
+      "kick": "Step 1 · Sign the POA",
+      "title": "Two ways\nto sign it",
+      "cols": [
+        {
+          "title": "Turkish consulate",
+          "color": "#0a8f3c",
+          "points": [
+            "**Passport + 2 photos**",
+            "Foreigners can grant a POA to buy or sell property",
+            "Book an appointment first"
+          ]
+        },
+        {
+          "title": "Local notary",
+          "color": "#d90a0a",
+          "points": [
+            "**Your photo on the POA**",
+            "Apostille (Hague countries)",
+            "Sworn Turkish translation, notarised in Türkiye"
+          ]
+        }
+      ],
+      "note": "Source: Turkish Consulate General New York (2026); Invest in Türkiye (11 Aug 2026).",
+      "say": "Sign it at a Turkish consulate with your passport and two photos, or at a local notary with an apostille and a sworn Turkish translation."
+    },
+    {
+      "type": "list",
+      "kick": "Step 2 · Make it specific",
+      "title": "Your POA\nshould allow",
+      "rows": [
+        {
+          "icon": "✍",
+          "style": "k",
+          "text": "Signing at the title deed office",
+          "sub": "The transfer is registered in your name"
+        },
+        {
+          "icon": "№",
+          "style": "k",
+          "text": "Your Turkish tax number",
+          "sub": "Dealing with the tax office"
+        },
+        {
+          "icon": "₺",
+          "style": "k",
+          "text": "Valuation report + DASK",
+          "sub": "Compulsory earthquake insurance"
+        },
+        {
+          "icon": "⇄",
+          "style": "k",
+          "text": "Paying the price",
+          "sub": "Receiving and paying the funds"
+        },
+        {
+          "icon": "⚡",
+          "style": "k",
+          "text": "Opening utilities",
+          "sub": "Water, power, gas"
+        }
+      ],
+      "note": "Source: ER&GUN&ER Law, Istanbul (updated 20 Aug 2026).",
+      "say": "Make it specific: signing at the title deed office, your tax number, the valuation report, earthquake insurance, payment and utilities."
+    },
+    {
+      "type": "bignum",
+      "theme": "dark",
+      "kick": "Step 3 · Plan the time",
+      "big": "1 to 4",
+      "lead": "**weeks**: typical time for a POA signed abroad (notary, apostille, translation).",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Photo with seal and signature",
+          "sub": "Required on a POA issued abroad"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "It must cover the exact procedure",
+          "sub": "Name the transaction it covers"
+        }
+      ],
+      "note": "Source: ER&GUN&ER Law (20 Aug 2026); Invest in Türkiye (11 Aug 2026).",
+      "say": "A power of attorney signed abroad typically takes one to four weeks, so plan ahead."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "New from 1 December 2026",
+      "title": "Money and\ndeed move\ntogether.",
+      "lead": "The Secure Payment System becomes mandatory for house and land sales paid in cash, by transfer or EFT. (Yeni Asır, 19 Nov 2026)",
+      "huge": "1",
+      "huge_label": "December\n2026",
+      "say": "And from the first of December, payment goes through the Secure Payment System, so money and deed change hands together."
+    },
+    {
+      "type": "list",
+      "kick": "Before you sign a POA",
+      "title": "Checklist",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Give it to someone you trust",
+          "sub": "Ideally a Turkish-licensed lawyer"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Name the property",
+          "sub": "District, block, plot, flat number"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Set an end date",
+          "sub": "The consulate form asks for one"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check the title deed first",
+          "sub": "Owner, mortgages, liens"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Ask for the broker's licence",
+          "sub": "Ours: no. 3408945"
+        }
+      ],
+      "say": "Before you sign: choose someone you trust, name the property, set an end date, and check the title deed first."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Buying from abroad?",
+      "title": "Your home\nin *Istanbul*,\nstep by step",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "✉",
+          "text": "Ask us before you sign anything"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"REMOTE\"*",
+      "sources": [
+        "Turkish Consulate General New York (2026)",
+        "Invest in Türkiye (11 Aug 2026)",
+        "ER&GUN&ER Law (Aug 2026); Yeni Asır (19 Nov 2026)"
+      ],
+      "say": "Save this, and send us a DM with the word remote before you sign anything."
+    }
+  ],
+  "caption_instagram": "Buy a home in Istanbul without flying in? ✈️🏠 Yes, with a power of attorney (vekaletname).\n\n✅ Option 1: sign it at a Turkish consulate. Bring your passport and 2 identical photos; foreigners can grant a POA there for buying or selling property (Turkish Consulate General New York, 2026)\n✅ Option 2: sign it at a local notary with your photo on it, get an apostille (Hague countries; otherwise legalisation by the Turkish consulate), then a sworn Turkish translation notarised in Türkiye\n✅ Make it specific: signing at the title deed office, tax number, valuation report, DASK earthquake insurance, payment, utilities\n⚠️ A POA signed abroad typically takes 1 to 4 weeks (Istanbul law firm estimate), so plan ahead\n⚠️ From 1 December 2026 the Secure Payment System is mandatory for house and land sales paid in cash, by transfer or EFT: payment and title transfer happen together\n\nSave this 📌 Send it to a friend who wants to buy in Istanbul but can't travel yet.\n\nDM us \"REMOTE\" and ask us before you sign anything.\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: Turkish Consulate General in New York, POA guide (2026); Invest in Türkiye, Acquiring property and citizenship (11 Aug 2026); ER&GUN&ER Law, Power of attorney for property in Turkey (updated 20 Aug 2026); Yeni Asır (19 Nov 2026).\nGeneral information, not legal advice. Rules and fees vary by consulate; check with yours.\n\n#Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #PowerOfAttorney #MoveToTurkey #InvestInTurkey #TurkeyRealEstate #PropertyInTurkey #ExpatLife #RealEstate #BuyingAHome #LiveInIstanbul",
+  "caption_tiktok": "Buy a home in Istanbul without flying in? ✈️🏠\n\n✅ Sign a power of attorney at a Turkish consulate (passport + 2 photos)\n✅ Or at a local notary + apostille + sworn Turkish translation\n✅ Make it specific: title deed, tax number, valuation, DASK, payment\n⚠️ Signed abroad: typically 1–4 weeks\n⚠️ From 1 Dec 2026: Secure Payment System, money and deed move together\n\nSave this 📌 DM us \"REMOTE\". Land Istanbul · licensed broker no. 3408945\n\nSource: Turkish Consulate General New York (2026); Invest in Türkiye (11 Aug 2026); ER&GUN&ER Law (20 Aug 2026); Yeni Asır (19 Nov 2026). General information, not legal advice.\n\n#Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #MoveToTurkey #PowerOfAttorney #InvestInTurkey #fyp",
+  "tiktok_title": "Buy a home in Istanbul without flying in",
+  "youtube_title": "Buy a home in Istanbul without flying in: power of attorney explained #Shorts",
+  "youtube_description": "Buy a home in Istanbul without flying in? Yes, with a power of attorney (vekaletname). ✈️🏠\n\n✅ Option 1: sign it at a Turkish consulate. Bring your passport and 2 identical photos; foreigners can grant a POA there for buying or selling property (Turkish Consulate General New York, 2026)\n✅ Option 2: sign it at a local notary with your photo on it, get an apostille (Hague countries; otherwise legalisation by the Turkish consulate), then a sworn Turkish translation notarised in Türkiye\n✅ Make it specific: signing at the title deed office, tax number, valuation report, DASK earthquake insurance, payment, utilities\n⚠️ A POA signed abroad typically takes 1 to 4 weeks (Istanbul law firm estimate)\n⚠️ From 1 December 2026 the Secure Payment System is mandatory for house and land sales paid in cash, by transfer or EFT: payment and title transfer happen together\n\nComment \"REMOTE\" or message us before you sign anything: https://landistanbul.com\nGuides for buyers from abroad: https://landistanbul.com/buy-property-in-turkey/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: Turkish Consulate General in New York, POA guide (2026); Invest in Türkiye, Acquiring property and citizenship (11 Aug 2026); ER&GUN&ER Law, Power of attorney for property in Turkey (updated 20 Aug 2026); Yeni Asır (19 Nov 2026).\nGeneral information, not legal advice. Rules and fees vary by consulate.\n\n#Shorts #Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #PowerOfAttorney #MoveToTurkey",
+  "sources": [
+    {
+      "title": "Turkish Consulate General in New York: How to obtain a power of attorney for use in Türkiye (2026): consulate route (passport, 2 identical photos, foreigners may grant POA for property purchase/sale) and notary + apostille route",
+      "url": "https://newyork-cg.mfa.gov.tr/Content/assets/consulate/images/localCache/1/2cf0253a-599d-482c-bde1-6415c669d120.pdf"
+    },
+    {
+      "title": "Turkish Consulate in Miami: How to obtain a POA for use in Türkiye (photo affixed, apostille, Turkish translation)",
+      "url": "https://miami-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/b3fcc0ea-c0a8-46f8-b75b-796df06aa1f5.docx"
+    },
+    {
+      "title": "Invest in Türkiye: Acquiring property and citizenship (POA issued abroad: photo with seal and signature, apostille or consular certification, notarised Turkish translation; land registry requirements), updated 11 August 2026",
+      "url": "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+    },
+    {
+      "title": "ER&GUN&ER Law Firm (Av. Mirkan Günay Topcu): Power of attorney for property in Turkey (scope of powers; cross-border chain typically 1–4 weeks), updated 20 August 2026",
+      "url": "https://istanbullawyerfirm.com/blog/power-of-attorney-property-turkey"
+    },
+    {
+      "title": "Yeni Asır: Ev alıp satacaklar dikkat, 1 Aralık'ta yeni dönem başlıyor (Secure Payment System mandatory from 1 December for house and land sales), 19 November 2026",
+      "url": "https://www.yeniasir.com.tr/ekonomi/2026/11/19/ev-alip-satacaklar-dikkat-1-aralikta-yeni-donem-basliyor-bu-islem-artik-zorunlu-olacak"
+    }
+  ]
+}
