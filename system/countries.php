@@ -53,6 +53,13 @@ function lc_t($lang) {
         'crumb' => 'International buyers',
         'read' => 'Read the guide →',
         'updated_label' => 'November 2026',
+        'guides_h' => 'Guides to read before you buy',
+        'guides' => [
+            ['/blog/turkish-citizenship-by-investment-2026/', 'Turkish citizenship by investment in 2026: the $400,000 property route, step by step'],
+            ['/blog/turkey-residence-permit-150000-investor-2026/', 'The $150,000 investor residence permit compared with buying a home'],
+            ['/blog/title-deed-fee-turkey/', 'Title deed fee in Turkey: the 4% tapu fee and who pays it'],
+            ['/blog/turkey-secure-payment-system-property-sales/', "Turkey's Secure Payment System for property sales (from 1 December 2026)"],
+        ],
     ];
     $ar = [
         'hub_title' => 'شراء عقار في تركيا من الخارج: أدلة حسب الدولة 2026',
@@ -94,6 +101,13 @@ function lc_t($lang) {
         'crumb' => 'المشترون الدوليون',
         'read' => 'اقرأ الدليل ←',
         'updated_label' => 'نوفمبر 2026',
+        'guides_h' => 'أدلة تقرأها قبل الشراء',
+        'guides' => [
+            ['/blog/ar/turkish-citizenship-by-investment-2026/', 'الجنسية التركية عن طريق الاستثمار في 2026: مسار العقار بقيمة 400 ألف دولار خطوة بخطوة'],
+            ['/blog/ar/turkey-residence-permit-150000-investor-2026/', 'إقامة المستثمر بـ150 ألف دولار مقارنةً بشراء منزل'],
+            ['/blog/ar/title-deed-fee-turkey/', 'رسوم الطابو في تركيا: نسبة 4% ومن يدفعها'],
+            ['/blog/ar/turkey-secure-payment-system-property-sales/', 'نظام الدفع الآمن لبيع العقارات في تركيا (من 1 ديسمبر 2026)'],
+        ],
     ];
     return $lang === 'ar' ? $ar : $en;
 }
@@ -393,6 +407,22 @@ function lc_countries() {
     ];
 }
 
+/** Blog guides linked from a country page: the country's own guide first (if any), then the general guides. */
+function lc_guides($slug, $lang) {
+    $own = [
+        'iraq' => [
+            'en' => ['/blog/iraqis-buying-property-in-turkey-2026/', 'Our full guide for Iraqi buyers: visas, dual nationality, moving money from Iraq and the right route'],
+            'ar' => ['/blog/ar/iraqis-buying-property-in-turkey-2026/', 'دليلنا الكامل للمشترين العراقيين: التأشيرة والجنسية المزدوجة وتحويل الأموال من العراق والمسار المناسب'],
+        ],
+        'saudi-arabia' => [
+            'en' => ['/blog/saudis-buying-property-in-istanbul/', 'Our full guide for Saudi buyers: summer homes, 90-day visits, residence and the nationality question'],
+            'ar' => ['/blog/ar/saudis-buying-property-in-istanbul/', 'دليلنا الكامل للمشترين السعوديين: بيت الصيف و90 يوماً دون تأشيرة والإقامة وسؤال الجنسية'],
+        ],
+    ];
+    $list = isset($own[$slug][$lang]) ? [$own[$slug][$lang]] : [];
+    return array_merge($list, lc_t($lang)['guides'] ?? []);
+}
+
 function lc_field($c, $lang, $key) {
     return $c[$lang][$key] ?? $c['en'][$key] ?? '';
 }
@@ -482,7 +512,10 @@ function build_country_page_html($slug, $lang) {
 
     $o .= '<section class="lv-band"><div class="lv-wrap"><h2>' . $h($t['fit_h']) . '</h2><div class="lc-fit">';
     foreach (lc_field($c, $lang, 'fit') as $i => $p) $o .= '<p' . ($i === 0 ? ' class="lc-first"' : '') . '>' . $h($p) . '</p>';
-    $o .= '</div></div></section>';
+    $o .= '</div>';
+    $o .= '<div class="pt-rel lc-guides"><h3>' . $h($t['guides_h']) . '</h3><ul>';
+    foreach (lc_guides($slug, $lang) as $g) $o .= '<li><a href="' . $h($g[0]) . '">' . $h($g[1]) . '</a></li>';
+    $o .= '</ul></div></div></section>';
 
     $o .= '<section class="lv-band lv-dark"><div class="lv-wrap"><h2>' . $h($t['steps_h']) . '</h2><ol class="lv-how">';
     foreach ($t['steps'] as $s) $o .= '<li><h3>' . $h($s[0]) . '</h3><p>' . $h($s[1]) . '</p></li>';
