@@ -101,7 +101,11 @@
    "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
   ],
   "scheduled_for": "2026-11-30T12:00:00+03:00",
-  "posts": {},
-  "status": "media built; pending deploy + Buffer scheduling"
+  "posts": {
+   "instagram": "6b0d2bcaf3fb620256ae051b",
+   "tiktok": "6b0d2bdc3e3c7401222c38a3",
+   "youtube": "6b0d2bdd3e3c7401222c3cc8"
+  },
+  "status": "scheduled (confirmed with get_post); voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.6 s; media deployed and confirmed on server"
  }
 ]
