@@ -13,6 +13,14 @@ The afternoon run makes existing pages stronger instead. Owner's goal: foreign b
   robots.txt allows all, pages are index,follow, canonicals and hreflang are correct, sitemap lists everything.
 - "property tax calculator turkey" (505 impressions, pos ~10 in Sep–Oct, then dropped): answered by the new page
   `/turkey-property-tax-calculator/` (27 Nov). US "capital gains" queries are noise — ignore.
+- Page indexing report (screenshot from the owner on 30 Nov 2026, data as of 27 Nov 2026): 41 known pages,
+  **7 indexed, 34 "Discovered – currently not indexed"** (Google knows the URLs from the sitemap/links but has not
+  crawled them yet), 0 "Crawled – currently not indexed" (so no quality rejection so far). Known pages jumped from
+  ~13 to ~41 around 24–27 Nov (new posts, AR/RU versions, tools, country guides). Validation for the "Discovered"
+  issue was started by the owner. Pages added after 27 Nov are not in this report yet.
+  What follows for these runs: do not add volume; give unindexed pages plain-HTML links from pages Google already
+  indexed (homepage FAQ block `system/home-process.html`, `/tax-calculator/`, `/blog/`); keep the sitemap clean.
+  The owner requests indexing by hand (URL inspection, ~10 URLs a day, money pages first).
 - If the owner drops new Search Console exports or screenshots, the main session records the new facts here.
 
 ## Each run: do 2–4 of these jobs (rotate; log what you did in `seo/log.md`)

@@ -61,3 +61,8 @@
     3 Dec November Yİ-ÜFE for the capital gains tool; refresh Başakşehir post; watch for the Interior Ministry
     procedure for Decision 11994 and update the residence post + eligibility texts the same day; consider shorter
     titles for the tool pages.
+- 2026-11-30 (owner sent the Search Console page-indexing screenshot, data of 27 Nov): 7 indexed, 34 "Discovered –
+  currently not indexed", 0 "Crawled – not indexed"; facts recorded in SEO.md. Homepage FAQ block (static HTML,
+  `system/home-process.html`) now links to the citizenship guide, the country guides hub and the title deed fee
+  guide, so Google finds them in the plain HTML of the indexed homepage. Owner asked to request indexing for the
+  money pages (URL inspection, ~10 a day).
