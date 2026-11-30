@@ -94,6 +94,8 @@ function tc_t($lang) {
         'ex_p' => 'Illustrative figures, not market data: an apartment bought on {d1} for {buy} and sold on {d2} for {sell}, with no other costs. The official price indices and 2026 rates give this result:',
         'ex_ratio' => 'Index ratio', 'ex_noidx' => 'Without inflation indexing, the same sale would show a gain of {g} and a tax of about {x}. This is why the purchase month matters.',
         'ex_5y' => 'Selling on or after {d}, five years after the title deed date, would make the tax zero.',
+        'route_q' => 'Looking for the yearly property tax (emlak vergisi) or the 4% title deed fee when you buy?',
+        'route_a' => 'Use our property tax and title deed fee calculator →',
         'rel_h' => 'Related guides',
         'rel' => [['/turkey-property-tax-calculator/', 'Buying property? Title deed fee and annual property tax calculator'], ['/blog/tax-on-selling-property-in-turkey-non-resident/', 'Tax on selling property in Turkey as a non-resident: the 15-day return and paying from abroad'], ['/blog/sell-apartment-in-esenyurt-beylikduzu/', 'How to sell an apartment in Esenyurt or Beylikdüzü in 2026'], ['/blog/turkey-secure-payment-system-property-sales/', "Turkey's Secure Payment System for property sales (from 1 December 2026)"]],
         'cta_h' => 'Thinking of selling?',
@@ -180,6 +182,8 @@ function tc_t($lang) {
         'ex_p' => 'أرقام توضيحية وليست بيانات سوق: شقة اشتُريت في {d1} بمبلغ {buy} وبيعت في {d2} بمبلغ {sell}، دون تكاليف أخرى. وفق المؤشرات الرسمية ونسب 2026 تكون النتيجة:',
         'ex_ratio' => 'نسبة المؤشر', 'ex_noidx' => 'لولا تعديل التكلفة وفق التضخم لظهر للبيع نفسه ربح قدره {g} وضريبة تقارب {x}. لهذا يهم شهر الشراء الصحيح.',
         'ex_5y' => 'البيع في {d} أو بعده، أي بعد خمس سنوات من تاريخ الطابو، يجعل الضريبة صفراً.',
+        'route_q' => 'تبحث عن ضريبة العقار السنوية (emlak vergisi) أو رسوم الطابو البالغة 4% عند الشراء؟',
+        'route_a' => 'استخدم حاسبة ضريبة العقار ورسوم الطابو ←',
         'rel_h' => 'أدلة ذات صلة',
         'rel' => [['/turkey-property-tax-calculator/ar/', 'تشتري عقاراً؟ حاسبة رسوم الطابو وضريبة العقار السنوية'], ['/blog/ar/tax-on-selling-property-in-turkey-non-resident/', 'ضريبة بيع العقار في تركيا لغير المقيم: إقرار الـ15 يوماً والدفع من الخارج'], ['/blog/ar/sell-apartment-in-esenyurt-beylikduzu/', 'كيف تبيع شقة في إسنيورت أو بيليك دوزو في 2026'], ['/blog/ar/turkey-secure-payment-system-property-sales/', 'نظام الدفع الآمن لبيع العقارات في تركيا (من 1 ديسمبر 2026)']],
         'cta_h' => 'تفكر في البيع؟',
@@ -267,6 +271,8 @@ function tc_t($lang) {
         'ex_ratio' => 'Коэффициент индексации', 'ex_noidx' => 'Без индексации на инфляцию та же сделка дала бы доход {g} и налог около {x}. Поэтому так важен правильный месяц покупки.',
         'ex_5y' => 'Продажа {d} или позже, то есть через пять лет после даты в тапу, обнулила бы налог.',
         'gen_months' => ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+        'route_q' => 'Ищете ежегодный налог на недвижимость (emlak vergisi) или сбор за тапу 4% при покупке?',
+        'route_a' => 'Откройте калькулятор налога на недвижимость и сбора за тапу →',
         'rel_h' => 'Полезные материалы',
         'rel' => [['/turkey-property-tax-calculator/ru/', 'Покупаете недвижимость? Калькулятор сбора за тапу и ежегодного налога на недвижимость'], ['/blog/ru/tax-on-selling-property-in-turkey-non-resident/', 'Налог при продаже недвижимости в Турции нерезидентом: декларация за 15 дней и оплата из-за рубежа'], ['/blog/ru/sell-apartment-in-esenyurt-beylikduzu/', 'Как продать квартиру в Эсеньюрте или Бейликдюзю в 2026 году'], ['/blog/ru/turkey-secure-payment-system-property-sales/', 'Система безопасных платежей при продаже недвижимости в Турции (с 1 декабря 2026 года)']],
         'cta_h' => 'Думаете о продаже?',
@@ -391,7 +397,8 @@ function build_taxcalc_page_html($lang, array $data) {
         $name = tc_t($l)['lang_name'];
         $o .= $l === $lang ? '<span>' . $h($name) . '</span>' : '<a href="' . tc_path($l) . '" hreflang="' . $l . '">' . $h($name) . '</a>';
     }
-    $o .= '</div></div><h1>' . $h($t['h1']) . '</h1><p class="lead">' . $h($t['lead']) . '</p><div class="badges">';
+    $o .= '</div></div><h1>' . $h($t['h1']) . '</h1><p class="lead">' . $h($t['lead']) . '</p>';
+    $o .= '<p class="route">' . $h($t['route_q']) . ' <a href="' . tc_loc('/turkey-property-tax-calculator/', $lang) . '">' . $h($t['route_a']) . '</a></p><div class="badges">';
     foreach ($t['badges'] as $b) $o .= '<span class="badge">' . $b . '</span>';
     $o .= "</div></div></header>\n";
 
@@ -533,6 +540,8 @@ nav.top{position:fixed;top:0;width:100%;z-index:100;background:rgba(241,241,241,
 .langs a:hover{background:var(--third);border-color:var(--third);color:#fff}
 .hero h1{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1;max-width:980px}
 .hero p.lead{font-size:1.12rem;color:#444;max-width:780px;margin-top:16px}
+.hero p.route{max-width:780px;margin-top:14px;padding:12px 14px;background:#fff;border-inline-start:4px solid var(--fourth);font-size:.98rem;color:#333}
+.hero p.route a{color:var(--fourth);font-weight:700}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .badge{background:#fff;border:1px solid var(--line);padding:6px 12px;font-size:.82rem;font-weight:700}
 .badge b{color:var(--third)}

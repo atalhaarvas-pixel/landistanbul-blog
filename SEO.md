@@ -21,6 +21,12 @@ The afternoon run makes existing pages stronger instead. Owner's goal: foreign b
   What follows for these runs: do not add volume; give unindexed pages plain-HTML links from pages Google already
   indexed (homepage FAQ block `system/home-process.html`, `/tax-calculator/`, `/blog/`); keep the sitemap clean.
   The owner requests indexing by hand (URL inspection, ~10 URLs a day, money pages first).
+- Insights, last 28 days (screenshot 30 Nov 2026): 31 clicks (+933%), 254 impressions (−28%), >99% of clicks
+  from Türkiye, top queries "land istanbul" (14) and "land ida premium" (1). The impressions drop comes from
+  `/tax-calculator/` losing the "property tax calculator turkey" query in Oct–Nov (wrong intent: that page is
+  for capital gains). Fix in place: `/turkey-property-tax-calculator/` (needs indexing) + a routing note at the
+  top of `/tax-calculator/` (30 Nov). Google still showed the old homepage title "LAND ISTANBUL — Premium Real
+  Estate" on 30 Nov (title changed 28 Nov; homepage meta description/og/twitter tags aligned on 30 Nov).
 - If the owner drops new Search Console exports or screenshots, the main session records the new facts here.
 
 ## Each run: do 2–4 of these jobs (rotate; log what you did in `seo/log.md`)

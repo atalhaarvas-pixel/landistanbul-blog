@@ -293,6 +293,12 @@ try {
         $html = str_replace('<h1 id="blog-title"></h1>', '<h2 id="blog-title"></h2>', $html);
         $html = preg_replace('~\.blog-hero-text h1 \{~', '.blog-hero-text h1, .blog-hero-text h2 {', $html);
         $html = preg_replace('~<meta property="og:title" content="[^"]*"~', '<meta property="og:title" content="Land Istanbul | Real Estate Agency in Istanbul for Foreign Buyers"', $html, 1);
+        $html = preg_replace('~<meta name="twitter:title" content="[^"]*"~', '<meta name="twitter:title" content="Land Istanbul | Real Estate Agency in Istanbul for Foreign Buyers"', $html, 1);
+        // Meta description <= 160 chars, about what the agency does for foreign buyers (search snippet).
+        $homeDesc = 'Licensed real estate agency in Istanbul for foreign buyers: apartments, land, Turkish citizenship by investment and residence permits. Free property valuation.';
+        $html = preg_replace('~<meta name="description" content="[^"]*"~', '<meta name="description" content="' . $homeDesc . '"', $html, 1);
+        $html = preg_replace('~<meta property="og:description" content="[^"]*"~', '<meta property="og:description" content="' . $homeDesc . '"', $html, 1);
+        $html = preg_replace('~<meta name="twitter:description" content="[^"]*"~', '<meta name="twitter:description" content="' . $homeDesc . '"', $html, 1);
         if ($html !== $orig) { li_write_atomic($indexFile, $html); li_log('homepage patched'); }
     }
 

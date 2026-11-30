@@ -66,3 +66,10 @@
   `system/home-process.html`) now links to the citizenship guide, the country guides hub and the title deed fee
   guide, so Google finds them in the plain HTML of the indexed homepage. Owner asked to request indexing for the
   money pages (URL inspection, ~10 a day).
+- 2026-11-30 (owner sent Insights screenshot: 31 clicks +933%, 254 impressions −28%): impressions drop traced to
+  `/tax-calculator/` losing "property tax calculator turkey" (capital-gains page, wrong intent; drop began Oct).
+  `/tax-calculator/` (EN/AR/RU) now opens with a routing note to `/turkey-property-tax-calculator/`; homepage meta
+  description rewritten to 159 chars (old one 214 chars and about a capital gains calculator), og:description and
+  twitter:title/description aligned with the new title (twitter:title still said "LAND ISTANBUL — Premium Real
+  Estate"). Mock-tested (idempotent), screenshots EN + AR mobile ok. Owner asked to request indexing for the
+  homepage and `/turkey-property-tax-calculator/` first.
