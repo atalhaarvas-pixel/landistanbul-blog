@@ -23,7 +23,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   off-plan for citizenship, selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Next: *closed neighbourhoods residence
   permit Istanbul* (current list from goc.gov.tr), renewing a property-based permit.
-- **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Next: *title deed fee Turkey 2026*,
+- **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30). Next:
   *tax number Turkey foreigner*, full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return).
   Next: documents to sell, inherited property, sell from abroad.
@@ -55,7 +55,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] land — Urban transformation (kentsel dönüşüm): opportunities for owners and investors — *urban transformation Istanbul*
 - [ ] sell — Selling after citizenship: what happens when the 3-year lock ends — *sell property after Turkish citizenship*
 - [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
-- [ ] apartment — Title deed fee in Turkey 2026: 4%, the minimum base (emlak vergisi değeri) and who pays — *title deed fee Turkey 2026*
+- [x] apartment — Title deed fee in Turkey 2026–2027: 4%, the minimum base (emlak vergisi değeri), Law 7566 penalty and who pays — *title deed fee in Turkey* (2026-11-30)
 - [ ] apartment — Getting a Turkish tax number and bank account as a foreign buyer — *tax number Turkey foreigner*
 - [ ] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu, 12-month validity — *Turkish citizenship valuation report*
 - [ ] citizenship — Closed neighbourhoods for residence permits in Istanbul: how to check an address in 2026 — *closed areas residence permit Istanbul*
