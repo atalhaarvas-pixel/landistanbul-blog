@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-30",
+  "slug": "foreign-buyers-october-2026",
+  "pillar": "market-data",
+  "topic": "TÜİK October 2026 house sales: total sales -23.3% but sales to foreigners +0.9% (2,259); top provinces Istanbul 898, Antalya 752, Mersin 153; top nationalities Russia 477, Iran 193, Iraq 159; Jan–Oct foreign sales 17,567 (-3.6%); TCMB price index +21.1% nominal / -6.6% real, Istanbul +24.8%; new-tenant rents +24.5%",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kick": "Market data · Oct 2026",
+      "title": "Home sales\nfell *23%*.\nForeign\nbuying held.",
+      "lead": "Türkiye's October numbers, in 30 seconds.",
+      "chips": [
+        "2,259 homes",
+        "Istanbul #1",
+        "TÜİK data"
+      ],
+      "say": "Home sales in Türkiye fell twenty-three percent in October. Foreign buying held steady."
+    },
+    {
+      "type": "vs",
+      "kick": "October 2026 vs October 2025",
+      "title": "Two very\ndifferent lines",
+      "cols": [
+        {
+          "title": "All buyers",
+          "color": "#d90a0a",
+          "points": [
+            "**131,072** homes",
+            "**−23.3%** year on year",
+            "New homes −13.1%, resales −28.5%"
+          ]
+        },
+        {
+          "title": "Foreigners",
+          "color": "#0a8f3c",
+          "points": [
+            "**2,259** homes",
+            "**+0.9%** year on year",
+            "1.7% of all home sales"
+          ]
+        }
+      ],
+      "note": "Source: TÜİK house sales statistics, October 2026 (published 17 Nov 2026).",
+      "say": "A hundred and thirty-one thousand homes sold. Foreigners bought two thousand two hundred and fifty-nine, up almost one percent."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kick": "Top provinces · October 2026",
+      "title": "Where\nforeigners\nbought",
+      "rows": [
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "Istanbul: 898 homes",
+          "sub": "The most of any province"
+        },
+        {
+          "icon": "2",
+          "style": "k",
+          "text": "Antalya: 752 homes",
+          "sub": "Up from 664 in September"
+        },
+        {
+          "icon": "3",
+          "style": "k",
+          "text": "Mersin: 153 homes"
+        }
+      ],
+      "note": "Source: TÜİK, October 2026, via Indigo Dergisi and Yeni Asır (19 Nov 2026).",
+      "say": "Istanbul came first with eight hundred and ninety-eight homes, then Antalya and Mersin."
+    },
+    {
+      "type": "bignum",
+      "kick": "Who bought · October 2026",
+      "big": "477",
+      "lead": "**homes bought by Russian citizens**, the largest group of foreign buyers.",
+      "rows": [
+        {
+          "icon": "2",
+          "style": "k",
+          "text": "Iran: 193 homes"
+        },
+        {
+          "icon": "3",
+          "style": "k",
+          "text": "Iraq: 159 homes"
+        }
+      ],
+      "note": "Source: TÜİK, October 2026 (published 17 Nov 2026).",
+      "say": "Russians bought the most, followed by Iranians and Iraqis."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Zoom out · Jan–Oct 2026",
+      "title": "Year to date:\nforeign sales\nstill down\n3.6%",
+      "lead": "**17,567** homes sold to foreigners in the first ten months of 2026. Source: TÜİK.",
+      "say": "But from January to October, foreign sales are still down three point six percent."
+    },
+    {
+      "type": "grid",
+      "theme": "dark",
+      "kick": "Prices & rents · TCMB, Oct 2026",
+      "title": "Up in lira,\n*down* after\ninflation",
+      "cards": [
+        {
+          "title": "+21.1%",
+          "sub": "House prices, Türkiye (yearly, in lira)"
+        },
+        {
+          "title": "−6.6%",
+          "sub": "Same index after inflation (real)"
+        },
+        {
+          "title": "+24.8%",
+          "sub": "House prices, Istanbul (yearly, in lira)"
+        },
+        {
+          "title": "+24.5%",
+          "sub": "New-tenant rents, Türkiye (real: −4.1%)"
+        }
+      ],
+      "note": "Source: Central Bank of Türkiye price and rent indices, October 2026 (17 Nov 2026).",
+      "say": "Prices rose twenty-one percent in lira, but fell six point six percent after inflation."
+    },
+    {
+      "type": "list",
+      "kick": "Buying in this market?",
+      "title": "Do this\nfirst",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Compare sold prices, not asking prices",
+          "sub": "Ask for comparable sales nearby"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the valuation report early",
+          "sub": "Foreign buyers need one for the deed"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Think in lira and in your currency",
+          "sub": "The price index is in lira"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check the title deed",
+          "sub": "Owner, mortgages, liens, zoning"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Use a licensed broker",
+          "sub": "Ours: no. 3408945"
+        }
+      ],
+      "say": "Buying now? Compare sold prices, get the valuation report early, and check the title deed."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Choosing where to buy?",
+      "title": "Buy in\n*Istanbul*\nwith the data",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "✉",
+          "text": "Talk a district through with us"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"DATA\"*",
+      "sources": [
+        "TÜİK house sales, Oct 2026 (17 Nov 2026)",
+        "TCMB price and rent indices, Oct 2026",
+        "via Hürriyet Daily News, NTV, TRT Haber, Indigo Dergisi"
+      ],
+      "say": "Save this, and DM us the word data."
+    }
+  ],
+  "caption_instagram": "Home sales in Türkiye fell 23% in October. Foreign buying held steady. 📊🏠\n\n✅ All buyers: 131,072 homes in October 2026, −23.3% year on year\n✅ Foreign buyers: 2,259 homes, +0.9%, 1.7% of all sales\n✅ Top provinces for foreign buyers: Istanbul 898, Antalya 752, Mersin 153\n✅ Top nationalities: Russia 477, Iran 193, Iraq 159\n⚠️ Year to date (Jan–Oct 2026): 17,567 homes sold to foreigners, −3.6%\n⚠️ House prices +21.1% in a year in lira, but −6.6% after inflation; Istanbul +24.8% in lira (Central Bank, Oct 2026)\n\nSave this 📌 Send it to someone who is watching the Istanbul market.\n\nDM us \"DATA\" to talk a district through before you buy.\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: TÜİK (Turkish Statistical Institute), House Sales Statistics, October 2026, published 17 Nov 2026 (via Hürriyet Daily News, NTV, Sabah; provinces via Indigo Dergisi and Yeni Asır, 19 Nov 2026); Central Bank of Türkiye (TCMB) Residential Property Price Index and New Tenant Rent Index, October 2026 (via TRT Haber/AA and CNBC-e, 17 Nov 2026).\nGeneral information, not financial advice.\n\n#Istanbul #IstanbulRealEstate #TurkeyRealEstate #BuyPropertyInTurkey #InvestInTurkey #MoveToTurkey #PropertyInTurkey #RealEstate #HousingMarket #PropertyMarket #ExpatLife #Antalya #RealEstateData",
+  "caption_tiktok": "Home sales in Türkiye fell 23% in October. Foreign buying held steady 📊🏠\n\n✅ All buyers: 131,072 homes (−23.3%)\n✅ Foreigners: 2,259 homes (+0.9%)\n✅ Istanbul 898 · Antalya 752 · Mersin 153\n✅ Russia 477 · Iran 193 · Iraq 159\n⚠️ Jan–Oct: 17,567 homes to foreigners (−3.6%)\n⚠️ Prices +21.1% in lira, −6.6% after inflation\n\nSave this 📌 DM us \"DATA\". Land Istanbul · licensed broker no. 3408945\n\nSource: TÜİK house sales, Oct 2026 (17 Nov 2026); Central Bank of Türkiye price index, Oct 2026. General information, not financial advice.\n\n#Istanbul #IstanbulRealEstate #TurkeyRealEstate #BuyPropertyInTurkey #InvestInTurkey #MoveToTurkey #fyp",
+  "tiktok_title": "Home sales fell 23%. Foreign buying held steady",
+  "youtube_title": "Türkiye home sales fell 23% in October. Foreign buying held steady #Shorts",
+  "youtube_description": "Home sales in Türkiye fell 23% in October 2026. Foreign buying held steady. 📊🏠\n\n✅ All buyers: 131,072 homes in October 2026, −23.3% year on year (new homes −13.1%, resales −28.5%)\n✅ Foreign buyers: 2,259 homes, +0.9%, 1.7% of all sales\n✅ Top provinces for foreign buyers: Istanbul 898, Antalya 752, Mersin 153\n✅ Top nationalities: Russia 477, Iran 193, Iraq 159\n⚠️ Year to date (Jan–Oct 2026): 17,567 homes sold to foreigners, −3.6%\n⚠️ House prices +21.1% in a year in lira, −6.6% after inflation; Istanbul +24.8% in lira. New-tenant rents +24.5% (real −4.1%)\n\nComment \"DATA\" or message us to talk a district through before you buy: https://landistanbul.com\nGuides for foreign buyers: https://landistanbul.com/buy-property-in-turkey/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: TÜİK (Turkish Statistical Institute), House Sales Statistics, October 2026, published 17 Nov 2026 (via Hürriyet Daily News, NTV, Sabah; provinces via Indigo Dergisi and Yeni Asır, 19 Nov 2026); Central Bank of Türkiye (TCMB) Residential Property Price Index and New Tenant Rent Index, October 2026 (via TRT Haber/AA and CNBC-e, 17 Nov 2026).\nGeneral information, not financial advice.\n\n#Shorts #Istanbul #TurkeyRealEstate #IstanbulRealEstate #BuyPropertyInTurkey #InvestInTurkey",
+  "sources": [
+    {
+      "title": "Hürriyet Daily News: Türkiye sees over 131,000 home sales in October (TÜİK: 131,072 total, -23.3%; foreigners 2,259, +0.9%, 1.7% share; Jan–Oct foreigners 17,567, -3.6%; Russia 477, Iran 193, Iraq 159; TCMB price index +21.1% nominal, -6.6% real), 17 November 2026",
+      "url": "https://www.hurriyetdailynews.com/turkiye-sees-over-131-000-home-sales-in-october-229502"
+    },
+    {
+      "title": "NTV: Konut satışlarında düşüş sürüyor (TÜİK October 2026; foreigners 2,259; Russia 477, Iran 193, Iraq 159), 17 November 2026",
+      "url": "https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231"
+    },
+    {
+      "title": "Sabah: TÜİK konutta ekim tablosunu açıkladı (October 2026 house sales), 17 November 2026",
+      "url": "https://www.sabah.com.tr/ekonomi/tuik-konutta-ekim-tablosunu-acikladi-ilk-ve-ikinci-el-ne-kadar-satildi-7703493"
+    },
+    {
+      "title": "Indigo Dergisi: Antalya yabancıya konut satışı Ekim 2026 (foreign sales by province: Istanbul 898, Antalya 752, Mersin 153; Antalya September 664), 19 November 2026",
+      "url": "https://indigodergisi.com/2026/11/antalya-yabanciya-konut-satisi-ekim-2026/"
+    },
+    {
+      "title": "Yeni Asır: Antalya yabancı yatırımcının gözdesi (province figures for October 2026), 19 November 2026",
+      "url": "https://www.yeniasir.com.tr/gundem/2026/11/19/antalya-yabanci-yatirimcinin-gozdesi"
+    },
+    {
+      "title": "TRT Haber (AA): Konut Fiyat Endeksi ekimde arttı (TCMB KFE Oct 2026: +0.7% m/m, +21.1% y/y, real -6.6%; Istanbul +24.8%; YKKE +24.5%, real -4.1%, Istanbul +31%), 17 November 2026",
+      "url": "https://www.trthaber.com/haber/ekonomi/konut-fiyat-endeksi-ekimde-artti-963526.html"
+    },
+    {
+      "title": "CNBC-e: Konut fiyatları ekimde reel bazda yüzde 6,6 geriledi (TCMB KFE and YKKE, October 2026), 17 November 2026",
+      "url": "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+    }
+  ]
+}
