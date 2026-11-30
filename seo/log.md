@@ -49,7 +49,7 @@
     (Art. 4 excludes Art. 12 of Law 5901; Art. 11 and the 8-year long-term permit not settled — Türkiye Today
     18 Nov, Hukukçular Evi 18 Nov); procedure still unpublished when checked on 30 Nov (Hukuk Desteği 23 Nov says
     left to the Interior Ministry; no later news found); steps on foreign currency (no lira amount) and renewal
-    (60-day window, early unwinding risk); FAQ "Can I use a Turkish lira deposit?"; AR description 169 → 147 chars.
+    (60-day window, early unwinding risk); FAQ "Can I use a Turkish lira deposit?"; AR description 169 → 148 chars.
   - Internal links: title-deed-fee guide (had 0 incoming) now linked from citizenship-2026, Esenyurt selling,
     buy-land (links only, no `updated` bump), the residence permit post, `/turkey-property-tax-calculator/` related
     guides (EN/AR/RU) and every country guide. Country pages (8 EN + 5 AR) got a "Guides to read before you buy"
