@@ -36,3 +36,28 @@
   - Next runs: Monday 30 Nov technical check; then refresh residence-permit-$150k and Başakşehir posts; inbound links for
     Iraqi/Saudi guides (1 each); 1 Dec: confirm Secure Payment actually started and update posts if postponed again;
     3 Dec: November Yİ-ÜFE for the capital gains tool.
+- 2026-11-30 (afternoon run, commit 81f12da, deployed, status ok, IndexNow 28 URLs): jobs 6 + 1 + 2.
+  - Technical check (Monday) on a mock installer run outside the repo (IndexNow disabled in the copy): 69 pages,
+    70 sitemap URLs, 0 issues — every page has title, description, one canonical (self), one H1, valid JSON-LD;
+    hreflang self-referencing, reciprocal, with x-default; 0 broken internal links; all /blog-images/auto images
+    exist, largest 109 KB (7.2 MB / 87 files). Live robots.txt allows all + sitemap line. Warnings only: many titles
+    run 66–85 chars with the " | Land Istanbul" suffix (keyword part first, so truncation cuts the brand);
+    `/turkey-property-tax-calculator/ru/` description 166 chars. Candidate for a later run: shorter tool-page titles.
+  - Refresh `/blog/turkey-residence-permit-150000-investor-2026/` (EN/AR/RU, `updated` → 2026-11-30: real changes):
+    first sentence now answers the query; Decision 11994 dated 17 Nov 2026, published 18 Nov; legal basis Law 6458
+    Art. 31(1)(j) (up to 5 years); new H2 "Does the investor permit count towards citizenship or long-term residence?"
+    (Art. 4 excludes Art. 12 of Law 5901; Art. 11 and the 8-year long-term permit not settled — Türkiye Today
+    18 Nov, Hukukçular Evi 18 Nov); procedure still unpublished when checked on 30 Nov (Hukuk Desteği 23 Nov says
+    left to the Interior Ministry; no later news found); steps on foreign currency (no lira amount) and renewal
+    (60-day window, early unwinding risk); FAQ "Can I use a Turkish lira deposit?"; AR description 169 → 147 chars.
+  - Internal links: title-deed-fee guide (had 0 incoming) now linked from citizenship-2026, Esenyurt selling,
+    buy-land (links only, no `updated` bump), the residence permit post, `/turkey-property-tax-calculator/` related
+    guides (EN/AR/RU) and every country guide. Country pages (8 EN + 5 AR) got a "Guides to read before you buy"
+    block (citizenship, $150k permit, title deed fee, Secure Payment); Iraq and Saudi pages link to their full blog
+    guides (each had 1 incoming link); residence post (EN/AR) links to both.
+  - Fact check: Secure Payment System still starts 1 Dec 2026 (Habertürk/AA 30 Nov 2026: "yarın"; may start as a
+    pilot; Ziraat 70 TL per party, Takasbank 200 TL) — posts unchanged today.
+  - Next runs: 1 Dec confirm Secure Payment actually started (pilot? fees?) and update the Secure Payment post;
+    3 Dec November Yİ-ÜFE for the capital gains tool; refresh Başakşehir post; watch for the Interior Ministry
+    procedure for Decision 11994 and update the residence post + eligibility texts the same day; consider shorter
+    titles for the tool pages.
