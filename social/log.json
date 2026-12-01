@@ -107,5 +107,24 @@
    "youtube": "6b0d2bdd3e3c7401222c3cc8"
   },
   "status": "scheduled (confirmed with get_post); voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.6 s; media deployed and confirmed on server"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "closed-neighbourhoods-istanbul",
+  "pillar": "rules",
+  "topic": "Istanbul's closed neighbourhoods for residence permits: 20% rule (1,169 neighbourhoods in 63 provinces, 54 in Istanbul, 1 July 2022), 10 Istanbul districts closed (Fatih and Esenyurt Jan 2021, 8 more Oct 2022), reopening reported in practice from June 2026 (CKAY: 10 June 2026), no published decision or list, Fatih and Esenyurt unconfirmed, check the address before paying a deposit (carousel + short); companion to the 1 Dec 2026 blog post",
+  "hook": "Closed areas in Istanbul: open again?",
+  "sources": [
+   "https://www.ntv.com.tr/turkiye/istanbulda-39-ilce-yabancilarin-ikamet-izinlerine-kapatildi-iddiasi-goc-idaresinden-aciklama,Fi2vvIUVgk-43AjedGfa-A",
+   "https://hurriyetdailynews.com/migration-body-denies-istanbul-wide-residency-ban-184747",
+   "https://bianet.org/haber/62-ilde-toplam-1-169-mahalleye-yeni-yabanci-uyruklu-yerlesemeyecek-264043",
+   "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437",
+   "https://www.ckay.com.tr/en/news/istanbuls-closed-neighborhood-ban-lifted-for-foreigner-residence-permits",
+   "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/",
+   "https://www.homesoverseas.ru/eng/news/Zakrytye_dlja_VNZh_rajony_Turcii_snova_fakticheski_otkryty_no_oficialnogo_zajavlenija_ob_etom_po-prezhnemu_net"
+  ],
+  "scheduled_for": null,
+  "posts": {},
+  "status": "media built; scheduling pending"
  }
 ]

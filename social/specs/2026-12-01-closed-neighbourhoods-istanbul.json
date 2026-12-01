@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-01",
+  "slug": "closed-neighbourhoods-istanbul",
+  "pillar": "rules",
+  "topic": "Istanbul's closed neighbourhoods for residence permits: 20% rule (1,169 neighbourhoods in 63 provinces, 54 in Istanbul, 1 July 2022), 10 Istanbul districts closed (Fatih and Esenyurt Jan 2021, 8 more Oct 2022), reported reopening in practice from June 2026 (CKAY: 10 June 2026), no published decision or list, Fatih and Esenyurt unconfirmed, how to check an address before paying a deposit",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kick": "Rules · December 2026",
+      "title": "Closed\nareas in\nIstanbul:\n*open again?*",
+      "lead": "Where a foreigner can get a residence permit now. What's confirmed, and what isn't.",
+      "chips": [
+        "10 districts closed",
+        "Reopened in practice",
+        "No official list"
+      ],
+      "say": "Istanbul's closed neighbourhoods for foreigners. Are they open again? Here's what's confirmed, and what isn't."
+    },
+    {
+      "type": "bignum",
+      "kick": "How it worked · from 1 July 2022",
+      "big": "20%",
+      "lead": "**Once foreigners passed 20% of a neighbourhood's population,** it closed to new residence permits.",
+      "rows": [
+        {
+          "icon": "#",
+          "style": "k",
+          "text": "1,169 neighbourhoods in 63 provinces",
+          "sub": "Closed as of 1 July 2022"
+        },
+        {
+          "icon": "#",
+          "style": "k",
+          "text": "54 of them in Istanbul"
+        }
+      ],
+      "note": "Source: Presidency of Migration Management statement, 16 Jul 2023 (via NTV / AA).",
+      "say": "From twenty twenty-two, a neighbourhood closed to new residence permits once foreigners passed twenty percent."
+    },
+    {
+      "type": "grid",
+      "theme": "dark",
+      "kick": "Istanbul · closed to new permits",
+      "title": "10 whole\ndistricts",
+      "cards": [
+        {
+          "title": "Fatih",
+          "sub": "Closed January 2021"
+        },
+        {
+          "title": "Esenyurt",
+          "sub": "Closed January 2021"
+        },
+        {
+          "title": "Başakşehir",
+          "sub": "Closed October 2022"
+        },
+        {
+          "title": "Küçükçekmece",
+          "sub": "Closed October 2022"
+        },
+        {
+          "title": "+6 more",
+          "sub": "Avcılar, Bağcılar, Bahçelievler, Esenler, Sultangazi, Zeytinburnu"
+        },
+        {
+          "title": "54",
+          "sub": "single neighbourhoods closed across Istanbul"
+        }
+      ],
+      "note": "Source: Presidency of Migration Management, 16 Jul 2023.",
+      "say": "In Istanbul, ten whole districts closed, including Fatih, Esenyurt and Başakşehir."
+    },
+    {
+      "type": "vs",
+      "kick": "June 2026 → today",
+      "title": "What\nchanged",
+      "cols": [
+        {
+          "title": "Reported",
+          "color": "#0a8f3c",
+          "points": [
+            "Most closed areas **open again**",
+            "e-ikamet no longer blocks most addresses",
+            "From **10 June 2026** (CKAY Law)"
+          ]
+        },
+        {
+          "title": "Unconfirmed",
+          "color": "#d90a0a",
+          "points": [
+            "**No** published decision",
+            "**No** updated list of areas",
+            "Fatih & Esenyurt **disputed**"
+          ]
+        }
+      ],
+      "note": "Sources: Türkiye Today (6 Jun 2026); CKAY Law (upd. 19 Nov 2026); turk.estate (upd. 11 Nov 2026).",
+      "say": "Since June twenty twenty-six, most of them accept applications again. But there's no published decision, and no new list."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Still unclear · 1 Dec 2026",
+      "title": "Fatih and\nEsenyurt?",
+      "size": 120,
+      "lead": "Reported as the **two exceptions** to the reopening (Türkiye Today, 6 Jun 2026). Other guides call their status unconfirmed. Check the exact address.",
+      "say": "Fatih and Esenyurt were reported as the exceptions, and that's still unconfirmed."
+    },
+    {
+      "type": "list",
+      "kick": "Good to know",
+      "title": "3 things\nmost miss",
+      "rows": [
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "It stopped registrations, not sales",
+          "sub": "Residence permits, protection records, moves between provinces (2022 rule)"
+        },
+        {
+          "icon": "2",
+          "style": "k",
+          "text": "Newborns & core family were exempt",
+          "sub": "Migration Management statement, July 2022"
+        },
+        {
+          "icon": "3",
+          "style": "k",
+          "text": "It can change again",
+          "sub": "An administrative rule; local migration offices decide each file"
+        }
+      ],
+      "note": "Sources: Bianet (1 Jul 2022); CKAY Law; HomesOverseas (15 Jun 2026).",
+      "say": "The rule stopped registrations, not sales. And because it's administrative, it can change again."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kick": "Before you pay a deposit",
+      "title": "Check the\naddress",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the exact mahalle & address code",
+          "sub": "A project name is not an address"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Test it on e-ikamet",
+          "sub": "e-ikamet.goc.gov.tr, before you sign"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Ask the migration office in writing",
+          "sub": "Istanbul Provincial Directorate"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Make the deposit refundable",
+          "sub": "If the address is refused for a permit"
+        }
+      ],
+      "say": "So before you pay a deposit, check the exact neighbourhood on e-ikamet, and make the deposit refundable."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Buying for a residence permit?",
+      "title": "Check the\n*address*\nfirst",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "✉",
+          "text": "Full guide on landistanbul.com/blog"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"ADDRESS\"*",
+      "sources": [
+        "Migration Management via NTV/AA (16 Jul 2023)",
+        "Türkiye Today (6 Jun 2026)",
+        "CKAY Law (upd. 19 Nov 2026)"
+      ],
+      "say": "Buying for a residence permit? Check the address first. Save this, and DM us the word address."
+    }
+  ],
+  "caption_instagram": "Istanbul's closed neighbourhoods for foreigners: open again? 🏙️📍\n\n✅ From 1 July 2022, a neighbourhood closed to new residence permits once foreigners passed 20% of its population: 1,169 neighbourhoods in 63 provinces, 54 of them in Istanbul\n✅ Istanbul also closed 10 whole districts: Fatih and Esenyurt (January 2021), then Avcılar, Bağcılar, Bahçelievler, Başakşehir, Esenler, Küçükçekmece, Sultangazi and Zeytinburnu (October 2022)\n✅ Since June 2026, e-ikamet reportedly accepts applications from most formerly closed areas (CKAY Law dates it to 10 June 2026)\n⚠️ As of 1 December 2026 there is no published decision and no updated list\n⚠️ Fatih and Esenyurt were reported as the exceptions; their status is still unconfirmed\n⚠️ It is an administrative rule: it can change again, and local migration offices decide each file\n\nBefore you pay a deposit: get the exact mahalle and address code, test it on e-ikamet, ask the migration office in writing, and make the deposit refundable if the address is refused for a permit.\n\nSave this 📌 Send it to someone renting or buying in Istanbul.\n\nDM us \"ADDRESS\" to talk an address through before you commit.\nFull guide: landistanbul.com/blog/closed-areas-residence-permit-istanbul/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: Presidency of Migration Management statement, 16 Jul 2023 (via NTV/AA and Hürriyet Daily News); Bianet (1 Jul 2022); Türkiye Today (6 Jun 2026); CKAY Law (updated 19 Nov 2026); turk.estate (updated 11 Nov 2026).\nGeneral information, not legal advice.\n\n#Istanbul #TurkeyResidencePermit #ResidencePermit #IstanbulRealEstate #BuyPropertyInTurkey #MoveToTurkey #LivingInIstanbul #ExpatsInTurkey #ExpatLife #TurkeyRealEstate #InvestInTurkey #Ikamet",
+  "caption_tiktok": "Istanbul's closed neighbourhoods for foreigners: open again? 🏙️📍\n\n✅ 2022 rule: closed once foreigners passed 20% (1,169 neighbourhoods, 54 in Istanbul)\n✅ 10 Istanbul districts closed, incl. Fatih, Esenyurt, Başakşehir\n✅ Since June 2026: most areas reported open again on e-ikamet\n⚠️ No published decision, no new list (1 Dec 2026)\n⚠️ Fatih & Esenyurt: still unconfirmed\n\nCheck the exact address before you pay a deposit. Save this 📌 DM us \"ADDRESS\". Land Istanbul · licensed broker no. 3408945\n\nSource: Migration Management (16 Jul 2023, via NTV/AA); Türkiye Today (6 Jun 2026); CKAY Law (19 Nov 2026). General information, not legal advice.\n\n#Istanbul #TurkeyResidencePermit #MoveToTurkey #IstanbulRealEstate #ExpatsInTurkey #BuyPropertyInTurkey #fyp",
+  "tiktok_title": "Istanbul's closed neighbourhoods: open again?",
+  "youtube_title": "Istanbul's closed neighbourhoods for foreigners: open again? #Shorts",
+  "youtube_description": "Istanbul's closed neighbourhoods for foreigners: open again? 🏙️📍\n\n✅ From 1 July 2022, a neighbourhood closed to new residence permits once foreigners passed 20% of its population: 1,169 neighbourhoods in 63 provinces, 54 of them in Istanbul\n✅ Istanbul also closed 10 whole districts: Fatih and Esenyurt (January 2021), then Avcılar, Bağcılar, Bahçelievler, Başakşehir, Esenler, Küçükçekmece, Sultangazi and Zeytinburnu (October 2022)\n✅ Since June 2026, e-ikamet reportedly accepts applications from most formerly closed areas (CKAY Law dates it to 10 June 2026)\n⚠️ As of 1 December 2026 there is no published decision and no updated list\n⚠️ Fatih and Esenyurt were reported as the exceptions; their status is still unconfirmed\n\nBefore you pay a deposit, check the exact mahalle on e-ikamet and make the deposit refundable if the address is refused.\n\nComment \"ADDRESS\" or message us to talk an address through: https://landistanbul.com\nFull guide: https://landistanbul.com/blog/closed-areas-residence-permit-istanbul/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: Presidency of Migration Management statement, 16 Jul 2023 (via NTV/AA and Hürriyet Daily News); Bianet (1 Jul 2022); Türkiye Today (6 Jun 2026); CKAY Law (updated 19 Nov 2026); turk.estate (updated 11 Nov 2026).\nGeneral information, not legal advice.\n\n#Shorts #Istanbul #TurkeyResidencePermit #ResidencePermit #MoveToTurkey #IstanbulRealEstate",
+  "sources": [
+    {
+      "title": "NTV / Anadolu Agency: Presidency of Migration Management statement (10 Istanbul districts closed to new residence permit applications: Fatih and Esenyurt Jan 2021, 8 more Oct 2022; 20% threshold; 1,169 neighbourhoods in 63 provinces, 54 in Istanbul, as of 1 July 2022), 16 July 2023",
+      "url": "https://www.ntv.com.tr/turkiye/istanbulda-39-ilce-yabancilarin-ikamet-izinlerine-kapatildi-iddiasi-goc-idaresinden-aciklama,Fi2vvIUVgk-43AjedGfa-A"
+    },
+    {
+      "title": "Hürriyet Daily News: Migration body denies Istanbul-wide residency ban (same statement in English), 17 July 2023",
+      "url": "https://hurriyetdailynews.com/migration-body-denies-istanbul-wide-residency-ban-184747"
+    },
+    {
+      "title": "Bianet: 1,169 neighbourhoods closed to new foreign residents (covers residence permits, protection registrations, moves between provinces; newborns and core-family reunification exempt), 1 July 2022",
+      "url": "https://bianet.org/haber/62-ilde-toplam-1-169-mahalleye-yeni-yabanci-uyruklu-yerlesemeyecek-264043"
+    },
+    {
+      "title": "Türkiye Today: Türkiye reportedly removes neighborhood restrictions for foreign residents (Fatih and Esenyurt exceptions; e-ikamet no longer blocks), 6 June 2026",
+      "url": "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437"
+    },
+    {
+      "title": "CKAY Law: Istanbul's closed neighborhood ban lifted for foreigner residence permits (effective 10 June 2026; can be re-restricted), published 24 June 2026, updated 19 November 2026",
+      "url": "https://www.ckay.com.tr/en/news/istanbuls-closed-neighborhood-ban-lifted-for-foreigner-residence-permits"
+    },
+    {
+      "title": "turk.estate: Residence permits in Turkey's restricted areas, which locations reopened in 2026 (in practice, no published list; Fatih and Esenyurt unclear), 12 June 2026, updated 11 November 2026",
+      "url": "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/"
+    },
+    {
+      "title": "HomesOverseas: Closed areas in Turkey de facto open again, still no official statement (local migration centres decide), 15 June 2026",
+      "url": "https://www.homesoverseas.ru/eng/news/Zakrytye_dlja_VNZh_rajony_Turcii_snova_fakticheski_otkryty_no_oficialnogo_zajavlenija_ob_etom_po-prezhnemu_net"
+    }
+  ]
+}
