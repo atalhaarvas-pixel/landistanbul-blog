@@ -73,3 +73,26 @@
   twitter:title/description aligned with the new title (twitter:title still said "LAND ISTANBUL — Premium Real
   Estate"). Mock-tested (idempotent), screenshots EN + AR mobile ok. Owner asked to request indexing for the
   homepage and `/turkey-property-tax-calculator/` first.
+- 2026-12-01 (afternoon run, commit ecaf7d0, deployed, status ok, IndexNow 53 URLs): jobs 1 + 5 (fact consistency) + 2.
+  - News check: the Secure Payment System went live on 1 Dec 2026 but is **optional in its first phase**
+    (Ministry of Trade written statement, AA via Memurlar.net 30 Nov 2026; DHA via Haberler.com 1 Dec 2026,
+    TKGM's Abdullah Ünlü). No date for mandatory use, no official fee tariff, no maximum blocking period published.
+    Pool banks: Ziraat, VakıfBank, Halkbank; buyer banks: those + Albaraka Türk, İş Bankası, Yapı Kredi, Burgan,
+    QNB, TEB, Vakıf Katılım (all banks later). Steps: seller applies on Web Tapu (bank, amount, IBAN) → TKGM SMS
+    reference to both → buyer pays in bank app → blocked; registry completes only after the block → bank pays
+    seller; cancelled sale → refund. Fee in the press: ₺70 per party at Ziraat (Milli Gazete 30 Nov, sector source).
+  - Refresh `/blog/turkey-secure-payment-system-property-sales/` (EN/AR/RU, `updated` → 2026-12-01: real change):
+    first paragraph, status table (live since / mandatory? / banks), H2 "Is the Secure Payment System mandatory…",
+    new step list, seller section (cash still possible but risky, IBAN, buyer abroad needs an account at a
+    participating bank), fee row, checklist; FAQ 1 now "Is it mandatory?", new FAQ "Which banks take part?",
+    cash/fee/refund answers corrected; infographic regenerated; 3 sources added. Descriptions 155–156 chars.
+  - Same correction (no `updated` bump, wording only) where 10 other posts and `system/countries.php` said
+    "mandatory / must go through / a sale cannot be registered against cash": citizenship-2026, Iraqi, buy-land,
+    Esenyurt selling, Saudi, citizenship-revoked, agricultural land, non-resident tax, title deed fee (EN/AR/RU).
+  - Internal links: new closed-areas residence-permit guide (published this morning, 0 incoming) now linked from
+    Başakşehir, residence $150k, Esenyurt selling and Saudi guides (EN/AR/RU) and from the homepage FAQ block.
+  - Mock installer run outside the repo: ok, 0 new broken internal links (only server-side assets / 2 old posts).
+  - Not touched (other task): the 27 Nov social carousel still says "mandatory from 1 December".
+  - Next runs: 3 Dec November Yİ-ÜFE for the capital gains tool; watch for a mandatory date / fee tariff for the
+    Secure Payment System and update the post the same day; refresh Başakşehir post; Interior Ministry procedure
+    for Decision 11994; shorter tool-page titles.
