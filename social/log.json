@@ -123,8 +123,12 @@
    "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/",
    "https://www.homesoverseas.ru/eng/news/Zakrytye_dlja_VNZh_rajony_Turcii_snova_fakticheski_otkryty_no_oficialnogo_zajavlenija_ob_etom_po-prezhnemu_net"
   ],
-  "scheduled_for": null,
-  "posts": {},
-  "status": "media built; scheduling pending"
+  "scheduled_for": "2026-12-01T14:45:00+03:00",
+  "posts": {
+   "instagram": "6b0eaf7273104974df4501d1",
+   "tiktok": "6b0eaf84f3186855007e8aca",
+   "youtube": "6b0eaf85a534b9f435ddf23a"
+  },
+  "status": "scheduled (confirmed with get_post); moved from 12:00 to 14:45 because the run was restarted and reached Buffer at 14:28; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 42.7 s; media deployed and confirmed on server"
  }
 ]
