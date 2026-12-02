@@ -97,3 +97,28 @@
     Secure Payment System and update the post the same day; refresh Başakşehir post; Interior Ministry procedure
     for Decision 11994; shorter tool-page titles.
 - 2026-12-02 (main session): TODO for the afternoon run: the TKGM guide 'Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır?' (Nov 2026) states the system usage fee is 600 TL per reference number, deducted from the seller's payout and split equally between sellers; the buyer's bank app menu is 'Taşınmaz Güvenli Ödeme'; the seller starts on webtapu.tkgm.gov.tr. Update /blog/turkey-secure-payment-system-property-sales/ (EN/AR/RU), which still says the fee was not announced.
+- 2026-12-02 (afternoon run, commit 5ac1563, deployed, status ok, IndexNow 21 URLs): jobs 1 (two refreshes) + 2.
+  - Secure Payment post (EN/AR/RU, `updated` → 2026-12-02: real change, main-session TODO done): usage fee **₺600 per
+    reference number**, charged once, deducted from the seller's payout, split equally between co-sellers (official
+    guide, reported by Onedio 30 Nov 2026, Bursada Bugün 30 Nov, Yeni Alanya 1 Dec 2026); buyer pays in the
+    "Taşınmaz Güvenli Ödeme" menu of mobile/internet banking; application only on Web Tapu (not at a branch or in a
+    bank app); refund by 10:00 next working day if cancelled out of hours; guide's warning that no call/SMS step
+    exists beyond the listed ones (fraud). Old ₺70-per-party press figure and the Milli Gazete source removed; FAQ
+    "How much is the fee, and who pays it?"; meta descriptions mention the ₺600 fee (148–155 chars). Non-resident tax
+    post: "minus a ₺600 usage fee" (wording only, no `updated` bump). Still unpublished: maximum blocking period,
+    mandatory date.
+  - Başakşehir guide (EN/AR/RU, `updated` → 2026-12-02: real changes): residence closure reported lifted since June
+    2026 with no official list (excerpt, intro, table, address section, FAQ; matches the closed-areas guide);
+    M7 Mahmutbey–Bahçeşehir–Esenyurt corrected: first stage (6.8 km to Kanuni Sultan Süleyman Hospital) 53% in
+    April 2026, İBB target end-2027, Esenyurt section still in design (Karar 26 Apr 2026) — old text said "under
+    construction" towards Bahçeşehir; population 536,797 at end-2025 (TÜİK ADNKS 2025 via Halk TV; was "half a
+    million, 2022"); Secure Payment now "optional, ₺600 fee"; `/tax-calculator/` anchor said "property tax
+    calculator" → "capital gains tax calculator" (EN/AR/RU); new bullet + FAQ on buying costs linking the title deed
+    fee guide and `/turkey-property-tax-calculator/`. TÜİK October 2026 figures re-checked (Politikam/Hisse.net
+    17 Nov 2026: 2,259, +0.9%, 1.7%, Russia 477, Iran 193, Iraq 159).
+  - Internal links: urban transformation guide (published this morning, 0 incoming) now linked from Başakşehir
+    (area table + risky-building step), Esenyurt selling (title-record step), Saudi and Iraqi guides (EN/AR/RU).
+  - Mock installer run outside the repo: ok, 42 pages, 0 new broken internal links (only server-side assets / 2 old posts).
+  - Next runs: 3 Dec November Yİ-ÜFE for the capital gains tool (TÜİK publishes 3 Dec 10:00); watch for a mandatory
+    date / maximum blocking period for the Secure Payment System; Interior Ministry procedure for Decision 11994;
+    shorter tool-page titles; refresh Iraqi guide (25 Nov) next; Saudi post still says "service fee" without the amount.
