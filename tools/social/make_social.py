@@ -11,10 +11,25 @@ Outputs:
   media/<slug>-short.mp4                       (1080x1920, when --short is given)
   build/social/<slug>/                         (PNG working files, not committed)
 """
-import asyncio, html, json, os, subprocess, sys
+import asyncio, base64, html, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 E = html.escape
+SPEC = {}
+LANG = {
+    "en": {"swipe": "Swipe", "sources": "Sources", "disc": "General information, not legal or financial advice."},
+    "tr": {"swipe": "Kaydır", "sources": "Kaynak", "disc": "Genel bilgilendirmedir, hukuki veya mali tavsiye değildir."},
+}
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+
+
+def logo_tag(theme):
+    """Math Investment logo in the top-right corner (white on dark/red slides, colour on light ones)."""
+    if SPEC.get("logo", True) is False:
+        return ""
+    f = "math-logo-color.png" if theme == "light" else "math-logo-white.png"
+    b64 = base64.b64encode(open(os.path.join(ASSETS, f), "rb").read()).decode()
+    return f'<img class="logo" alt="Math Investment" src="data:image/png;base64,{b64}">'
 
 CSS = r"""
 *{margin:0;padding:0;box-sizing:border-box}
@@ -69,6 +84,15 @@ p.lead b{font-weight:800}
 .huge{position:absolute;left:90px;bottom:170px;display:flex;align-items:flex-end;gap:28px}
 .huge span{font:900 300px/.8 'Inter Display','Inter'}
 .huge i{font:800 44px/1.15 'Inter';font-style:normal;padding-bottom:16px}
+.flow{display:flex;align-items:center;gap:14px;margin-top:46px}
+.flow div{flex:1;text-align:center;border-radius:26px;padding:26px 10px;font:800 30px/1.15 'Inter';background:#fff;box-shadow:0 6px 0 #e2ddd5}
+.flow div i{display:block;font-style:normal;font-size:54px;margin-bottom:10px}
+.flow div.lock{background:#141414;color:#fff;box-shadow:none}
+.flow b{font:900 44px 'Inter';color:#d90a0a}
+.sms{margin-top:40px;max-width:760px;background:#fff;border-radius:34px;padding:28px 34px;box-shadow:0 10px 30px rgba(0,0,0,.08);border:2px solid #ece7df}
+.sms small{display:block;font:700 24px 'Inter';color:#9a9a9a;margin-bottom:10px;letter-spacing:.04em}
+.sms p{font:500 34px/1.35 'Inter';color:#222}.sms p b{color:#d90a0a}
+.logo{position:absolute;right:70px;top:58px;height:64px;width:auto;z-index:5}
 /* Cover slide: brand red */
 .s.cover{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%);color:#fff}
 .s.cover:before{content:"";position:absolute;right:-180px;bottom:-180px;width:640px;height:640px;border-radius:50%;border:70px solid rgba(255,255,255,.08)}
@@ -102,6 +126,7 @@ def rows_html(rows):
 
 
 def slide_html(sl, i, n):
+    L = LANG.get(SPEC.get("lang", "en"), LANG["en"])
     theme = sl.get("theme", "light")
     t = sl["type"]
     if t == "cover":
@@ -113,7 +138,7 @@ def slide_html(sl, i, n):
         body = (f'{kick}<h1>{rich(sl["title"])}</h1>'
                 f'<p class="lead" style="margin-top:44px;max-width:760px">{rich(sl.get("lead", ""))}</p>'
                 f'<div style="margin-top:56px;max-width:900px">{chips}</div>'
-                f'<div class="swipe">Swipe <span>→</span></div>')
+                f'<div class="swipe">{L["swipe"]} <span>→</span></div>')
     elif t == "bignum":
         body = (f'{kick}<div class="big">{rich(sl["big"])}</div>'
                 f'<p class="lead" style="margin:26px 0 36px">{rich(sl.get("lead", ""))}</p>{rows_html(sl.get("rows"))}')
@@ -140,13 +165,15 @@ def slide_html(sl, i, n):
         raise SystemExit(f"unknown slide type {t}")
     if sl.get("note"):
         body += f'<p class="note">{rich(sl["note"])}</p>'
+    if sl.get("extra_html"):
+        body += sl["extra_html"]  # trusted markup written by us in the spec (diagrams, mock-ups)
     if sl.get("stamp"):
         body += f'<div class="stamp">{E(sl["stamp"])}</div>'
     if sl.get("sources"):
-        body += f'<p class="src">Sources: {E("; ".join(sl["sources"]))}. General information, not legal or financial advice.</p>'
+        body += f'<p class="src">{L["sources"]}: {E("; ".join(sl["sources"]))}. {L["disc"]}</p>'
     dots = "".join(f'<i class="{"on" if k == i else ""}"></i>' for k in range(n))
     brand = "LAND ISTANBUL · landistanbul.com" if i == n - 1 else "LAND ISTANBUL"
-    return f'<section class="s {E(theme)}" id="s{i+1}">{body}<div class="foot"><b>{brand}</b><div class="dots">{dots}</div></div></section>'
+    return f'<section class="s {E(theme)}" id="s{i+1}">{logo_tag(theme)}{body}<div class="foot"><b>{brand}</b><div class="dots">{dots}</div></div></section>'
 
 
 async def shoot(html_path, out_dir, n):
@@ -204,13 +231,14 @@ def build_short(spec, work, slug, voice):
 def main():
     spec_path = sys.argv[1]
     spec = json.load(open(spec_path))
+    SPEC.update(spec)
     slug = spec["slug"]
     n = len(spec["slides"])
     if not 5 <= n <= 10:
         raise SystemExit("use 5-10 slides")
     work = os.path.join(ROOT, "build", "social", slug)
     os.makedirs(work, exist_ok=True)
-    doc = "<!doctype html><html lang='en'><head><meta charset='utf-8'><style>" + CSS + "</style></head><body>" + \
+    doc = f"<!doctype html><html lang='{spec.get('lang', 'en')}'><head><meta charset='utf-8'><style>" + CSS + "</style></head><body>" + \
           "".join(slide_html(s, i, n) for i, s in enumerate(spec["slides"])) + "</body></html>"
     hp = os.path.join(work, "slides.html")
     open(hp, "w").write(doc)

@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-02",
+ "slug": "tapu-guvenli-odeme-rehberi",
+ "lang": "tr",
+ "pillar": "rules",
+ "topic": "Tapuda Güvenli Ödeme Sistemi adım adım (Türkçe, TKGM rehberi)",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Tapuda yeni dönem · Aralık 2026",
+   "title": "Tapuda\n*Güvenli Ödeme*\nnasıl\nkullanılır?",
+   "lead": "Satıcı ve alıcı için adım adım, sade bir rehber.",
+   "chips": [
+    "Elden para yok",
+    "Para tapuyla el değiştirir",
+    "600 TL"
+   ],
+   "say": "Tapuda güvenli ödeme sistemi nasıl kullanılır? Satıcı ve alıcı için adım adım anlatıyoruz."
+  },
+  {
+   "type": "list",
+   "kick": "Kısaca ne değişti?",
+   "title": "Para, tapu\nsizin olana\nkadar bekler",
+   "rows": [
+    {
+     "icon": "1",
+     "style": "k",
+     "text": "Alıcı parayı havuz hesabına yatırır",
+     "sub": "Satıcıya doğrudan gitmez"
+    },
+    {
+     "icon": "2",
+     "style": "k",
+     "text": "Para bankada bloke edilir",
+     "sub": "Tapu müdürlüğü blokeyi görmeden satışı tamamlamaz"
+    },
+    {
+     "icon": "3",
+     "style": "k",
+     "text": "Tapu devredilir, para satıcıya geçer",
+     "sub": "Devirden hemen sonra"
+    }
+   ],
+   "say": "Alıcı parayı havuz hesabına yatırır. Para bloke edilir, tapu devredilince satıcıya geçer.",
+   "extra_html": "<div class=\"flow\"><div><i>👤</i>Alıcı</div><b>→</b><div class=\"lock\"><i>🔒</i>Havuz hesabı</div><b>→</b><div><i>🏠</i>Satıcı</div></div>"
+  },
+  {
+   "type": "list",
+   "theme": "dark",
+   "kick": "Satıcı · 3 adım",
+   "title": "Başvuruyu\nsatıcı başlatır",
+   "rows": [
+    {
+     "icon": "1",
+     "text": "Web Tapu'dan satış başvurusu",
+     "sub": "webtapu.tkgm.gov.tr · Bankadan başlatılmaz"
+    },
+    {
+     "icon": "2",
+     "text": "\"Güvenli Ödeme\" sorusuna: Evet",
+     "sub": "Alıcının adı, kimlik no ve cep telefonu girilir"
+    },
+    {
+     "icon": "3",
+     "text": "Havuz bankası, tutar ve IBAN",
+     "sub": "Bankanın sizin bankanız olması gerekmez"
+    }
+   ],
+   "say": "Satıcı Web Tapu'dan başvuruyu başlatır, güvenli ödemeyi seçer, havuz bankasını, tutarı ve IBAN'ı girer."
+  },
+  {
+   "type": "bignum",
+   "kick": "Başvuru tamamlanınca",
+   "big": "RefID",
+   "lead": "Tapu ve Kadastro bir **referans numarası** üretir ve **alıcıya da satıcıya da SMS ile** gönderir.",
+   "rows": [
+    {
+     "icon": "✓",
+     "style": "ok",
+     "text": "Bu numara alıcının ödeme anahtarıdır",
+     "sub": "Her başvuruya ayrı bir numara verilir"
+    }
+   ],
+   "say": "Başvuru bitince sistem bir referans numarası üretir ve alıcıya da satıcıya da SMS ile gönderir.",
+   "extra_html": "<div class=\"sms\"><small>SMS · TEMSİLİ ÖRNEK</small><p>Referans numarası (RefID): <b>•••• •••• ••</b></p></div>"
+  },
+  {
+   "type": "grid",
+   "kick": "Alıcı · 4 adım",
+   "title": "Ödeme bankanın\nuygulamasından",
+   "cards": [
+    {
+     "title": "1 · Menü",
+     "sub": "Mobil veya internet bankacılığında \"Taşınmaz Güvenli Ödeme\""
+    },
+    {
+     "title": "2 · RefID",
+     "sub": "SMS ile gelen referans numarasını girin"
+    },
+    {
+     "title": "3 · Kontrol",
+     "sub": "İl, ilçe, ada/parsel ve havuz bankasını kontrol edin"
+    },
+    {
+     "title": "4 · Onay",
+     "sub": "Tutarı girin, onaylayın; para havuza geçer"
+    }
+   ],
+   "note": "Para alıcının kendi hesabından gönderilmeli. Tek seferde veya parça parça yatırılabilir.",
+   "say": "Alıcı bankasının uygulamasında Taşınmaz Güvenli Ödeme'ye girer, referans numarasını yazar, bilgileri kontrol eder ve onaylar."
+  },
+  {
+   "type": "list",
+   "theme": "dark",
+   "kick": "Tapu günü",
+   "title": "İmza atılınca\npara satıcıda",
+   "rows": [
+    {
+     "icon": "👁",
+     "text": "Satıcı ödemeyi Web Tapu'dan görür",
+     "sub": "Para havuzda mı, anlık takip"
+    },
+    {
+     "icon": "✍",
+     "text": "Tapu müdürlüğünde satış imzalanır",
+     "sub": "Blokeyi görmeden işlem yapılmaz"
+    },
+    {
+     "icon": "₺",
+     "text": "Para hemen satıcı hesabına geçer",
+     "sub": "Birden fazla satıcı varsa payları oranında"
+    }
+   ],
+   "say": "Tapuda satış imzalanınca para hemen satıcının hesabına, payları oranında aktarılır."
+  },
+  {
+   "type": "bignum",
+   "kick": "Ücreti ne?",
+   "big": "600 TL",
+   "lead": "**Sistem kullanım bedeli.** Satıcıya aktarılan tutardan kesilir.",
+   "rows": [
+    {
+     "icon": "÷",
+     "style": "k",
+     "text": "Birden fazla satıcı varsa eşit bölünür"
+    },
+    {
+     "icon": "1×",
+     "style": "k",
+     "text": "Her referans numarası için tek sefer"
+    },
+    {
+     "icon": "↩",
+     "style": "k",
+     "text": "Satış iptal olursa para alıcıya iade",
+     "sub": "Mesai sonrası iptalde ertesi iş günü 10.00'a kadar"
+    }
+   ],
+   "say": "Sistem kullanım bedeli altı yüz lira, satıcıya giden tutardan kesilir. Satış iptal olursa para alıcıya iade edilir."
+  },
+  {
+   "type": "statement",
+   "theme": "red",
+   "kick": "⚠ Dolandırıcılığa dikkat",
+   "title": "Sizi kimse\narayıp para\nistemez.",
+   "size": 92,
+   "lead": "Bu adımlar dışında telefon, SMS onayı gibi bir işlem yok. \"Güvenli ödemeye para gönderin\" diye arayan kişi dolandırıcıdır.",
+   "say": "Dikkat: bu adımlar dışında telefon araması ya da SMS onayıyla yapılan bir işlem yok. Sizi arayıp para isteyen kişi dolandırıcıdır.",
+   "huge": "✕",
+   "huge_label": "Telefon araması\nveya SMS onayı\nile işlem yok"
+  },
+  {
+   "type": "cta",
+   "theme": "dark",
+   "kick": "Alım satım mı yapacaksınız?",
+   "title": "Tapu gününde\n*yanınızdayız*",
+   "rows": [
+    {
+     "icon": "✓",
+     "text": "Lisanslı emlak danışmanı",
+     "sub": "Yetki belgesi no. 3408945 · Beylikdüzü, İstanbul"
+    },
+    {
+     "icon": "☎",
+     "text": "WhatsApp: +90 546 891 63 49"
+    }
+   ],
+   "cta": "Kaydet 📌 · Ev alıp satacak birine gönder\n*DM: \"TAPU\"*",
+   "sources": [
+    "TKGM, Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır? (Kasım 2026)",
+    "Ticaret Bakanlığı"
+   ],
+   "say": "Kaydedin, ev alıp satacak birine gönderin. Tapu gününde yanınızdayız."
+  }
+ ]
+}
