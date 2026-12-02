@@ -434,14 +434,15 @@ def render_og(scene, title, lang, segment):
 
 SEGMENT_STYLES = {
     "citizenship": ["passport", "window", "isometric", "skyline", "chart", "keys"],
-    "apartment": ["facade", "window", "isometric", "keys", "skyline", "coast"],
+    "apartment": ["facade", "window", "isometric", "keys", "construction", "skyline", "coast"],
     "sell": ["keys", "facade", "chart", "window", "isometric", "skyline"],
-    "land": ["aerial_land", "farmland", "isometric", "chart", "coast", "skyline"],
+    "land": ["aerial_land", "farmland", "construction", "isometric", "chart", "coast", "skyline"],
     "general": ["chart", "skyline", "isometric", "coast", "facade"],
 }
 KEYWORD_STYLES = [
     (("iraq", "pakistan", "saudi", "emirat", "uae", "qatar", "kuwait", "german", "british", "-uk-", "nationals", "expat", "from-abroad", "gulf"), "route"),
     (("antalya", "alanya", "bodrum", "fethiye", "mersin", "kas-", "kalkan", "coast", "beach", "seaside", "mediterranean", "aegean"), "coast"),
+    (("urban-transformation", "kentsel", "transformation", "construction", "renovation", "risky-building", "new-build", "off-plan"), "construction"),
     (("agricultural", "farmland", "vineyard", "hobby-garden", "tarla", "bag-evi"), "farmland"),
     (("land", "plot", "zoning", "imar", "field", "farm"), "aerial_land"),
     (("tax", "price", "market", "trend", "yield", "rent", "statistic", "cost", "fee"), "chart"),

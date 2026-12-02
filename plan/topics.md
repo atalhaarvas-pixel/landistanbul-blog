@@ -27,7 +27,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   *tax number Turkey foreigner*, full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return).
   Next: documents to sell, inherited property, sell from abroad.
-- **Land** — Published: buy land in Istanbul, agricultural land. Next: *can foreigners buy land in Turkey* (area limits),
+- **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02). Next: *can foreigners buy land in Turkey* (area limits),
   emsal/zoning, Arnavutköy.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
@@ -52,7 +52,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] sell — Selling inherited property in Turkey from abroad (power of attorney, inheritance certificate) — *sell inherited property in Turkey*
 - [ ] apartment — Earthquake-safe buildings in Istanbul: how to check before you buy — *earthquake resistant apartment Istanbul*
 - [ ] apartment — Rental yields in Istanbul in 2026: where renting out works — *Istanbul rental yield*
-- [ ] land — Urban transformation (kentsel dönüşüm): opportunities for owners and investors — *urban transformation Istanbul*
+- [x] land — (news) Urban transformation in Istanbul 2026: risky-building report, 50%+1 land-share rule, Feb 2026 regulation (RG 33158), Yarısı Bizden extended to 31.12.2027 (Decision 11902), taxes and options for foreign owners/investors — *urban transformation Istanbul* (2026-12-02)
 - [ ] sell — Selling after citizenship: what happens when the 3-year lock ends — *sell property after Turkish citizenship*
 - [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
 - [x] apartment — Title deed fee in Turkey 2026–2027: 4%, the minimum base (emlak vergisi değeri), Law 7566 penalty and who pays — *title deed fee in Turkey* (2026-11-30)

@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -825,6 +825,145 @@ def style_farmland(p, rng, W=1600, H=900):
     return finish(img, W, H)
 
 
+# ───────────────────────── 11. construction site (urban transformation) ─────────────────────────
+
+def style_construction(p, rng, W=1600, H=900):
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    vgrad(d, [0, 0, W * S, H * S], p["bg2"], p["bg"])
+    deco_circles(d, W, H, p, rng, 3)
+    sx, sy, sr = rng.uniform(0.08, 0.22) * W * S, rng.uniform(0.14, 0.26) * H * S, 64 * S
+    d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=mix(p["a"], p["light"], 0.45))
+    ground_y = (H - 96) * S
+    # distant city silhouette
+    far = mix(p["bg2"], p["ink"], 0.18)
+    x = -20 * S
+    while x < W * S:
+        w = rng.uniform(70, 150) * S
+        h = rng.uniform(120, 300) * S
+        d.rectangle([x, ground_y - h, x + w, ground_y], fill=far)
+        x += w + rng.uniform(6, 30) * S
+
+    # old building on the left (the one being replaced): low, weathered, cracked
+    old = mix(mix(p["b"], (150, 140, 128), 0.5), p["bg2"], 0.15)
+    ox0, ox1, otop = 70 * S, 470 * S, 430 * S
+    d.rectangle([ox0, otop, ox1, ground_y], fill=old)
+    d.rectangle([ox0 - 12 * S, otop - 18 * S, ox1 + 12 * S, otop], fill=shade(old, 0.8))
+    fh = 88 * S
+    y = otop + 30 * S
+    while y + fh * 0.55 < ground_y - 20 * S:
+        for c in range(4):
+            wx = ox0 + 34 * S + c * 92 * S
+            d.rectangle([wx, y, wx + 52 * S, y + fh * 0.55], fill=shade(p["glass"], 0.85))
+            d.rectangle([wx - 6 * S, y + fh * 0.55, wx + 58 * S, y + fh * 0.55 + 8 * S], fill=shade(old, 0.75))
+        y += fh
+    # cracks
+    for cx0, cy0 in ((150, 470), (390, 560), (260, 700)):
+        pts = [(cx0 * S, cy0 * S)]
+        for _ in range(5):
+            px, py = pts[-1]
+            pts.append((px + rng.uniform(-22, 22) * S, py + rng.uniform(18, 34) * S))
+        d.line(pts, fill=shade(p["ink"], 1.2), width=4 * S)
+    # red-and-white warning tape across the old building
+    ty = otop + 150 * S
+    seg = 46 * S
+    k = 0
+    xx = ox0 - 30 * S
+    while xx < ox1 + 30 * S:
+        d.polygon([(xx, ty), (xx + seg, ty - 14 * S), (xx + seg, ty + 10 * S), (xx, ty + 24 * S)], fill=RED if k % 2 == 0 else p["light"])
+        xx += seg
+        k += 1
+
+    # new building under construction: concrete frame
+    concrete = mix(p["light"], p["bg2"], 0.35)
+    bx0, bx1 = 640 * S, 1160 * S
+    floors = 8
+    fh = 62 * S
+    cols = 6
+    cw = (bx1 - bx0) / (cols - 1)
+    top = ground_y - floors * fh
+    for f in range(floors):
+        yb = ground_y - f * fh
+        yt = yb - fh
+        if f < 3:  # finished floors: glass between columns
+            for c in range(cols - 1):
+                gx = bx0 + c * cw
+                d.rectangle([gx + 10 * S, yt + 12 * S, gx + cw - 10 * S, yb - 6 * S], fill=mix(p["glass"], p["light"], 0.12 + 0.1 * (c % 2)))
+        elif f < 5:  # scaffold net
+            d.rectangle([bx0, yt, bx1, yb], fill=mix(p["c"], p["bg2"], 0.45))
+            for c in range(cols * 2):
+                lx = bx0 + c * (bx1 - bx0) / (cols * 2)
+                d.line([(lx, yt), (lx, yb)], fill=mix(p["c"], p["ink"], 0.25), width=2 * S)
+        # slab
+        d.rectangle([bx0 - 14 * S, yt - 8 * S, bx1 + 14 * S, yt + 4 * S], fill=shade(concrete, 0.9))
+    for c in range(cols):
+        cx = bx0 + c * cw
+        d.rectangle([cx - 8 * S, top - 30 * S if c in (0, cols - 1) else top, cx + 8 * S, ground_y], fill=concrete)
+    # rebar on top
+    for c in range(cols):
+        cx = bx0 + c * cw
+        for o in (-5, 5):
+            d.line([(cx + o * S, top - 8 * S), (cx + o * S, top - 46 * S)], fill=shade(p["ink"], 1.4), width=2 * S)
+
+    # tower crane
+    crane = p["a"] if sum(p["a"]) > 300 else mix(p["a"], (240, 200, 90), 0.6)
+    mx = 1290 * S
+    mtop = 96 * S
+    mw = 34 * S
+    d.rectangle([mx - mw / 2, mtop, mx + mw / 2, ground_y], outline=crane, width=5 * S)
+    yy = mtop
+    flip = False
+    while yy < ground_y:
+        a = (mx - mw / 2, yy) if not flip else (mx + mw / 2, yy)
+        b = (mx + mw / 2, yy + mw) if not flip else (mx - mw / 2, yy + mw)
+        d.line([a, b], fill=crane, width=4 * S)
+        yy += mw
+        flip = not flip
+    jy = mtop
+    jl, jr = 560 * S, 1520 * S
+    d.rectangle([jl, jy - 14 * S, jr, jy + 14 * S], outline=crane, width=5 * S)
+    xx = jl
+    flip = False
+    while xx < jr:
+        d.line([(xx, jy - 14 * S if flip else jy + 14 * S), (xx + 28 * S, jy + 14 * S if flip else jy - 14 * S)], fill=crane, width=3 * S)
+        xx += 28 * S
+        flip = not flip
+    # apex and tie lines
+    ax, ay = mx, mtop - 90 * S
+    d.polygon([(mx - mw / 2, mtop - 14 * S), (mx + mw / 2, mtop - 14 * S), (ax, ay)], outline=crane, width=5 * S)
+    d.line([(ax, ay), (jl + 120 * S, jy - 14 * S)], fill=crane, width=3 * S)
+    d.line([(ax, ay), (jr - 40 * S, jy - 14 * S)], fill=crane, width=3 * S)
+    # counterweight and cab
+    d.rectangle([jr - 120 * S, jy - 66 * S, jr - 30 * S, jy - 14 * S], fill=shade(p["ink"], 1.6))
+    rrect(d, [mx - 52 * S, jy + 14 * S, mx - 4 * S, jy + 64 * S], 6 * S, fill=crane)
+    d.rectangle([mx - 46 * S, jy + 22 * S, mx - 12 * S, jy + 44 * S], fill=p["glass"])
+    # trolley, cable, hook and a red beam
+    tx = rng.uniform(660, 760) * S
+    d.rectangle([tx - 20 * S, jy + 14 * S, tx + 20 * S, jy + 30 * S], fill=shade(p["ink"], 1.4))
+    hook_y = jy + rng.uniform(64, 0.45 * (top - jy) / S) * S
+    d.line([(tx - 6 * S, jy + 30 * S), (tx - 6 * S, hook_y)], fill=shade(p["ink"], 1.3), width=3 * S)
+    d.line([(tx + 6 * S, jy + 30 * S), (tx + 6 * S, hook_y)], fill=shade(p["ink"], 1.3), width=3 * S)
+    d.rectangle([tx - 14 * S, hook_y, tx + 14 * S, hook_y + 22 * S], fill=shade(p["ink"], 1.2))
+    d.line([(tx, hook_y + 22 * S), (tx - 110 * S, hook_y + 70 * S)], fill=shade(p["ink"], 1.3), width=3 * S)
+    d.line([(tx, hook_y + 22 * S), (tx + 110 * S, hook_y + 70 * S)], fill=shade(p["ink"], 1.3), width=3 * S)
+    d.rectangle([tx - 150 * S, hook_y + 70 * S, tx + 150 * S, hook_y + 94 * S], fill=RED)
+
+    # ground and site hoarding
+    d.rectangle([0, ground_y, W * S, H * S], fill=mix(p["ink"], p["bg"], 0.3))
+    hy = ground_y - 70 * S
+    x = 0
+    k = 0
+    while x < W * S:
+        w = 120 * S
+        col = p["light"] if k % 2 == 0 else mix(p["light"], p["bg2"], 0.35)
+        if x + w < ox0 - 10 * S or x > ox1:
+            d.rectangle([x, hy, x + w - 4 * S, ground_y], fill=col)
+        x += w
+        k += 1
+    d.rectangle([0, hy, W * S, hy + 8 * S], fill=RED)
+    return finish(img, W, H)
+
+
 STYLES = {
     "passport": style_passport,
     "facade": style_facade,
@@ -836,4 +975,5 @@ STYLES = {
     "keys": style_keys,
     "route": style_route,
     "farmland": style_farmland,
+    "construction": style_construction,
 }
