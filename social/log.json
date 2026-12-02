@@ -146,7 +146,11 @@
    "https://www.haberturk.com/20-yillik-hayal-beylikduzu-metrosu-4-baskan-gordu-3316858"
   ],
   "scheduled_for": "2026-12-02T12:00:00+03:00",
-  "posts": {},
-  "status": "media built; scheduling pending"
+  "posts": {
+   "instagram": "6b0fd039f9cba2d54a88a7bd",
+   "tiktok": "6b0fd03a88d9be09f5d3e3c1",
+   "youtube": "6b0fd03c88d9be09f5d3e4a8"
+  },
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.3 s; media deployed and confirmed on server (sizes match); companion link to the 2 Dec 2026 urban transformation blog post"
  }
 ]
