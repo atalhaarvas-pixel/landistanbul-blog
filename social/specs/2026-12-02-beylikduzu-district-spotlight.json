@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "slug": "beylikduzu-district-spotlight",
+  "pillar": "district-spotlight",
+  "topic": "District spotlight: Beylikdüzü (west Istanbul) for foreign buyers: 422,988 residents in 10 neighbourhoods, Adnan Kahveci 111,164 = Istanbul's most crowded neighbourhood and Türkiye's 2nd (ADNKS via AA, 26 Feb 2026); Metrobüs end stop, Beylikdüzü–Söğütlüçeşme 52 km / 83 min / 700,000 passengers a day (İETT), 24/7 and 44 stops (Gazete Birlik, 20 Feb 2026); no metro yet: İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km, 10 stations, İBB 2022) still awaiting approval for the public investment programme (İBB via Karar, 15 Feb 2026); checklist before buying",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "District spotlight · Beylikdüzü",
+      "title": "*111,164*\npeople in\none neigh-\nbourhood",
+      "lead": "Istanbul's most crowded neighbourhood is in Beylikdüzü. What a foreign buyer should know about the district.",
+      "chips": [
+        "423K residents",
+        "Metrobüs end stop",
+        "No metro yet"
+      ],
+      "say": "Istanbul's most crowded neighbourhood has one hundred and eleven thousand people. It's in Beylikdüzü."
+    },
+    {
+      "type": "bignum",
+      "kick": "Beylikdüzü · population",
+      "big": "422,988",
+      "lead": "**people in 10 neighbourhoods.**",
+      "rows": [
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "Adnan Kahveci: 111,164 people",
+          "sub": "Most crowded in Istanbul, 2nd in Türkiye"
+        },
+        {
+          "icon": "¼",
+          "style": "k",
+          "text": "About 1 in 4 residents live there"
+        }
+      ],
+      "note": "Source: address-based population records, via AA (26 Feb 2026).",
+      "say": "The district has about four hundred and twenty-three thousand people, and one in four live in Adnan Kahveci."
+    },
+    {
+      "type": "bignum",
+      "theme": "dark",
+      "kick": "Getting around · Metrobüs",
+      "big": "83 min",
+      "lead": "**Beylikdüzü → Söğütlüçeşme (Kadıköy), end to end.**",
+      "rows": [
+        {
+          "icon": "↔",
+          "style": "k",
+          "text": "52 km, Beylikdüzü is one end",
+          "sub": "İETT"
+        },
+        {
+          "icon": "24",
+          "style": "k",
+          "text": "Runs 24/7 · 44 stops",
+          "sub": "Gazete Birlik, 20 Feb 2026"
+        },
+        {
+          "icon": "#",
+          "style": "k",
+          "text": "700,000 passengers a day",
+          "sub": "İETT"
+        }
+      ],
+      "note": "Sources: İETT Metrobüs page (read 2 Dec 2026); Gazete Birlik (20 Feb 2026).",
+      "say": "The Metrobüs starts here. Beylikdüzü to Kadıköy takes about eighty-three minutes, and it runs day and night."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Rail · status Feb 2026",
+      "title": "No metro.\nNot yet.",
+      "size": 130,
+      "lead": "The planned **İncirli–Sefaköy–Beylikdüzü–TÜYAP** metro is still waiting for approval to enter the public investment programme (İBB, Feb 2026). No construction start date.",
+      "say": "But there's no metro yet. The planned line is still waiting for approval, with no start date.",
+      "huge": "0",
+      "huge_label": "metro stations in\nBeylikdüzü today"
+    },
+    {
+      "type": "vs",
+      "theme": "dark",
+      "kick": "Before you believe an ad",
+      "title": "Fact vs\nsales pitch",
+      "cols": [
+        {
+          "title": "Fact",
+          "color": "#0a8f3c",
+          "points": [
+            "Metrobüs, **24/7**",
+            "Metro talked about **since 2002**",
+            "On paper: **18.43 km, 10 stations** (İBB, 2022)"
+          ]
+        },
+        {
+          "title": "Check it",
+          "color": "#d90a0a",
+          "points": [
+            "\"Metro next door\" = **no start date**",
+            "Ask: approved? funded? tendered?",
+            "Don't pay extra for a **promise**"
+          ]
+        }
+      ],
+      "note": "Sources: Habertürk (18 Jan 2022); Karar (15 Feb 2026).",
+      "say": "So if an ad says metro next door, ask: is it approved, funded, tendered? Don't pay extra for a promise."
+    },
+    {
+      "type": "list",
+      "kick": "Before you buy in Beylikdüzü",
+      "title": "Check\nthese 4",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Ride the commute at rush hour",
+          "sub": "Walk to the Metrobüs, then go at 8 am"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Building year & occupancy permit",
+          "sub": "Ask for the iskan document, not the story"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Urban transformation status",
+          "sub": "Older block? Ask before you pay a deposit"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Test the address on e-ikamet",
+          "sub": "If you need a residence permit"
+        }
+      ],
+      "say": "Before you buy, ride the commute at rush hour, check the building's permits, and test the address if you need a residence permit."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Beylikdüzü is our home district",
+      "title": "Ask us\nabout the\n*west side*",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "⌂",
+          "text": "Office in Beylikdüzü, Istanbul"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"WEST\"*",
+      "sources": [
+        "AA via Sözcü & Daily Sabah (26 Feb 2026)",
+        "İETT; Gazete Birlik (20 Feb 2026)",
+        "Karar (15 Feb 2026); Habertürk (Jan 2022)"
+      ],
+      "say": "Looking at Beylikdüzü? It's our home district. Save this, and DM us the word west."
+    }
+  ],
+  "caption_instagram": "Istanbul's most crowded neighbourhood is in Beylikdüzü: 111,164 people in one mahalle 🏙️📍\n\n✅ Beylikdüzü has 422,988 residents in 10 neighbourhoods. Adnan Kahveci alone has 111,164: the most crowded neighbourhood in Istanbul and the 2nd in Türkiye (address-based population records, via AA, 26 Feb 2026)\n✅ Beylikdüzü is one end of the Metrobüs: 52 km to Söğütlüçeşme (Kadıköy) in about 83 minutes, 700,000 passengers a day (İETT)\n✅ The Metrobüs runs 24/7 with 44 stops (Gazete Birlik, 20 Feb 2026)\n⚠️ No metro yet: the planned İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km and 10 stations on paper, İBB 2022) was still waiting for approval to enter the public investment programme in February 2026 (İBB, via Karar). No construction start date.\n⚠️ If an ad says \"metro next door\", ask: approved? funded? tendered? Don't pay extra for a promise.\n\nBefore you buy: ride the commute at rush hour, ask for the building year and occupancy permit (iskan), check the urban transformation status of older blocks, and test the address on e-ikamet if you need a residence permit.\n\nSave this 📌 Send it to someone looking at west Istanbul.\n\nDM us \"WEST\": Beylikdüzü is our home district.\nUrban transformation guide: landistanbul.com/blog/urban-transformation-istanbul/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: address-based population records via AA (Sözcü, Daily Sabah, 26 Feb 2026); İETT Metrobüs page (read 2 Dec 2026); Gazete Birlik (20 Feb 2026); Karar (15 Feb 2026); Habertürk (18 Jan 2022).\nGeneral information.\n\n#Beylikduzu #Istanbul #IstanbulRealEstate #BuyPropertyInTurkey #MoveToTurkey #LivingInIstanbul #ExpatsInTurkey #ExpatLife #TurkeyRealEstate #InvestInTurkey #RealEstate #PropertyInTurkey #IstanbulLife",
+  "caption_tiktok": "Istanbul's most crowded neighbourhood is in Beylikdüzü 🏙️📍\n\n✅ 422,988 residents; Adnan Kahveci alone 111,164 (most crowded in Istanbul)\n✅ Metrobüs end stop: about 83 min to Kadıköy, runs 24/7\n⚠️ No metro yet: the planned line still awaits approval (İBB, Feb 2026)\n⚠️ \"Metro next door\" ad? Ask: approved, funded, tendered?\n\nSave this 📌 DM us \"WEST\". Land Istanbul · licensed broker no. 3408945 · office in Beylikdüzü\n\nSource: AA (26 Feb 2026); İETT; Gazete Birlik (20 Feb 2026); Karar (15 Feb 2026).\n\n#Beylikduzu #Istanbul #IstanbulRealEstate #MoveToTurkey #ExpatsInTurkey #BuyPropertyInTurkey #fyp",
+  "tiktok_title": "Istanbul's most crowded neighbourhood is here",
+  "youtube_title": "Beylikdüzü, Istanbul: 111,164 people in one neighbourhood, no metro yet #Shorts",
+  "youtube_description": "Istanbul's most crowded neighbourhood is in Beylikdüzü: 111,164 people in one mahalle 🏙️📍\n\n✅ Beylikdüzü has 422,988 residents in 10 neighbourhoods. Adnan Kahveci alone has 111,164: the most crowded neighbourhood in Istanbul and the 2nd in Türkiye (address-based population records, via AA, 26 Feb 2026)\n✅ Beylikdüzü is one end of the Metrobüs: 52 km to Söğütlüçeşme (Kadıköy) in about 83 minutes, 700,000 passengers a day (İETT); it runs 24/7 with 44 stops (Gazete Birlik, 20 Feb 2026)\n⚠️ No metro yet: the planned İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km and 10 stations on paper, İBB 2022) was still waiting for approval to enter the public investment programme in February 2026 (İBB, via Karar)\n⚠️ If an ad says \"metro next door\", ask: approved? funded? tendered? Don't pay extra for a promise.\n\nBefore you buy: ride the commute at rush hour, check the building's occupancy permit (iskan) and urban transformation status, and test the address on e-ikamet if you need a residence permit.\n\nComment \"WEST\" or message us, Beylikdüzü is our home district: https://landistanbul.com\nUrban transformation guide: https://landistanbul.com/blog/urban-transformation-istanbul/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: address-based population records via AA (Sözcü, Daily Sabah, 26 Feb 2026); İETT Metrobüs page (read 2 Dec 2026); Gazete Birlik (20 Feb 2026); Karar (15 Feb 2026); Habertürk (18 Jan 2022).\n\n#Shorts #Beylikduzu #Istanbul #IstanbulRealEstate #MoveToTurkey #BuyPropertyInTurkey",
+  "sources": [
+    {
+      "title": "Sözcü / AA: Istanbul's most crowded neighbourhood (Adnan Kahveci, Beylikdüzü, 111,164; Beylikdüzü 422,988 in 10 neighbourhoods; address-based population records), 26 Feb 2026",
+      "url": "https://www.sozcu.com.tr/istanbul-un-en-kalabalik-mahallesi-belli-oldu-uc-sehri-geride-birakti-p297101"
+    },
+    {
+      "title": "Daily Sabah: Istanbul's Beylikdüzü places 2nd in neighborhood population (same figures in English), 26 Feb 2026",
+      "url": "https://www.dailysabah.com/turkiye/istanbul/istanbuls-beylikduzu-places-2nd-in-neighborhood-population"
+    },
+    {
+      "title": "İETT: Metrobüs (Beylikdüzü–Söğütlüçeşme, 52 km, 83 minutes, 700,000 passengers a day), page undated, read 2 Dec 2026",
+      "url": "https://iett.istanbul/icerik/Metrobus"
+    },
+    {
+      "title": "Gazete Birlik: Metrobüs hours 2026 (24/7 service, 44 stops, Beylikdüzü Sondurak (TÜYAP)–Söğütlüçeşme), 20 Feb 2026",
+      "url": "https://www.gazetebirlik.com/yerel-haberler/metrobus-saatleri-2026-kacta-basliyor-24-saat-acik-mi-kac-durak-var-beylikduzu-sogutlucesme-arasi-kac-dakika/943446"
+    },
+    {
+      "title": "Karar: İBB on the İncirli–Sefaköy–Beylikdüzü–TÜYAP metro (technical and financial preparation complete, awaiting inclusion in the public investment programme, 10th application being prepared), 15 Feb 2026",
+      "url": "https://www.karar.com/guncel-haberler/istanbulda-her-gun-1-milyon-kisinin-kullanacagi-metro-hatti-icin-her-2029614"
+    },
+    {
+      "title": "Habertürk: 20-year dream, the Beylikdüzü metro (raised in 2002; İBB: 18.43 km, 10 stations; EBRD memorandum May 2021; not in the 2022 investment programme), 18 Jan 2022",
+      "url": "https://www.haberturk.com/20-yillik-hayal-beylikduzu-metrosu-4-baskan-gordu-3316858"
+    }
+  ]
+}

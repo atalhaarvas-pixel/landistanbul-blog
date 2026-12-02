@@ -130,5 +130,23 @@
    "youtube": "6b0eaf85a534b9f435ddf23a"
   },
   "status": "scheduled (confirmed with get_post); moved from 12:00 to 14:45 because the run was restarted and reached Buffer at 14:28; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 42.7 s; media deployed and confirmed on server"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "beylikduzu-district-spotlight",
+  "pillar": "district-spotlight",
+  "topic": "District spotlight: Beylikdüzü for foreign buyers: 422,988 residents in 10 neighbourhoods, Adnan Kahveci 111,164 (most crowded in Istanbul, 2nd in Türkiye; ADNKS via AA, 26 Feb 2026); Metrobüs end stop, 52 km / 83 min to Söğütlüçeşme, 700,000 passengers a day (İETT), 24/7, 44 stops (Gazete Birlik, 20 Feb 2026); no metro yet: İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km, 10 stations, İBB 2022) still awaiting approval for the public investment programme (İBB via Karar, 15 Feb 2026); 'metro next door' ad check; 4-point checklist (carousel + short)",
+  "hook": "111,164 people in one neighbourhood",
+  "sources": [
+   "https://www.sozcu.com.tr/istanbul-un-en-kalabalik-mahallesi-belli-oldu-uc-sehri-geride-birakti-p297101",
+   "https://www.dailysabah.com/turkiye/istanbul/istanbuls-beylikduzu-places-2nd-in-neighborhood-population",
+   "https://iett.istanbul/icerik/Metrobus",
+   "https://www.gazetebirlik.com/yerel-haberler/metrobus-saatleri-2026-kacta-basliyor-24-saat-acik-mi-kac-durak-var-beylikduzu-sogutlucesme-arasi-kac-dakika/943446",
+   "https://www.karar.com/guncel-haberler/istanbulda-her-gun-1-milyon-kisinin-kullanacagi-metro-hatti-icin-her-2029614",
+   "https://www.haberturk.com/20-yillik-hayal-beylikduzu-metrosu-4-baskan-gordu-3316858"
+  ],
+  "scheduled_for": "2026-12-02T12:00:00+03:00",
+  "posts": {},
+  "status": "media built; scheduling pending"
  }
 ]
