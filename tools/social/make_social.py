@@ -45,7 +45,7 @@ p.lead b{font-weight:800}
 .dots{display:flex;gap:10px}.dots i{width:14px;height:14px;border-radius:50%;background:#d7d0c6}.dots i.on{background:#d90a0a;width:40px;border-radius:8px}
 .dark .dots i{background:#3a3a3a}.dark .dots i.on{background:#ff3b3b}.red .dots i{background:rgba(255,255,255,.35)}.red .dots i.on{background:#fff}
 .chip{display:inline-block;font:800 34px/1 'Inter';padding:20px 30px;border-radius:50px;background:#fff;color:#141414;margin:0 14px 16px 0}
-.s:not(.dark):not(.red) .chip{background:#141414;color:#fff}
+.s:not(.dark):not(.red):not(.cover) .chip{background:#141414;color:#fff}
 .swipe{position:absolute;right:90px;bottom:150px;font:900 46px/1 'Inter'}
 .swipe span{color:#d90a0a}.dark .swipe span{color:#ff3b3b}
 .note{font:500 30px/1.35 'Inter';color:#777;margin-top:30px}
@@ -69,6 +69,17 @@ p.lead b{font-weight:800}
 .huge{position:absolute;left:90px;bottom:170px;display:flex;align-items:flex-end;gap:28px}
 .huge span{font:900 300px/.8 'Inter Display','Inter'}
 .huge i{font:800 44px/1.15 'Inter';font-style:normal;padding-bottom:16px}
+/* Cover slide: brand red */
+.s.cover{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%);color:#fff}
+.s.cover:before{content:"";position:absolute;right:-180px;bottom:-180px;width:640px;height:640px;border-radius:50%;border:70px solid rgba(255,255,255,.08)}
+.cover .kick{color:#fff;background:rgba(0,0,0,.22);padding:12px 20px;border-radius:30px}
+.cover h1 em,.cover h2 em{color:#ffd6a5}
+.cover p.lead{color:#ffe7e7}
+.s.cover .chip{background:#fff;color:#b5070f}
+.cover .swipe,.cover .swipe span{color:#fff}
+.cover .foot{color:rgba(255,255,255,.75)}.cover .foot b{color:#fff}
+.cover .dots i{background:rgba(255,255,255,.35)}.cover .dots i.on{background:#fff}
+.cover .big{color:#fff}
 """
 
 
@@ -93,6 +104,8 @@ def rows_html(rows):
 def slide_html(sl, i, n):
     theme = sl.get("theme", "light")
     t = sl["type"]
+    if t == "cover":
+        theme = "cover"  # owner's request (2 Dec 2026): first slide is always brand red, never black
     kick = f'<span class="kick">{rich(sl.get("kick", ""))}</span>' if sl.get("kick") else ""
     body = ""
     if t == "cover":

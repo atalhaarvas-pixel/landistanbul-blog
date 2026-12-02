@@ -42,7 +42,7 @@ Never repeat a topic or angle from `social/log.json` in the last 30 days.
 Copy `social/specs/EXAMPLE.json`. `slug` = short English kebab-case, unique (add the date if needed).
 6–8 slides, English, very short text (a slide is read in 2–3 seconds):
 
-1. `cover` (theme dark): scroll-stopping hook — a surprising true number, a question, or "X things nobody tells you".
+1. `cover` (always rendered in brand red by the builder — owner request 2 Dec 2026): scroll-stopping hook — a surprising true number, a question, or "X things nobody tells you".
    `title` ≤ 5 short lines; `*word*` = red highlight; 2–3 chips; lead = the promise.
 2–6. one idea per slide: `bignum` (one big sourced number), `list` (3–5 rows), `grid` (4–6 cards), `vs` (two columns),
    `statement` (theme red, one bold line). Mix types; alternate light/dark; ≤ 5 rows; ≤ 45 characters per row title.
