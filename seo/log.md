@@ -96,3 +96,4 @@
   - Next runs: 3 Dec November Yİ-ÜFE for the capital gains tool; watch for a mandatory date / fee tariff for the
     Secure Payment System and update the post the same day; refresh Başakşehir post; Interior Ministry procedure
     for Decision 11994; shorter tool-page titles.
+- 2026-12-02 (main session): TODO for the afternoon run: the TKGM guide 'Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır?' (Nov 2026) states the system usage fee is 600 TL per reference number, deducted from the seller's payout and split equally between sellers; the buyer's bank app menu is 'Taşınmaz Güvenli Ödeme'; the seller starts on webtapu.tkgm.gov.tr. Update /blog/turkey-secure-payment-system-property-sales/ (EN/AR/RU), which still says the fee was not announced.
