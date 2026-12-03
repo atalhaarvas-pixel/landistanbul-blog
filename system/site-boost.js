@@ -149,3 +149,70 @@
     document.body.appendChild(wa);
   }
 })();
+
+/* 3D motion (Dec 2026): scroll reveal and 3D swipe carousels. Page transitions are pure CSS
+   (@view-transition in site-boost.css). Off for prefers-reduced-motion; content stays visible
+   without JavaScript because the hiding class is only added here. */
+(function () {
+  var mm = window.matchMedia ? function (q) { return window.matchMedia(q); } : null;
+  if (!mm || mm('(prefers-reduced-motion: reduce)').matches) return;
+  var root = document.documentElement;
+
+  // 1. Scroll reveal
+  var SEL = ['.service-card', '.lp-step', '.lp-faq details', '.contact-item', '.tt-stat', '.blog-list-grid .blog-card',
+    '.blog-body figure', '.blog-body .li-table-wrap', '.blog-body .li-steps', '.blog-cta-box', '.li-faq details',
+    '.lv-factor', '.lv-how li', '.lv-after > div', '.pt-rel', '.related', '.lb-tile', '.li-trust-in > *'].join(',');
+  var els = document.querySelectorAll(SEL);
+  if (els.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      var n = 0;
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty('--li-d', Math.min(n++, 4) * 90 + 'ms');
+        e.target.classList.add('li-in');
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    var vh = window.innerHeight || 800;
+    root.classList.add('li-3d');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], r = el.getBoundingClientRect();
+      el.classList.add('li-rv');
+      if (r.top < vh && r.bottom > 0) el.classList.add('li-in'); // already on screen: show at once
+      else io.observe(el);
+    }
+  }
+
+  // 2. 3D swipe carousels (phones and small tablets)
+  var small = mm('(max-width: 900px)');
+  var tracks = document.querySelectorAll('.lr-track, #blogs .blogs-grid');
+  [].forEach.call(tracks, function (track) {
+    if (track.children.length < 2) return;
+    track.classList.add('li-flow');
+    var busy = false;
+    function paint() {
+      busy = false;
+      var kids = track.children, k, c;
+      if (!small.matches) {
+        for (k = 0; k < kids.length; k++) { c = kids[k]; c.style.transform = ''; c.style.opacity = ''; c.classList.remove('li-mid'); }
+        return;
+      }
+      var tr = track.getBoundingClientRect(), mid = tr.left + tr.width / 2;
+      for (k = 0; k < kids.length; k++) {
+        c = kids[k];
+        var r = c.getBoundingClientRect();
+        var d = (r.left + r.width / 2 - mid) / tr.width;
+        d = Math.max(-1, Math.min(1, d));
+        var a = Math.abs(d);
+        c.style.transform = 'perspective(1000px) rotateY(' + (-d * 34).toFixed(2) + 'deg) translateZ(' + (-a * 70).toFixed(1) + 'px)';
+        c.style.opacity = (1 - a * 0.45).toFixed(3);
+        c.classList.toggle('li-mid', a < 0.2);
+      }
+    }
+    function ask() { if (!busy) { busy = true; requestAnimationFrame(paint); } }
+    track.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    if (small.addEventListener) small.addEventListener('change', ask);
+    paint();
+  });
+})();

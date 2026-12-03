@@ -142,3 +142,55 @@ footer a.logo .li-logo-by { color: #fff; }
 .lr-note a { color: #e70000; }
 @media (max-width: 600px) { .lr-track { grid-auto-columns: 84%; } #li-reviews { padding: 64px 0 50px; } }
 .li-stars { font-style: normal; color: #fbbc04; letter-spacing: 1px; }
+
+/* ── 3D motion (Dec 2026): page transitions, scroll reveal, 3D swipe carousels on mobile ──
+   Transforms and opacity only (no layout shift). Nothing is hidden without JavaScript, and
+   everything is off for visitors who ask for reduced motion. Page transitions use the
+   View Transitions API: same-site navigations only, so a visit from Google loads as before. */
+@view-transition { navigation: auto; }
+body > nav:first-of-type { view-transition-name: li-nav; }
+::view-transition-group(li-nav) { animation-duration: .2s; }
+@keyframes li-vt-out-d { to { opacity: 0; transform: perspective(1600px) translateZ(-90px); } }
+@keyframes li-vt-in-d { from { opacity: 0; transform: perspective(1600px) translateY(40px) rotateX(-6deg); } }
+/* phones: the page turns like the side of a cube */
+@keyframes li-cube-out { from { transform: perspective(1100px) translateX(0) rotateY(0); filter: brightness(1); }
+                         to { transform: perspective(1100px) translateX(-100%) rotateY(-90deg); filter: brightness(.55); } }
+@keyframes li-cube-in { from { transform: perspective(1100px) translateX(100%) rotateY(90deg); filter: brightness(.55); }
+                        to { transform: perspective(1100px) translateX(0) rotateY(0); filter: brightness(1); } }
+::view-transition-old(root) { animation: li-vt-out-d .32s cubic-bezier(.4, 0, .2, 1) both; transform-origin: 50% 40%; }
+::view-transition-new(root) { animation: li-vt-in-d .42s cubic-bezier(.2, .7, .2, 1) both; transform-origin: 50% 0; }
+@media (max-width: 900px) {
+  ::view-transition-old(root) { animation: li-cube-out .55s cubic-bezier(.45, .05, .35, 1) both; transform-origin: 100% 50%; }
+  ::view-transition-new(root) { animation: li-cube-in .55s cubic-bezier(.45, .05, .35, 1) both; transform-origin: 0 50%; }
+}
+::view-transition { background: #171717; }
+::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; }
+
+/* Scroll reveal: cards and sections rise and tilt into place (classes set by site-boost.js) */
+html.li-3d .li-rv { transition: opacity .7s ease, transform .85s cubic-bezier(.2, .75, .25, 1); transition-delay: var(--li-d, 0ms); }
+html.li-3d .li-rv:not(.li-in) { opacity: 0; transform: perspective(900px) translateY(40px) rotateX(16deg); transform-origin: 50% 100%; }
+@media (max-width: 900px) { html.li-3d .li-rv:not(.li-in) { transform: perspective(700px) translateY(56px) rotateX(24deg) scale(.96); } }
+/* the homepage's own fade-up sections get the same depth */
+.fade-up { transform-origin: 50% 100%; }
+.fade-up:not(.visible) { transform: perspective(900px) translateY(40px) rotateX(14deg); }
+html.li-3d .services-grid.fade-up { opacity: 1; transform: none; }
+
+/* 3D swipe carousels on phones: the card in the middle faces you, the neighbours turn away */
+@media (max-width: 900px) {
+  .li-flow { scroll-snap-type: x mandatory; perspective: 1000px; }
+  .li-flow > * { scroll-snap-align: center; will-change: transform; transition: box-shadow .3s; }
+  .lr-track.li-flow { grid-auto-columns: 78%; padding: 10px 11% 22px; }
+  .li-flow > .li-mid { box-shadow: 0 18px 40px rgba(0, 0, 0, .18); }
+}
+
+/* Touch feedback: cards press into the screen when tapped */
+@media (hover: none) {
+  .service-card, .lv-factor, .lp-step { transition: transform .18s ease; }
+  .service-card:active, .blog-list-grid .blog-card:active, .lv-factor:active, .lp-step:active { transform: perspective(800px) rotateX(6deg) scale(.97) !important; transition-delay: 0s !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  html.li-3d .li-rv:not(.li-in), .fade-up:not(.visible) { opacity: 1 !important; transform: none !important; }
+  .li-flow > * { transform: none !important; opacity: 1 !important; }
+}
