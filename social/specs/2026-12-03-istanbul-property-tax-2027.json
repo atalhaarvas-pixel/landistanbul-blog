@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-03",
+  "slug": "istanbul-property-tax-2027",
+  "pillar": "costs-taxes",
+  "topic": "Istanbul property tax values +27.83% in 2027: revaluation rate 27.83% (VUK General Communiqué No. 599, RG 24 Nov 2026 no. 33440); Law 7566 changed Property Tax Law Art. 29 from half to full revaluation rate (old rule ~13.9%), 2027–2029 built on capped 2026 values (geçici madde 23); accountant example via Hisse.net 27 Nov 2026 (tax value ₺2.958M→₺3.781M, tax ₺5,916→₺7,562, ₺8,318 with 10% culture levy); title deed fee 2%+2% on declared price not below property tax value, under-declaration penalty equal to the missing fee (one times) (PwC 8 Dec 2025); 4-point checklist",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "Costs & taxes · 2027",
+      "title": "Property\ntax values\nin Istanbul:\n*+27.83%*",
+      "lead": "From 1 January 2027 the full revaluation rate applies. What it means for owners and buyers.",
+      "chips": [
+        "Official · 24 Nov 2026",
+        "Owners",
+        "Buyers"
+      ],
+      "say": "Property tax values in Istanbul go up twenty-seven point eight three percent in twenty twenty-seven."
+    },
+    {
+      "type": "bignum",
+      "kick": "Official · 24 Nov 2026",
+      "big": "27.83%",
+      "lead": "**the revaluation rate** that updates fixed taxes and fees for 2027.",
+      "rows": [
+        {
+          "icon": "№",
+          "style": "k",
+          "text": "Tax Procedure Communiqué No. 599",
+          "sub": "Official Gazette no. 33440"
+        },
+        {
+          "icon": "↑",
+          "style": "k",
+          "text": "Set from producer-price inflation",
+          "sub": "Yİ-ÜFE, Tax Procedure Law Art. 298/B"
+        }
+      ],
+      "note": "Source: VUK General Communiqué No. 599, Resmî Gazete 24 Nov 2026.",
+      "say": "This is the official revaluation rate, published on the twenty-fourth of November."
+    },
+    {
+      "type": "vs",
+      "theme": "dark",
+      "kick": "What changed · Law No. 7566",
+      "title": "Half rate →\nfull rate",
+      "cols": [
+        {
+          "title": "Old rule",
+          "color": "#9ca3af",
+          "points": [
+            "Tax value rose by **half** the rate",
+            "2027 would have been **~13.9%**"
+          ]
+        },
+        {
+          "title": "From 2027",
+          "color": "#d90a0a",
+          "points": [
+            "Rises by the **full** rate: **27.83%**",
+            "Built on the capped **2026** values"
+          ]
+        }
+      ],
+      "note": "Sources: Law 7566 (PwC, 8 Dec 2025; Sözcü, 4 Dec 2025); Hisse.net (27 Nov 2026).",
+      "say": "Until now, tax values rose by half that rate. From twenty twenty-seven, they rise by the full rate."
+    },
+    {
+      "type": "bignum",
+      "kick": "Example · one home",
+      "big": "₺7,562",
+      "lead": "**property tax in 2027**, up from ₺5,916 in 2026.",
+      "rows": [
+        {
+          "icon": "₺",
+          "style": "k",
+          "text": "Tax value ₺2.958M → ₺3.781M",
+          "sub": "2026 → 2027, +27.83%"
+        },
+        {
+          "icon": "+",
+          "style": "k",
+          "text": "₺8,318 with the 10% culture levy",
+          "sub": "Kültür varlıkları katkı payı"
+        }
+      ],
+      "note": "Accountant's example via Hisse.net (27 Nov 2026). Your amount depends on your property.",
+      "say": "Example: one home's tax goes from about five thousand nine hundred lira in twenty twenty-six to about seven thousand five hundred in twenty twenty-seven."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Buying in 2027?",
+      "title": "The fee floor\nrises too",
+      "size": 120,
+      "lead": "The title deed fee (**2% buyer + 2% seller**) is charged on the declared price, **never less than the property-tax value**. Under-declaring: a penalty **equal to the missing fee**.",
+      "huge": "4%",
+      "huge_label": "title deed fee\n2% + 2%",
+      "say": "Buying? The four percent title deed fee can't be charged on less than the tax value, so that floor goes up too."
+    },
+    {
+      "type": "list",
+      "kick": "Before 1 January 2027",
+      "title": "Do\nthese 4",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check your 2027 tax value",
+          "sub": "Your municipality or its e-belediye site"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Budget for a higher bill",
+          "sub": "About +28% if nothing else changes"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the tax-value letter early",
+          "sub": "Buying? It sets the 4% fee floor"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Declare the real price",
+          "sub": "Under-declaring: penalty equal to the missing fee"
+        }
+      ],
+      "say": "So check your new tax value, budget for a higher bill, and always declare the real price."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Owning or buying in Istanbul?",
+      "title": "Know the\n*real cost*\nbefore\nyou sign",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "₺",
+          "text": "Property tax calculator on our site"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"TAX\"*",
+      "sources": [
+        "Resmî Gazete, 24 Nov 2026 (VUK No. 599)",
+        "Law 7566: PwC (8 Dec 2025), Sözcü",
+        "Hisse.net (27 Nov 2026)"
+      ],
+      "say": "Want the real numbers before you buy? Save this, and DM us the word tax."
+    }
+  ],
+  "caption_instagram": "Istanbul property tax values rise 27.83% in 2027 📈🏠\n\n✅ Official: the 2027 revaluation rate is 27.83% (Tax Procedure Law General Communiqué No. 599, Resmî Gazete 24 Nov 2026, no. 33440)\n✅ New rule (Law No. 7566): from 2027 the property tax value rises by the FULL rate, not half of it. Under the old rule it would have been about 13.9%\n✅ 2027–2029 values are built on the capped 2026 values\n💡 Example (an accountant's calculation via Hisse.net, 27 Nov 2026): tax value ₺2,958,000 → ₺3,781,000; yearly tax ₺5,916 → ₺7,562 (₺8,318 with the 10% culture levy)\n⚠️ Buying? The 4% title deed fee (2% buyer + 2% seller) is charged on the declared price, never less than the property-tax value, so that floor rises too. Under-declaring now carries a penalty equal to the missing fee.\n\nBefore 1 January: check your 2027 tax value with your municipality, budget for a higher bill, and declare the real price.\n\nSave this 📌 Send it to someone who owns or is buying in Istanbul.\n\nDM us \"TAX\" for a cost breakdown before you buy.\nProperty tax & buying-costs calculator: landistanbul.com/turkey-property-tax-calculator/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: VUK General Communiqué No. 599 (Resmî Gazete, 24 Nov 2026); Law No. 7566 (PwC Tax Bulletin, 8 Dec 2025; Sözcü, 4 Dec 2025); Hisse.net (27 Nov 2026).\nGeneral information, not legal or tax advice.\n\n#IstanbulRealEstate #PropertyTax #TurkeyRealEstate #BuyPropertyInTurkey #PropertyInTurkey #Istanbul #InvestInTurkey #MoveToTurkey #ExpatsInTurkey #ExpatLife #LivingInIstanbul #RealEstate #TurkeyTax",
+  "caption_tiktok": "Istanbul property tax values: +27.83% in 2027 📈🏠\n\n✅ Official 2027 revaluation rate: 27.83% (Resmî Gazete, 24 Nov 2026)\n✅ New rule (Law 7566): tax values now rise by the FULL rate, not half (old rule: ~13.9%)\n💡 Example: yearly tax ₺5,916 → ₺7,562 (accountant via Hisse.net)\n⚠️ Buying? The 4% title deed fee can't be charged on less than the tax value, so the floor rises too\n\nSave this 📌 DM us \"TAX\". Land Istanbul · licensed broker no. 3408945\nSource: VUK Communiqué No. 599; Law 7566 (PwC); Hisse.net (27 Nov 2026). General information, not tax advice.\n\n#PropertyTax #IstanbulRealEstate #BuyPropertyInTurkey #MoveToTurkey #InvestInTurkey #ExpatsInTurkey #fyp",
+  "tiktok_title": "Istanbul property tax values: +27.83% in 2027",
+  "youtube_title": "Istanbul property tax values +27.83% in 2027: what owners & buyers pay #Shorts",
+  "youtube_description": "Istanbul property tax values rise 27.83% in 2027 📈🏠\n\n✅ Official: the 2027 revaluation rate is 27.83% (Tax Procedure Law General Communiqué No. 599, Resmî Gazete 24 Nov 2026, no. 33440)\n✅ New rule (Law No. 7566): from 2027 the property tax value rises by the full rate, not half of it (old rule: about 13.9%); 2027–2029 build on the capped 2026 values\n💡 Example (accountant via Hisse.net, 27 Nov 2026): tax value ₺2,958,000 → ₺3,781,000; yearly tax ₺5,916 → ₺7,562 (₺8,318 with the 10% culture levy)\n⚠️ Buying? The 4% title deed fee (2% buyer + 2% seller) is charged on the declared price, never less than the property-tax value. Under-declaring: a penalty equal to the missing fee.\n\nComment \"TAX\" or message us for a cost breakdown before you buy: https://landistanbul.com\nProperty tax & buying-costs calculator: https://landistanbul.com/turkey-property-tax-calculator/\nTitle deed fee guide: https://landistanbul.com/blog/title-deed-fee-turkey/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: VUK General Communiqué No. 599 (Resmî Gazete, 24 Nov 2026); Law No. 7566 (PwC Tax Bulletin, 8 Dec 2025; Sözcü, 4 Dec 2025); Hisse.net (27 Nov 2026).\nGeneral information, not legal or tax advice.\n\n#Shorts #PropertyTax #IstanbulRealEstate #BuyPropertyInTurkey #MoveToTurkey #InvestInTurkey",
+  "sources": [
+    {
+      "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 599), Resmî Gazete 24 Nov 2026, no. 33440: revaluation rate 27.83%",
+      "url": "https://www.muhasebetr.com/muhasebeyazilari/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7263"
+    },
+    {
+      "title": "İstiklal / AA (24 Nov 2026): 2027 revaluation rate published in the Resmî Gazete",
+      "url": "https://www.istiklal.com.tr/ekonomi/2027-yeniden-degerleme-orani-belli-oldu-1111512h"
+    },
+    {
+      "title": "Hisse.net (27 Nov 2026): property tax and title deed fee 2027 — full rate replaces half rate, example calculation",
+      "url": "https://www.hisse.net/haber/amp/emlak-vergisi-ve-tapu-harcinda-2027-tarifesi-belli-oldu-109099"
+    },
+    {
+      "title": "PwC Türkiye Vergi Bülteni 2025/35 (8 Dec 2025): tax provisions of Law No. 7566 (Property Tax Law Art. 29, geçici madde 23; Fees Law Art. 63 and tariff No. 4)",
+      "url": "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/vergi-bultenleri/2025/7566-sayili-kanunun-vergi-duzenlemeleri.pdf"
+    },
+    {
+      "title": "Sözcü (4 Dec 2025): property tax ceiling and the change from half to full revaluation rate",
+      "url": "https://www.sozcu.com.tr/emlak-vergisinde-ust-sinir-belli-oldu-p266393"
+    }
+  ]
+}

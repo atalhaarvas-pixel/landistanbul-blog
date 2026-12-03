@@ -1,172 +1,189 @@
 [
-  {
-    "date": "2026-11-25",
-    "slug": "turkey-150k-residence-map-route",
-    "pillar": "rules",
-    "topic": "$150K investor residence permit (map-route reel)",
-    "hook": "$150,000 = 3 years living in Türkiye"
+ {
+  "date": "2026-11-25",
+  "slug": "turkey-150k-residence-map-route",
+  "pillar": "rules",
+  "topic": "$150K investor residence permit (map-route reel)",
+  "hook": "$150,000 = 3 years living in Türkiye"
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "citizenship-2026",
+  "pillar": "rules",
+  "topic": "Turkish citizenship by investment: what's true in 2026 (carousel + short)",
+  "hook": "What's actually true in 2026; 6,134 decisions cancelled"
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "land-vs-apartment-istanbul",
+  "pillar": "smart-buyer",
+  "topic": "Land or apartment in Istanbul (3D iso reel)",
+  "hook": "Choose wrong and your money sleeps"
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "secure-payment-system-dec-1",
+  "pillar": "safety",
+  "topic": "Secure Payment System (Güvenli Ödeme Sistemi) for property sales, mandatory from 1 Dec 2026 (carousel + short)",
+  "hook": "From 1 December, your money waits until the title deed is yours",
+  "sources": [
+   "https://www.hurriyetdailynews.com/new-rule-brings-secure-payment-system-to-real-estate-sales-221616",
+   "https://www.referansgazetesi.com.tr/ev-alip-satacaklar-dikkat-1-aralikta-tapuda-sistem-degisiyor",
+   "https://www.haberler.com/haber/tapuda-guvenli-odeme-sistemi-nedir-ertelendi-mi-20442562-haberi/",
+   "https://shiftdelete.net/tapu-guvenli-odeme-sistemi-1-aralik"
+  ],
+  "scheduled_for": "2026-11-27T12:00:00+03:00",
+  "posts": {
+   "instagram": "6b09380ee94385a8fd85c08f",
+   "tiktok": "6b09380fe94385a8fd85c0d9",
+   "youtube": "6b093811049983dcfb9cfbf0"
   },
-  {
-    "date": "2026-11-26",
-    "slug": "citizenship-2026",
-    "pillar": "rules",
-    "topic": "Turkish citizenship by investment: what's true in 2026 (carousel + short)",
-    "hook": "What's actually true in 2026; 6,134 decisions cancelled"
+  "status": "scheduled (confirmed with get_post)"
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "iraq-buyers-guide",
+  "pillar": "country-guide",
+  "topic": "Buying property in Istanbul from Iraq: visa by age, dual nationality, $400K citizenship route, checklist (carousel + short)",
+  "hook": "Buying in Istanbul from Iraq? Your age decides the visa",
+  "sources": [
+   "https://www.dha.com.tr/ekonomi/tuik-ekimde-131-bin-72-konut-satildi-2983242",
+   "https://www.hisse.net/haber/konut-piyasasinda-isler-degisti-satislar-geriledi-yabanci-talebi-artti-107443",
+   "https://shafaq.com/en/Economy/Iraq-clinches-decade-long-lead-in-Turkish-housing-market",
+   "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1",
+   "https://turkishminute.com/2024/08/29/turkey-officially-grant-limit-visa-liberalization-iraqi/amp/",
+   "https://constitutions.unwomen.org/en/countries/asia/iraq",
+   "https://www.mondaq.com/how-to-get-turkish-citizenship-by-investment-in-turkey-(2026)/1845744",
+   "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+  ],
+  "scheduled_for": "2026-11-28T13:45:00+03:00",
+  "posts": {
+   "instagram": "6b0aaddfe897dadb1d72d4ee",
+   "tiktok": "6b0aade0039273f88fc00db6",
+   "youtube": "6b0aade1039273f88fc00e1c"
   },
-  {
-    "date": "2026-11-26",
-    "slug": "land-vs-apartment-istanbul",
-    "pillar": "smart-buyer",
-    "topic": "Land or apartment in Istanbul (3D iso reel)",
-    "hook": "Choose wrong and your money sleeps"
+  "status": "scheduled (confirmed with get_post); moved from 12:00 to 13:45 because the run reached Buffer at 13:32"
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "buy-from-abroad-power-of-attorney",
+  "pillar": "smart-buyer",
+  "topic": "Buying a home in Istanbul without flying in: power of attorney (consulate vs notary + apostille), what it should cover, 1–4 week lead time, 1 Dec 2026 Secure Payment System (carousel + short)",
+  "hook": "Buy in Istanbul without flying in",
+  "sources": [
+   "https://newyork-cg.mfa.gov.tr/Content/assets/consulate/images/localCache/1/2cf0253a-599d-482c-bde1-6415c669d120.pdf",
+   "https://miami-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/b3fcc0ea-c0a8-46f8-b75b-796df06aa1f5.docx",
+   "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx",
+   "https://istanbullawyerfirm.com/blog/power-of-attorney-property-turkey",
+   "https://www.yeniasir.com.tr/ekonomi/2026/11/19/ev-alip-satacaklar-dikkat-1-aralikta-yeni-donem-basliyor-bu-islem-artik-zorunlu-olacak"
+  ],
+  "scheduled_for": "2026-11-29T12:00:00+03:00",
+  "posts": {
+   "instagram": "6b0bda0c26fc92a50f0a1517",
+   "tiktok": "6b0bda0c16ff01c0e509a9a4",
+   "youtube": "6b0bda0d26fc92a50f0a1566"
   },
-  {
-    "date": "2026-11-27",
-    "slug": "secure-payment-system-dec-1",
-    "pillar": "safety",
-    "topic": "Secure Payment System (Güvenli Ödeme Sistemi) for property sales, mandatory from 1 Dec 2026 (carousel + short)",
-    "hook": "From 1 December, your money waits until the title deed is yours",
-    "sources": [
-      "https://www.hurriyetdailynews.com/new-rule-brings-secure-payment-system-to-real-estate-sales-221616",
-      "https://www.referansgazetesi.com.tr/ev-alip-satacaklar-dikkat-1-aralikta-tapuda-sistem-degisiyor",
-      "https://www.haberler.com/haber/tapuda-guvenli-odeme-sistemi-nedir-ertelendi-mi-20442562-haberi/",
-      "https://shiftdelete.net/tapu-guvenli-odeme-sistemi-1-aralik"
-    ],
-    "scheduled_for": "2026-11-27T12:00:00+03:00",
-    "posts": {
-      "instagram": "6b09380ee94385a8fd85c08f",
-      "tiktok": "6b09380fe94385a8fd85c0d9",
-      "youtube": "6b093811049983dcfb9cfbf0"
-    },
-    "status": "scheduled (confirmed with get_post)"
+  "status": "scheduled (confirmed with get_post); voice: Speko google-tts; media deployed and confirmed on server"
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "foreign-buyers-october-2026",
+  "pillar": "market-data",
+  "topic": "TÜİK October 2026 house sales: total -23.3% (131,072) vs foreigners +0.9% (2,259, 1.7% share); provinces Istanbul 898, Antalya 752, Mersin 153; Russia 477, Iran 193, Iraq 159; Jan–Oct foreigners 17,567 (-3.6%); TCMB KFE +21.1% nominal / -6.6% real, Istanbul +24.8%; new-tenant rents +24.5% (carousel + short)",
+  "hook": "Home sales fell 23%. Foreign buying held.",
+  "sources": [
+   "https://www.hurriyetdailynews.com/turkiye-sees-over-131-000-home-sales-in-october-229502",
+   "https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231",
+   "https://www.sabah.com.tr/ekonomi/tuik-konutta-ekim-tablosunu-acikladi-ilk-ve-ikinci-el-ne-kadar-satildi-7703493",
+   "https://indigodergisi.com/2026/11/antalya-yabanciya-konut-satisi-ekim-2026/",
+   "https://www.yeniasir.com.tr/gundem/2026/11/19/antalya-yabanci-yatirimcinin-gozdesi",
+   "https://www.trthaber.com/haber/ekonomi/konut-fiyat-endeksi-ekimde-artti-963526.html",
+   "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+  ],
+  "scheduled_for": "2026-11-30T12:00:00+03:00",
+  "posts": {
+   "instagram": "6b0d2bcaf3fb620256ae051b",
+   "tiktok": "6b0d2bdc3e3c7401222c38a3",
+   "youtube": "6b0d2bdd3e3c7401222c3cc8"
   },
-  {
-    "date": "2026-11-28",
-    "slug": "iraq-buyers-guide",
-    "pillar": "country-guide",
-    "topic": "Buying property in Istanbul from Iraq: visa by age, dual nationality, $400K citizenship route, checklist (carousel + short)",
-    "hook": "Buying in Istanbul from Iraq? Your age decides the visa",
-    "sources": [
-      "https://www.dha.com.tr/ekonomi/tuik-ekimde-131-bin-72-konut-satildi-2983242",
-      "https://www.hisse.net/haber/konut-piyasasinda-isler-degisti-satislar-geriledi-yabanci-talebi-artti-107443",
-      "https://shafaq.com/en/Economy/Iraq-clinches-decade-long-lead-in-Turkish-housing-market",
-      "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1",
-      "https://turkishminute.com/2024/08/29/turkey-officially-grant-limit-visa-liberalization-iraqi/amp/",
-      "https://constitutions.unwomen.org/en/countries/asia/iraq",
-      "https://www.mondaq.com/how-to-get-turkish-citizenship-by-investment-in-turkey-(2026)/1845744",
-      "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
-    ],
-    "scheduled_for": "2026-11-28T13:45:00+03:00",
-    "posts": {
-      "instagram": "6b0aaddfe897dadb1d72d4ee",
-      "tiktok": "6b0aade0039273f88fc00db6",
-      "youtube": "6b0aade1039273f88fc00e1c"
-    },
-    "status": "scheduled (confirmed with get_post); moved from 12:00 to 13:45 because the run reached Buffer at 13:32"
+  "status": "scheduled (confirmed with get_post); voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.6 s; media deployed and confirmed on server"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "closed-neighbourhoods-istanbul",
+  "pillar": "rules",
+  "topic": "Istanbul's closed neighbourhoods for residence permits: 20% rule (1,169 neighbourhoods in 63 provinces, 54 in Istanbul, 1 July 2022), 10 Istanbul districts closed (Fatih and Esenyurt Jan 2021, 8 more Oct 2022), reopening reported in practice from June 2026 (CKAY: 10 June 2026), no published decision or list, Fatih and Esenyurt unconfirmed, check the address before paying a deposit (carousel + short); companion to the 1 Dec 2026 blog post",
+  "hook": "Closed areas in Istanbul: open again?",
+  "sources": [
+   "https://www.ntv.com.tr/turkiye/istanbulda-39-ilce-yabancilarin-ikamet-izinlerine-kapatildi-iddiasi-goc-idaresinden-aciklama,Fi2vvIUVgk-43AjedGfa-A",
+   "https://hurriyetdailynews.com/migration-body-denies-istanbul-wide-residency-ban-184747",
+   "https://bianet.org/haber/62-ilde-toplam-1-169-mahalleye-yeni-yabanci-uyruklu-yerlesemeyecek-264043",
+   "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437",
+   "https://www.ckay.com.tr/en/news/istanbuls-closed-neighborhood-ban-lifted-for-foreigner-residence-permits",
+   "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/",
+   "https://www.homesoverseas.ru/eng/news/Zakrytye_dlja_VNZh_rajony_Turcii_snova_fakticheski_otkryty_no_oficialnogo_zajavlenija_ob_etom_po-prezhnemu_net"
+  ],
+  "scheduled_for": "2026-12-01T14:45:00+03:00",
+  "posts": {
+   "instagram": "6b0eaf7273104974df4501d1",
+   "tiktok": "6b0eaf84f3186855007e8aca",
+   "youtube": "6b0eaf85a534b9f435ddf23a"
   },
-  {
-    "date": "2026-11-29",
-    "slug": "buy-from-abroad-power-of-attorney",
-    "pillar": "smart-buyer",
-    "topic": "Buying a home in Istanbul without flying in: power of attorney (consulate vs notary + apostille), what it should cover, 1–4 week lead time, 1 Dec 2026 Secure Payment System (carousel + short)",
-    "hook": "Buy in Istanbul without flying in",
-    "sources": [
-      "https://newyork-cg.mfa.gov.tr/Content/assets/consulate/images/localCache/1/2cf0253a-599d-482c-bde1-6415c669d120.pdf",
-      "https://miami-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/b3fcc0ea-c0a8-46f8-b75b-796df06aa1f5.docx",
-      "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx",
-      "https://istanbullawyerfirm.com/blog/power-of-attorney-property-turkey",
-      "https://www.yeniasir.com.tr/ekonomi/2026/11/19/ev-alip-satacaklar-dikkat-1-aralikta-yeni-donem-basliyor-bu-islem-artik-zorunlu-olacak"
-    ],
-    "scheduled_for": "2026-11-29T12:00:00+03:00",
-    "posts": {
-      "instagram": "6b0bda0c26fc92a50f0a1517",
-      "tiktok": "6b0bda0c16ff01c0e509a9a4",
-      "youtube": "6b0bda0d26fc92a50f0a1566"
-    },
-    "status": "scheduled (confirmed with get_post); voice: Speko google-tts; media deployed and confirmed on server"
+  "status": "scheduled (confirmed with get_post); moved from 12:00 to 14:45 because the run was restarted and reached Buffer at 14:28; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 42.7 s; media deployed and confirmed on server"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "beylikduzu-district-spotlight",
+  "pillar": "district-spotlight",
+  "topic": "District spotlight: Beylikdüzü for foreign buyers: 422,988 residents in 10 neighbourhoods, Adnan Kahveci 111,164 (most crowded in Istanbul, 2nd in Türkiye; ADNKS via AA, 26 Feb 2026); Metrobüs end stop, 52 km / 83 min to Söğütlüçeşme, 700,000 passengers a day (İETT), 24/7, 44 stops (Gazete Birlik, 20 Feb 2026); no metro yet: İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km, 10 stations, İBB 2022) still awaiting approval for the public investment programme (İBB via Karar, 15 Feb 2026); 'metro next door' ad check; 4-point checklist (carousel + short)",
+  "hook": "111,164 people in one neighbourhood",
+  "sources": [
+   "https://www.sozcu.com.tr/istanbul-un-en-kalabalik-mahallesi-belli-oldu-uc-sehri-geride-birakti-p297101",
+   "https://www.dailysabah.com/turkiye/istanbul/istanbuls-beylikduzu-places-2nd-in-neighborhood-population",
+   "https://iett.istanbul/icerik/Metrobus",
+   "https://www.gazetebirlik.com/yerel-haberler/metrobus-saatleri-2026-kacta-basliyor-24-saat-acik-mi-kac-durak-var-beylikduzu-sogutlucesme-arasi-kac-dakika/943446",
+   "https://www.karar.com/guncel-haberler/istanbulda-her-gun-1-milyon-kisinin-kullanacagi-metro-hatti-icin-her-2029614",
+   "https://www.haberturk.com/20-yillik-hayal-beylikduzu-metrosu-4-baskan-gordu-3316858"
+  ],
+  "scheduled_for": "2026-12-02T12:00:00+03:00",
+  "posts": {
+   "instagram": "6b0fd039f9cba2d54a88a7bd",
+   "tiktok": "6b0fd03a88d9be09f5d3e3c1",
+   "youtube": "6b0fd03c88d9be09f5d3e4a8"
   },
-  {
-    "date": "2026-11-30",
-    "slug": "foreign-buyers-october-2026",
-    "pillar": "market-data",
-    "topic": "TÜİK October 2026 house sales: total -23.3% (131,072) vs foreigners +0.9% (2,259, 1.7% share); provinces Istanbul 898, Antalya 752, Mersin 153; Russia 477, Iran 193, Iraq 159; Jan–Oct foreigners 17,567 (-3.6%); TCMB KFE +21.1% nominal / -6.6% real, Istanbul +24.8%; new-tenant rents +24.5% (carousel + short)",
-    "hook": "Home sales fell 23%. Foreign buying held.",
-    "sources": [
-      "https://www.hurriyetdailynews.com/turkiye-sees-over-131-000-home-sales-in-october-229502",
-      "https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231",
-      "https://www.sabah.com.tr/ekonomi/tuik-konutta-ekim-tablosunu-acikladi-ilk-ve-ikinci-el-ne-kadar-satildi-7703493",
-      "https://indigodergisi.com/2026/11/antalya-yabanciya-konut-satisi-ekim-2026/",
-      "https://www.yeniasir.com.tr/gundem/2026/11/19/antalya-yabanci-yatirimcinin-gozdesi",
-      "https://www.trthaber.com/haber/ekonomi/konut-fiyat-endeksi-ekimde-artti-963526.html",
-      "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
-    ],
-    "scheduled_for": "2026-11-30T12:00:00+03:00",
-    "posts": {
-      "instagram": "6b0d2bcaf3fb620256ae051b",
-      "tiktok": "6b0d2bdc3e3c7401222c38a3",
-      "youtube": "6b0d2bdd3e3c7401222c3cc8"
-    },
-    "status": "scheduled (confirmed with get_post); voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.6 s; media deployed and confirmed on server"
-  },
-  {
-    "date": "2026-12-01",
-    "slug": "closed-neighbourhoods-istanbul",
-    "pillar": "rules",
-    "topic": "Istanbul's closed neighbourhoods for residence permits: 20% rule (1,169 neighbourhoods in 63 provinces, 54 in Istanbul, 1 July 2022), 10 Istanbul districts closed (Fatih and Esenyurt Jan 2021, 8 more Oct 2022), reopening reported in practice from June 2026 (CKAY: 10 June 2026), no published decision or list, Fatih and Esenyurt unconfirmed, check the address before paying a deposit (carousel + short); companion to the 1 Dec 2026 blog post",
-    "hook": "Closed areas in Istanbul: open again?",
-    "sources": [
-      "https://www.ntv.com.tr/turkiye/istanbulda-39-ilce-yabancilarin-ikamet-izinlerine-kapatildi-iddiasi-goc-idaresinden-aciklama,Fi2vvIUVgk-43AjedGfa-A",
-      "https://hurriyetdailynews.com/migration-body-denies-istanbul-wide-residency-ban-184747",
-      "https://bianet.org/haber/62-ilde-toplam-1-169-mahalleye-yeni-yabanci-uyruklu-yerlesemeyecek-264043",
-      "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437",
-      "https://www.ckay.com.tr/en/news/istanbuls-closed-neighborhood-ban-lifted-for-foreigner-residence-permits",
-      "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/",
-      "https://www.homesoverseas.ru/eng/news/Zakrytye_dlja_VNZh_rajony_Turcii_snova_fakticheski_otkryty_no_oficialnogo_zajavlenija_ob_etom_po-prezhnemu_net"
-    ],
-    "scheduled_for": "2026-12-01T14:45:00+03:00",
-    "posts": {
-      "instagram": "6b0eaf7273104974df4501d1",
-      "tiktok": "6b0eaf84f3186855007e8aca",
-      "youtube": "6b0eaf85a534b9f435ddf23a"
-    },
-    "status": "scheduled (confirmed with get_post); moved from 12:00 to 14:45 because the run was restarted and reached Buffer at 14:28; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 42.7 s; media deployed and confirmed on server"
-  },
-  {
-    "date": "2026-12-02",
-    "slug": "beylikduzu-district-spotlight",
-    "pillar": "district-spotlight",
-    "topic": "District spotlight: Beylikdüzü for foreign buyers: 422,988 residents in 10 neighbourhoods, Adnan Kahveci 111,164 (most crowded in Istanbul, 2nd in Türkiye; ADNKS via AA, 26 Feb 2026); Metrobüs end stop, 52 km / 83 min to Söğütlüçeşme, 700,000 passengers a day (İETT), 24/7, 44 stops (Gazete Birlik, 20 Feb 2026); no metro yet: İncirli–Sefaköy–Beylikdüzü–TÜYAP line (18.43 km, 10 stations, İBB 2022) still awaiting approval for the public investment programme (İBB via Karar, 15 Feb 2026); 'metro next door' ad check; 4-point checklist (carousel + short)",
-    "hook": "111,164 people in one neighbourhood",
-    "sources": [
-      "https://www.sozcu.com.tr/istanbul-un-en-kalabalik-mahallesi-belli-oldu-uc-sehri-geride-birakti-p297101",
-      "https://www.dailysabah.com/turkiye/istanbul/istanbuls-beylikduzu-places-2nd-in-neighborhood-population",
-      "https://iett.istanbul/icerik/Metrobus",
-      "https://www.gazetebirlik.com/yerel-haberler/metrobus-saatleri-2026-kacta-basliyor-24-saat-acik-mi-kac-durak-var-beylikduzu-sogutlucesme-arasi-kac-dakika/943446",
-      "https://www.karar.com/guncel-haberler/istanbulda-her-gun-1-milyon-kisinin-kullanacagi-metro-hatti-icin-her-2029614",
-      "https://www.haberturk.com/20-yillik-hayal-beylikduzu-metrosu-4-baskan-gordu-3316858"
-    ],
-    "scheduled_for": "2026-12-02T12:00:00+03:00",
-    "posts": {
-      "instagram": "6b0fd039f9cba2d54a88a7bd",
-      "tiktok": "6b0fd03a88d9be09f5d3e3c1",
-      "youtube": "6b0fd03c88d9be09f5d3e4a8"
-    },
-    "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.3 s; media deployed and confirmed on server (sizes match); companion link to the 2 Dec 2026 urban transformation blog post"
-  },
-  {
-    "date": "2026-12-02",
-    "slug": "tapu-guvenli-odeme-rehberi-video",
-    "pillar": "user-request",
-    "topic": "Turkish voiced video of the TKGM 'Güvenli Ödeme Sistemi' guide (PDF order kept, Math logo), CTA 'Detaylar için DM'den yazın'",
-    "hook": "Tapuda yeni dönem: Güvenli Ödeme Sistemi adım adım",
-    "sources": [
-      "TKGM PDF: Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır? (user-supplied)"
-    ],
-    "posts": {
-      "instagram": "6b0fe2de6a3cd0dbebc545f5",
-      "tiktok": "6b0fe2e96a3cd0dbebc54c9f",
-      "tiktok_url": "https://tiktok.com/@land.istanbul/video/7714634187461971221",
-      "youtube": "6b0fe2f3e026c1e1e2a56b4e (scheduled 2026-12-02 15:00 Istanbul)"
-    }
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.3 s; media deployed and confirmed on server (sizes match); companion link to the 2 Dec 2026 urban transformation blog post"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "tapu-guvenli-odeme-rehberi-video",
+  "pillar": "user-request",
+  "topic": "Turkish voiced video of the TKGM 'Güvenli Ödeme Sistemi' guide (PDF order kept, Math logo), CTA 'Detaylar için DM'den yazın'",
+  "hook": "Tapuda yeni dönem: Güvenli Ödeme Sistemi adım adım",
+  "sources": [
+   "TKGM PDF: Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır? (user-supplied)"
+  ],
+  "posts": {
+   "instagram": "6b0fe2de6a3cd0dbebc545f5",
+   "tiktok": "6b0fe2e96a3cd0dbebc54c9f",
+   "tiktok_url": "https://tiktok.com/@land.istanbul/video/7714634187461971221",
+   "youtube": "6b0fe2f3e026c1e1e2a56b4e (scheduled 2026-12-02 15:00 Istanbul)"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "istanbul-property-tax-2027",
+  "pillar": "costs-taxes",
+  "topic": "Istanbul property tax values +27.83% in 2027: revaluation rate 27.83% (VUK General Communiqué No. 599, RG 24 Nov 2026 no. 33440); Law 7566 changed Property Tax Law Art. 29 from half to full revaluation rate (old rule ~13.9%), 2027–2029 built on capped 2026 values (geçici madde 23); accountant example via Hisse.net 27 Nov 2026 (tax value ₺2.958M→₺3.781M, tax ₺5,916→₺7,562, ₺8,318 with 10% culture levy); title deed fee 2%+2% on declared price not below property tax value, under-declaration penalty equal to the missing fee (one times) (PwC 8 Dec 2025); 4-point checklist (carousel + short)",
+  "hook": "Property tax values in Istanbul: +27.83% in 2027",
+  "sources": [
+   "https://www.muhasebetr.com/muhasebeyazilari/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7263",
+   "https://www.istiklal.com.tr/ekonomi/2027-yeniden-degerleme-orani-belli-oldu-1111512h",
+   "https://www.hisse.net/haber/amp/emlak-vergisi-ve-tapu-harcinda-2027-tarifesi-belli-oldu-109099",
+   "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/vergi-bultenleri/2025/7566-sayili-kanunun-vergi-duzenlemeleri.pdf",
+   "https://www.sozcu.com.tr/emlak-vergisinde-ust-sinir-belli-oldu-p266393"
+  ],
+  "scheduled_for": "2026-12-03T12:00:00+03:00",
+  "posts": {},
+  "status": "pending"
+ }
 ]
