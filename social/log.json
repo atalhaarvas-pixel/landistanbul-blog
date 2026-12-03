@@ -183,7 +183,11 @@
    "https://www.sozcu.com.tr/emlak-vergisinde-ust-sinir-belli-oldu-p266393"
   ],
   "scheduled_for": "2026-12-03T12:00:00+03:00",
-  "posts": {},
-  "status": "pending"
+  "posts": {
+   "instagram": "6b11208f5e55b99b94a67e07",
+   "tiktok": "6b11209067d9e457b815d319",
+   "youtube": "6b112091dd77196207556b42"
+  },
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.7 s; media deployed and confirmed on server (sizes match); links: /turkey-property-tax-calculator/ and /blog/title-deed-fee-turkey/"
  }
 ]
