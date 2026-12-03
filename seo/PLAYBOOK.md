@@ -49,7 +49,7 @@ Fixed on 3 Dec:
 The SERPs for transactional queries such as "property for sale Beylikdüzü" are owned by listing portals (propertyturkey, rightmove, tekce). We cannot outrank them without real listings.
 
 **Open items for the owner:**
-- Three legacy admin-panel posts of about 250 words each: an off-topic "Makkah agreement" political post, and two thin generic posts. They are thin content; the owner must decide whether to delete, expand or redirect them.
+- The three admin-panel posts (Makkah agreement, 2026 trends, choosing an agent) were rewritten on 3 Dec 2026 at the owner's request into sourced real-estate guides, same URLs: `data/legacy-posts.py` → `data/legacy-posts.json`, applied once per `version` by the installer (backup in `_private/backups/`). To change them again, edit the .py, bump `version`, rebuild the .json. (The earlier "~250 words" reading came from placeholder data in the local mock; the live posts were 700–1,100 words but had no headings or sources.)
 - Thin tool pages: `/turkish-citizenship-eligibility/` (227 words) and the country guides (~400 words).
 
 ## 2. What wins for this site (strategy)

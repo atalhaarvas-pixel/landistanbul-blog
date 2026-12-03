@@ -550,23 +550,46 @@ function build_post_page_html(array $post) {
         return build_auto_post_page_html($post);
     }
     $url = SITE_URL . '/blog/' . $post['id'] . '/';
-    $desc = $post['excerpt'];
+    $desc = !empty($post['description']) ? $post['description'] : $post['excerpt'];
+    if (mb_strlen($desc) > 160) $desc = rtrim(mb_substr($desc, 0, 157)) . '…';
     $img = li_abs($post['image']);
+    $pubTs = strtotime($post['date']) ?: time();
+    $updTs = !empty($post['updated']) ? (strtotime($post['updated']) ?: $pubTs) : $pubTs;
 
-    $schema = json_encode([
-        '@context' => 'https://schema.org',
-        '@type' => 'Article',
+    $graph = [[
+        '@type' => 'BlogPosting',
+        '@id' => $url . '#article',
         'headline' => $post['title'],
         'description' => $desc,
         'image' => $img,
-        'datePublished' => date('c', strtotime($post['date'])),
-        'author' => ['@type' => 'Organization', 'name' => 'Land Istanbul'],
+        'inLanguage' => 'en',
+        'datePublished' => date('c', $pubTs),
+        'dateModified' => date('c', $updTs),
+        'mainEntityOfPage' => $url,
+        'author' => ['@type' => 'Organization', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/about-us/'],
         'publisher' => ['@type' => 'Organization', 'name' => 'Land Istanbul', 'logo' => ['@type' => 'ImageObject', 'url' => SITE_URL . '/logo.png']],
-    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    ], [
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Market Blog', 'item' => SITE_URL . '/blog/'],
+            ['@type' => 'ListItem', 'position' => 3, 'name' => $post['title'], 'item' => $url],
+        ],
+    ]];
+    if (!empty($post['faq'])) {
+        $qa = [];
+        foreach ($post['faq'] as $f) $qa[] = ['@type' => 'Question', 'name' => $f['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]];
+        $graph[] = ['@type' => 'FAQPage', 'mainEntity' => $qa];
+    }
+    $schema = json_encode(['@context' => 'https://schema.org', '@graph' => $graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
     $bodyHtml = blocks_to_html($post['blocks'] ?? []);
+    $bodyHtml = str_replace('<!--CTA-->', inline_cta_html('en', $post['segment'] ?? 'general'), $bodyHtml);
 
-    $html = page_head($post['title'] . ' — Land Istanbul', $desc, $url, $img);
+    $GLOBALS['LI_PAGE_LANG'] = 'en';
+    $html = page_head((!empty($post['seo_title']) ? $post['seo_title'] : $post['title']) . ' | Land Istanbul', $desc, $url, $img, [
+        'published' => date('c', $pubTs), 'modified' => date('c', $updTs),
+    ]);
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
     $html .= '<div class="crumb-bar"><a href="/blog/">← All Articles</a></div>';
     $html .= '<div class="blog-hero">';
@@ -576,8 +599,23 @@ function build_post_page_html(array $post) {
     $html .= '</div>';
     $html .= '<div class="blog-content-wrap">';
     $html .= '<p class="blog-excerpt">' . htmlspecialchars($post['excerpt']) . '</p>';
+    if ($updTs !== $pubTs) {
+        $html .= '<p class="li-updated">Updated: <time datetime="' . date('Y-m-d', $updTs) . '">' . htmlspecialchars(li_format_date(date('Y-m-d', $updTs), 'en')) . '</time></p>';
+    }
+    $html .= '<p class="li-byline">By Land Istanbul (Math Investment), licensed real estate broker, licence no. ' . LI_LICENCE_NO . ' · Beylikdüzü, Istanbul · <a href="/about-us/#editorial-policy">How we write our guides</a></p>';
     $html .= '<div class="blog-body">' . $bodyHtml . '</div>';
-    $html .= lead_box_html('en', 'general', $post['title'], $url);
+    if (!empty($post['faq'])) {
+        $html .= '<section class="li-faq"><h2>Frequently asked questions</h2>';
+        foreach ($post['faq'] as $f) $html .= '<details><summary>' . htmlspecialchars($f['q']) . '</summary><p>' . htmlspecialchars($f['a']) . '</p></details>';
+        $html .= '</section>';
+    }
+    if (!empty($post['sources'])) {
+        $html .= '<section class="li-sources"><h2>Sources</h2><ol>';
+        foreach ($post['sources'] as $src) $html .= '<li><a href="' . htmlspecialchars($src['url']) . '" target="_blank" rel="noopener">' . htmlspecialchars($src['title']) . '</a></li>';
+        $html .= '</ol></section>';
+    }
+    $html .= li_tools_html('en');
+    $html .= lead_box_html('en', $post['segment'] ?? 'general', $post['title'], $url);
     $html .= related_posts_html($post + ['segment' => 'general'], 'en');
     $html .= '</div>';
     $html .= page_footer();

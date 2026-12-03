@@ -373,6 +373,41 @@ try {
         if (li_copy_if_changed($vid, $mediaDir . '/' . basename($vid))) li_log('media: ' . basename($vid));
     }
 
+    // Rewritten admin-panel posts (owner request 3 Dec 2026): data/legacy-posts.json. Each post is applied once per
+    // `version` (recorded in _private/legacy-overrides.json), so a later edit by the owner in the admin panel is not
+    // overwritten on the next deploy. blog-data.json is backed up before the first change. Same id = same URL.
+    $legacyFile = $repo . '/data/legacy-posts.json';
+    $bdFile = $site . '/blog-data.json';
+    if (is_file($legacyFile) && is_file($bdFile)) {
+        $legacy = json_decode(file_get_contents($legacyFile), true) ?: [];
+        $applied = is_file($priv . '/legacy-overrides.json') ? (json_decode(file_get_contents($priv . '/legacy-overrides.json'), true) ?: []) : [];
+        $bd = json_decode(file_get_contents($bdFile), true);
+        $changed = false;
+        if (is_array($bd)) {
+            foreach ($legacy as $lp) {
+                $v = (int)($lp['version'] ?? 1);
+                if (($applied[$lp['id']] ?? 0) >= $v) continue;
+                foreach ($bd as $i => $post) {
+                    if (($post['id'] ?? '') !== $lp['id']) continue;
+                    if (!$changed) {
+                        li_ensure_private($priv . '/backups');
+                        @copy($bdFile, $priv . '/backups/blog-data-' . date('Ymd-His') . '.json');
+                    }
+                    foreach (['title', 'seo_title', 'excerpt', 'description', 'updated', 'segment', 'blocks', 'faq', 'sources'] as $k) {
+                        if (array_key_exists($k, $lp)) $bd[$i][$k] = $lp[$k];
+                    }
+                    $applied[$lp['id']] = $v;
+                    $changed = true;
+                    li_log('legacy post rewritten: ' . $lp['id'] . ' v' . $v);
+                }
+            }
+            if ($changed) {
+                li_write_atomic($bdFile, json_encode($bd, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+                file_put_contents($priv . '/legacy-overrides.json', json_encode($applied, JSON_PRETTY_PRINT));
+            }
+        }
+    }
+
     // Posts.
     $blogData = file_exists($site . '/blog-data.json') ? (json_decode(file_get_contents($site . '/blog-data.json'), true) ?: []) : [];
     $adminIds = array_column($blogData, 'id');
