@@ -160,3 +160,9 @@
   - Next runs: add `2026-11` Yİ-ÜFE from two sources (and confirm the 2003=100 base); eligibility page is thin
     (227 words: worked example + FAQ); Interior Ministry procedure for Decision 11994; Secure Payment mandatory date;
     TÜİK November house sales (mid-Dec) for the Iraqi/Saudi guides; refresh buy-land guide (26 Nov) next.
+- 2026-12-03 (owner request, commit a4f9c7a, deployed, status ok): 3D motion site-wide in `system/site-boost.css/js`
+  (reference the owner liked: spacers.wannathis.one). Phones: page turns like a cube side between pages (View
+  Transitions API, CSS only, header stays); desktop: light depth fade. Cards/sections rise and tilt in on scroll;
+  reviews and homepage blog carousels snap to centre and turn in 3D on phones. SEO guard rails: transforms/opacity
+  only (no CLS), on-screen elements shown at once (no LCP delay), nothing hidden without JS, same-site navigations
+  only (visits from Google load as before), all off with prefers-reduced-motion. Owner approved after a phone demo.
