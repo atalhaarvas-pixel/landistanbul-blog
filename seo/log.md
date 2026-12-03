@@ -133,3 +133,30 @@
     sale, deducted from the seller's payout.
   - Yİ-ÜFE November 2026: TÜİK published at 10:00 (+1.31% m/m, +28% y/y per Ekoturk), but no source with the index level
     (2003=100) was online by 11:00; next run must add `2026-11` to `data/tax-data.json` from two sources.
+- 2026-12-03 (afternoon run, commit eabe77d, deployed, status ok, IndexNow 28 URLs): jobs 1 + 2 + 3.
+  - Intent check: "Iraqis buying property in Turkey" / SERP = Shafaq News monthly news + agency guides, no tool /
+    winnable yes / refresh `/blog/iraqis-buying-property-in-turkey-2026/` (no new URL).
+  - Iraqi guide refresh (EN/AR/RU, `updated` → 2026-12-03: real changes): Central Bank of Iraq traveller allowance
+    was "$2,000 monthly since July" → cut to $2,000 in July, once every two months from 18 Oct, back to $3,000 per
+    application from 3 Nov 2026 (Shafaq News + 964media, 2 Nov), monthly up to 12 times a year since 27 Nov (The New
+    Region, 27 Nov; Iraqi News headline agrees); new FAQ on the allowance; infographic regenerated. Residence-address
+    section said districts are closed → now matches the closed-areas guide (reopening reported since June 2026, no
+    official list, Fatih/Esenyurt disputed; Türkiye Today 6 Jun, CKAY Law upd. 19 Nov) and links it (EN/AR/RU).
+    "Paying" row: Secure Payment optional, ₺600 per sale from the seller's payout. Source added for the 6,134
+    cancelled-citizenship figure (Posta, 4 Aug 2026). Visa rules for Iraqis: no change found (search 3 Dec).
+  - Sell pillar (published this morning, 0 incoming links) now linked from the Iraqi, Saudi, Esenyurt, non-resident
+    tax and Secure Payment guides, `/tax-calculator/` related guides, the homepage FAQ (new question "Can I sell my
+    property in Turkey from abroad?") and a new "Guides for sellers" block on `/free-property-valuation/` (EN/AR/RU;
+    the valuation hub now links down to its 4 spokes). Mock build: 13–15 internal links per language version.
+  - Fixes: valuation page AR/RU "capital gains tax" link pointed to the English calculator → language-specific URL.
+    Saudi AR/RU said an unnamed "service fee", Esenyurt said "the buyer pays through" the Secure Payment System →
+    optional + ₺600 fee (wording only, no `updated` bump); Onedio fee source added to 5 posts that quote ₺600.
+  - Yİ-ÜFE November 2026: TÜİK released +1.31% m/m, +28.00% y/y on 3 Dec (Kocaeli Kent Gazetesi 10:02, Sultanhanı
+    Gazetesi 12:27), but by the afternoon no source printed the 2003=100 index level (hakedis.org, ymm.net, parsekpro
+    still end at Oct 5,998.51; TÜİK portal unreadable). Not added; the calculator falls back to October with its
+    "not published yet" note. Haber Expres wrote "Yİ-ÜFE (2025=100)" with different annual figures (32.66%): check
+    whether TÜİK still publishes the 2003=100 series before adding `2026-11`.
+  - Mock installer run outside the repo: ok, 77 pages, 0 new broken internal links (only server-side assets / 2 old posts).
+  - Next runs: add `2026-11` Yİ-ÜFE from two sources (and confirm the 2003=100 base); eligibility page is thin
+    (227 words: worked example + FAQ); Interior Ministry procedure for Decision 11994; Secure Payment mandatory date;
+    TÜİK November house sales (mid-Dec) for the Iraqi/Saudi guides; refresh buy-land guide (26 Nov) next.
