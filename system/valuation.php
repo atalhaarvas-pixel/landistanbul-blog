@@ -66,6 +66,13 @@ function lv_t($lang) {
             ['Keep it', 'No obligation. The valuation is yours to keep.'],
         ],
         'tax_link' => 'Selling within 5 years of purchase? Estimate your capital gains tax',
+        'guides_h' => 'Guides for sellers',
+        'guides' => [
+            ['/blog/sell-property-in-turkey-as-a-foreigner/', 'How to sell property in Turkey as a foreigner: steps, documents, taxes and getting your money out'],
+            ['/blog/tax-on-selling-property-in-turkey-non-resident/', 'Tax on selling property in Turkey as a non-resident: the 15-day return and paying from abroad'],
+            ['/blog/turkey-secure-payment-system-property-sales/', "Turkey's Secure Payment System for property sales: how the money is held and the ₺600 fee"],
+            ['/blog/sell-apartment-in-esenyurt-beylikduzu/', 'How to sell an apartment in Esenyurt or Beylikdüzü'],
+        ],
         'faq_h' => 'Questions owners ask',
         'faq' => [
             ['Is the valuation really free?', 'Yes. There is no fee and no obligation to sell or sign anything.'],
@@ -135,6 +142,13 @@ function lv_t($lang) {
             ['احتفظ به', 'دون أي التزام، والتقييم لك.'],
         ],
         'tax_link' => 'تبيع قبل مرور 5 سنوات على الشراء؟ احسب ضريبة أرباح العقار',
+        'guides_h' => 'أدلة للبائعين',
+        'guides' => [
+            ['/blog/ar/sell-property-in-turkey-as-a-foreigner/', 'كيف تبيع عقارك في تركيا كأجنبي: الخطوات والأوراق والضرائب وتحويل الأموال'],
+            ['/blog/ar/tax-on-selling-property-in-turkey-non-resident/', 'ضريبة بيع العقار في تركيا لغير المقيم: إقرار الـ15 يوماً والدفع من الخارج'],
+            ['/blog/ar/turkey-secure-payment-system-property-sales/', 'نظام الدفع الآمن لبيع العقارات في تركيا: كيف يُحتجز المال ورسم الـ600 ليرة'],
+            ['/blog/ar/sell-apartment-in-esenyurt-beylikduzu/', 'كيف تبيع شقة في إسنيورت أو بيليك دوزو'],
+        ],
         'faq_h' => 'أسئلة يطرحها الملاك',
         'faq' => [
             ['هل التقييم مجاني فعلاً؟', 'نعم. لا توجد أي رسوم ولا أي التزام بالبيع أو بتوقيع أي شيء.'],
@@ -204,6 +218,13 @@ function lv_t($lang) {
             ['Оставить себе', 'Никаких обязательств. Оценка остаётся у вас.'],
         ],
         'tax_link' => 'Продаёте раньше чем через 5 лет после покупки? Рассчитайте налог на прирост капитала',
+        'guides_h' => 'Гиды для продавцов',
+        'guides' => [
+            ['/blog/ru/sell-property-in-turkey-as-a-foreigner/', 'Как продать недвижимость в Турции иностранцу: шаги, документы, налоги и вывод денег'],
+            ['/blog/ru/tax-on-selling-property-in-turkey-non-resident/', 'Налог при продаже недвижимости в Турции нерезидентом: декларация за 15 дней и оплата из-за рубежа'],
+            ['/blog/ru/turkey-secure-payment-system-property-sales/', 'Система безопасных платежей при продаже недвижимости в Турции: как удерживаются деньги и сбор ₺600'],
+            ['/blog/ru/sell-apartment-in-esenyurt-beylikduzu/', 'Как продать квартиру в Эсеньюрте или Бейликдюзю'],
+        ],
         'faq_h' => 'Вопросы владельцев',
         'faq' => [
             ['Оценка действительно бесплатная?', 'Да. Никакой оплаты и никаких обязательств что-либо продавать или подписывать.'],
@@ -321,7 +342,10 @@ function build_valuation_page_html($lang) {
 
     $html .= '<section class="lv-band"><div class="lv-wrap"><h2>' . htmlspecialchars($t['after_h']) . '</h2><div class="lv-after">';
     foreach ($t['after'] as $x) $html .= '<div><h3>' . htmlspecialchars($x[0]) . '</h3><p>' . htmlspecialchars($x[1]) . '</p></div>';
-    $html .= '</div><a class="lv-taxlink" href="/tax-calculator/">' . htmlspecialchars($t['tax_link']) . ' →</a></div></section>';
+    $html .= '</div><a class="lv-taxlink" href="/tax-calculator/' . ($lang === 'en' ? '' : $lang . '/') . '">' . htmlspecialchars($t['tax_link']) . ' →</a>';
+    $html .= '<div class="pt-rel"><h3>' . htmlspecialchars($t['guides_h']) . '</h3><ul>';
+    foreach ($t['guides'] as $g) $html .= '<li><a href="' . htmlspecialchars($g[0]) . '">' . htmlspecialchars($g[1]) . '</a></li>';
+    $html .= '</ul></div></div></section>';
 
     $html .= '<section class="lv-band lv-alt"><div class="lv-wrap li-faq"><h2>' . htmlspecialchars($t['faq_h']) . '</h2>';
     foreach ($t['faq'] as $x) $html .= '<details><summary>' . htmlspecialchars($x[0]) . '</summary><p>' . htmlspecialchars($x[1]) . '</p></details>';
