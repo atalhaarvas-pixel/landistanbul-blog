@@ -122,3 +122,14 @@
   - Next runs: 3 Dec November Yİ-ÜFE for the capital gains tool (TÜİK publishes 3 Dec 10:00); watch for a mandatory
     date / maximum blocking period for the Secure Payment System; Interior Ministry procedure for Decision 11994;
     shorter tool-page titles; refresh Iraqi guide (25 Nov) next; Saudi post still says "service fee" without the amount.
+- 2026-12-03 (daily autopilot): new sell pillar *sell property in Turkey as a foreigner* (EN/AR/RU, cover facade/teal; keys/sage
+  was rejected as a near-copy of the 25 Nov Secure Payment cover). New facts sourced today: EİDS listing authorisation
+  mandatory for home sale listings since 15 Feb 2026 (Milliyet 6 Feb 2026; ministry 17 Sep 2024), Sözcü 26 Sep 2026 says a
+  separate check for foreign-owned properties is being prepared (not in force); DASK rule RG 21 Aug 2026 No. 33347: seller's
+  policy ends on the tapu registration date, buyer needs a new one, unused-premium refund on application (Gazete Vatan);
+  consulate power of attorney valid without apostille (FFK Partner, May 2026). Not verified, so left out: the agent
+  commission cap (Art. 20 of the regulation is paywalled), TKGM interpreter circular text.
+  - Title deed fee post (EN/AR/RU, wording only): Secure Payment row and FAQ 7 said "small bank fee per party" → ₺600 per
+    sale, deducted from the seller's payout.
+  - Yİ-ÜFE November 2026: TÜİK published at 10:00 (+1.31% m/m, +28% y/y per Ekoturk), but no source with the index level
+    (2003=100) was online by 11:00; next run must add `2026-11` to `data/tax-data.json` from two sources.

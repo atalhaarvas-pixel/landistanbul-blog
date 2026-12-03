@@ -25,7 +25,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30). Next:
   *tax number Turkey foreigner*, full cost of buying.
-- **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return).
+- **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
   Next: documents to sell, inherited property, sell from abroad.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02). Next: *can foreigners buy land in Turkey* (area limits),
   emsal/zoning, Arnavutköy.
@@ -34,7 +34,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 ## Queue
 
 - [x] citizenship — Turkish Citizenship by Investment in 2026: the $400,000 property route — *turkish citizenship by investment 2026* (2026-11-24)
-- [ ] sell — Selling property in Turkey as a foreigner in 2026: taxes, documents, the Secure Payment System — *sell property in Turkey as a foreigner*
+- [x] sell — Selling property in Turkey as a foreigner in 2026: steps, documents, taxes, power of attorney from abroad, EİDS listing authorisation, DASK rule, getting money out — *sell property in Turkey as a foreigner* (2026-12-03)
 - [x] sell — (news) Turkey's Secure Payment System for property sales, mandatory from 1 December 2026 — *Turkey secure payment system property sales* (2026-11-25)
 - [ ] apartment — Buying an apartment in Istanbul as a foreigner: 2026 step-by-step guide — *buy apartment in Istanbul as a foreigner*
 - [x] land — Buying land in Istanbul: zoning (imar), title types and red flags — *buy land in Istanbul* (2026-11-26)
