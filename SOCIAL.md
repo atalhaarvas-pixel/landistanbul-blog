@@ -81,6 +81,11 @@ repository `https://github.com/atalhaarvas-pixel/landistanbul-blog.git`, branch 
 Confirm with `hosting_files_list-website-and-directories` (directory `media`) that the files exist.
 Never commit leads, emails, phone numbers of people or anything private — the repo is public.
 
+### Distribution rule (seo/PLAYBOOK.md §2.5)
+Every post points to the matching page on landistanbul.com (the guide or tool it is based on): YouTube description
+gets the full URL; Instagram/TikTok captions say "Full guide: landistanbul.com" + the page name (links in captions are
+not clickable there). Pick topics that have a page; brand searches after a video are how the site gains clicks.
+
 ## 6. Schedule in Buffer — 12:00 Istanbul
 
 `create_post`, `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: "<today>T12:00:00+03:00"`.

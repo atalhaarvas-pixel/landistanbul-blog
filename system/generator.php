@@ -21,6 +21,7 @@ if (file_exists(__DIR__ . '/valuation.php')) require_once __DIR__ . '/valuation.
 if (file_exists(__DIR__ . '/eligibility.php')) require_once __DIR__ . '/eligibility.php';
 if (file_exists(__DIR__ . '/countries.php')) require_once __DIR__ . '/countries.php';
 if (file_exists(__DIR__ . '/proptax.php')) require_once __DIR__ . '/proptax.php';
+if (file_exists(__DIR__ . '/about.php')) require_once __DIR__ . '/about.php';
 
 /**
  * The original blog posts that live inside index.html's own JS (not managed by this panel).
@@ -84,7 +85,7 @@ function li_t($lang) {
         $s = [
             'en' => [
                 'lang_name' => 'English', 'dir' => 'ltr', 'locale' => 'en_US',
-                'all_articles' => '← All Articles', 'blog_title' => 'Market Blog', 'blog_tag' => 'Insights',
+                'all_articles' => '← All Articles', 'blog_title' => 'Market Blog', 'blog_seo_title' => 'Istanbul Property Guides for Foreign Buyers | Land Istanbul', 'blog_tag' => 'Insights',
                 'blog_desc' => 'Istanbul real estate insights, investment guides, and market analysis from Land Istanbul.',
                 'read_more' => 'Read Article →', 'related' => 'Related Articles', 'faq' => 'Frequently Asked Questions',
                 'updated' => 'Updated', 'sources' => 'Sources',
@@ -208,6 +209,17 @@ function li_index_url($lang) {
     return SITE_URL . '/blog/' . ($lang === 'en' ? '' : $lang . '/');
 }
 
+/** width/height attributes for a local image (prevents layout shift, CLS). Empty string when unknown. */
+function li_img_dims($src) {
+    static $cache = [];
+    $path = parse_url($src, PHP_URL_PATH);
+    if (!$path || strpos($src, '//') !== false && strpos($src, SITE_URL) !== 0) return '';
+    if (isset($cache[$path])) return $cache[$path];
+    $f = SITE_ROOT . $path;
+    $d = is_file($f) ? @getimagesize($f) : false;
+    return $cache[$path] = $d ? ' width="' . (int)$d[0] . '" height="' . (int)$d[1] . '"' : '';
+}
+
 function li_abs($path) {
     return (strpos($path, 'http') === 0) ? $path : SITE_URL . $path;
 }
@@ -241,7 +253,7 @@ function blocks_to_html(array $blocks) {
         $type = $b['type'] ?? '';
         if ($type === 'image' && !empty($b['src'])) {
             $cap = trim($b['caption'] ?? '');
-            $html[] = '<figure><img src="' . htmlspecialchars($b['src']) . '" alt="' . htmlspecialchars($cap ?: '') . '" loading="lazy">' .
+            $html[] = '<figure><img src="' . htmlspecialchars($b['src']) . '" alt="' . htmlspecialchars($cap ?: '') . '"' . li_img_dims($b['src']) . ' loading="lazy">' .
                       ($cap !== '' ? '<figcaption>' . htmlspecialchars($cap) . '</figcaption>' : '') .
                       '</figure>';
         } elseif ($type === 'text' && trim($b['content'] ?? '') !== '') {
@@ -293,7 +305,7 @@ function li_logo_html() {
 
 /** Footer line with the company and office address. */
 function li_footer_line() {
-    return '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a></p>';
+    return '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
 }
 
 /** Asset URL with a content hash, so browsers and caches fetch the new file after every change. */
@@ -316,6 +328,8 @@ function li_nav($lang) {
 
 function page_head($title, $description, $canonical, $ogImage, array $opts = []) {
     $lang = $opts['lang'] ?? 'en';
+    // Titles over ~60 characters get cut in Google results: drop the brand suffix first (Google shows the site name anyway).
+    if (mb_strlen($title) > 60) $title = preg_replace('/\s+[|—-]\s+Land Istanbul$/u', '', $title);
     $GLOBALS['LI_PAGE_LANG'] = $lang;
     $t = li_t($lang);
     $alternates = $opts['alternates'] ?? [];
@@ -497,7 +511,7 @@ function related_posts_html(array $post, $lang) {
     $h = '<section class="li-related"><h2>' . htmlspecialchars($t['related']) . '</h2><div class="li-related-grid">';
     foreach ($pool as $p) {
         $h .= '<a class="blog-card" href="/blog/' . htmlspecialchars($p['id']) . '/">'
-            . '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '" loading="lazy"></div>'
+            . '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($p['image']) . ' loading="lazy"></div>'
             . '<h3>' . htmlspecialchars($p['title']) . '</h3>'
             . '<div class="read-more">' . htmlspecialchars($t['read_more']) . '</div></a>';
     }
@@ -556,7 +570,7 @@ function build_post_page_html(array $post) {
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
     $html .= '<div class="crumb-bar"><a href="/blog/">← All Articles</a></div>';
     $html .= '<div class="blog-hero">';
-    $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '">';
+    $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '"' . li_img_dims($post['image']) . ' fetchpriority="high">';
     $html .= '<div class="blog-hero-overlay"></div>';
     $html .= '<div class="blog-hero-text"><div class="blog-meta"><span class="blog-date-lg">' . htmlspecialchars($post['date']) . '</span><span class="blog-cat">Market Insights</span></div><h1>' . htmlspecialchars($post['title']) . '</h1></div>';
     $html .= '</div>';
@@ -597,7 +611,7 @@ function build_auto_post_page_html(array $post) {
         'mainEntityOfPage' => $url,
         'articleSection' => $t['cat'][$segment] ?? $t['cat']['general'],
         'keywords' => implode(', ', $post['keywords'] ?? []),
-        'author' => ['@type' => 'Organization', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/'],
+        'author' => ['@type' => 'Organization', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/about-us/'],
         'publisher' => ['@type' => 'Organization', 'name' => 'Land Istanbul', 'logo' => ['@type' => 'ImageObject', 'url' => SITE_URL . '/logo.png']],
     ];
     $graph[] = [
@@ -619,6 +633,15 @@ function build_auto_post_page_html(array $post) {
 
     $body = $post['body_html'] ?? '';
     $body = str_replace('<!--CTA-->', inline_cta_html($lang, $segment), $body);
+    // Body images: real width + height from the file (CLS), replacing a lone width attribute.
+    $body = preg_replace_callback('~<img\b[^>]*>~i', function ($m) {
+        $tag = $m[0];
+        if (stripos($tag, ' height=') !== false || !preg_match('~\bsrc="([^"]+)"~', $tag, $sm)) return $tag;
+        $dims = li_img_dims(html_entity_decode($sm[1]));
+        if ($dims === '') return $tag;
+        $tag = preg_replace('~\s+width="[^"]*"~i', '', $tag);
+        return preg_replace('~^<img\b~i', '<img' . $dims, $tag);
+    }, $body);
 
     $html = page_head($seoTitle . ' | Land Istanbul', $desc, $url, $ogImg, [
         'lang' => $lang,
@@ -629,7 +652,7 @@ function build_auto_post_page_html(array $post) {
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
     $html .= '<div class="crumb-bar"><a href="/blog/' . ($lang === 'en' ? '' : $lang . '/') . '">' . htmlspecialchars($t['all_articles']) . '</a>' . lang_switch_html($alternates, $lang) . '</div>';
     $html .= '<div class="blog-hero">';
-    $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '" fetchpriority="high">';
+    $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '"' . li_img_dims($post['image']) . ' fetchpriority="high">';
     $html .= '<div class="blog-hero-overlay"></div>';
     $html .= '<div class="blog-hero-text"><div class="blog-meta"><time class="blog-date-lg" datetime="' . htmlspecialchars($published) . '">' . htmlspecialchars(li_format_date($published, $lang)) . '</time><span class="blog-cat">' . htmlspecialchars($t['cat'][$segment] ?? $t['cat']['general']) . '</span></div><h1>' . htmlspecialchars($post['title']) . '</h1></div>';
     $html .= '</div>';
@@ -641,7 +664,8 @@ function build_auto_post_page_html(array $post) {
     $by = ['en' => 'By Land Istanbul (Math Investment), licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul',
            'ar' => 'بقلم Land Istanbul (Math Investment)، وسيط عقاري مرخّص، رقم الترخيص 3408945 · بيليك دوزو، إسطنبول',
            'ru' => 'Автор: Land Istanbul (Math Investment), лицензированный агент по недвижимости, лицензия № 3408945 · Бейликдюзю, Стамбул'];
-    $html .= '<p class="li-byline">' . htmlspecialchars($by[$lang] ?? $by['en']) . '</p>';
+    $byl = ['en' => 'How we write our guides', 'ar' => 'كيف نكتب أدلّتنا', 'ru' => 'Как мы пишем наши статьи'];
+    $html .= '<p class="li-byline">' . htmlspecialchars($by[$lang] ?? $by['en']) . ' · <a href="/about-us/#editorial-policy">' . htmlspecialchars($byl[$lang] ?? $byl['en']) . '</a></p>';
     $html .= '<div class="blog-body">' . $body . '</div>';
     if (!empty($post['faq'])) {
         $html .= '<section class="li-faq"><h2>' . htmlspecialchars($t['faq']) . '</h2>';
@@ -687,11 +711,12 @@ function delete_post_page($id) {
 
 /* ───────────────────────── blog index pages ───────────────────────── */
 
-function blog_card_html(array $p, $lang) {
+function blog_card_html(array $p, $lang, $first = false) {
     $t = li_t($lang);
+    $load = $first ? ' fetchpriority="high"' : ' loading="lazy"';
     $date = !empty($p['published']) ? li_format_date($p['published'], $lang) : $p['date'];
     return '<a class="blog-card" href="' . htmlspecialchars($p['url']) . '">' .
-        '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '" loading="lazy"><div class="blog-date">' . htmlspecialchars($date) . '</div></div>' .
+        '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($p['image']) . $load . '><div class="blog-date">' . htmlspecialchars($date) . '</div></div>' .
         '<h3>' . htmlspecialchars($p['title']) . '</h3>' .
         '<p>' . htmlspecialchars($p['excerpt']) . '</p>' .
         '<div class="read-more">' . htmlspecialchars($t['read_more']) . '</div>' .
@@ -724,12 +749,12 @@ function build_blog_index(array $dynamicPosts) {
         });
 
         $cardsHtml = '';
-        foreach ($all as $p) $cardsHtml .= blog_card_html($p, $lang);
+        foreach (array_values($all) as $i => $p) $cardsHtml .= blog_card_html($p, $lang, $i === 0);
 
         $alternates = [];
         foreach (li_langs() as $l) if (!empty($langsWithPosts[$l])) $alternates[$l] = li_index_url($l);
 
-        $html = page_head($t['blog_title'] . ' — Land Istanbul', $t['blog_desc'], li_index_url($lang), SITE_URL . '/og-image.png', [
+        $html = page_head(($t['blog_seo_title'] ?? ($t['blog_title'] . ' — Land Istanbul')), $t['blog_desc'], li_index_url($lang), SITE_URL . '/og-image.png', [
             'lang' => $lang, 'alternates' => $alternates, 'type' => 'website',
         ]);
         $html .= '<div class="blog-index-header"><span class="section-tag">' . htmlspecialchars($t['blog_tag']) . '</span><h1>' . htmlspecialchars($t['blog_title']) . '</h1>' . lang_switch_html($alternates, $lang) . '</div>';
@@ -770,6 +795,9 @@ function update_sitemap(array $dynamicPosts) {
         foreach (['en', 'ar', 'ru'] as $l) {
             $entries .= "  <url>\n    <loc>" . pt_url($l) . "</loc>\n    <changefreq>monthly</changefreq>\n    <priority>" . ($l === 'en' ? '0.9' : '0.8') . "</priority>\n  </url>\n";
         }
+    }
+    if (function_exists('la_url')) {
+        $entries .= "  <url>\n    <loc>" . la_url() . "</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n";
     }
     if (function_exists('lc_all_urls')) {
         foreach (lc_all_urls() as $u) {
@@ -860,5 +888,6 @@ function regenerate_all(array $dynamicPosts) {
     if (function_exists('write_valuation_pages')) write_valuation_pages();
     if (function_exists('write_eligibility_pages')) write_eligibility_pages();
     if (function_exists('write_proptax_pages')) write_proptax_pages();
+    if (function_exists('write_about_page')) write_about_page();
     if (function_exists('write_country_pages')) write_country_pages();
 }

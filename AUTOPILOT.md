@@ -6,6 +6,11 @@ segment's lead form and WhatsApp button. Quality beats volume: one excellent, ac
 
 Hostinger: username `u786344181`, domain `landistanbul.com`. Repo on the server: `public_html/autoblog`.
 
+**Method: follow `seo/PLAYBOOK.md` (claude-seo + claude-blog).** Before writing: the SERP/intent and
+cannibalization check (PLAYBOOK §3) — if an existing page already targets the intent, improve it instead. Before
+publishing: score the English draft with the 100-point rubric (PLAYBOOK §4); publish only at ≥ 90 with zero P0,
+otherwise fix it or publish nothing today.
+
 ## 1. Start
 
 1. Clone or update the repo (`/home/claude/landistanbul-blog`), `git pull`.
@@ -48,7 +53,8 @@ Copy the structure of `posts/2026-11-24-turkish-citizenship-by-investment-2026.j
   `<!--CTA-->` after the second section; 2+ internal links (other posts under `/blog/...`, `/tax-calculator/`);
   a closing "How Land Istanbul helps" section (soft, concrete, no promises of outcomes).
   Allowed tags: h2 h3 p ul ol li strong em a table thead tbody tr th td div(li-table-wrap) blockquote figure img aside(li-note).
-- `faq`: 5–7 real search questions with short, direct answers (they become FAQ rich results).
+- `faq`: 5–7 real search questions (from People Also Ask / related searches) with short, direct answers. Visible FAQ
+  helps readers and AI answers; do not expect FAQ rich results (retired for all sites in 2026).
 - `infographics`: one `steps` or `facts` spec with texts in all three languages.
 - Tone: expert, specific, honest, calm. Dates explicit ("as of November 2026"). No hype, no guarantees,
   no "best agency" claims, no fake urgency. Legal/tax points: say when to confirm with a professional.

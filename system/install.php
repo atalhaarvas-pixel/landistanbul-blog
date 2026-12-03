@@ -242,7 +242,7 @@ try {
             $html = preg_replace('~(<a class="logo"[^>]*>)\s*LAND ISTANBUL\s*(</a>)~', '$1<span class="li-logo-main">LAND ISTANBUL</span><span class="li-logo-by">by Math Investment</span>$2', $html);
         }
         $html = preg_replace('~<span>Office</span>\s*<p>Istanbul, Turkey</p>~', '<span>Office</span> <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58<br>34520 Beylikdüzü / İstanbul</a>', $html);
-        $footLine = '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a></p>';
+        $footLine = '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
         $html = str_replace('<p>© 2026 LAND ISTANBUL. ALL RIGHTS RESERVED.</p>', $footLine, $html);
         $html = preg_replace('~<p class="li-foot-line">.*?</p>~s', $footLine, $html);
         $html = str_replace('"parentOrganization": { "@type": "Organization", "name": "Math Investment" },', '"parentOrganization": { "@type": "Organization", "name": "Math Investment", "alternateName": "Mat Yatırım", "taxID": "0850564655" }, "taxID": "0850564655",', $html);
@@ -299,6 +299,16 @@ try {
         $html = preg_replace('~<meta name="description" content="[^"]*"~', '<meta name="description" content="' . $homeDesc . '"', $html, 1);
         $html = preg_replace('~<meta property="og:description" content="[^"]*"~', '<meta property="og:description" content="' . $homeDesc . '"', $html, 1);
         $html = preg_replace('~<meta name="twitter:description" content="[^"]*"~', '<meta name="twitter:description" content="' . $homeDesc . '"', $html, 1);
+        // SEO (claude-seo audit 2026-12-03): one keyword H1 in the About section, hero slides all H2 (class-styled, same look),
+        // one entity @id shared with /about-us/, and a link to the licence + editorial policy page.
+        $html = preg_replace('~<h1 class="slide-title">(.*?)</h1>~s', '<h2 class="slide-title">$1</h2>', $html);
+        $html = str_replace('<h2 class="section-title">Pioneering Istanbul\'s Real Estate Since 2001</h2>', '<h1 class="section-title">Istanbul Real Estate Agency Since 2001</h1>', $html);
+        if (strpos($html, '"@id": "https://landistanbul.com/#agency"') === false) {
+            $html = preg_replace('~"@type": "RealEstateAgent",~', '"@type": "RealEstateAgent", "@id": "https://landistanbul.com/#agency",', $html, 1);
+        }
+        if (strpos($html, 'li-about-more') === false) {
+            $html = preg_replace('~(enable them to turn their savings into profitable investments\.</p>)~', '$1' . "\n        " . '<p class="li-about-more"><a href="/about-us/">Our licence, how to verify it and how we work →</a></p>', $html, 1);
+        }
         if ($html !== $orig) { li_write_atomic($indexFile, $html); li_log('homepage patched'); }
     }
 
@@ -320,6 +330,15 @@ try {
         exit(0);
     }
 
+    // 3b) One canonical host: www.landistanbul.com served the same pages as landistanbul.com (duplicate host).
+    //     301 www -> apex. Host-only rule, so it cannot loop behind a proxy or CDN. Managed block, rest of the file kept.
+    $ht = $site . '/.htaccess';
+    $rule = "# BEGIN LI-CANONICAL-HOST\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTP_HOST} ^www\\.landistanbul\\.com$ [NC]\nRewriteRule ^(.*)$ https://landistanbul.com/$1 [R=301,L]\n</IfModule>\n# END LI-CANONICAL-HOST\n";
+    $cur = is_file($ht) ? file_get_contents($ht) : '';
+    $new = preg_replace('~# BEGIN LI-CANONICAL-HOST.*?# END LI-CANONICAL-HOST\n?~s', '', $cur);
+    $new = $rule . ($new !== '' ? "\n" . ltrim($new) : '');
+    if ($new !== $cur) { li_write_atomic($ht, $new); li_log('.htaccess: www -> apex 301'); }
+
     // 4) System files.
     $systemFiles = [
         $repo . '/system/generator.php' => $site . '/admin/includes/generator.php',
@@ -327,6 +346,7 @@ try {
         $repo . '/system/eligibility.php' => $site . '/admin/includes/eligibility.php',
         $repo . '/system/countries.php' => $site . '/admin/includes/countries.php',
         $repo . '/system/proptax.php' => $site . '/admin/includes/proptax.php',
+        $repo . '/system/about.php' => $site . '/admin/includes/about.php',
         $repo . '/system/mail.php' => $site . '/mail.php',
         $repo . '/system/blog-extra.css' => $site . '/blog-extra.css',
         $repo . '/system/blog-lead.js' => $site . '/blog-lead.js',

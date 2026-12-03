@@ -5,6 +5,20 @@ A young domain that publishes 6 new pages a day risks being crawled slowly or tr
 The afternoon run makes existing pages stronger instead. Owner's goal: foreign buyers/sellers find us on Google
 (EN/AR/RU) and contact us. Quality, accuracy and usefulness beat volume.
 
+**Method: follow `seo/PLAYBOOK.md` (claude-seo + claude-blog, adopted 3 Dec 2026) in every run.** It holds the audit
+findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), the decay/cannibalization rules, the
+Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
+Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
+
+## Update 3 Dec 2026 (GSC export 2 Sep–1 Dec)
+- Clicks: 1 in the 30 days before 24 Nov → 36 in 24–30 Nov; still ~all brand. Daily impressions 5 → 20–33.
+- Pages with impressions: `/` (362, pos 8.2), `/tax-calculator/` (961, pos 21, 3 clicks), citizenship-2026 post (29, pos 25),
+  `/turkey-property-tax-calculator/` (23, pos 47, new), AR citizenship (8), non-resident tax (8, pos 40),
+  150k residence (5, pos 11), title deed fee (3, pos 7). Priority for refresh/links: the last two (page 1–2 already).
+- November core update ran 10–24 Nov (positions 30–60 in that window); December core update announced. Compare
+  whole weeks, no panic changes.
+- Owner said: the site stays English (+AR/RU). No Turkish pages.
+
 ## What we know (Search Console export, 28 Nov 2026, last 3 months)
 - 31 clicks, 30 of them from Türkiye, almost all for the brand ("land istanbul", avg position 6.8 — must become #1).
 - Only 4 URLs had impressions: `/`, `/tax-calculator/` (991 impressions, 3 clicks, avg pos 23),
