@@ -216,3 +216,7 @@
     eligibility pages, JSON-LD parses.
   - Next runs: Decision 11994 procedure; TÜİK November house sales (mid-Dec);
     shorter tool-page titles; refresh buy-land guide (26 Nov).
+- 2026-12-04 (owner, Search Console): URL inspection first said "URL is not in property" (likely a www/http property was
+  selected; the site is verified by the homepage meta tag, no DNS TXT, so properties are URL-prefix). Owner then got the
+  sitemap read with **83 pages discovered**, which matches the live sitemap exactly (83 URLs, all https://landistanbul.com/).
+  Advised: use the https://landistanbul.com/ property for URL inspection; request indexing ~10 money pages a day.
