@@ -189,10 +189,9 @@
   - Next runs: TÜİK November house sales (mid-Dec) for the pillar's market line; spokes *tax number Turkey foreigner*
     and *earthquake-safe apartment Istanbul*; Secure Payment mandatory date (Yeni Asır 30 Nov still calls it mandatory,
     the ministry says optional).
-- 2026-12-04 (afternoon run, commit 4286d0a, pushed; **NOT deployed**: the Hostinger connector refused the connection twice
-  (sign-in needs to be renewed by the owner in the claude.ai connector settings), so `hosting_git_deploy-website-repository`
-  could not be called and `_private/autoblog-status.json` could not be read. The next successful deploy (morning run or the
-  owner) installs this commit): jobs 3 + 2 + 1 (fact fix).
+- 2026-12-04 (afternoon run, commit 4286d0a + log b65d300; deployed after the owner renewed the Hostinger sign-in (the
+  connector had refused the connection during the run); status ok, commit b65d300, errors [], IndexNow 80 URLs; live
+  `/turkish-citizenship-eligibility/` checked: rules table, examples, FAQ and FAQPage schema present): jobs 3 + 2 + 1 (fact fix).
   - `/turkish-citizenship-eligibility/` (EN/AR/RU; was ~227 words, now ~1,100): static rules table (route / minimum / holding
     period or term / legal basis), three labelled example results ($420k family, $250k home, $170k investor), 4 visible FAQ
     with FAQPage schema, related guides (citizenship, $150k permit, apartment pillar, closed areas, title deed fee, property
@@ -215,5 +214,5 @@
     the eligibility page and the homepage FAQ "Can foreigners buy property in Turkey?". Mock build: 33 pages link to it.
   - Mock installer run outside the repo (IndexNow disabled in the copy): ok, 48 pages, 0 missing internal links on the
     eligibility pages, JSON-LD parses.
-  - Next runs: deploy this commit if the morning run has not; Decision 11994 procedure; TÜİK November house sales (mid-Dec);
+  - Next runs: Decision 11994 procedure; TÜİK November house sales (mid-Dec);
     shorter tool-page titles; refresh buy-land guide (26 Nov).
