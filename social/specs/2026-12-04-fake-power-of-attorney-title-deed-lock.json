@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-04",
+  "slug": "fake-power-of-attorney-title-deed-lock",
+  "pillar": "safety",
+  "topic": "Fake power of attorney / impostor-seller (dublör) fraud and how owners abroad and buyers protect themselves: Antalya 27 Apr 2026 (₺770M targeted, owner in Germany, 14 suspects, 11 arrested; NTV/İHA); Esenyurt 2025 ₺100,000 deposit lost to a fake passport + double (NTV, 20 Jul 2025); Web Tapu 'no transaction unless I come in person' declaration (Memurlar.net 2017, Posta 2022); e-Devlet mobile number for land-registry SMS (TKGM via AA, 2021); pay the seller's own bank account (Türkiye Gazetesi 2023)",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "Safety · Myth vs fact",
+      "title": "Can your\nflat be sold\nwhile you're\n*abroad*?",
+      "lead": "Fake powers of attorney are real. Here is how the trick works and how to lock your title deed.",
+      "chips": [
+        "Owners abroad",
+        "Buyers",
+        "Free to do"
+      ],
+      "say": "Can your flat in Türkiye be sold while you live abroad? Here's how to lock it."
+    },
+    {
+      "type": "bignum",
+      "theme": "dark",
+      "kick": "Antalya · 27 Apr 2026",
+      "big": "₺770M",
+      "lead": "**of property targeted with fake powers of attorney.** Caught at the land registry.",
+      "rows": [
+        {
+          "icon": "DE",
+          "style": "k",
+          "text": "One owner lived in Germany",
+          "sub": "A ₺120M property in Aksu"
+        },
+        {
+          "icon": "14",
+          "style": "k",
+          "text": "14 suspects, 11 arrested",
+          "sub": "Aggravated fraud"
+        }
+      ],
+      "note": "Source: NTV / İHA, 27 April 2026.",
+      "say": "In April, Antalya police caught a gang using fake powers of attorney on seven hundred and seventy million lira of property."
+    },
+    {
+      "type": "list",
+      "kick": "How the trick works",
+      "title": "Fake ID.\nFake owner.\nReal notary.",
+      "rows": [
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "A fake ID in the owner's name",
+          "sub": "1950s–70s deeds have no photo record"
+        },
+        {
+          "icon": "2",
+          "style": "k",
+          "text": "A look-alike signs a power of attorney",
+          "sub": "Called a 'dublör' (stand-in)"
+        },
+        {
+          "icon": "3",
+          "style": "bad",
+          "text": "The 'proxy' sells, or takes a deposit",
+          "sub": "Esenyurt 2025: a ₺100,000 deposit lost"
+        }
+      ],
+      "note": "Sources: Posta (15 Feb 2022); NTV (20 Jul 2025).",
+      "say": "The trick: a fake ID, a look-alike at a notary, then a quick sale or a deposit grab."
+    },
+    {
+      "type": "vs",
+      "kick": "Myth vs fact",
+      "title": "Notarised\n≠ genuine",
+      "cols": [
+        {
+          "title": "Myth",
+          "color": "#9ca3af",
+          "points": [
+            "A notarised power of attorney **proves** it's real",
+            "Fraudsters target **locals**, not foreigners"
+          ]
+        },
+        {
+          "title": "Fact",
+          "color": "#d90a0a",
+          "points": [
+            "Notaries can be fooled by **fake IDs and doubles**",
+            "Owners **living abroad** are a known target"
+          ]
+        }
+      ],
+      "note": "Sources: NTV (20 Jul 2025; 27 Apr 2026); Posta (15 Feb 2022).",
+      "say": "Myth: notarised means genuine. Fact: notaries can be fooled, and owners abroad are targets.",
+      "theme": "dark"
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Owners · the lock",
+      "title": "\"Not unless\nI come\nin person\"",
+      "size": 120,
+      "lead": "On **Web Tapu** (e-Devlet login) an owner can add this declaration to the title deed. Then **even a power of attorney can't be used**. You can remove it later.",
+      "huge": "1",
+      "huge_label": "note on\nyour deed",
+      "say": "On Web Tapu, add a note: no transaction unless I come in person. Then a power of attorney can't be used.",
+      "note": "Sources: Memurlar.net (22 Dec 2017); Posta (15 Feb 2022)."
+    },
+    {
+      "type": "list",
+      "kick": "Own property here, live abroad?",
+      "title": "Do\nthese 4",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Add the 'in person only' note",
+          "sub": "Web Tapu, with your e-Devlet login"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Put your mobile on e-Devlet",
+          "sub": "The land registry texts you on any transaction"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check your title deed regularly",
+          "sub": "Online, or at the office when you visit"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Limit every power of attorney",
+          "sub": "One property, one deal, a time limit"
+        }
+      ],
+      "note": "Sources: TKGM via AA (30 Apr 2021); Posta (15 Feb 2022).",
+      "say": "Put your mobile on e-Devlet for a text on any transaction, and never sign a general power of attorney.",
+      "theme": "dark"
+    },
+    {
+      "type": "list",
+      "kick": "Buying? Before any deposit",
+      "title": "Check\nthe seller",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "No deposit before checking the deed",
+          "sub": "Owner, debts and notes on the title"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Pay the seller's own bank account",
+          "sub": "Never 'a different account'"
+        },
+        {
+          "icon": "!",
+          "style": "bad",
+          "text": "Deal set near closing time? Careful.",
+          "sub": "A reported trick: delay the payment, then vanish"
+        }
+      ],
+      "note": "Sources: Türkiye Gazetesi (28 Mar 2023); NTV (20 Jul 2025).",
+      "say": "Buying? No deposit before the deed is checked, and pay only the seller's own account."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Own or buying in Istanbul?",
+      "title": "Lock it\n*before*\nyou need to",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "→",
+          "text": "Buying guide on landistanbul.com"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"LOCK\"*",
+      "sources": [
+        "NTV / İHA (27 Apr 2026; 20 Jul 2025)",
+        "TKGM via AA (2021); Memurlar.net (2017)",
+        "Posta (2022); Türkiye Gazetesi (2023)"
+      ],
+      "say": "Save this, and DM us the word lock."
+    }
+  ],
+  "caption_instagram": "Can your Istanbul flat be sold while you're abroad? 🔐🏠\n\n✅ Antalya, 27 Apr 2026: police caught suspects trying to sell ₺770M of property with fake powers of attorney. One owner lived in Germany. 14 suspects, 11 arrested (NTV/İHA)\n⚠️ The trick: a fake ID, a look-alike 'double' who signs a power of attorney at a notary, then a quick sale or a deposit grab. Esenyurt 2025: a buyer lost a ₺100,000 deposit this way (NTV, 20 Jul 2025)\n✅ Owners: on Web Tapu (e-Devlet login) you can add a declaration that no transaction is made unless you come in person, so a proxy can't use a power of attorney. You can remove it later\n✅ Put your mobile number on e-Devlet: the land registry sends an SMS when a transaction is made on your property\n✅ Buyers: no deposit before the deed is checked; pay only into the seller's own bank account, never 'a different account'\n\nSave this 📌 Send it to someone who owns property in Türkiye but lives abroad.\n\nDM us \"LOCK\" and we'll walk you through it.\nFull guide: landistanbul.com → How to Buy an Apartment in Istanbul as a Foreigner\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: NTV/İHA (27 Apr 2026; 20 Jul 2025); Türkiye Gazetesi / AA from TKGM (30 Apr 2021; 28 Mar 2023); Posta (15 Feb 2022); Memurlar.net (22 Dec 2017).\nGeneral information, not legal advice.\n\n#IstanbulRealEstate #TitleDeed #PropertyScam #BuyPropertyInTurkey #PropertyInTurkey #TurkeyRealEstate #Istanbul #ExpatsInTurkey #ExpatLife #MoveToTurkey #InvestInTurkey #LivingInIstanbul #RealEstate",
+  "caption_tiktok": "Can your Istanbul flat be sold while you're abroad? 🔐🏠\n\n⚠️ Antalya, Apr 2026: ₺770M of property targeted with fake powers of attorney, caught at the land registry (NTV/İHA)\n✅ Owners: add the 'no transaction unless I come in person' note on Web Tapu, so a proxy can't use a power of attorney\n✅ Put your mobile on e-Devlet to get a land-registry SMS on any transaction\n✅ Buyers: no deposit before the deed is checked; pay the seller's own bank account\n\nSave this 📌 DM us \"LOCK\". Land Istanbul · licensed broker no. 3408945\nSource: NTV/İHA (27 Apr 2026); TKGM via AA (2021); Posta (2022). General information, not legal advice.\n\n#IstanbulRealEstate #PropertyScam #BuyPropertyInTurkey #ExpatsInTurkey #MoveToTurkey #TitleDeed #fyp",
+  "tiktok_title": "Can your flat be sold while you're abroad?",
+  "youtube_title": "Fake power of attorney: can your Istanbul flat be sold while you're abroad? #Shorts",
+  "youtube_description": "Can your Istanbul flat be sold while you're abroad? 🔐🏠\n\n✅ Antalya, 27 Apr 2026: police caught suspects trying to sell ₺770M of property with fake powers of attorney. One owner lived in Germany. 14 suspects, 11 arrested (NTV/İHA)\n⚠️ The trick: a fake ID, a look-alike 'double' who signs a power of attorney at a notary, then a quick sale or a deposit grab. Esenyurt 2025: a buyer lost a ₺100,000 deposit (NTV, 20 Jul 2025)\n✅ Owners: on Web Tapu (e-Devlet login) you can add a declaration that no transaction is made unless you come in person, so a proxy can't use a power of attorney\n✅ Put your mobile number on e-Devlet: the land registry sends an SMS when a transaction is made on your property\n✅ Buyers: no deposit before the deed is checked; pay only into the seller's own bank account\n\nComment \"LOCK\" or message us: https://landistanbul.com\nHow to buy an apartment in Istanbul as a foreigner: https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/\nSelling as a foreigner: https://landistanbul.com/blog/sell-property-in-turkey-as-a-foreigner/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: NTV/İHA (27 Apr 2026; 20 Jul 2025); Türkiye Gazetesi / AA from TKGM (30 Apr 2021; 28 Mar 2023); Posta (15 Feb 2022); Memurlar.net (22 Dec 2017).\nGeneral information, not legal advice.\n\n#Shorts #IstanbulRealEstate #PropertyScam #BuyPropertyInTurkey #ExpatsInTurkey #TitleDeed",
+  "sources": [
+    {
+      "title": "NTV (İHA): Antalya'da sahte vekaletle 770 milyon liralık vurguna suçüstü (27 Apr 2026)",
+      "url": "https://www.ntv.com.tr/galeri/gundem/antalyada-sahte-vekaletle-770-milyon-liralik-vurguna-sucustu-1721889"
+    },
+    {
+      "title": "NTV: Emlak satışında dublör oyunu (20 Jul 2025)",
+      "url": "https://www.ntv.com.tr/turkiye/emlak-satisinda-dublor-oyunu-ev-almak-isteyenler-dikkat,ZuDuqxZzvk6PxJotxIcc_g"
+    },
+    {
+      "title": "Posta: Tapu sahipleri dikkat! Hemen e-devletten önlem alın (15 Feb 2022)",
+      "url": "https://www.posta.com.tr/ekonomi/tapu-sahipleri-dikkat-hemen-e-devletten-onlem-alin-sabah-cok-gec-olabilir-2437559"
+    },
+    {
+      "title": "Türkiye Gazetesi (AA, TKGM): 2020'de 750 milyon liralık dolandırıcılık girişimi önlendi; SMS bilgilendirme (30 Apr 2021)",
+      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/tapu-memurlarinin-dikkati-sayesinde-gecen-yil-750-milyon-liralik-dolandiricilik-girisimi-onlendi-786674"
+    },
+    {
+      "title": "Türkiye Gazetesi: Yeni dolandırıcılık yöntemi — satış bedeli satıcının hesabına (28 Mar 2023)",
+      "url": "https://www.turkiyegazetesi.com.tr/ekonomi/gayrimenkul-sahibi-olmak-isteyenler-dikkat-evdeki-pirincten-olmayin-yeni-dolandiricilik-yontemi-ifsa-oldu-956415"
+    },
+    {
+      "title": "Memurlar.net: Tapu'ya gitmeden işlemlerinizi yapın — Web Tapu 'bizzat gelmeden işlem yapılmaması' beyanı (22 Dec 2017)",
+      "url": "https://www.memurlar.net/haber/716603/tapu-ya-gitmeden-islemlerinizi-yapin.html"
+    }
+  ]
+}

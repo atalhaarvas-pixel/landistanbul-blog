@@ -189,5 +189,23 @@
    "youtube": "6b112091dd77196207556b42"
   },
   "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 36.7 s; media deployed and confirmed on server (sizes match); links: /turkey-property-tax-calculator/ and /blog/title-deed-fee-turkey/"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "fake-power-of-attorney-title-deed-lock",
+  "pillar": "safety",
+  "topic": "Fake power of attorney / impostor seller ('dublör') fraud, myth vs fact: Antalya 27 Apr 2026 (₺770M of property targeted, one owner living in Germany, ₺120M Aksu property, 14 suspects, 11 arrested; NTV/İHA); Esenyurt 2025 ₺100,000 deposit lost to a fake passport + stand-in (NTV, 20 Jul 2025); Web Tapu 'no transaction unless I come in person' declaration blocks proxy transactions, removable (Memurlar.net 22 Dec 2017; Posta 15 Feb 2022); mobile number on e-Devlet for land-registry SMS on any transaction (TKGM via AA, 30 Apr 2021); limited, time-bound POA; buyers: no deposit before checking the deed, pay the seller's own account, beware deals set near closing time (Türkiye Gazetesi 28 Mar 2023) (carousel + short)",
+  "hook": "Can your flat be sold while you're abroad?",
+  "sources": [
+   "https://www.ntv.com.tr/galeri/gundem/antalyada-sahte-vekaletle-770-milyon-liralik-vurguna-sucustu-1721889",
+   "https://www.ntv.com.tr/turkiye/emlak-satisinda-dublor-oyunu-ev-almak-isteyenler-dikkat,ZuDuqxZzvk6PxJotxIcc_g",
+   "https://www.posta.com.tr/ekonomi/tapu-sahipleri-dikkat-hemen-e-devletten-onlem-alin-sabah-cok-gec-olabilir-2437559",
+   "https://www.turkiyegazetesi.com.tr/ekonomi/tapu-memurlarinin-dikkati-sayesinde-gecen-yil-750-milyon-liralik-dolandiricilik-girisimi-onlendi-786674",
+   "https://www.turkiyegazetesi.com.tr/ekonomi/gayrimenkul-sahibi-olmak-isteyenler-dikkat-evdeki-pirincten-olmayin-yeni-dolandiricilik-yontemi-ifsa-oldu-956415",
+   "https://www.memurlar.net/haber/716603/tapu-ya-gitmeden-islemlerinizi-yapin.html"
+  ],
+  "scheduled_for": "2026-12-04T12:00:00+03:00",
+  "posts": {},
+  "status": "pending"
  }
 ]
