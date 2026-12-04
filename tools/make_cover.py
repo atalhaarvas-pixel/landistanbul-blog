@@ -7,7 +7,7 @@ Usage:
     python3 tools/make_cover.py posts/x.json --style coast --palette teal   # force a style / palette
 
 Every post gets a DIFFERENT cover. The tool picks an illustration style that fits the topic (passport,
-facade, isometric, aerial_land, farmland, chart, window, coast, keys, skyline) and that none of the last 4 posts
+facade, isometric, aerial_land, farmland, chart, window, coast, keys, skyline, floorplan) and that none of the last 4 posts
 used, plus a palette never used before with that style, and records the choice in the post JSON
 ("cover": {"style", "palette"}). Re-running keeps the recorded choice. Then it writes:
     images/<group>-hero.jpg          1600x900, no text  (hero + blog cards)
@@ -434,7 +434,7 @@ def render_og(scene, title, lang, segment):
 
 SEGMENT_STYLES = {
     "citizenship": ["passport", "window", "isometric", "skyline", "chart", "keys"],
-    "apartment": ["facade", "window", "isometric", "keys", "construction", "skyline", "coast"],
+    "apartment": ["floorplan", "facade", "window", "isometric", "keys", "construction", "skyline", "coast"],
     "sell": ["keys", "facade", "chart", "window", "isometric", "skyline"],
     "land": ["aerial_land", "farmland", "construction", "isometric", "chart", "coast", "skyline"],
     "general": ["chart", "skyline", "isometric", "coast", "facade"],
@@ -450,6 +450,7 @@ KEYWORD_STYLES = [
     (("district", "neighbourhood", "neighborhood", "area", "where-to", "guide-to", "vs-"), "isometric"),
     (("sell", "sale", "handover", "inherit"), "keys"),
     (("view", "bosphorus", "sea-view", "lifestyle", "living"), "window"),
+    (("buy-apartment", "buying-process", "step-by-step", "checklist", "how-to-buy", "due-diligence"), "floorplan"),
 ]
 ALL_STYLES = ["skyline"] + list(STYLES)
 RECENT = 4

@@ -1,0 +1,332 @@
+{
+ "group": "buy-apartment-in-istanbul-as-a-foreigner",
+ "segment": "apartment",
+ "published": "2026-12-04",
+ "updated": "2026-12-04",
+ "sources": [
+  {
+   "title": "Invest in Türkiye (Presidency Investment Office): Acquiring property and citizenship — area limits, military zones, eligible nationalities (updated 11 August 2026)",
+   "url": "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+  },
+  {
+   "title": "Sabah (AA): TÜİK house sales, October 2026 — 2,259 homes sold to foreigners (17 November 2026)",
+   "url": "https://www.sabah.com.tr/ekonomi/tuik-konutta-ekim-tablosunu-acikladi-ilk-ve-ikinci-el-ne-kadar-satildi-7703493"
+  },
+  {
+   "title": "Yeni Asır: Sales to foreigners by province in October 2026 — Istanbul 898, Antalya 752 (19 November 2026)",
+   "url": "https://www.yeniasir.com.tr/gundem/2026/11/19/antalya-yabanci-yatirimcinin-gozdesi"
+  },
+  {
+   "title": "Revenue Administration (GİB): FAQ — potential tax identification number for foreigners through the Digital Tax Office",
+   "url": "https://gib.gov.tr/en/references-and-resources/frequently-asked-questions"
+  },
+  {
+   "title": "Land Registry (TKGM) Circular 2019/11 on property acquisition by foreigners — foreigner identity number used as tax number (via Lexpera)",
+   "url": "https://www.lexpera.com.tr/mevzuat/genelgeler/ge801y2019n20190820s201911"
+  },
+  {
+   "title": "Bloomberg HT: valuation report from SPK-licensed valuers required for sales to foreigners from 4 March 2019 (25 February 2019)",
+   "url": "https://www.bloomberght.com/yabanciya-konut-satisinda-degerleme-zorunlulugu-2199442"
+  },
+  {
+   "title": "Ministry of Trade: EİDS listing authorisation verification launched (17 September 2024)",
+   "url": "https://ticaret.gov.tr/kurumsal-haberler/elektronik-ilan-dogrulama-sistemi-eids-yetki-dogrulama-uygulamasi-hayata-gecirildi"
+  },
+  {
+   "title": "Ministry of Trade (Batman directorate): Regulation on Real Estate Trade, Article 20 — agent's fee at most 4% excluding VAT, shared equally",
+   "url": "https://batman.ticaret.gov.tr/data/695f60d413b8762ee8546a60/0f14a0ca0a802fd4976db06108eca4da.pdf"
+  },
+  {
+   "title": "PwC Türkiye: tax provisions of Law No. 7566, title deed fee and under-declaration penalty (8 December 2025)",
+   "url": "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/vergi-bultenleri/2025/7566-sayili-kanunun-vergi-duzenlemeleri.pdf"
+  },
+  {
+   "title": "Lexpera: VAT Law No. 3065, Article 13/i as amended by Law No. 7394 (in force 1 May 2022) — exemption for homes sold to non-residents, 3-year rule",
+   "url": "https://www.lexpera.com.tr/mevzuat/kanunlar/katma-deger-vergisi-kanunu-3065"
+  },
+  {
+   "title": "Lexpera: VAT General Implementation Communiqué, exemption for homes and workplaces — 50% before the invoice, rest within a year (consolidated to 16 June 2026)",
+   "url": "https://www.lexpera.com.tr/mevzuat/tebligler/katma-deger-vergisi-genel-uygulama-tebligi"
+  },
+  {
+   "title": "Yeni Şafak: change to the VAT exemption on home sales to foreigners withdrawn from the omnibus bill (6 March 2026)",
+   "url": "https://www.yenisafak.com/ekonomi/tbmmden-kritik-hamle-kdv-ve-vergi-istisnalarinda-onemli-duzenleme-4803490"
+  },
+  {
+   "title": "Ministry of Treasury and Finance: Communiqué No. 2008-32/34 on Decree No. 32, Article 8 — property prices in foreign currency",
+   "url": "https://ms.hmb.gov.tr/uploads/2025/07/Turk-Parasi-Kiymetini-Koruma-Hakkinda-32-Sayili-Karara-Iliskin-Teblig-d2e065a8155e81ed.pdf"
+  },
+  {
+   "title": "Ministry of Treasury and Finance: FAQ on Decree No. 32 — non-residents are not subject to the Communiqué (November 2025)",
+   "url": "https://ms.hmb.gov.tr/uploads/2025/11/Sikca-Sorulan-Sorular-ba3feb0209aa5f1a.pdf"
+  },
+  {
+   "title": "Anadolu Ajansı via Memurlar.net: Secure Payment System starts on 1 December 2026, optional in the first phase (30 November 2026)",
+   "url": "https://www.memurlar.net/haber/1185704/tapuda-guvenli-odeme-yarin-basliyor-ilk-asamada-istege-bagli.html"
+  },
+  {
+   "title": "Onedio: Secure Payment System fee ₺600 per sale, deducted from the seller's payout (30 November 2026)",
+   "url": "https://onedio.com/haber/ev-ve-arsa-satisinda-havuz-hesabi-donemi-baslarken-kesilecek-ucret-belli-oldu-1398905"
+  },
+  {
+   "title": "Gazete Vatan: new DASK rule — the seller's earthquake insurance ends on the registration date, the buyer needs a new policy (21 August 2026)",
+   "url": "https://gazetevatan.com/gundem/daskta-yeni-donem-ev-alip-satacaklar-dikkat-kural-degisti-2399742"
+  },
+  {
+   "title": "Hukukçular Evi: residence permit by buying a home, the $200,000 rule and closed neighbourhoods (Law No. 6458, Art. 31), 19 November 2026",
+   "url": "https://hukukcularevi.com/ev-alarak-ikamet-izni-tasinmaz-200-bin-dolar-edinim-tarihi-kapali-mahalle-es-cocuk-uzatma-ret-6458-31-1-b-2026/"
+  },
+  {
+   "title": "Milli Gazete: valuable housing tax threshold of ₺17,711,000 for 2026 (4 November 2026)",
+   "url": "https://www.milligazete.com.tr/2027-degerli-konut-vergisi-kac-tl-alt-sinir-ne-kadar-hangi-evler-vergiye-girecek-kimler-odeyecek"
+  }
+ ],
+ "infographics": [
+  {
+   "name": "steps",
+   "type": "steps",
+   "title": {
+    "en": "Buying an apartment in Istanbul as a foreigner: six steps",
+    "ar": "شراء شقة في إسطنبول للأجانب: ست خطوات",
+    "ru": "Как купить квартиру в Стамбуле иностранцу: шесть шагов"
+   },
+   "items": {
+    "en": [
+     [
+      "Set the goal",
+      "Home, rental, residence ($200k) or citizenship ($400k)"
+     ],
+     [
+      "Tax number + bank account",
+      "Online via GİB or at a tax office with your passport"
+     ],
+     [
+      "Check the flat",
+      "Title, iskan, earthquake code, residence address, aidat"
+     ],
+     [
+      "Agree in writing",
+      "Price, declared value, fees, deposit refund terms"
+     ],
+     [
+      "Valuation + appointment",
+      "SPK report, Web Tapu booking, DASK, 4% fee"
+     ],
+     [
+      "Sign and register",
+      "Translator or power of attorney; pay by bank or Secure Payment"
+     ]
+    ],
+    "ar": [
+     [
+      "حدّد الهدف",
+      "سكن، إيجار، إقامة (200 ألف $) أو جنسية (400 ألف $)"
+     ],
+     [
+      "رقم ضريبي وحساب بنكي",
+      "إلكترونياً عبر GİB أو في مكتب الضرائب بالجواز"
+     ],
+     [
+      "افحص الشقة",
+      "الطابو، رخصة الإسكان، كود الزلازل، عنوان الإقامة، الرسوم"
+     ],
+     [
+      "اتفق كتابةً",
+      "الثمن، السعر المصرّح به، الرسوم، شروط رد العربون"
+     ],
+     [
+      "التقييم والموعد",
+      "تقرير SPK، حجز Web Tapu، تأمين DASK، رسوم 4%"
+     ],
+     [
+      "وقّع وسجّل",
+      "مترجم أو وكالة؛ الدفع بالبنك أو بالنظام الآمن"
+     ]
+    ],
+    "ru": [
+     [
+      "Определите цель",
+      "Жильё, аренда, ВНЖ ($200k) или гражданство ($400k)"
+     ],
+     [
+      "Налоговый номер и счёт",
+      "Онлайн через GİB или в налоговой по паспорту"
+     ],
+     [
+      "Проверьте квартиру",
+      "Тапу, iskan, сейсмонормы, адрес для ВНЖ, aidat"
+     ],
+     [
+      "Договоритесь письменно",
+      "Цена, заявленная сумма, сборы, возврат задатка"
+     ],
+     [
+      "Оценка и запись",
+      "Отчёт SPK, запись в Web Tapu, DASK, сбор 4%"
+     ],
+     [
+      "Подпишите и зарегистрируйте",
+      "Переводчик или доверенность; оплата через банк"
+     ]
+    ]
+   }
+  }
+ ],
+ "translations": {
+  "en": {
+   "slug": "buy-apartment-in-istanbul-as-a-foreigner",
+   "title": "How to Buy an Apartment in Istanbul as a Foreigner (2026): Steps, Costs and Rules",
+   "seo_title": "Buy an Apartment in Istanbul as a Foreigner: 2026 Guide",
+   "og_title": "How to Buy an Apartment in Istanbul as a Foreigner: 2026 Guide",
+   "description": "How to buy an apartment in Istanbul as a foreigner in 2026: tax number, title checks, valuation report, 4% fee, VAT exemption, paying from abroad, residency.",
+   "excerpt": "Yes, foreigners can buy an apartment in Istanbul without a residence permit, on almost the same terms as Turkish buyers. This guide walks through the eight steps, what you pay on top of the price, how to send the money from abroad, and when the flat can support a residence permit or citizenship.",
+   "image_alt": "Illustration of an apartment floor plan with two bedrooms and a living room under a red magnifying glass, a buyer's checklist on a clipboard and a gold key, for a guide to buying an apartment in Istanbul as a foreigner",
+   "keywords": [
+    "buy apartment in Istanbul as a foreigner",
+    "buying property in Istanbul for foreigners",
+    "Istanbul apartment buying process",
+    "costs of buying an apartment in Istanbul",
+    "VAT exemption new home Turkey foreigners"
+   ],
+   "body_html": "<h2>Can a foreigner buy an apartment in Istanbul? The short answer</h2><p>Yes. If you want to buy an apartment in Istanbul as a foreigner, you can do it on almost the same terms as a Turkish buyer, and you do not need a residence permit first. The sale is signed and registered at the land registry office (<em>tapu müdürlüğü</em>), and the flat is yours from the moment the transfer is registered. Three things are specific to foreign buyers: a Turkish tax number, a valuation report from a licensed valuer, and an interpreter at the signing if you do not speak Turkish.</p><p>Istanbul is where most foreign buyers go. TÜİK counted 2,259 homes sold to foreigners across Turkey in October 2026, and 898 of them were in Istanbul, more than in any other province. The table shows the rules as of 4 December 2026; each row is explained further down.</p><div class=\"li-table-wrap\"><table><thead><tr><th>Buying as a foreigner</th><th>Position as of December 2026</th></tr></thead><tbody><tr><td>Who can buy</td><td>Individuals from most countries; the government can restrict or set conditions for particular nationalities. No purchases in military or security zones</td></tr><tr><td>Area limits</td><td>Up to 30 hectares per person across Turkey; foreigners together up to 10% of a district's private land. A single flat rarely comes near either</td></tr><tr><td>Residence permit needed to buy?</td><td>No</td></tr><tr><td>Valuation report</td><td>Required for every sale to a foreigner since 4 March 2019, from a valuer licensed by the Capital Markets Board (SPK); the declared price cannot be lower than its value</td></tr><tr><td>Title deed fee</td><td>4% of the declared price; by law 2% from the buyer and 2% from the seller, often agreed otherwise</td></tr><tr><td>Agent's fee</td><td>At most 4% of the price plus VAT in total, shared equally between buyer and seller unless the contracts say otherwise</td></tr><tr><td>VAT on a new-build flat</td><td>Exempt on the developer's first sale to a foreign individual not resident in Turkey, if the price is brought in from abroad in foreign currency</td></tr><tr><td>Payment</td><td>Bank transfer, or the Secure Payment System: live since 1 December 2026, optional in its first phase</td></tr><tr><td>Residence permit through the flat</td><td>Possible if the home is worth at least $200,000 and the address is open to residence applications</td></tr><tr><td>Turkish citizenship</td><td>Property worth at least $400,000, with a three-year no-sale annotation on the title</td></tr></tbody></table></div><h2>Buying an apartment in Istanbul as a foreigner, step by step</h2><p>Most purchases follow eight steps. The order matters: the checks in steps 1 to 4 are what protect your money, and they are far easier to do before you pay a deposit.</p><ol class=\"li-steps\"><li><strong>Decide what the flat is for.</strong> A home to live in, a rental, a residence permit or Turkish citizenship each narrow the search differently. For a residence permit the home must be worth at least $200,000 and stand at an address open to new applications; for citizenship the threshold is $400,000 and the title carries a three-year no-sale annotation. If either is your goal, run the free <a href=\"/turkish-citizenship-eligibility/\">citizenship and residence eligibility check</a> before you shortlist.</li><li><strong>Get a Turkish tax number and a bank account.</strong> Foreigners can request a tax number online through the Revenue Administration's (GİB) Digital Tax Office, or at a tax office with their passport. If you already hold a Turkish residence permit, your foreigner identity number (it starts with 99) serves as your tax number. A bank account in your own name keeps the payment trail clean, which matters for the VAT exemption, for citizenship and for any future sale.</li><li><strong>Shortlist through a licensed agency.</strong> Estate agencies in Turkey need an authority certificate (<em>yetki belgesi</em>) from the Ministry of Trade, and since 15 February 2026 a home can only be advertised for sale online once the owner's authorisation has been verified in e-Devlet. Ask for the agency's certificate number, and compare the asking price with Turkish-language listings in the same building or street.</li><li><strong>Check the flat and the title.</strong> On the land registry record: the owner, the title type (full condominium title, <em>kat mülkiyeti</em>, or construction servitude, <em>kat irtifakı</em>) and any mortgage, lien or annotation. On the building: the permit date, the occupancy permit (<em>iskan</em>), whether it has been declared a risky building, and unpaid building fees (<em>aidat</em>). The checks are set out in a table below.</li><li><strong>Put the deal in writing.</strong> The price, the price to be declared at the land registry (the real one), who pays which fees, the deposit and when it is refunded, the transfer date and what stays in the flat. For an off-plan flat, a promise of sale is binding only when it is made before a notary.</li><li><strong>Valuation report.</strong> The buyer usually orders it through Web Tapu and pays for it. It comes from an SPK-licensed valuer, is valid for three months, and the declared price cannot be lower than the value in it.</li><li><strong>Book the transfer and pay the fees.</strong> The appointment is made through Web Tapu, e-Devlet or the ALO 181 line, and the title deed fee is paid before signing. A home needs compulsory earthquake insurance (DASK): under a rule published in August 2026, the seller's policy ends on the registration date, so you take out a new one in your name.</li><li><strong>Sign, pay and register.</strong> You sign at the registry, with a sworn translator if you do not speak Turkish, or a representative signs under your power of attorney. The price is either blocked in the Secure Payment System or transferred so that money and title change hands at the same time. Then move the electricity, water, gas and building-management accounts into your name.</li></ol><!--CTA--><h2>What it costs to buy an apartment in Istanbul in 2026</h2><p>On a resale flat, the title deed fee is the largest cost on top of the price; on a new flat bought from a developer, VAT is the item to settle first. The table lists what a foreign buyer usually pays. To run the numbers on your own price, use the <a href=\"/turkey-property-tax-calculator/\">property tax and buying-costs calculator</a>; the <a href=\"/blog/title-deed-fee-turkey/\">title deed fee guide</a> explains the declared price and the minimum base.</p><div class=\"li-table-wrap\"><table><thead><tr><th>Cost</th><th>Amount</th><th>Notes</th></tr></thead><tbody><tr><td>Title deed fee (<em>tapu harcı</em>)</td><td>4% of the declared price</td><td>By law 2% buyer and 2% seller; many sales agree that the buyer pays all 4%. Since Law No. 7566 (December 2025), declaring less than the real price carries a heavier penalty</td></tr><tr><td>Agent's fee</td><td>At most 4% of the price plus VAT, in total</td><td>Regulation on Real Estate Trade, Article 20: shared equally between buyer and seller unless agreed otherwise; only one fee if the agency signed with both sides</td></tr><tr><td>Valuation report</td><td>Set by the valuer</td><td>Required for every sale to a foreigner</td></tr><tr><td>Sworn translator</td><td>Set by the translator</td><td>Needed at the signing if you do not speak Turkish</td></tr><tr><td>DASK earthquake insurance</td><td>Depends on the flat's size and building type</td><td>Compulsory for homes; a new policy in the buyer's name</td></tr><tr><td>VAT</td><td>Only on a sale by a developer or other business</td><td>Exempt for non-resident foreign buyers who meet the conditions below; not normally due on a resale by a private owner</td></tr><tr><td>Secure Payment System</td><td>₺600 per sale, if used</td><td>Deducted from the seller's payout, not paid by the buyer</td></tr><tr><td>Every year after</td><td>Property tax (<em>emlak vergisi</em>) and building fees (<em>aidat</em>)</td><td>The valuable-housing tax applies only above a high threshold (₺17,711,000 for 2026)</td></tr></tbody></table></div><h3>The VAT exemption for non-resident buyers of new flats</h3><p>Turkey's VAT Law, Article 13/i, exempts the first sale of a newly built home or workplace by its developer to a foreign individual who is not resident in Turkey, provided the price is brought into Turkey in foreign currency. Under the VAT implementation communiqué, at least 50% of the price must arrive before the invoice date and the rest within one year, proven by bank receipts. If you sell the flat within three years, the VAT that was not charged must be paid with interest before the land registry will transfer it. Resident follows the tax rules: living in Turkey, or staying continuously for more than six months in a calendar year, makes you resident. A bill in March 2026 would have weakened this exemption, but that part was withdrawn in parliament, so it continues in full as of December 2026. Confirm your eligibility with the developer and an accountant before you sign.</p><h2>Paying from abroad: currency, transfers and the Secure Payment System</h2><p>Send the money by bank transfer from an account in your name and keep every receipt: they prove the VAT exemption, the citizenship threshold and your purchase cost if you sell one day. Three rules shape the payment:</p><ul><li><strong>The currency of the price.</strong> Turkey's currency rules (Decree No. 32 and Communiqué No. 2008-32/34, Article 8) stop people resident in Turkey from pricing a property sale in foreign currency between themselves. The Treasury's guidance says non-residents are not subject to that communiqué, and foreigners living in Turkey without Turkish citizenship may also agree a foreign-currency price as buyers. Turkish citizens, including those working abroad, count as residents under these rules, so a buyer who also holds Turkish citizenship should price in lira or take advice.</li><li><strong>The Secure Payment System.</strong> Since 1 December 2026 the buyer's money can be blocked at a bank and released to the seller only when the title is registered in the buyer's name. The Ministry of Trade says use is optional in this first phase. Ziraat Bankası, VakıfBank and Halkbank hold the money, the buyer can pay in from several other banks, and the mortgage-financed part of a price stays outside the system. If the sale does not go through, the money goes back to the buyer. Our <a href=\"/blog/turkey-secure-payment-system-property-sales/\">Secure Payment System guide</a> explains the steps.</li><li><strong>No cash at the counter.</strong> Do not carry cash to the registry or pay into an intermediary's personal account. For citizenship the bank buys your foreign currency and issues a foreign-exchange purchase certificate (DAB) that must itself meet the threshold, so the route of the money is part of the application.</li></ul><figure><img src=\"/blog-images/auto/buy-apartment-in-istanbul-as-a-foreigner-steps-en.jpg\" alt=\"Infographic: six steps to buy an apartment in Istanbul as a foreigner, from setting the goal and getting a tax number to signing and registering the title\" loading=\"lazy\" width=\"1200\"></figure><h2>Which apartment? The checks that matter most in Istanbul</h2><p>Istanbul's stock ranges from 1970s blocks to compounds finished last year, so the building matters as much as the flat. Before a deposit, a careful buyer checks:</p><div class=\"li-table-wrap\"><table><thead><tr><th>Check</th><th>Where to look</th><th>Red flag</th></tr></thead><tbody><tr><td>Owner and debts</td><td>Land registry record on e-Devlet or Web Tapu, checked again just before signing</td><td>The seller's name differs from the record; a mortgage, attachment (<em>haciz</em>) or annotation that is not lifted on the day</td></tr><tr><td>Title type</td><td>The title deed</td><td>A finished building still on construction servitude (<em>kat irtifakı</em>) with no occupancy permit</td></tr><tr><td>Earthquake safety</td><td>Permit date against the 2007 and 2018 earthquake codes; the risky-building query on e-Devlet; an engineer's report for older buildings</td><td>An older building with no assessment, or one already declared risky (see our <a href=\"/blog/urban-transformation-istanbul/\">urban transformation guide</a>)</td></tr><tr><td>Residence address</td><td>The exact neighbourhood (<em>mahalle</em>), checked before the deposit</td><td>An address still refused for first residence applications; Fatih and Esenyurt are disputed (see the <a href=\"/blog/closed-areas-residence-permit-istanbul/\">closed areas guide</a>)</td></tr><tr><td>Building fees</td><td>A letter from the site or building management</td><td>Unpaid <em>aidat</em> or utility debts</td></tr><tr><td>Price</td><td>Turkish-language listings and recent sales in the same building or street</td><td>A \"special price\" for foreigners or for citizenship far above the neighbours</td></tr></tbody></table></div><p>Where to buy depends on budget, commute and family needs. Our <a href=\"/blog/buying-apartment-basaksehir-istanbul-guide/\">Başakşehir guide for foreign families</a> shows how we assess a district, and the <a href=\"/buy-property-in-turkey/\">country guides for foreign buyers</a> cover visas, dual nationality and money transfers by nationality.</p><h2>Residence permit or Turkish citizenship through your apartment</h2><p>Owning a flat does not by itself give you the right to live in Turkey, but it can support an application. Three routes are relevant in December 2026:</p><ul><li><strong>Residence permit by property.</strong> A home worth at least $200,000 that you live in is one basis for a short-term residence permit (Law No. 6458, Article 31), and your spouse and children under 18 can apply for family permits linked to yours, with health insurance for the whole period. The address must be open to applications: most of Istanbul is reported open again since June 2026, but no official list has been published.</li><li><strong>Investor residence permit, without a flat.</strong> Since 18 November 2026 (Decision No. 11994), $150,000 in Turkish bank deposits, government bonds, certain fund units or a private pension gives a 3-year permit and $200,000 a 5-year permit. See our <a href=\"/blog/turkey-residence-permit-150000-investor-2026/\">guide to the $150,000 residence permit</a>.</li><li><strong>Turkish citizenship.</strong> Property worth at least $400,000, kept for three years. The valuation, the declared price and each transfer on the DAB certificate must all meet the threshold, and files are checked closely after the citizenship of 6,134 people was cancelled or withdrawn by August 2026. Our <a href=\"/blog/turkish-citizenship-by-investment-2026/\">citizenship by investment guide</a> walks through it.</li></ul><p>If you may sell later, note that a sale within five years of the title deed date can be taxed on the gain in lira; the <a href=\"/tax-calculator/\">capital gains tax calculator</a> shows how the indexation works.</p><h2>How Land Istanbul helps foreign buyers</h2><p>Land Istanbul is a licensed estate agency in Beylikdüzü, Istanbul, working since 2001. For a foreign buyer we start with the goal (a home, rental income, a residence permit or citizenship) and shortlist flats that fit it, with Turkish-language comparables for each. Before you pay a deposit we check the title record, the permits and the residence status of the exact address. We then coordinate the tax number, the valuation report, the translator, DASK and the land registry appointment, and if you are abroad we work with a lawyer who holds your power of attorney. We do not promise prices, rental yields or permit decisions; we show you the document behind each step. Start with the free <a href=\"/turkish-citizenship-eligibility/\">eligibility check</a> or send us a message on WhatsApp.</p>",
+   "faq": [
+    {
+     "q": "Can a foreigner buy an apartment in Istanbul?",
+     "a": "Yes. Individuals from most countries can buy apartments in Istanbul on almost the same terms as Turkish buyers, outside military and security zones. You need a Turkish tax number, a valuation report from an SPK-licensed valuer and, if you do not speak Turkish, an interpreter at the land registry."
+    },
+    {
+     "q": "Do I need a residence permit to buy property in Istanbul?",
+     "a": "No. A residence permit is not needed to buy. Buying can, however, support a residence permit if the home is worth at least $200,000 and the address is open to residence applications."
+    },
+    {
+     "q": "Can I buy an apartment in Istanbul without travelling to Turkey?",
+     "a": "Yes. A power of attorney made at a Turkish consulate, or before a notary in your country with an apostille and a sworn Turkish translation, lets a lawyer obtain your tax number, open a bank account and sign at the land registry for you."
+    },
+    {
+     "q": "What are the fees for buying an apartment in Istanbul?",
+     "a": "The main one is the 4% title deed fee on the declared price (2% each for buyer and seller by law, often all paid by the buyer). Add the agent's fee (at most 4% plus VAT in total, usually shared), the valuation report, a sworn translator and DASK earthquake insurance. A new flat from a developer can also carry VAT."
+    },
+    {
+     "q": "Do foreigners pay VAT on a new apartment in Turkey?",
+     "a": "Not if they qualify for the exemption in Article 13/i of the VAT Law: a foreign individual not resident in Turkey, buying a new home from its developer, with the price brought in from abroad in foreign currency (at least 50% before the invoice, the rest within a year). Selling within three years means paying the VAT with interest."
+    },
+    {
+     "q": "Does buying an apartment in Istanbul give me residency?",
+     "a": "It can support a short-term residence permit if the home is worth at least $200,000 and the address is open to applications. Property worth at least $400,000, held for three years, can lead to Turkish citizenship."
+    },
+    {
+     "q": "Can I pay for an apartment in Istanbul in dollars or euros?",
+     "a": "Yes, if you are not resident in Turkey: the rule that sale prices must be in lira applies to contracts between residents of Turkey. Pay by bank transfer from an account in your name, or through the Secure Payment System, and keep the receipts."
+    }
+   ]
+  },
+  "ar": {
+   "slug": "buy-apartment-in-istanbul-as-a-foreigner",
+   "title": "شراء شقة في إسطنبول للأجانب في 2026: الخطوات والتكاليف والقواعد",
+   "seo_title": "شراء شقة في إسطنبول للأجانب: دليل 2026",
+   "og_title": "شراء شقة في إسطنبول للأجانب: الخطوات والتكاليف في 2026",
+   "description": "دليل شراء شقة في إسطنبول للأجانب في 2026: الرقم الضريبي، فحص الطابو، تقرير التقييم، رسوم 4%، الإعفاء من ضريبة القيمة المضافة، الدفع من الخارج والإقامة.",
+   "excerpt": "نعم، يمكن للأجانب شراء شقة في إسطنبول دون إقامة مسبقة، وبشروط تكاد تطابق شروط المشتري التركي. يشرح هذا الدليل الخطوات الثماني، وما تدفعه فوق الثمن، وكيف ترسل المال من الخارج، ومتى تدعم الشقة طلب إقامة أو جنسية.",
+   "image_alt": "رسم توضيحي لمخطط شقة بغرفتي نوم وصالة تحت عدسة مكبّرة حمراء، مع قائمة فحص على لوح مشبك ومفتاح ذهبي، لدليل شراء شقة في إسطنبول للأجانب",
+   "keywords": [
+    "شراء شقة في إسطنبول للأجانب",
+    "خطوات شراء عقار في تركيا للأجانب",
+    "تكاليف شراء شقة في إسطنبول",
+    "الإعفاء من ضريبة القيمة المضافة للأجانب في تركيا",
+    "الإقامة العقارية في إسطنبول"
+   ],
+   "body_html": "<h2>هل يمكن للأجنبي شراء شقة في إسطنبول؟ الجواب المختصر</h2><p>نعم. شراء شقة في إسطنبول للأجانب متاح بشروط تكاد تطابق شروط المشتري التركي، ولا يلزمك الحصول على إقامة قبل الشراء. يُوقَّع البيع ويُسجَّل في مديرية الطابو (<em>tapu müdürlüğü</em>)، وتصبح الشقة ملكك لحظة تسجيل النقل. وثلاثة أمور تخص المشتري الأجنبي تحديداً: رقم ضريبي تركي، وتقرير تقييم من خبير مرخّص، ومترجم عند التوقيع إن كنت لا تتحدث التركية.</p><p>إسطنبول هي الوجهة الأولى للمشترين الأجانب. فقد سجّل معهد الإحصاء التركي (TÜİK) بيع 2,259 مسكناً لأجانب في عموم تركيا خلال أكتوبر 2026، منها 898 في إسطنبول، وهو أعلى رقم بين الولايات. يلخّص الجدول القواعد حتى 4 ديسمبر 2026، ويأتي شرح كل بند أدناه.</p><div class=\"li-table-wrap\"><table><thead><tr><th>الشراء كأجنبي</th><th>الوضع حتى ديسمبر 2026</th></tr></thead><tbody><tr><td>من يحق له الشراء</td><td>الأفراد من معظم الدول؛ ويمكن للحكومة تقييد جنسيات معيّنة أو وضع شروط لها. لا شراء في المناطق العسكرية والأمنية</td></tr><tr><td>حدود المساحة</td><td>حتى 30 هكتاراً للشخص في عموم تركيا، وحتى 10% من الأراضي الخاصة في القضاء لمجموع الأجانب. والشقة الواحدة نادراً ما تقترب من أيٍّ منهما</td></tr><tr><td>هل تلزم الإقامة للشراء؟</td><td>لا</td></tr><tr><td>تقرير التقييم</td><td>إلزامي في كل بيع لأجنبي منذ 4 مارس 2019، من خبير مرخّص من هيئة أسواق المال (SPK)، ولا يجوز أن يقل السعر المصرّح به عن قيمته</td></tr><tr><td>رسوم الطابو</td><td>4% من السعر المصرّح به؛ قانوناً 2% على المشتري و2% على البائع، وكثيراً ما يُتفق على غير ذلك</td></tr><tr><td>عمولة المكتب العقاري</td><td>4% من الثمن كحد أقصى مضافاً إليها ضريبة القيمة المضافة، للطرفين معاً، تُقسم بالتساوي ما لم ينص العقد على غير ذلك</td></tr><tr><td>ضريبة القيمة المضافة على الشقة الجديدة</td><td>معفاة في أول بيع من المطوّر لفرد أجنبي غير مقيم في تركيا، إذا أُدخل الثمن من الخارج بالعملة الأجنبية</td></tr><tr><td>الدفع</td><td>تحويل بنكي، أو نظام الدفع الآمن: يعمل منذ 1 ديسمبر 2026 واستخدامه اختياري في مرحلته الأولى</td></tr><tr><td>الإقامة عبر الشقة</td><td>ممكنة إذا كانت قيمة المسكن 200,000 دولار على الأقل وكان العنوان مفتوحاً لطلبات الإقامة</td></tr><tr><td>الجنسية التركية</td><td>عقار بقيمة 400,000 دولار على الأقل، مع إشارة منع البيع لثلاث سنوات على سند الملكية</td></tr></tbody></table></div><h2>خطوات شراء شقة في إسطنبول للأجانب</h2><p>تمر معظم عمليات الشراء بثماني خطوات، وترتيبها مهم: الفحوص في الخطوات من 1 إلى 4 هي ما يحمي مالك، وإجراؤها قبل دفع العربون أسهل بكثير.</p><ol class=\"li-steps\"><li><strong>حدّد الغرض من الشقة.</strong> السكن، أو التأجير، أو الإقامة، أو الجنسية التركية: كل هدف يضيّق البحث بطريقة مختلفة. للإقامة يجب ألا تقل قيمة المسكن عن 200,000 دولار وأن يقع في عنوان مفتوح للطلبات الجديدة، وللجنسية الحد الأدنى 400,000 دولار مع إشارة منع البيع لثلاث سنوات. إن كان أحدهما هدفك، فاستخدم <a href=\"/turkish-citizenship-eligibility/ar/\">أداة فحص الأهلية للجنسية والإقامة</a> المجانية قبل اختيار الشقق.</li><li><strong>استخرج رقماً ضريبياً وافتح حساباً بنكياً.</strong> يمكن للأجنبي طلب الرقم الضريبي إلكترونياً عبر مكتب الضرائب الرقمي التابع لإدارة الإيرادات (GİB)، أو من أي مكتب ضرائب بجواز السفر. وإن كانت لديك إقامة تركية، فرقم هوية الأجنبي (يبدأ بـ 99) يقوم مقام الرقم الضريبي. والحساب البنكي باسمك يجعل مسار الأموال واضحاً، وهذا مهم للإعفاء من ضريبة القيمة المضافة وللجنسية ولأي بيع لاحق.</li><li><strong>اختر الشقق عبر مكتب مرخّص.</strong> تحتاج المكاتب العقارية في تركيا إلى شهادة تفويض (<em>yetki belgesi</em>) من وزارة التجارة، ومنذ 15 فبراير 2026 لا يُعلن عن بيع مسكن على الإنترنت إلا بعد التحقق من تفويض المالك عبر e-Devlet. اطلب رقم شهادة المكتب، وقارن السعر المطلوب بالإعلانات التركية في المبنى نفسه أو الشارع نفسه.</li><li><strong>افحص الشقة وسند الملكية.</strong> في سجل الطابو: اسم المالك، ونوع السند (ملكية طوابق كاملة <em>kat mülkiyeti</em> أو حق ارتفاق البناء <em>kat irtifakı</em>)، وأي رهن أو حجز أو إشارة. وفي المبنى: تاريخ الترخيص، ورخصة الإسكان (<em>iskan</em>)، وهل صُنّف مبنى خطراً، وأي رسوم صيانة غير مدفوعة (<em>aidat</em>). تجد الفحوص مفصّلة في جدول أدناه.</li><li><strong>وثّق الاتفاق كتابةً.</strong> الثمن، والسعر الذي سيُصرّح به في الطابو (وهو الثمن الحقيقي)، ومن يدفع أي رسوم، والعربون ومتى يُرد، وموعد النقل، وما يبقى في الشقة. وفي الشقة على المخطط، لا يُلزم الوعد بالبيع إلا إذا أُبرم أمام كاتب العدل.</li><li><strong>تقرير التقييم.</strong> يطلبه المشتري عادةً عبر Web Tapu ويدفع كلفته. يصدر عن خبير مرخّص من SPK، وهو صالح ثلاثة أشهر، ولا يجوز أن يقل السعر المصرّح به عن القيمة الواردة فيه.</li><li><strong>احجز موعد النقل وادفع الرسوم.</strong> يُحجز الموعد عبر Web Tapu أو e-Devlet أو الخط ALO 181، وتُدفع رسوم الطابو قبل التوقيع. ويحتاج المسكن إلى تأمين الزلازل الإلزامي (DASK): بموجب قاعدة نُشرت في أغسطس 2026 تنتهي وثيقة البائع في تاريخ التسجيل، فتصدر وثيقة جديدة باسمك.</li><li><strong>وقّع وادفع وسجّل.</strong> توقّع في الطابو بحضور مترجم محلّف إن كنت لا تتحدث التركية، أو يوقّع عنك وكيل بموجب وكالتك. ويُحجز الثمن في نظام الدفع الآمن أو يُحوَّل بحيث ينتقل المال والملكية في الوقت نفسه. بعدها انقل اشتراكات الكهرباء والماء والغاز وحساب إدارة المبنى إلى اسمك.</li></ol><!--CTA--><h2>تكاليف شراء شقة في إسطنبول في 2026</h2><p>في الشقة المستعملة تكون رسوم الطابو أكبر كلفة فوق الثمن، أما في الشقة الجديدة من المطوّر فضريبة القيمة المضافة هي أول ما يجب حسمه. يعرض الجدول ما يدفعه المشتري الأجنبي عادةً. ولحساب المبالغ على سعرك، استخدم <a href=\"/turkey-property-tax-calculator/ar/\">حاسبة ضرائب العقار وتكاليف الشراء</a>، ويشرح <a href=\"/blog/ar/title-deed-fee-turkey/\">دليل رسوم الطابو</a> السعر المصرّح به والحد الأدنى للوعاء.</p><div class=\"li-table-wrap\"><table><thead><tr><th>البند</th><th>المبلغ</th><th>ملاحظات</th></tr></thead><tbody><tr><td>رسوم الطابو (<em>tapu harcı</em>)</td><td>4% من السعر المصرّح به</td><td>قانوناً 2% على المشتري و2% على البائع، وفي كثير من الصفقات يدفع المشتري الـ4% كاملة. ومنذ القانون رقم 7566 (ديسمبر 2025) صارت غرامة التصريح بأقل من الثمن الحقيقي أشد</td></tr><tr><td>عمولة المكتب</td><td>4% من الثمن كحد أقصى مضافاً إليها ضريبة القيمة المضافة، للطرفين معاً</td><td>لائحة تجارة العقارات، المادة 20: تُقسم بالتساوي بين المشتري والبائع ما لم يُتفق على غير ذلك، ولا تُستوفى إلا عمولة واحدة إذا وقّع المكتب مع الطرفين</td></tr><tr><td>تقرير التقييم</td><td>يحدده الخبير</td><td>إلزامي في كل بيع لأجنبي</td></tr><tr><td>المترجم المحلّف</td><td>يحدده المترجم</td><td>مطلوب عند التوقيع إن كنت لا تتحدث التركية</td></tr><tr><td>تأمين الزلازل DASK</td><td>يتوقف على مساحة الشقة ونوع البناء</td><td>إلزامي للمساكن؛ وثيقة جديدة باسم المشتري</td></tr><tr><td>ضريبة القيمة المضافة</td><td>فقط في البيع من مطوّر أو منشأة تجارية</td><td>معفاة للمشتري الأجنبي غير المقيم إذا استوفى الشروط أدناه؛ ولا تُستحق عادةً عند الشراء من مالك فرد</td></tr><tr><td>نظام الدفع الآمن</td><td>600 ليرة للصفقة عند استخدامه</td><td>تُخصم من المبلغ المحوّل للبائع ولا يدفعها المشتري</td></tr><tr><td>سنوياً بعد الشراء</td><td>ضريبة العقار (<em>emlak vergisi</em>) ورسوم إدارة المبنى (<em>aidat</em>)</td><td>ضريبة المساكن ذات القيمة العالية لا تُطبّق إلا فوق حد مرتفع (17,711,000 ليرة لعام 2026)</td></tr></tbody></table></div><h3>إعفاء المشتري غير المقيم من ضريبة القيمة المضافة على الشقق الجديدة</h3><p>تعفي المادة 13/i من قانون ضريبة القيمة المضافة التركي أول بيع لمسكن أو محل عمل جديد من مطوّره إلى فرد أجنبي غير مقيم في تركيا، بشرط أن يُدخل الثمن إلى تركيا بالعملة الأجنبية. وبحسب البلاغ التطبيقي للضريبة، يجب أن يصل 50% من الثمن على الأقل قبل تاريخ الفاتورة والباقي خلال سنة، ويُثبت ذلك بإيصالات البنك. وإذا بعت الشقة خلال ثلاث سنوات، وجب دفع الضريبة التي لم تُحصّل مع الفائدة قبل أن يُجري الطابو النقل. ويُحدَّد المقيم وفق القواعد الضريبية: من يسكن في تركيا، أو يبقى فيها أكثر من ستة أشهر متصلة خلال السنة الميلادية، يُعدّ مقيماً. وقد تضمّن مشروع قانون في مارس 2026 إضعاف هذا الإعفاء، لكن هذا الجزء سُحب في البرلمان، فبقي الإعفاء كاملاً حتى ديسمبر 2026. تأكّد من أهليتك مع المطوّر ومحاسب قبل التوقيع.</p><h2>الدفع من الخارج: العملة والتحويلات ونظام الدفع الآمن</h2><p>أرسل المال بتحويل بنكي من حساب باسمك واحتفظ بكل إيصال، فهي تثبت الإعفاء من ضريبة القيمة المضافة وحد الجنسية وكلفة شرائك إذا بعت يوماً. وتحكم الدفعَ ثلاث قواعد:</p><ul><li><strong>عملة الثمن.</strong> تمنع قواعد حماية العملة التركية (القرار رقم 32 والبلاغ رقم 2008-32/34، المادة 8) المقيمين في تركيا من تحديد ثمن بيع العقار بالعملة الأجنبية فيما بينهم. وتقول توضيحات وزارة الخزانة والمالية إن غير المقيمين لا يخضعون لهذا البلاغ، كما يجوز للأجانب المقيمين في تركيا من غير حاملي الجنسية التركية الاتفاق على ثمن بالعملة الأجنبية بصفتهم مشترين. أما المواطنون الأتراك، ومنهم العاملون في الخارج، فيُعدّون مقيمين وفق هذه القواعد، لذا ينبغي لمن يحمل الجنسية التركية أيضاً أن يحدد الثمن بالليرة أو يستشير مختصاً.</li><li><strong>نظام الدفع الآمن.</strong> منذ 1 ديسمبر 2026 يمكن حجز أموال المشتري في بنك وتحريرها للبائع فقط عند تسجيل الملكية باسم المشتري. وتقول وزارة التجارة إن استخدامه اختياري في هذه المرحلة الأولى. تحتفظ بالأموال بنوك زراعات ووقف بنك وخلق بنك، ويمكن للمشتري الدفع من عدة بنوك أخرى، ويبقى الجزء الممول بقرض عقاري خارج النظام. وإذا لم تتم الصفقة عادت الأموال إلى المشتري. يشرح <a href=\"/blog/ar/turkey-secure-payment-system-property-sales/\">دليلنا لنظام الدفع الآمن</a> الخطوات.</li><li><strong>لا نقود عند الشباك.</strong> لا تحمل نقوداً إلى الطابو ولا تدفع إلى حساب شخصي لوسيط. وفي ملف الجنسية يشتري البنك عملتك الأجنبية ويصدر شهادة شراء العملة (DAB) التي يجب أن تبلغ الحد بنفسها، فمسار الأموال جزء من الطلب.</li></ul><figure><img src=\"/blog-images/auto/buy-apartment-in-istanbul-as-a-foreigner-steps-ar.jpg\" alt=\"إنفوغرافيك: ست خطوات لشراء شقة في إسطنبول للأجانب، من تحديد الهدف والرقم الضريبي إلى التوقيع وتسجيل الطابو\" loading=\"lazy\" width=\"1200\"></figure><h2>أي شقة؟ الفحوص الأهم في إسطنبول</h2><p>تمتد مباني إسطنبول من عمارات السبعينيات إلى مجمعات اكتملت العام الماضي، لذا يهمّ المبنى بقدر ما تهمّ الشقة. قبل العربون، يفحص المشتري الحريص ما يلي:</p><div class=\"li-table-wrap\"><table><thead><tr><th>الفحص</th><th>أين تبحث</th><th>إشارة الخطر</th></tr></thead><tbody><tr><td>المالك والديون</td><td>سجل الطابو على e-Devlet أو Web Tapu، مع إعادة الفحص قبيل التوقيع</td><td>اسم البائع لا يطابق السجل؛ رهن أو حجز (<em>haciz</em>) أو إشارة لا تُرفع يوم النقل</td></tr><tr><td>نوع السند</td><td>سند الملكية</td><td>مبنى مكتمل ما زال على حق ارتفاق البناء (<em>kat irtifakı</em>) دون رخصة إسكان</td></tr><tr><td>السلامة الزلزالية</td><td>تاريخ الترخيص مقارنةً بكودَي الزلازل لعامي 2007 و2018، واستعلام المباني الخطرة على e-Devlet، وتقرير مهندس للمباني القديمة</td><td>مبنى قديم بلا تقييم، أو مصنّف خطراً (انظر <a href=\"/blog/ar/urban-transformation-istanbul/\">دليل التحول الحضري</a>)</td></tr><tr><td>عنوان الإقامة</td><td>الحي بدقة (<em>mahalle</em>)، ويُفحص قبل العربون</td><td>عنوان ما زال مرفوضاً للطلبات الأولى؛ ووضع الفاتح وإسنيورت غير محسوم (انظر <a href=\"/blog/ar/closed-areas-residence-permit-istanbul/\">دليل المناطق المغلقة</a>)</td></tr><tr><td>رسوم المبنى</td><td>خطاب من إدارة المجمع أو المبنى</td><td><em>aidat</em> أو فواتير خدمات غير مدفوعة</td></tr><tr><td>السعر</td><td>الإعلانات التركية والمبيعات الأخيرة في المبنى أو الشارع نفسه</td><td>«سعر خاص» للأجانب أو للجنسية يفوق أسعار الجيران بكثير</td></tr></tbody></table></div><p>يتوقف اختيار المنطقة على الميزانية والتنقل واحتياجات العائلة. يعرض <a href=\"/blog/ar/buying-apartment-basaksehir-istanbul-guide/\">دليلنا عن باشاك شهير للعائلات الأجنبية</a> كيف نقيّم المنطقة، وتغطي <a href=\"/buy-property-in-turkey/ar/\">أدلة الدول للمشترين الأجانب</a> التأشيرات وازدواج الجنسية وتحويل الأموال حسب الجنسية.</p><h2>الإقامة أو الجنسية التركية عبر شقتك</h2><p>امتلاك شقة لا يمنحك وحده حق العيش في تركيا، لكنه قد يدعم طلباً. وهناك ثلاثة مسارات ذات صلة في ديسمبر 2026:</p><ul><li><strong>الإقامة العقارية.</strong> المسكن الذي تقيم فيه وقيمته 200,000 دولار على الأقل أساس لإقامة قصيرة الأمد (القانون رقم 6458، المادة 31)، ويمكن لزوجك وأبنائك دون 18 عاماً طلب إقامات عائلية مرتبطة بإقامتك، مع تأمين صحي يغطي المدة كاملة. ويجب أن يكون العنوان مفتوحاً للطلبات: تفيد التقارير بأن معظم إسطنبول فُتح مجدداً منذ يونيو 2026، لكن لم تُنشر قائمة رسمية.</li><li><strong>إقامة المستثمر دون شقة.</strong> منذ 18 نوفمبر 2026 (القرار رقم 11994)، يمنح إيداع 150,000 دولار في بنوك تركية أو سندات حكومية أو وحدات صناديق معيّنة أو نظام التقاعد الخاص إقامة لثلاث سنوات، و200,000 دولار إقامة لخمس سنوات. انظر <a href=\"/blog/ar/turkey-residence-permit-150000-investor-2026/\">دليلنا لإقامة الـ150,000 دولار</a>.</li><li><strong>الجنسية التركية.</strong> عقار بقيمة 400,000 دولار على الأقل يُحتفظ به ثلاث سنوات. ويجب أن يبلغ الحدَّ كلٌّ من التقييم والسعر المصرّح به وكل تحويل في شهادة DAB، وتُدقَّق الملفات بعناية بعد إلغاء جنسية 6,134 شخصاً أو سحبها حتى أغسطس 2026. يشرح <a href=\"/blog/ar/turkish-citizenship-by-investment-2026/\">دليل الجنسية بالاستثمار</a> المسار كاملاً.</li></ul><p>وإن كنت قد تبيع لاحقاً، فاعلم أن البيع خلال خمس سنوات من تاريخ الطابو قد يخضع لضريبة على الربح بالليرة؛ وتوضح <a href=\"/tax-calculator/ar/\">حاسبة ضريبة أرباح بيع العقار</a> كيف تعمل التسوية بالتضخم.</p><h2>كيف تساعد Land Istanbul المشترين الأجانب</h2><p>Land Istanbul مكتب عقاري مرخّص في بيليك دوزو بإسطنبول، يعمل منذ 2001. نبدأ مع المشتري الأجنبي من هدفه (سكن، أو دخل إيجار، أو إقامة، أو جنسية) ونختار الشقق المناسبة له، مع مقارنات من الإعلانات التركية لكل شقة. وقبل دفع العربون نفحص سجل الطابو والتراخيص ووضع الإقامة في العنوان بدقة. ثم ننسّق الرقم الضريبي وتقرير التقييم والمترجم وتأمين DASK وموعد الطابو، وإن كنت خارج تركيا نعمل مع محامٍ يحمل وكالتك. لا نعد بأسعار ولا بعوائد إيجار ولا بقرارات إقامة؛ بل نريك الوثيقة التي تقف وراء كل خطوة. ابدأ بـ<a href=\"/turkish-citizenship-eligibility/ar/\">فحص الأهلية المجاني</a> أو راسلنا عبر واتساب.</p>",
+   "faq": [
+    {
+     "q": "هل يمكن للأجنبي شراء شقة في إسطنبول؟",
+     "a": "نعم. يمكن للأفراد من معظم الدول شراء شقق في إسطنبول بشروط تكاد تطابق شروط المشتري التركي، خارج المناطق العسكرية والأمنية. تحتاج إلى رقم ضريبي تركي، وتقرير تقييم من خبير مرخّص من SPK، ومترجم في الطابو إن كنت لا تتحدث التركية."
+    },
+    {
+     "q": "هل أحتاج إلى إقامة لشراء عقار في إسطنبول؟",
+     "a": "لا، الإقامة ليست شرطاً للشراء. لكن الشراء قد يدعم طلب إقامة إذا كانت قيمة المسكن 200,000 دولار على الأقل وكان العنوان مفتوحاً لطلبات الإقامة."
+    },
+    {
+     "q": "هل يمكنني شراء شقة في إسطنبول دون السفر إلى تركيا؟",
+     "a": "نعم. الوكالة المنظّمة في قنصلية تركية، أو أمام كاتب عدل في بلدك مع أبوستيل وترجمة تركية محلّفة، تتيح لمحامٍ استخراج رقمك الضريبي وفتح حساب بنكي والتوقيع عنك في الطابو."
+    },
+    {
+     "q": "ما رسوم شراء شقة في إسطنبول؟",
+     "a": "أهمها رسوم الطابو 4% من السعر المصرّح به (قانوناً 2% على كل طرف، وكثيراً ما يدفعها المشتري كاملة). يُضاف إليها عمولة المكتب (4% كحد أقصى مع ضريبة القيمة المضافة للطرفين معاً، وتُقسم عادةً)، وتقرير التقييم، والمترجم المحلّف، وتأمين DASK. وقد تُستحق ضريبة القيمة المضافة على الشقة الجديدة من المطوّر."
+    },
+    {
+     "q": "هل يدفع الأجانب ضريبة القيمة المضافة على الشقة الجديدة في تركيا؟",
+     "a": "لا، إذا استوفوا شروط الإعفاء في المادة 13/i من قانون ضريبة القيمة المضافة: فرد أجنبي غير مقيم في تركيا، يشتري مسكناً جديداً من مطوّره، ويُدخل الثمن من الخارج بالعملة الأجنبية (50% على الأقل قبل الفاتورة والباقي خلال سنة). والبيع خلال ثلاث سنوات يعني دفع الضريبة مع الفائدة."
+    },
+    {
+     "q": "هل يمنحني شراء شقة في إسطنبول الإقامة؟",
+     "a": "قد يدعم إقامة قصيرة الأمد إذا كانت قيمة المسكن 200,000 دولار على الأقل وكان العنوان مفتوحاً للطلبات. أما العقار بقيمة 400,000 دولار على الأقل مع الاحتفاظ به ثلاث سنوات فقد يؤدي إلى الجنسية التركية."
+    },
+    {
+     "q": "هل يمكنني دفع ثمن الشقة في إسطنبول بالدولار أو اليورو؟",
+     "a": "نعم، إذا لم تكن مقيماً في تركيا: قاعدة تحديد الثمن بالليرة تسري على العقود بين المقيمين في تركيا. ادفع بتحويل بنكي من حساب باسمك أو عبر نظام الدفع الآمن، واحتفظ بالإيصالات."
+    }
+   ]
+  },
+  "ru": {
+   "slug": "buy-apartment-in-istanbul-as-a-foreigner",
+   "title": "Как купить квартиру в Стамбуле иностранцу в 2026 году: шаги, расходы и правила",
+   "seo_title": "Купить квартиру в Стамбуле иностранцу: гид 2026",
+   "og_title": "Как купить квартиру в Стамбуле иностранцу: пошаговый гид 2026",
+   "description": "Как купить квартиру в Стамбуле иностранцу в 2026 году: налоговый номер, проверка тапу, оценка, сбор 4%, освобождение от НДС, оплата из-за рубежа и ВНЖ.",
+   "excerpt": "Да, иностранец может купить квартиру в Стамбуле без ВНЖ и почти на тех же условиях, что и гражданин Турции. В гиде — восемь шагов сделки, расходы сверх цены, как перевести деньги из-за рубежа и когда квартира даёт основание для ВНЖ или гражданства.",
+   "image_alt": "Иллюстрация: план квартиры с двумя спальнями и гостиной под красной лупой, чек-лист покупателя на планшете и золотой ключ — к гиду о том, как купить квартиру в Стамбуле иностранцу",
+   "keywords": [
+    "купить квартиру в Стамбуле иностранцу",
+    "покупка недвижимости в Турции иностранцем",
+    "расходы при покупке квартиры в Стамбуле",
+    "освобождение от НДС Турция нерезидент",
+    "ВНЖ Турции за недвижимость"
+   ],
+   "body_html": "<h2>Может ли иностранец купить квартиру в Стамбуле? Короткий ответ</h2><p>Да. Купить квартиру в Стамбуле иностранцу можно почти на тех же условиях, что и гражданину Турции, и вид на жительство для этого заранее не нужен. Сделку подписывают и регистрируют в земельном кадастре (<em>tapu müdürlüğü</em>), и квартира становится вашей в момент регистрации перехода права. Для покупателя-иностранца обязательны три вещи: турецкий налоговый номер, отчёт лицензированного оценщика и переводчик при подписании, если вы не говорите по-турецки.</p><p>Стамбул — главное направление для иностранных покупателей. По данным TÜİK, в октябре 2026 года иностранцам продали 2 259 объектов жилья по всей Турции, из них 898 — в Стамбуле, больше, чем в любой другой провинции. В таблице — правила на 4 декабря 2026 года; каждая строка разобрана ниже.</p><div class=\"li-table-wrap\"><table><thead><tr><th>Покупка иностранцем</th><th>Положение на декабрь 2026</th></tr></thead><tbody><tr><td>Кто может купить</td><td>Граждане большинства стран; правительство может ограничить отдельные гражданства или поставить условия. Нельзя покупать в военных зонах и зонах безопасности</td></tr><tr><td>Ограничения по площади</td><td>До 30 гектаров на человека по всей Турции; все иностранцы вместе — до 10% частных земель района. Одна квартира к этим пределам почти никогда не приближается</td></tr><tr><td>Нужен ли ВНЖ для покупки?</td><td>Нет</td></tr><tr><td>Отчёт об оценке</td><td>Обязателен при каждой продаже иностранцу с 4 марта 2019 года, от оценщика с лицензией Совета по рынкам капитала (SPK); заявленная цена не может быть ниже оценки</td></tr><tr><td>Сбор за тапу</td><td>4% от заявленной цены; по закону 2% платит покупатель и 2% продавец, на практике часто договариваются иначе</td></tr><tr><td>Комиссия агентства</td><td>Не более 4% от цены плюс НДС на обе стороны вместе, делится поровну, если договоры не предусматривают иное</td></tr><tr><td>НДС на квартиру в новостройке</td><td>Освобождение при первой продаже застройщиком иностранцу-нерезиденту, если цена ввезена из-за рубежа в иностранной валюте</td></tr><tr><td>Оплата</td><td>Банковский перевод или Система безопасных платежей: работает с 1 декабря 2026 года, на первом этапе добровольна</td></tr><tr><td>ВНЖ через квартиру</td><td>Возможен, если жильё стоит не меньше $200 000 и адрес открыт для заявлений на ВНЖ</td></tr><tr><td>Гражданство Турции</td><td>Недвижимость от $400 000 с отметкой о запрете продажи на три года в тапу</td></tr></tbody></table></div><h2>Как купить квартиру в Стамбуле иностранцу: пошагово</h2><p>Большинство сделок проходит восемь шагов. Порядок важен: проверки на шагах 1–4 защищают ваши деньги, и провести их гораздо проще до того, как вы внесли задаток.</p><ol class=\"li-steps\"><li><strong>Определите цель покупки.</strong> Жильё для себя, сдача в аренду, ВНЖ или гражданство Турции — каждая цель по-своему сужает поиск. Для ВНЖ жильё должно стоить не меньше $200 000 и находиться по адресу, открытому для новых заявлений; для гражданства порог — $400 000, а в тапу ставится запрет продажи на три года. Если это ваша цель, пройдите бесплатную <a href=\"/turkish-citizenship-eligibility/ru/\">проверку права на гражданство и ВНЖ</a> до выбора квартир.</li><li><strong>Получите налоговый номер и откройте счёт.</strong> Иностранец может запросить налоговый номер онлайн через Цифровую налоговую службу Управления доходов (GİB) или в любой налоговой инспекции по паспорту. Если у вас уже есть турецкий ВНЖ, налоговым номером служит идентификационный номер иностранца (начинается с 99). Счёт в банке на ваше имя делает путь денег прозрачным, а это важно для освобождения от НДС, для гражданства и для будущей продажи.</li><li><strong>Подбирайте через лицензированное агентство.</strong> Агентствам недвижимости в Турции нужно разрешение (<em>yetki belgesi</em>) Министерства торговли, а с 15 февраля 2026 года жильё можно рекламировать в интернете только после подтверждения полномочий владельца в e-Devlet. Спросите номер разрешения агентства и сравните запрашиваемую цену с турецкоязычными объявлениями в том же доме или на той же улице.</li><li><strong>Проверьте квартиру и тапу.</strong> В записи кадастра: собственник, тип тапу (полная кондоминиальная собственность <em>kat mülkiyeti</em> или право застройки <em>kat irtifakı</em>), ипотека, арест или иные отметки. По зданию: дата разрешения на строительство, разрешение на заселение (<em>iskan</em>), не признано ли здание аварийным, нет ли долгов по содержанию (<em>aidat</em>). Подробный список проверок — в таблице ниже.</li><li><strong>Закрепите условия письменно.</strong> Цена, сумма, которую заявят в кадастре (реальная), кто какие сборы платит, задаток и когда его возвращают, дата перехода права и что остаётся в квартире. При покупке строящейся квартиры обещание продажи имеет силу, только если оформлено у нотариуса.</li><li><strong>Отчёт об оценке.</strong> Обычно его заказывает покупатель через Web Tapu и сам оплачивает. Отчёт готовит оценщик с лицензией SPK, он действует три месяца, и заявленная цена не может быть ниже указанной в нём стоимости.</li><li><strong>Запишитесь на сделку и оплатите сборы.</strong> Запись — через Web Tapu, e-Devlet или линию ALO 181, сбор за тапу оплачивается до подписания. Для жилья нужна обязательная страховка от землетрясений (DASK): по правилу, опубликованному в августе 2026 года, полис продавца прекращается в день регистрации, поэтому вы оформляете новый на своё имя.</li><li><strong>Подпишите, оплатите, зарегистрируйте.</strong> Вы подписываете в кадастре в присутствии присяжного переводчика, если не говорите по-турецки, или за вас подписывает представитель по доверенности. Цена либо блокируется в Системе безопасных платежей, либо переводится так, чтобы деньги и право собственности перешли одновременно. Затем переоформите на себя счета за электричество, воду, газ и управляющую компанию.</li></ol><!--CTA--><h2>Сколько стоит купить квартиру в Стамбуле в 2026 году</h2><p>При покупке вторичного жилья главный расход сверх цены — сбор за тапу; при покупке новой квартиры у застройщика первым делом нужно решить вопрос с НДС. В таблице — то, что обычно платит покупатель-иностранец. Чтобы посчитать суммы для своей цены, воспользуйтесь <a href=\"/turkey-property-tax-calculator/ru/\">калькулятором налогов и расходов на покупку</a>, а <a href=\"/blog/ru/title-deed-fee-turkey/\">гид по сбору за тапу</a> объясняет заявленную цену и минимальную базу.</p><div class=\"li-table-wrap\"><table><thead><tr><th>Расход</th><th>Сумма</th><th>Примечание</th></tr></thead><tbody><tr><td>Сбор за тапу (<em>tapu harcı</em>)</td><td>4% от заявленной цены</td><td>По закону 2% покупатель и 2% продавец; во многих сделках покупатель платит все 4%. С Закона № 7566 (декабрь 2025) занижение цены наказывается строже</td></tr><tr><td>Комиссия агентства</td><td>Не более 4% от цены плюс НДС на обе стороны вместе</td><td>Положение о торговле недвижимостью, статья 20: делится поровну между покупателем и продавцом, если не договорились иначе; если агентство подписало договоры с обеими сторонами, берётся только одна комиссия</td></tr><tr><td>Отчёт об оценке</td><td>Устанавливает оценщик</td><td>Обязателен при каждой продаже иностранцу</td></tr><tr><td>Присяжный переводчик</td><td>Устанавливает переводчик</td><td>Нужен при подписании, если вы не говорите по-турецки</td></tr><tr><td>Страховка DASK</td><td>Зависит от площади и типа здания</td><td>Обязательна для жилья; новый полис на имя покупателя</td></tr><tr><td>НДС</td><td>Только при продаже застройщиком или компанией</td><td>Освобождение для иностранца-нерезидента при условиях ниже; при покупке у частного владельца обычно не взимается</td></tr><tr><td>Система безопасных платежей</td><td>₺600 за сделку, если ею пользуются</td><td>Удерживается из суммы, которую получает продавец; покупатель не платит</td></tr><tr><td>Ежегодно после покупки</td><td>Налог на недвижимость (<em>emlak vergisi</em>) и плата за содержание (<em>aidat</em>)</td><td>Налог на дорогое жильё действует только выше высокого порога (₺17 711 000 на 2026 год)</td></tr></tbody></table></div><h3>Освобождение от НДС для нерезидентов при покупке новостройки</h3><p>Статья 13/i турецкого Закона о НДС освобождает первую продажу нового жилья или коммерческого помещения застройщиком физическому лицу — иностранцу, не являющемуся резидентом Турции, при условии, что цена ввезена в Турцию в иностранной валюте. Согласно разъяснительному коммюнике по НДС, не менее 50% цены должно поступить до даты счёта-фактуры, а остаток — в течение года, что подтверждается банковскими выписками. Если вы продадите квартиру в течение трёх лет, неуплаченный НДС с процентами нужно внести до того, как кадастр зарегистрирует переход права. Резидентство определяется по налоговым правилам: резидентом считается тот, кто живёт в Турции или непрерывно находится в стране более шести месяцев в календарном году. В марте 2026 года законопроект предусматривал ослабить это освобождение, но эту часть в парламенте отозвали, так что на декабрь 2026 года оно действует в полном объёме. Уточните своё право на освобождение у застройщика и бухгалтера до подписания.</p><h2>Оплата из-за рубежа: валюта, переводы и Система безопасных платежей</h2><p>Переводите деньги банковским переводом со счёта на ваше имя и сохраняйте все выписки: они подтверждают освобождение от НДС, порог для гражданства и стоимость покупки, если вы когда-нибудь будете продавать. Оплату определяют три правила:</p><ul><li><strong>Валюта цены.</strong> Валютные правила Турции (Постановление № 32 и Коммюнике № 2008-32/34, статья 8) запрещают резидентам Турции указывать цену недвижимости в иностранной валюте в договорах между собой. Согласно разъяснениям Министерства казначейства и финансов, нерезиденты под действие этого коммюнике не подпадают, а иностранцы, живущие в Турции без турецкого гражданства, тоже могут как покупатели согласовать цену в валюте. Граждане Турции, в том числе работающие за рубежом, по этим правилам считаются резидентами, поэтому покупателю с турецким гражданством лучше указывать цену в лирах или проконсультироваться.</li><li><strong>Система безопасных платежей.</strong> С 1 декабря 2026 года деньги покупателя можно заблокировать в банке и перечислить продавцу только после регистрации права собственности на покупателя. Министерство торговли сообщает, что на первом этапе система добровольна. Деньги держат Ziraat Bankası, VakıfBank и Halkbank, платить можно и из ряда других банков, а часть цены, оплачиваемая ипотекой, проходит вне системы. Если сделка не состоится, деньги возвращаются покупателю. Подробно — в нашем <a href=\"/blog/ru/turkey-secure-payment-system-property-sales/\">гиде по Системе безопасных платежей</a>.</li><li><strong>Никаких наличных в кадастре.</strong> Не везите наличные на сделку и не платите на личный счёт посредника. Для гражданства банк покупает вашу валюту и выдаёт справку о покупке валюты (DAB), которая сама должна достигать порога, так что путь денег — часть заявления.</li></ul><figure><img src=\"/blog-images/auto/buy-apartment-in-istanbul-as-a-foreigner-steps-ru.jpg\" alt=\"Инфографика: шесть шагов, как купить квартиру в Стамбуле иностранцу — от выбора цели и налогового номера до подписания и регистрации тапу\" loading=\"lazy\" width=\"1200\"></figure><h2>Какую квартиру выбрать: главные проверки в Стамбуле</h2><p>В Стамбуле есть всё — от домов 1970-х годов до комплексов, сданных в прошлом году, поэтому здание важно не меньше самой квартиры. До задатка внимательный покупатель проверяет:</p><div class=\"li-table-wrap\"><table><thead><tr><th>Проверка</th><th>Где смотреть</th><th>Тревожный знак</th></tr></thead><tbody><tr><td>Собственник и долги</td><td>Запись кадастра в e-Devlet или Web Tapu, повторно — прямо перед подписанием</td><td>Имя продавца не совпадает с записью; ипотека, арест (<em>haciz</em>) или отметка не снимаются в день сделки</td></tr><tr><td>Тип тапу</td><td>Свидетельство о собственности</td><td>Готовый дом всё ещё на праве застройки (<em>kat irtifakı</em>) без разрешения на заселение</td></tr><tr><td>Сейсмостойкость</td><td>Дата разрешения относительно сейсмических норм 2007 и 2018 годов; проверка аварийности в e-Devlet; заключение инженера для старых домов</td><td>Старый дом без оценки или уже признанный аварийным (см. наш <a href=\"/blog/ru/urban-transformation-istanbul/\">гид по городской реновации</a>)</td></tr><tr><td>Адрес для ВНЖ</td><td>Точный квартал (<em>mahalle</em>), проверить до задатка</td><td>Адрес по-прежнему закрыт для первичных заявлений; статус Фатиха и Эсеньюрта спорный (см. <a href=\"/blog/ru/closed-areas-residence-permit-istanbul/\">гид по закрытым районам</a>)</td></tr><tr><td>Плата за содержание</td><td>Справка от управляющей компании комплекса или дома</td><td>Долги по <em>aidat</em> или коммунальным платежам</td></tr><tr><td>Цена</td><td>Турецкоязычные объявления и недавние сделки в том же доме или на той же улице</td><td>«Специальная цена» для иностранцев или под гражданство намного выше, чем у соседей</td></tr></tbody></table></div><p>Выбор района зависит от бюджета, дороги на работу и потребностей семьи. Наш <a href=\"/blog/ru/buying-apartment-basaksehir-istanbul-guide/\">гид по Башакшехиру для иностранных семей</a> показывает, как мы оцениваем район.</p><h2>ВНЖ или гражданство Турции через вашу квартиру</h2><p>Сама по себе квартира не даёт права жить в Турции, но может стать основанием для заявления. В декабре 2026 года актуальны три пути:</p><ul><li><strong>ВНЖ по недвижимости.</strong> Жильё, в котором вы живёте, стоимостью не менее $200 000 — одно из оснований для краткосрочного ВНЖ (Закон № 6458, статья 31); супруг и дети до 18 лет могут получить семейные ВНЖ, привязанные к вашему, при наличии медицинской страховки на весь срок. Адрес должен быть открыт для заявлений: по сообщениям, большая часть Стамбула снова открыта с июня 2026 года, но официальный список не опубликован.</li><li><strong>ВНЖ инвестора без квартиры.</strong> С 18 ноября 2026 года (Решение № 11994) $150 000 на депозите в турецком банке, в государственных облигациях, отдельных паях фондов или в частной пенсионной системе дают ВНЖ на 3 года, а $200 000 — на 5 лет. Подробнее — в нашем <a href=\"/blog/ru/turkey-residence-permit-150000-investor-2026/\">гиде по ВНЖ за $150 000</a>.</li><li><strong>Гражданство Турции.</strong> Недвижимость от $400 000, которую нужно держать три года. Порогу должны соответствовать и оценка, и заявленная цена, и каждый перевод в справке DAB; после того как к августу 2026 года гражданство 6 134 человек было аннулировано или отозвано, дела проверяют особенно тщательно. Весь путь описан в нашем <a href=\"/blog/ru/turkish-citizenship-by-investment-2026/\">гиде по гражданству за инвестиции</a>.</li></ul><p>Если вы, возможно, будете продавать, учтите: при продаже в течение пяти лет с даты тапу доход в лирах может облагаться налогом; <a href=\"/tax-calculator/ru/\">калькулятор налога с продажи</a> показывает, как работает индексация.</p><h2>Чем Land Istanbul помогает иностранным покупателям</h2><p>Land Istanbul — лицензированное агентство недвижимости в Бейликдюзю (Стамбул), работающее с 2001 года. С покупателем-иностранцем мы начинаем с цели (жильё, арендный доход, ВНЖ или гражданство) и подбираем подходящие квартиры, к каждой — сравнение с турецкоязычными объявлениями. До задатка мы проверяем запись кадастра, разрешения и статус адреса для ВНЖ. Затем координируем налоговый номер, отчёт об оценке, переводчика, DASK и запись в кадастр, а если вы за рубежом — работаем с юристом по вашей доверенности. Мы не обещаем цены, доходность аренды или решения по ВНЖ; мы показываем документ за каждым шагом. Начните с бесплатной <a href=\"/turkish-citizenship-eligibility/ru/\">проверки права на ВНЖ и гражданство</a> или напишите нам в WhatsApp.</p>",
+   "faq": [
+    {
+     "q": "Может ли иностранец купить квартиру в Стамбуле?",
+     "a": "Да. Граждане большинства стран покупают квартиры в Стамбуле почти на тех же условиях, что и граждане Турции, за пределами военных зон и зон безопасности. Нужны турецкий налоговый номер, отчёт оценщика с лицензией SPK и, если вы не говорите по-турецки, переводчик в кадастре."
+    },
+    {
+     "q": "Нужен ли ВНЖ, чтобы купить недвижимость в Стамбуле?",
+     "a": "Нет, для покупки ВНЖ не нужен. Но покупка может стать основанием для ВНЖ, если жильё стоит не меньше $200 000 и адрес открыт для заявлений."
+    },
+    {
+     "q": "Можно ли купить квартиру в Стамбуле, не приезжая в Турцию?",
+     "a": "Да. Доверенность, оформленная в турецком консульстве или у нотариуса в вашей стране с апостилем и присяжным переводом на турецкий, позволяет юристу получить налоговый номер, открыть счёт и подписать сделку в кадастре за вас."
+    },
+    {
+     "q": "Какие расходы при покупке квартиры в Стамбуле?",
+     "a": "Главный — сбор за тапу 4% от заявленной цены (по закону по 2% с каждой стороны, часто весь сбор платит покупатель). Плюс комиссия агентства (не более 4% плюс НДС на обе стороны, обычно делится), отчёт об оценке, присяжный переводчик и страховка DASK. При покупке новостройки у застройщика может взиматься НДС."
+    },
+    {
+     "q": "Платят ли иностранцы НДС при покупке новой квартиры в Турции?",
+     "a": "Нет, если выполняются условия статьи 13/i Закона о НДС: иностранец-нерезидент покупает новое жильё у застройщика, а цена ввозится из-за рубежа в валюте (не менее 50% до счёта-фактуры, остаток в течение года). При продаже в течение трёх лет НДС придётся уплатить с процентами."
+    },
+    {
+     "q": "Даёт ли покупка квартиры в Стамбуле ВНЖ?",
+     "a": "Она может стать основанием для краткосрочного ВНЖ, если жильё стоит не меньше $200 000 и адрес открыт для заявлений. Недвижимость от $400 000, которую держат три года, может привести к гражданству Турции."
+    },
+    {
+     "q": "Можно ли платить за квартиру в Стамбуле в долларах или евро?",
+     "a": "Да, если вы не резидент Турции: правило об указании цены в лирах касается договоров между резидентами. Платите банковским переводом со своего счёта или через Систему безопасных платежей и сохраняйте выписки."
+    }
+   ]
+  }
+ },
+ "cover": {
+  "style": "floorplan",
+  "palette": "teal"
+ },
+ "images": {
+  "en": "images/buy-apartment-in-istanbul-as-a-foreigner-hero.jpg",
+  "ar": "images/buy-apartment-in-istanbul-as-a-foreigner-hero.jpg",
+  "ru": "images/buy-apartment-in-istanbul-as-a-foreigner-hero.jpg"
+ },
+ "og_images": {
+  "en": "images/buy-apartment-in-istanbul-as-a-foreigner-og-en.jpg",
+  "ar": "images/buy-apartment-in-istanbul-as-a-foreigner-og-ar.jpg",
+  "ru": "images/buy-apartment-in-istanbul-as-a-foreigner-og-ru.jpg"
+ }
+}

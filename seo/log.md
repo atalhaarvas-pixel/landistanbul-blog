@@ -166,3 +166,26 @@
   reviews and homepage blog carousels snap to centre and turn in 3D on phones. SEO guard rails: transforms/opacity
   only (no CLS), on-screen elements shown at once (no LCP delay), nothing hidden without JS, same-site navigations
   only (visits from Google load as before), all off with prefers-reduced-motion. Owner approved after a phone demo.
+- 2026-12-04 (daily autopilot): new apartment pillar *buy apartment in Istanbul as a foreigner* (EN/AR/RU, segment apartment;
+  cover: new `floorplan` style in `tools/scenes.py`, teal — window/navy was a near-copy of the 27 Nov Saudi cover, skyline of the
+  24 Nov citizenship cover, coast showed a Mediterranean resort). Intent check: "buy apartment in Istanbul as a foreigner" /
+  SERP = generic agency and portal guides (globalpropertyguide, propertyturkey, law-firm blogs), no tool / winnable with
+  current sourced rules / new URL (no existing page targeted the buyer process; it now links 10 spokes and tools).
+  - New facts sourced today: VAT Law Art. 13/i exemption for non-resident foreign buyers of new homes (Law 7394 wording,
+    in force 1 May 2022: price in FX, ≥50% before invoice and rest within a year per KDV GUT, 3-year resale rule; the March
+    2026 omnibus-bill change to a partial exemption was withdrawn in committee, Yeni Şafak 6 Mar 2026); agent fee cap
+    Regulation on Real Estate Trade Art. 20 (max 4% excl. VAT in total, equal split unless agreed, one fee if agency signs
+    with both sides; Ministry of Trade Batman PDF + Lexpera); FX pricing: Tebliğ 2008-32/34 Art. 8(1)/(3) and HMB FAQ
+    (non-residents not subject; Turkish citizens abroad count as residents); foreigner tax number via GİB Digital Tax Office
+    (GİB FAQ) and foreigner ID number as tax number (TKGM Circular 2019/11). Not verified, so left out: that the tax number
+    is free (only law-firm sources), consular route for a tax number, VAT rates, mortgage terms for foreigners.
+  - Internal links back to the pillar from the Başakşehir guide and the title deed fee guide (EN/AR/RU, wording only).
+  - Yİ-ÜFE November 2026 added to `data/tax-data.json`: 6,076.82 (2003=100). Sources: parsekpro.com (index table, 3 Dec 2026)
+    and the TÜİK release figures reported by Kocaeli Kent Gazetesi (+1.31% m/m, +28.00% y/y), which with October 5,998.51
+    and November 2025 4,747.63 (ymm.net, kikkararlari) bound the level to 6,076.79–6,077.20. All sources still label
+    Yİ-ÜFE 2003=100 (the 2025=100 base is TÜFE only). ymm.net and kikkararlari had not yet filled November.
+  - Mock installer run outside the repo: ok, 48 pages, 35 internal links in the new post, 0 missing.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 3 added (Russia ×2, Kazakhstan).
+  - Next runs: TÜİK November house sales (mid-Dec) for the pillar's market line; spokes *tax number Turkey foreigner*
+    and *earthquake-safe apartment Istanbul*; Secure Payment mandatory date (Yeni Asır 30 Nov still calls it mandatory,
+    the ministry says optional).

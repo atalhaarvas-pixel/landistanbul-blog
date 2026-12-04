@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -964,7 +964,151 @@ def style_construction(p, rng, W=1600, H=900):
     return finish(img, W, H)
 
 
+# ───────────────────────── 12. floor plan + buyer's checklist ─────────────────────────
+
+def style_floorplan(p, rng, W=1600, H=900):
+    """Top-down apartment floor plan on a grid, a magnifying glass over one room and a checklist clipboard
+    (buying guides, due-diligence and step-by-step posts)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    dark_bg = sum(p["bg"]) < 400
+    grid = mix(p["bg"], p["light"] if dark_bg else p["ink"], 0.07)
+    for x in range(0, W + 1, 40):
+        d.line([(x * S, 0), (x * S, H * S)], fill=grid, width=S)
+    for y in range(0, H + 1, 40):
+        d.line([(0, y * S), (W * S, y * S)], fill=grid, width=S)
+    base = img.convert("RGBA")
+
+    # the plan sheet
+    flip = rng.random() < 0.5
+    px0, py0, px1, py1 = (120, 110, 1000, 800) if not flip else (600, 110, 1480, 800)
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    sheet = mix(p["light"], p["bg"], 0.06)
+    rrect(ld, [px0 * S, py0 * S, px1 * S, py1 * S], 10 * S, fill=sheet)
+    soft_shadow(base, lay, (16, 22), 20, 100)
+    d = ImageDraw.Draw(base)
+    wall = p["ink"]
+    floor_cols = [mix(sheet, p["a"], 0.22), mix(sheet, p["b"], 0.22), mix(sheet, p["c"], 0.18), mix(sheet, p["bg2"], 0.25)]
+    rng.shuffle(floor_cols)
+    # rooms: living (big), bedroom 1, bedroom 2, kitchen, bath
+    ix0, iy0, ix1, iy1 = px0 + 50, py0 + 50, px1 - 50, py1 - 50
+    mx = ix0 + int((ix1 - ix0) * rng.uniform(0.52, 0.6))
+    my = iy0 + int((iy1 - iy0) * rng.uniform(0.48, 0.56))
+    bx = ix0 + int((mx - ix0) * 0.42)
+    rooms = [
+        (ix0, iy0, mx, my, floor_cols[0]),          # living room
+        (mx, iy0, ix1, my, floor_cols[1]),          # bedroom 1
+        (mx, my, ix1, iy1, floor_cols[2]),          # bedroom 2
+        (ix0, my, bx, iy1, floor_cols[3]),          # bath
+        (bx, my, mx, iy1, mix(sheet, p["a"], 0.1)),  # kitchen
+    ]
+    for (x0, y0, x1, y1, col) in rooms:
+        d.rectangle([x0 * S, y0 * S, x1 * S, y1 * S], fill=col)
+    # tiles in the bath
+    for x in range(ix0 + 20, bx, 26):
+        d.line([(x * S, my * S), (x * S, iy1 * S)], fill=shade(floor_cols[3], 0.92), width=S)
+    for y in range(my + 20, iy1, 26):
+        d.line([(ix0 * S, y * S), (bx * S, y * S)], fill=shade(floor_cols[3], 0.92), width=S)
+    # outer and inner walls
+    ww = 12
+    d.rectangle([ix0 * S, iy0 * S, ix1 * S, iy1 * S], outline=wall, width=ww * S)
+    d.line([(mx * S, iy0 * S), (mx * S, iy1 * S)], fill=wall, width=8 * S)
+    d.line([(ix0 * S, my * S), (ix1 * S, my * S)], fill=wall, width=8 * S)
+    d.line([(bx * S, my * S), (bx * S, iy1 * S)], fill=wall, width=8 * S)
+    # door openings with swing arcs
+    def door(x, y, horizontal, r=54):
+        if horizontal:
+            d.rectangle([x * S, (y - 6) * S, (x + r) * S, (y + 6) * S], fill=sheet)
+            d.arc([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], 270, 360, fill=wall, width=3 * S)
+            d.line([(x * S, y * S), (x * S, (y - r) * S)], fill=wall, width=4 * S)
+        else:
+            d.rectangle([(x - 6) * S, y * S, (x + 6) * S, (y + r) * S], fill=sheet)
+            d.arc([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], 0, 90, fill=wall, width=3 * S)
+            d.line([(x * S, y * S), ((x + r) * S, y * S)], fill=wall, width=4 * S)
+    door(mx + 40, my, True)
+    door(mx, my + 40, False)
+    door(ix0 + 40, my, True, 44)
+    door(bx + 40, my, True, 44)
+    # windows on the outer wall (light blue gaps)
+    glass = mix(p["light"], (120, 180, 220), 0.6)
+    for (x0, x1) in ((ix0 + 80, ix0 + 200), (mx + 60, mx + 170)):
+        d.rectangle([x0 * S, (iy0 - 7) * S, x1 * S, (iy0 + 7) * S], fill=glass)
+        d.line([(x0 * S, iy0 * S), (x1 * S, iy0 * S)], fill=wall, width=2 * S)
+    # furniture (top view)
+    fur = shade(p["c"] if not dark_bg else p["b"], 0.9)
+    # sofa + coffee table + rug in living room
+    sx0, sy0 = ix0 + 40, iy0 + 70
+    rrect(d, [sx0 * S, sy0 * S, (sx0 + 60) * S, min(sy0 + 200, my - 40) * S], 12 * S, fill=fur)
+    rrect(d, [(sx0 + 110) * S, (sy0 + 60) * S, (sx0 + 190) * S, (sy0 + 140) * S], 10 * S, fill=mix(fur, sheet, 0.5))
+    d.ellipse([(sx0 + 230) * S, (sy0 + 20) * S, (sx0 + 330) * S, (sy0 + 120) * S], outline=fur, width=5 * S)
+    # beds
+    for (x0, y0, x1, y1) in ((mx, iy0, ix1, my), (mx, my, ix1, iy1)):
+        bw, bh = min(150, (x1 - x0) - 80), min(190, (y1 - y0) - 60)
+        bx0, by0 = x1 - 30 - bw, y0 + 30
+        rrect(d, [bx0 * S, by0 * S, (bx0 + bw) * S, (by0 + bh) * S], 10 * S, fill=mix(p["light"], fur, 0.25), outline=fur, width=4 * S)
+        rrect(d, [(bx0 + 14) * S, (by0 + 12) * S, (bx0 + bw // 2 - 6) * S, (by0 + 50) * S], 8 * S, fill=fur)
+        rrect(d, [(bx0 + bw // 2 + 6) * S, (by0 + 12) * S, (bx0 + bw - 14) * S, (by0 + 50) * S], 8 * S, fill=fur)
+    # kitchen counter + bath tub
+    d.rectangle([(bx + 14) * S, (iy1 - 46) * S, (mx - 14) * S, (iy1 - 16) * S], fill=fur)
+    rrect(d, [(ix0 + 20) * S, (iy1 - 120) * S, (ix0 + 70) * S, (iy1 - 20) * S], 18 * S, outline=fur, width=5 * S)
+    # dimension line under the plan
+    dy = py1 - 22
+    d.line([(ix0 * S, dy * S), (ix1 * S, dy * S)], fill=shade(wall, 1.0), width=2 * S)
+    for x in (ix0, mx, ix1):
+        d.line([(x * S, (dy - 8) * S), (x * S, (dy + 8) * S)], fill=wall, width=2 * S)
+
+    # magnifying glass over the living room
+    gx, gy, gr = (ix0 + mx) // 2 + 40, (iy0 + my) // 2 + 10, 96
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(lay)
+    ang = math.radians(rng.uniform(35, 55))
+    hx0, hy0 = gx + gr * math.cos(ang), gy + gr * math.sin(ang)
+    hx1, hy1 = gx + (gr + 150) * math.cos(ang), gy + (gr + 150) * math.sin(ang)
+    gd.line([(hx0 * S, hy0 * S), (hx1 * S, hy1 * S)], fill=p["ink"], width=26 * S)
+    gd.ellipse([(gx - gr) * S, (gy - gr) * S, (gx + gr) * S, (gy + gr) * S], fill=(255, 255, 255, 60), outline=RED, width=16 * S)
+    gd.arc([(gx - gr + 26) * S, (gy - gr + 26) * S, (gx + gr - 26) * S, (gy + gr - 26) * S], 200, 250, fill=(255, 255, 255, 200), width=8 * S)
+    soft_shadow(base, lay, (10, 14), 12, 90)
+
+    # clipboard with checklist
+    cx0 = 1090 if not flip else 150
+    cy0 = 170
+    cw, ch = 340, 520
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    cd = ImageDraw.Draw(lay)
+    board = mix(p["a"], p["ink"], 0.25)
+    rrect(cd, [cx0 * S, cy0 * S, (cx0 + cw) * S, (cy0 + ch) * S], 22 * S, fill=board)
+    rrect(cd, [(cx0 + 22) * S, (cy0 + 50) * S, (cx0 + cw - 22) * S, (cy0 + ch - 22) * S], 8 * S, fill=p["light"])
+    rrect(cd, [(cx0 + cw // 2 - 70) * S, (cy0 - 20) * S, (cx0 + cw // 2 + 70) * S, (cy0 + 40) * S], 12 * S, fill=(190, 190, 198))
+    n = 5
+    done = rng.randint(3, 4)
+    for k in range(n):
+        yy = cy0 + 100 + k * 78
+        box = [(cx0 + 50) * S, yy * S, (cx0 + 92) * S, (yy + 42) * S]
+        cd.rectangle(box, outline=p["ink"], width=4 * S)
+        if k < done:
+            cd.line([((cx0 + 56) * S, (yy + 22) * S), ((cx0 + 70) * S, (yy + 36) * S), ((cx0 + 100) * S, (yy - 4) * S)], fill=RED, width=8 * S, joint="curve")
+        lw = rng.randint(130, 190)
+        cd.rounded_rectangle([(cx0 + 112) * S, (yy + 10) * S, (cx0 + 112 + lw) * S, (yy + 30) * S], radius=8 * S, fill=mix(p["light"], p["ink"], 0.22 if k < done else 0.12))
+    lay = lay.rotate(rng.uniform(-6, 6), resample=Image.BICUBIC, center=((cx0 + cw / 2) * S, (cy0 + ch / 2) * S))
+    soft_shadow(base, lay, (16, 22), 18, 110)
+
+    # a small key resting on the plan edge
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    kd = ImageDraw.Draw(lay)
+    gold = (226, 186, 100)
+    kx, ky = (px1 - 230, py1 + 10) if not flip else (px0 + 30, py1 + 10)
+    kd.ellipse([kx * S, ky * S, (kx + 70) * S, (ky + 70) * S], fill=gold)
+    kd.ellipse([(kx + 22) * S, (ky + 22) * S, (kx + 48) * S, (ky + 48) * S], fill=(0, 0, 0, 0))
+    kd.rectangle([(kx + 64) * S, (ky + 27) * S, (kx + 230) * S, (ky + 43) * S], fill=gold)
+    for x, h in ((kx + 170, 22), (kx + 196, 16)):
+        kd.rectangle([x * S, (ky + 43) * S, (x + 14) * S, (ky + 43 + h) * S], fill=gold)
+    soft_shadow(base, lay, (8, 10), 8, 90)
+    return finish(base.convert("RGB"), W, H)
+
+
 STYLES = {
+    "floorplan": style_floorplan,
     "passport": style_passport,
     "facade": style_facade,
     "isometric": style_isometric,

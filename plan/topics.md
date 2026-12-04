@@ -23,6 +23,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   off-plan for citizenship, selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
+- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas. Next: *tax number Turkey foreigner*, earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30). Next:
   *tax number Turkey foreigner*, full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
@@ -36,7 +37,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] citizenship — Turkish Citizenship by Investment in 2026: the $400,000 property route — *turkish citizenship by investment 2026* (2026-11-24)
 - [x] sell — Selling property in Turkey as a foreigner in 2026: steps, documents, taxes, power of attorney from abroad, EİDS listing authorisation, DASK rule, getting money out — *sell property in Turkey as a foreigner* (2026-12-03)
 - [x] sell — (news) Turkey's Secure Payment System for property sales, mandatory from 1 December 2026 — *Turkey secure payment system property sales* (2026-11-25)
-- [ ] apartment — Buying an apartment in Istanbul as a foreigner: 2026 step-by-step guide — *buy apartment in Istanbul as a foreigner*
+- [x] apartment — Buying an apartment in Istanbul as a foreigner: 2026 step-by-step guide (pillar: tax number, title checks, valuation, 4% fee, agent fee cap Art. 20, VAT 13/i exemption, FX pricing for non-residents, Secure Payment, residence/citizenship) — *buy apartment in Istanbul as a foreigner* (2026-12-04)
 - [x] land — Buying land in Istanbul: zoning (imar), title types and red flags — *buy land in Istanbul* (2026-11-26)
 - [x] citizenship — Turkey's new $150,000 investor residence permit vs $200,000 property residence vs citizenship — *Turkey residence permit 150000* (2026-11-24)
 - [x] citizenship — (news) Turkish citizenship revoked: why 6,134 people lost it in 2026 and how to buy safely — *Turkish citizenship revoked* (2026-11-27)
