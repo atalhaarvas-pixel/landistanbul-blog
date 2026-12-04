@@ -205,7 +205,11 @@
    "https://www.memurlar.net/haber/716603/tapu-ya-gitmeden-islemlerinizi-yapin.html"
   ],
   "scheduled_for": "2026-12-04T12:00:00+03:00",
-  "posts": {},
-  "status": "pending"
+  "posts": {
+   "instagram": "6b1271b78bc82fb2c616a44f",
+   "tiktok": "6b1271b8d3e9383dde5b9682",
+   "youtube": "6b1271b9cdf2d3a0413bf552"
+  },
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 39.4 s; media deployed and confirmed on server (sizes match); links: /blog/buy-apartment-in-istanbul-as-a-foreigner/ and /blog/sell-property-in-turkey-as-a-foreigner/; no failed Buffer posts in the last 2 days"
  }
 ]
