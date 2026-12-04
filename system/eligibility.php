@@ -1,9 +1,10 @@
 <?php
 /**
  * Turkish citizenship / residence eligibility check: /turkish-citizenship-eligibility/ (+ /ar/, /ru/).
- * Rules as of November 2026: citizenship by property USD 400,000 (3-year hold, qualifying title, Turkish seller);
+ * Rules checked 4 December 2026: citizenship by property USD 400,000 (3-year hold, qualifying title, Turkish seller);
  * residence permit by property USD 200,000 for purchases since 16 Oct 2023 (residential, own use);
  * investor residence decision of Nov 2026: USD 150,000 (3 yrs) / 200,000 (5 yrs) in deposits, bonds, funds.
+ * Static rules table, worked examples, FAQ (with FAQPage schema), related guides and sources below the quiz (4 Dec 2026).
  */
 
 function le_url($lang) {
@@ -16,7 +17,7 @@ function le_t($lang) {
         'description' => 'Answer 4 questions and see in 60 seconds whether you qualify for Turkish citizenship or a residence permit through property under the 2026 rules.',
         'tag' => 'Free check · 60 seconds',
         'h1' => 'Do you qualify for Turkish citizenship?',
-        'lead' => 'Answer four quick questions. You will see which route fits your budget (citizenship, residence permit or investment only) and what to check before you buy. Based on the rules in force in November 2026.',
+        'lead' => 'Answer four quick questions. You will see which route fits your budget (citizenship, residence permit or investment only) and what to check before you buy. Based on the rules in force on 4 December 2026.',
         'q' => [
             ['budget', 'What is your budget?', [['lt150', 'Under $150,000'], ['150', '$150,000 – $199,999'], ['200', '$200,000 – $399,999'], ['400', '$400,000 – $499,999'], ['500', '$500,000 or more']]],
             ['buy', 'What do you plan to buy?', [['ready', 'A ready apartment or villa'], ['offplan', 'An off-plan (under construction) unit'], ['land', 'Land'], ['commercial', 'A shop or office'], ['unsure', 'Not sure yet']]],
@@ -41,7 +42,7 @@ function le_t($lang) {
             'fam_kids' => 'Your spouse and children under 18 are included in the same file at no extra investment.',
             'fam_adult' => 'Adult children are included only if they are dependent on you; otherwise they need their own route.',
             'time' => 'Plan for 6 to 12 months from purchase to passport in 2026.',
-            'res1' => 'Since 16 October 2023 a residence permit through property needs a home worth at least $200,000, in any city.',
+            'res1' => 'Since 16 October 2023 a residence permit through property needs a home whose sale price on the title deed is at least $200,000, in any city.',
             'res2' => 'The home must be residential and used by you; a property you rent out does not support the permit.',
             'res3' => 'The permit is short-term and renewable, and your family can apply with you. Citizenship through property starts at $400,000.',
             'inv1' => 'Buying property gives residency only from $200,000, so at this budget the investor route comes first; a home can be added later.',
@@ -62,6 +63,47 @@ function le_t($lang) {
         'facts_h' => 'The 2026 thresholds at a glance',
         'facts' => [['$400,000', 'Citizenship through property, kept 3 years'], ['$500,000', 'Citizenship through deposit, bonds or funds'], ['$200,000', 'Residence permit through property'], ['$150,000', 'New investor residence (deposits, bonds, funds)']],
         'read' => 'Read the full guide', 'guide_url' => '/blog/turkish-citizenship-by-investment-2026/',
+        'rules_h' => 'The rules behind your result',
+        'rules_p' => 'Every result above applies these four rules. Amounts are in US dollars or the equivalent in another foreign currency, as of 4 December 2026.',
+        'rules_cols' => ['Route', 'Minimum', 'Holding period or permit term', 'Legal basis'],
+        'rules' => [
+            ['Turkish citizenship through property', '$400,000, in one property or several combined', '3 years, recorded as a no-sale annotation on the title deed', 'Citizenship Regulation, Art. 20; raised from $250,000 by Presidential Decision No. 5554 (Official Gazette, 13 May 2022), in force since 13 June 2022'],
+            ['Turkish citizenship through a bank deposit, government bonds, fund shares or a private pension', '$500,000', '3 years', 'Citizenship Regulation, Art. 20; fund shares under Capital Markets Board (SPK) rules; private pension route added by Decision No. 5554'],
+            ['Residence permit through a home', '$200,000, measured by the sale price written on the title deed', 'Short-term permit; extensions are checked against the same $200,000 rule', 'Law No. 6458, Art. 31(1)(j); $200,000 for homes acquired since 16 October 2023 (migration authority change, reported 30 October 2023)'],
+            ['Investor residence permit, without buying property', '$150,000 for a 3-year permit; $200,000 for a 5-year permit', 'At least half the permit term: 18 or 30 months', 'Presidential Decision No. 11994 of 17 November 2026 (Official Gazette, 18 November 2026)'],
+        ],
+        'ex_h' => 'Three example results',
+        'ex_p' => 'Illustrative cases, not client stories: what the check shows for three typical budgets, and why.',
+        'ex' => [
+            ['Example 1: $420,000, a ready apartment, a family of four', 'Result: the citizenship route. A ready apartment bought from a Turkish owner or company qualifies if the declared price, the valuation and the currency converted at the bank (the DAB certificate) each reach $400,000. Both parents and the two children under 18 go into one file, and the title deed carries a 3-year no-sale annotation. The title deed fee adds 4% of the declared price, $16,800 at $420,000, split by law 2% buyer and 2% seller.'],
+            ['Example 2: $250,000, planning to live in Istanbul', 'Result: a residence permit through property, not citizenship. A home acquired since 16 October 2023 qualifies if the sale price written on the title deed is worth at least $200,000 at the Central Bank selling rate of the deed date. A valuation report does not replace that price, so declare the real one. Check first that the address is open to new residence applications. The alternative: $200,000 in deposits, bonds, fund shares or a private pension gives a 5-year investor permit without buying.'],
+            ['Example 3: $170,000, no plan to buy yet', 'Result: the investor residence permit. $150,000 in a Turkish bank deposit, government bonds, real estate or venture capital fund shares, or a private pension gives a 3-year permit, and the money must stay in place for at least 18 months. A home at this budget gives no residence permit, because the property route starts at $200,000. As of 4 December 2026 the Interior Ministry had not announced the application procedure, so wait for it before you transfer money.'],
+        ],
+        'faq_h' => 'Questions about eligibility',
+        'faq' => [
+            ['What is the minimum investment for Turkish citizenship in 2026?', '$400,000 in property, kept for 3 years with a no-sale annotation on the title deed, or $500,000 in a Turkish bank deposit, government bonds, real estate or venture capital fund shares or a private pension, also kept for 3 years. The property threshold rose from $250,000 to $400,000 on 13 June 2022 (Presidential Decision No. 5554) and has not changed since.'],
+            ['Does buying a $200,000 home give me a residence permit?', 'Yes, for homes acquired since 16 October 2023, in every city: the sale price on the title deed must be worth at least $200,000 at the Central Bank selling rate of the deed date. Homes bought between 26 April 2022 and 15 October 2023 are still judged by the old limits of $75,000 in metropolitan cities and $50,000 elsewhere. The address must also be open to new residence applications.'],
+            ['Can the $150,000 investor residence permit lead to Turkish citizenship?', 'No. Article 4 of Decision No. 11994 says permits issued under it are not assessed under Article 12 of the Turkish Citizenship Law, the article that covers citizenship by investment. For a passport through investment you still need $400,000 in property or $500,000 in deposits, bonds, fund shares or a private pension.'],
+            ['Is my family included?', 'For citizenship by investment, your spouse and children under 18 go into the same file at no extra investment. The investor residence permit also covers your spouse and minor children (Diken, 18 November 2026). Adult children are included only if they are dependent on you.'],
+        ],
+        'rel_h' => 'Related guides',
+        'rel' => [
+            ['/blog/turkish-citizenship-by-investment-2026/', 'Turkish citizenship by investment in 2026: the $400,000 property route step by step'],
+            ['/blog/turkey-residence-permit-150000-investor-2026/', 'The $150,000 investor residence permit compared with buying a home'],
+            ['/blog/buy-apartment-in-istanbul-as-a-foreigner/', 'How to buy an apartment in Istanbul as a foreigner: steps, costs and rules'],
+            ['/blog/closed-areas-residence-permit-istanbul/', 'Closed areas for residence permits in Istanbul: how to check an address'],
+            ['/blog/title-deed-fee-turkey/', 'Title deed fee in Turkey: the 4% fee and who pays it'],
+            ['/turkey-property-tax-calculator/', 'Property tax and title deed fee calculator'],
+        ],
+        'src_h' => 'Sources',
+        'src' => [
+            ['https://www.alomaliye.com/2022/05/13/turk-vatandasligi-kanunu-degisiklik-karar-sayisi-5554/', 'Presidential Decision No. 5554, Official Gazette No. 31834, 13 May 2022 (Turkish text via Alo Maliye)'],
+            ['https://spk.gov.tr/yatirimcilar/yabancilarin-yatirim-yapmak-suretiyle-istisnai-turk-vatandasligi-kazanimi', 'Capital Markets Board (SPK): citizenship through real estate or venture capital fund shares (in Turkish)'],
+            ['https://www.cumhuriyet.com.tr/ekonomi/yabanciya-konut-satisinda-bir-sinirlama-daha-2135461', 'Cumhuriyet, 30 October 2023: $200,000 residence threshold for homes acquired from 16 October 2023 (in Turkish)'],
+            ['https://www.diken.com.tr/yabanciya-yatirim-karsiligi-ikamet-150-bin-dolara-uc-200-bin-dolara-dort-yil/', 'Diken, 18 November 2026: Decision No. 11994 on investor residence permits (in Turkish)'],
+            ['https://www.gecmezhukuk.com/yabanci-yatirimci-ikamet-izni-11994/', 'Geçmez Hukuk, 19 November 2026: Decision No. 11994, Articles 3 to 5 (in Turkish)'],
+        ],
+        'src_note' => 'Rules checked on 4 December 2026. General information, not legal advice.',
         'crumb' => 'Citizenship check',
         'wa_text' => 'Hello Land Istanbul, I checked my eligibility for Turkish citizenship and would like advice.',
     ];
@@ -70,7 +112,7 @@ function le_t($lang) {
         'description' => 'أجب عن 4 أسئلة واعرف خلال 60 ثانية هل أنت مؤهل للجنسية التركية أو الإقامة عبر شراء عقار وفق قواعد 2026.',
         'tag' => 'اختبار مجاني · 60 ثانية',
         'h1' => 'هل أنت مؤهل للجنسية التركية؟',
-        'lead' => 'أجب عن أربعة أسئلة سريعة، وسترى المسار المناسب لميزانيتك (الجنسية أو الإقامة أو الاستثمار فقط) وما يجب التحقق منه قبل الشراء. وفق القواعد السارية في نوفمبر 2026.',
+        'lead' => 'أجب عن أربعة أسئلة سريعة، وسترى المسار المناسب لميزانيتك (الجنسية أو الإقامة أو الاستثمار فقط) وما يجب التحقق منه قبل الشراء. وفق القواعد السارية في 4 ديسمبر 2026.',
         'q' => [
             ['budget', 'ما ميزانيتك؟', [['lt150', 'أقل من 150,000 دولار'], ['150', '150,000 – 199,999 دولار'], ['200', '200,000 – 399,999 دولار'], ['400', '400,000 – 499,999 دولار'], ['500', '500,000 دولار أو أكثر']]],
             ['buy', 'ماذا تخطط أن تشتري؟', [['ready', 'شقة أو فيلا جاهزة'], ['offplan', 'وحدة قيد الإنشاء'], ['land', 'أرض'], ['commercial', 'محل أو مكتب'], ['unsure', 'لم أقرر بعد']]],
@@ -95,7 +137,7 @@ function le_t($lang) {
             'fam_kids' => 'يُدرج الزوج/الزوجة والأبناء دون 18 عاماً في الملف نفسه دون استثمار إضافي.',
             'fam_adult' => 'لا يُدرج الأبناء البالغون إلا إذا كانوا معالين، وإلا فيحتاجون إلى مسار خاص بهم.',
             'time' => 'خطّط لفترة من 6 إلى 12 شهراً من الشراء حتى الجواز في 2026.',
-            'res1' => 'منذ 16 أكتوبر 2023 تتطلب الإقامة عبر العقار منزلاً لا تقل قيمته عن 200 ألف دولار في أي مدينة.',
+            'res1' => 'منذ 16 أكتوبر 2023 تتطلب الإقامة عبر العقار منزلاً لا يقل سعر بيعه المسجّل في الطابو عن 200 ألف دولار، في أي مدينة.',
             'res2' => 'يجب أن يكون العقار سكنياً وأن تستخدمه بنفسك؛ العقار المؤجَّر لا يصلح أساساً للإقامة.',
             'res3' => 'الإقامة قصيرة الأمد وقابلة للتجديد، ويمكن لعائلتك التقديم معك. أما الجنسية عبر العقار فتبدأ من 400 ألف دولار.',
             'inv1' => 'شراء العقار يمنح الإقامة ابتداءً من 200 ألف دولار فقط، لذا يأتي مسار المستثمر أولاً بهذه الميزانية، ويمكن شراء منزل لاحقاً.',
@@ -116,6 +158,47 @@ function le_t($lang) {
         'facts_h' => 'حدود 2026 في لمحة',
         'facts' => [['400,000 $', 'الجنسية عبر العقار مع الاحتفاظ 3 سنوات'], ['500,000 $', 'الجنسية عبر وديعة أو سندات أو صناديق'], ['200,000 $', 'الإقامة عبر شراء عقار'], ['150,000 $', 'إقامة المستثمر الجديدة (ودائع، سندات، صناديق)']],
         'read' => 'اقرأ الدليل الكامل', 'guide_url' => '/blog/ar/turkish-citizenship-by-investment-2026/',
+        'rules_h' => 'القواعد التي تستند إليها نتيجتك',
+        'rules_p' => 'تطبّق كل نتيجة أعلاه هذه القواعد الأربع. المبالغ بالدولار الأمريكي أو ما يعادلها بعملة أجنبية أخرى، وفق الوضع في 4 ديسمبر 2026.',
+        'rules_cols' => ['المسار', 'الحد الأدنى', 'مدة الاحتفاظ أو مدة الإقامة', 'الأساس القانوني'],
+        'rules' => [
+            ['الجنسية التركية عبر العقار', '400,000 دولار، في عقار واحد أو عدة عقارات مجتمعة', '3 سنوات، مع شرح بعدم البيع على سند الملكية (الطابو)', 'المادة 20 من لائحة قانون الجنسية؛ رُفع المبلغ من 250,000 دولار بالقرار الرئاسي رقم 5554 (الجريدة الرسمية، 13 مايو 2022)، وهو ساري منذ 13 يونيو 2022'],
+            ['الجنسية التركية عبر وديعة بنكية أو سندات حكومية أو حصص صناديق أو نظام التقاعد الخاص', '500,000 دولار', '3 سنوات', 'المادة 20 من لائحة قانون الجنسية؛ حصص الصناديق وفق قواعد هيئة أسواق المال (SPK)؛ أُضيف مسار التقاعد الخاص بالقرار رقم 5554'],
+            ['الإقامة عبر شراء منزل', '200,000 دولار، تُحسب بسعر البيع المسجّل في الطابو', 'إقامة قصيرة الأمد؛ ويُطبَّق شرط 200,000 دولار نفسه عند التمديد', 'القانون رقم 6458، المادة 31(1)(j)؛ 200,000 دولار للمنازل المكتسبة منذ 16 أكتوبر 2023 (تعديل إدارة الهجرة، نُشر خبره في 30 أكتوبر 2023)'],
+            ['إقامة المستثمر دون شراء عقار', '150,000 دولار لإقامة 3 سنوات؛ 200,000 دولار لإقامة 5 سنوات', 'نصف مدة الإقامة على الأقل: 18 أو 30 شهراً', 'القرار الرئاسي رقم 11994 بتاريخ 17 نوفمبر 2026 (الجريدة الرسمية، 18 نوفمبر 2026)'],
+        ],
+        'ex_h' => 'ثلاث نتائج على سبيل المثال',
+        'ex_p' => 'حالات توضيحية وليست قصص عملاء: ما يظهره الاختبار لثلاث ميزانيات شائعة، ولماذا.',
+        'ex' => [
+            ['مثال 1: 420,000 دولار، شقة جاهزة، عائلة من أربعة أفراد', 'النتيجة: مسار الجنسية. الشقة الجاهزة المشتراة من مالك أو شركة تركية مؤهلة إذا بلغ كلٌّ من السعر المصرّح به والتقييم والمبلغ المحوَّل إلى الليرة في البنك (شهادة DAB) 400,000 دولار. يدخل الوالدان والطفلان دون 18 عاماً في ملف واحد، ويحمل سند الملكية شرحاً بعدم البيع لمدة 3 سنوات. وتُضاف رسوم الطابو بنسبة 4% من السعر المصرّح به، أي 16,800 دولار على 420,000 دولار، يدفع المشتري نصفها (2%) والبائع نصفها (2%) بحسب القانون.'],
+            ['مثال 2: 250,000 دولار، والرغبة في السكن في إسطنبول', 'النتيجة: إقامة عبر العقار، وليس الجنسية. المنزل المكتسب منذ 16 أكتوبر 2023 مؤهل إذا كان سعر البيع المسجّل في الطابو يعادل 200,000 دولار على الأقل بسعر صرف البيع لدى البنك المركزي في يوم التسجيل. تقرير التقييم لا يحل محل هذا السعر، لذا صرّح بالسعر الحقيقي. وتحقق أولاً من أن العنوان مفتوح لطلبات الإقامة الجديدة. البديل: 200,000 دولار في ودائع أو سندات أو حصص صناديق أو نظام التقاعد الخاص تمنحك إقامة مستثمر لمدة 5 سنوات دون شراء.'],
+            ['مثال 3: 170,000 دولار، ولا نية للشراء الآن', 'النتيجة: إقامة المستثمر. إيداع 150,000 دولار في بنك تركي أو في سندات حكومية أو حصص صناديق الاستثمار العقاري أو رأس المال المخاطر أو نظام التقاعد الخاص يمنح إقامة لمدة 3 سنوات، ويجب أن يبقى المبلغ 18 شهراً على الأقل. شراء منزل بهذه الميزانية لا يمنح إقامة، لأن مسار العقار يبدأ من 200,000 دولار. وحتى 4 ديسمبر 2026 لم تُعلن وزارة الداخلية إجراءات التقديم، فانتظرها قبل تحويل الأموال.'],
+        ],
+        'faq_h' => 'أسئلة حول الأهلية',
+        'faq' => [
+            ['ما الحد الأدنى للاستثمار للحصول على الجنسية التركية في 2026؟', '400,000 دولار في عقار يُحتفظ به 3 سنوات مع شرح بعدم البيع على سند الملكية، أو 500,000 دولار في وديعة لدى بنك تركي أو سندات حكومية أو حصص صناديق الاستثمار العقاري أو رأس المال المخاطر أو نظام التقاعد الخاص، يُحتفظ بها 3 سنوات أيضاً. ارتفع حد العقار من 250,000 إلى 400,000 دولار في 13 يونيو 2022 (القرار الرئاسي رقم 5554) ولم يتغير منذ ذلك الحين.'],
+            ['هل يمنحني شراء منزل بـ200,000 دولار إقامة في تركيا؟', 'نعم، للمنازل المكتسبة منذ 16 أكتوبر 2023 في جميع المدن: يجب أن يعادل سعر البيع المسجّل في الطابو 200,000 دولار على الأقل بسعر صرف البيع لدى البنك المركزي في يوم التسجيل. أما المنازل المشتراة بين 26 أبريل 2022 و15 أكتوبر 2023 فما زالت تُقيَّم بالحدود القديمة: 75,000 دولار في المدن الكبرى و50,000 دولار في غيرها. ويجب أيضاً أن يكون العنوان مفتوحاً لطلبات الإقامة الجديدة.'],
+            ['هل تؤدي إقامة المستثمر بـ150,000 دولار إلى الجنسية التركية؟', 'لا. تنص المادة 4 من القرار رقم 11994 على أن الإقامات الممنوحة بموجبه لا تُقيَّم في إطار المادة 12 من قانون الجنسية التركية، وهي المادة الخاصة بالجنسية عن طريق الاستثمار. وللحصول على الجواز عبر الاستثمار ما زلت بحاجة إلى 400,000 دولار في عقار أو 500,000 دولار في ودائع أو سندات أو حصص صناديق أو نظام التقاعد الخاص.'],
+            ['هل تُشمل عائلتي؟', 'في الجنسية عن طريق الاستثمار يدخل الزوج أو الزوجة والأبناء دون 18 عاماً في الملف نفسه دون استثمار إضافي. وتشمل إقامة المستثمر أيضاً الزوج أو الزوجة والأبناء القاصرين (موقع ديكن، 18 نوفمبر 2026). أما الأبناء البالغون فلا يُشملون إلا إذا كانوا معالين.'],
+        ],
+        'rel_h' => 'أدلة ذات صلة',
+        'rel' => [
+            ['/blog/ar/turkish-citizenship-by-investment-2026/', 'الجنسية التركية عن طريق الاستثمار في 2026: مسار العقار بقيمة 400 ألف دولار خطوة بخطوة'],
+            ['/blog/ar/turkey-residence-permit-150000-investor-2026/', 'إقامة المستثمر بـ150 ألف دولار مقارنةً بشراء منزل'],
+            ['/blog/ar/buy-apartment-in-istanbul-as-a-foreigner/', 'شراء شقة في إسطنبول للأجانب: الخطوات والتكاليف والقواعد'],
+            ['/blog/ar/closed-areas-residence-permit-istanbul/', 'المناطق المغلقة أمام الإقامة في إسطنبول: كيف تتحقق من العنوان'],
+            ['/blog/ar/title-deed-fee-turkey/', 'رسوم الطابو في تركيا: نسبة 4% ومن يدفعها'],
+            ['/turkey-property-tax-calculator/ar/', 'حاسبة ضريبة العقار ورسوم الطابو'],
+        ],
+        'src_h' => 'المصادر',
+        'src' => [
+            ['https://www.alomaliye.com/2022/05/13/turk-vatandasligi-kanunu-degisiklik-karar-sayisi-5554/', 'القرار الرئاسي رقم 5554، الجريدة الرسمية العدد 31834، 13 مايو 2022 (النص عبر موقع Alo Maliye، بالتركية)'],
+            ['https://spk.gov.tr/yatirimcilar/yabancilarin-yatirim-yapmak-suretiyle-istisnai-turk-vatandasligi-kazanimi', 'هيئة أسواق المال (SPK): الجنسية عبر حصص صناديق الاستثمار العقاري أو رأس المال المخاطر (بالتركية)'],
+            ['https://www.cumhuriyet.com.tr/ekonomi/yabanciya-konut-satisinda-bir-sinirlama-daha-2135461', 'جمهوريت، 30 أكتوبر 2023: حد 200,000 دولار للإقامة للمنازل المكتسبة منذ 16 أكتوبر 2023 (بالتركية)'],
+            ['https://www.diken.com.tr/yabanciya-yatirim-karsiligi-ikamet-150-bin-dolara-uc-200-bin-dolara-dort-yil/', 'ديكن، 18 نوفمبر 2026: القرار رقم 11994 بشأن إقامة المستثمرين (بالتركية)'],
+            ['https://www.gecmezhukuk.com/yabanci-yatirimci-ikamet-izni-11994/', 'مكتب Geçmez Hukuk، 19 نوفمبر 2026: القرار رقم 11994، المواد 3 إلى 5 (بالتركية)'],
+        ],
+        'src_note' => 'رُوجعت القواعد في 4 ديسمبر 2026. معلومات عامة وليست استشارة قانونية.',
         'crumb' => 'اختبار الأهلية',
         'wa_text' => 'مرحباً لاند إسطنبول، أجريت اختبار أهلية الجنسية التركية وأرغب في استشارة.',
     ];
@@ -124,7 +207,7 @@ function le_t($lang) {
         'description' => 'Ответьте на 4 вопроса и за 60 секунд узнайте, подходите ли вы для гражданства Турции или ВНЖ через покупку недвижимости по правилам 2026 года.',
         'tag' => 'Бесплатная проверка · 60 секунд',
         'h1' => 'Подходите ли вы для гражданства Турции?',
-        'lead' => 'Ответьте на четыре коротких вопроса и узнайте, какой путь подходит вашему бюджету (гражданство, ВНЖ или только инвестиция) и что проверить до покупки. По правилам, действующим в ноябре 2026 года.',
+        'lead' => 'Ответьте на четыре коротких вопроса и узнайте, какой путь подходит вашему бюджету (гражданство, ВНЖ или только инвестиция) и что проверить до покупки. По правилам, действующим на 4 декабря 2026 года.',
         'q' => [
             ['budget', 'Какой у вас бюджет?', [['lt150', 'До $150 000'], ['150', '$150 000 – $199 999'], ['200', '$200 000 – $399 999'], ['400', '$400 000 – $499 999'], ['500', '$500 000 и больше']]],
             ['buy', 'Что вы планируете купить?', [['ready', 'Готовую квартиру или виллу'], ['offplan', 'Объект на стадии строительства'], ['land', 'Землю'], ['commercial', 'Магазин или офис'], ['unsure', 'Ещё не решил(а)']]],
@@ -149,7 +232,7 @@ function le_t($lang) {
             'fam_kids' => 'Супруг(а) и дети до 18 лет включаются в то же досье без дополнительных инвестиций.',
             'fam_adult' => 'Взрослые дети включаются, только если находятся на вашем иждивении; иначе им нужен свой путь.',
             'time' => 'Закладывайте 6–12 месяцев от покупки до паспорта в 2026 году.',
-            'res1' => 'С 16 октября 2023 года для ВНЖ через недвижимость нужно жильё стоимостью не менее $200 000 в любом городе.',
+            'res1' => 'С 16 октября 2023 года для ВНЖ через недвижимость нужно жильё с ценой продажи в тапу не менее $200 000, в любом городе.',
             'res2' => 'Объект должен быть жилым и использоваться вами; сдаваемая в аренду недвижимость для ВНЖ не подходит.',
             'res3' => 'Это краткосрочный ВНЖ с продлением, семья может подать документы вместе с вами. Гражданство через недвижимость начинается с $400 000.',
             'inv1' => 'Покупка недвижимости даёт ВНЖ только от $200 000, поэтому при таком бюджете на первом месте путь инвестора; жильё можно купить позже.',
@@ -170,6 +253,47 @@ function le_t($lang) {
         'facts_h' => 'Пороги 2026 года коротко',
         'facts' => [['$400 000', 'Гражданство через недвижимость, владение 3 года'], ['$500 000', 'Гражданство через депозит, облигации или фонды'], ['$200 000', 'ВНЖ через недвижимость'], ['$150 000', 'Новый ВНЖ инвестора (депозиты, облигации, фонды)']],
         'read' => 'Читать полное руководство', 'guide_url' => '/blog/ru/turkish-citizenship-by-investment-2026/',
+        'rules_h' => 'Правила, на которых основан результат',
+        'rules_p' => 'Каждый результат выше опирается на эти четыре правила. Суммы указаны в долларах США или эквиваленте в другой иностранной валюте, по состоянию на 4 декабря 2026 года.',
+        'rules_cols' => ['Путь', 'Минимум', 'Срок владения или срок ВНЖ', 'Правовая основа'],
+        'rules' => [
+            ['Гражданство Турции через недвижимость', '$400 000 — один объект или несколько вместе', '3 года, запрет продажи отмечается в тапу', 'Регламент к Закону о гражданстве, ст. 20; порог повышен с $250 000 Указом президента № 5554 (Официальная газета от 13 мая 2022 г.), действует с 13 июня 2022 г.'],
+            ['Гражданство Турции через банковский депозит, гособлигации, паи фондов или частную пенсионную систему', '$500 000', '3 года', 'Регламент к Закону о гражданстве, ст. 20; паи фондов — по правилам Совета по рынкам капитала (SPK); пенсионный путь добавлен Указом № 5554'],
+            ['ВНЖ через покупку жилья', '$200 000 — считается по цене продажи, указанной в тапу', 'Краткосрочный ВНЖ; при продлении действует то же правило $200 000', 'Закон № 6458, ст. 31(1)(j); $200 000 для жилья, приобретённого с 16 октября 2023 г. (изменение Миграционной службы, сообщено 30 октября 2023 г.)'],
+            ['ВНЖ инвестора без покупки недвижимости', '$150 000 — ВНЖ на 3 года; $200 000 — на 5 лет', 'Не меньше половины срока ВНЖ: 18 или 30 месяцев', 'Указ президента № 11994 от 17 ноября 2026 г. (Официальная газета от 18 ноября 2026 г.)'],
+        ],
+        'ex_h' => 'Три примера результата',
+        'ex_p' => 'Условные случаи, а не истории клиентов: что покажет проверка для трёх типичных бюджетов и почему.',
+        'ex' => [
+            ['Пример 1: $420 000, готовая квартира, семья из четырёх человек', 'Результат: путь к гражданству. Готовая квартира, купленная у турецкого собственника или компании, подходит, если заявленная цена, оценка и сумма, конвертированная в банке (справка DAB), каждая достигает $400 000. Оба родителя и двое детей до 18 лет входят в одно досье, а в тапу вносится запрет продажи на 3 года. К этому добавляется сбор за тапу — 4% от заявленной цены, то есть $16 800 при $420 000; по закону 2% платит покупатель и 2% продавец.'],
+            ['Пример 2: $250 000, планы жить в Стамбуле', 'Результат: ВНЖ через недвижимость, но не гражданство. Жильё, приобретённое с 16 октября 2023 года, подходит, если цена продажи в тапу составляет не меньше $200 000 по курсу продажи Центробанка на дату регистрации. Отчёт об оценке эту цену не заменяет, поэтому указывайте реальную цену. Сначала проверьте, открыт ли адрес для новых заявлений на ВНЖ. Альтернатива: $200 000 на депозите, в облигациях, паях фондов или в частной пенсионной системе дают ВНЖ инвестора на 5 лет без покупки.'],
+            ['Пример 3: $170 000, покупать пока не планируете', 'Результат: ВНЖ инвестора. $150 000 на депозите в турецком банке, в гособлигациях, паях фондов недвижимости или венчурных фондов либо в частной пенсионной системе дают ВНЖ на 3 года; деньги должны оставаться на месте не меньше 18 месяцев. Покупка жилья с таким бюджетом ВНЖ не даёт: путь через недвижимость начинается с $200 000. На 4 декабря 2026 года МВД ещё не объявило порядок подачи заявлений, поэтому дождитесь его до перевода денег.'],
+        ],
+        'faq_h' => 'Вопросы о праве на гражданство и ВНЖ',
+        'faq' => [
+            ['Какова минимальная инвестиция для гражданства Турции в 2026 году?', '$400 000 в недвижимость с владением 3 года и отметкой о запрете продажи в тапу либо $500 000 на депозите в турецком банке, в гособлигациях, паях фондов недвижимости или венчурных фондов или в частной пенсионной системе — тоже на 3 года. Порог для недвижимости вырос с $250 000 до $400 000 13 июня 2022 года (Указ президента № 5554) и с тех пор не менялся.'],
+            ['Даёт ли покупка жилья за $200 000 право на ВНЖ в Турции?', 'Да, для жилья, приобретённого с 16 октября 2023 года, в любом городе: цена продажи в тапу должна составлять не меньше $200 000 по курсу продажи Центробанка на дату регистрации. Жильё, купленное с 26 апреля 2022 по 15 октября 2023 года, по-прежнему оценивается по старым порогам: $75 000 в мегаполисах и $50 000 в остальных городах. Кроме того, адрес должен быть открыт для новых заявлений на ВНЖ.'],
+            ['Ведёт ли ВНЖ инвестора за $150 000 к гражданству Турции?', 'Нет. Статья 4 Указа № 11994 устанавливает, что выданные по нему ВНЖ не рассматриваются по статье 12 Закона о гражданстве Турции — статье о гражданстве за инвестиции. Для паспорта через инвестиции по-прежнему нужны $400 000 в недвижимость или $500 000 в депозиты, облигации, паи фондов или частную пенсионную систему.'],
+            ['Включается ли моя семья?', 'При гражданстве за инвестиции супруг(а) и дети до 18 лет входят в то же досье без дополнительных вложений. ВНЖ инвестора также распространяется на супруга(у) и несовершеннолетних детей (Diken, 18 ноября 2026 года). Взрослые дети включаются, только если находятся на вашем иждивении.'],
+        ],
+        'rel_h' => 'Полезные материалы',
+        'rel' => [
+            ['/blog/ru/turkish-citizenship-by-investment-2026/', 'Гражданство Турции за инвестиции в 2026 году: путь через недвижимость за $400 000 шаг за шагом'],
+            ['/blog/ru/turkey-residence-permit-150000-investor-2026/', 'ВНЖ инвестора от $150 000 в сравнении с покупкой жилья'],
+            ['/blog/ru/buy-apartment-in-istanbul-as-a-foreigner/', 'Как купить квартиру в Стамбуле иностранцу: шаги, расходы и правила'],
+            ['/blog/ru/closed-areas-residence-permit-istanbul/', 'Закрытые районы для ВНЖ в Стамбуле: как проверить адрес'],
+            ['/blog/ru/title-deed-fee-turkey/', 'Сбор за ТАПУ в Турции: 4% и кто платит'],
+            ['/turkey-property-tax-calculator/ru/', 'Калькулятор налога на недвижимость и сбора за ТАПУ'],
+        ],
+        'src_h' => 'Источники',
+        'src' => [
+            ['https://www.alomaliye.com/2022/05/13/turk-vatandasligi-kanunu-degisiklik-karar-sayisi-5554/', 'Указ президента № 5554, Официальная газета № 31834 от 13 мая 2022 г. (текст на сайте Alo Maliye, на турецком)'],
+            ['https://spk.gov.tr/yatirimcilar/yabancilarin-yatirim-yapmak-suretiyle-istisnai-turk-vatandasligi-kazanimi', 'Совет по рынкам капитала (SPK): гражданство через паи фондов недвижимости или венчурных фондов (на турецком)'],
+            ['https://www.cumhuriyet.com.tr/ekonomi/yabanciya-konut-satisinda-bir-sinirlama-daha-2135461', 'Cumhuriyet, 30 октября 2023 г.: порог $200 000 для ВНЖ по жилью, приобретённому с 16 октября 2023 г. (на турецком)'],
+            ['https://www.diken.com.tr/yabanciya-yatirim-karsiligi-ikamet-150-bin-dolara-uc-200-bin-dolara-dort-yil/', 'Diken, 18 ноября 2026 г.: Указ № 11994 о ВНЖ для инвесторов (на турецком)'],
+            ['https://www.gecmezhukuk.com/yabanci-yatirimci-ikamet-izni-11994/', 'Geçmez Hukuk, 19 ноября 2026 г.: Указ № 11994, статьи 3–5 (на турецком)'],
+        ],
+        'src_note' => 'Правила проверены 4 декабря 2026 года. Общая информация, а не юридическая консультация.',
         'crumb' => 'Проверка права',
         'wa_text' => 'Здравствуйте, Land Istanbul! Я прошёл(ла) проверку права на гражданство Турции и хочу получить консультацию.',
     ];
@@ -182,6 +306,9 @@ function build_eligibility_page_html($lang) {
     $url = le_url($lang);
     $alternates = ['en' => le_url('en'), 'ar' => le_url('ar'), 'ru' => le_url('ru')];
     $wa = 'https://wa.me/' . WHATSAPP_NUMBER . '?text=' . rawurlencode($t['wa_text']);
+    $h = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
+    $faq = [];
+    foreach ($t['faq'] as $f) $faq[] = ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]];
     $schema = json_encode(['@context' => 'https://schema.org', '@graph' => [
         ['@type' => 'WebApplication', 'name' => $t['h1'], 'description' => $t['description'], 'url' => $url, 'inLanguage' => $lang,
          'applicationCategory' => 'UtilitiesApplication', 'operatingSystem' => 'All', 'isAccessibleForFree' => true,
@@ -190,7 +317,8 @@ function build_eligibility_page_html($lang) {
         ['@type' => 'BreadcrumbList', 'itemListElement' => [
             ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
             ['@type' => 'ListItem', 'position' => 2, 'name' => $t['crumb'], 'item' => $url]]],
-    ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        ['@type' => 'FAQPage', 'mainEntity' => $faq],
+    ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
 
     $html = page_head($t['seo_title'] . ' | Land Istanbul', $t['description'], $url, SITE_URL . '/og-image.png', [
         'lang' => $lang, 'alternates' => $alternates, 'type' => 'website',
@@ -233,6 +361,31 @@ function build_eligibility_page_html($lang) {
     $html .= '<section class="lv-band"><div class="lv-wrap"><h2>' . htmlspecialchars($t['facts_h']) . '</h2><div class="le-facts">';
     foreach ($t['facts'] as $f) $html .= '<div><b dir="ltr">' . htmlspecialchars($f[0]) . '</b><span>' . htmlspecialchars($f[1]) . '</span></div>';
     $html .= '</div><a class="lv-taxlink" href="' . htmlspecialchars($t['guide_url']) . '">' . htmlspecialchars($t['read']) . ' →</a></div></section>';
+
+    // rules behind the result (static, crawlable, sourced)
+    $html .= '<section class="pt-ex le-rules" id="rules"><div class="lv-wrap"><h2>' . $h($t['rules_h']) . '</h2><p>' . $h($t['rules_p']) . '</p><div class="le-table"><table><thead><tr>';
+    foreach ($t['rules_cols'] as $c) $html .= '<th scope="col">' . $h($c) . '</th>';
+    $html .= '</tr></thead><tbody>';
+    foreach ($t['rules'] as $r) {
+        $html .= '<tr><th scope="row">' . $h($r[0]) . '</th>';
+        for ($k = 1; $k < count($r); $k++) $html .= '<td data-label="' . $h($t['rules_cols'][$k]) . '">' . $h($r[$k]) . '</td>';
+        $html .= '</tr>';
+    }
+    $html .= '</tbody></table></div></div></section>';
+
+    // worked examples (illustrative, labelled as examples)
+    $html .= '<section class="pt-ex le-ex" id="examples"><div class="lv-wrap"><h2>' . $h($t['ex_h']) . '</h2><p>' . $h($t['ex_p']) . '</p>';
+    foreach ($t['ex'] as $e) $html .= '<div class="pt-ex-dkv"><h3>' . $h($e[0]) . '</h3><p>' . $h($e[1]) . '</p></div>';
+    $html .= '</div></section>';
+
+    // FAQ (visible, matches schema), related guides, sources
+    $html .= '<section class="pt-faq"><div class="lv-wrap"><h2>' . $h($t['faq_h']) . '</h2>';
+    foreach ($t['faq'] as $f) $html .= '<details><summary>' . $h($f[0]) . '</summary><p>' . $h($f[1]) . '</p></details>';
+    $html .= '<div class="pt-rel"><h3>' . $h($t['rel_h']) . '</h3><ul>';
+    foreach ($t['rel'] as $r) $html .= '<li><a href="' . $h($r[0]) . '">' . $h($r[1]) . '</a></li>';
+    $html .= '</ul></div><div class="pt-src le-src"><b>' . $h($t['src_h']) . '</b><ul>';
+    foreach ($t['src'] as $s) $html .= '<li><a href="' . $h($s[0]) . '" target="_blank" rel="noopener">' . $h($s[1]) . '</a></li>';
+    $html .= '</ul><p>' . $h($t['src_note']) . '</p></div></div></section>';
     $html .= '</main>';
     $html .= '<script>window.LE_T=' . json_encode($t['r'] + ['q' => $t['q']], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . ';</script>';
     $html .= '<script>' . le_js() . '</script>';

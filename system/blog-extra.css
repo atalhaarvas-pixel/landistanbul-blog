@@ -395,6 +395,26 @@
 .pt-rel ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .pt-rel a { color: #c50000; font-weight: 700; }
 .lang-ar .pt-ex h2, .lang-ar .pt-rel h3 { text-transform: none; letter-spacing: 0; line-height: 1.35; }
+/* Eligibility page: rules table, examples, sources */
+.le-rules { padding-top: 50px; }
+.le-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.le-table table { min-width: 640px; }
+.pt-ex th { padding: 11px 14px; border-bottom: 1px solid #eee; text-align: start; vertical-align: top; line-height: 1.4; }
+.pt-ex thead th { background: #171717; color: #fff; font-weight: 800; }
+.le-rules td { vertical-align: top; }
+.pt-ex-dkv h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 800; line-height: 1.35; }
+.pt-ex-dkv p { margin: 0; }
+.le-src ul { margin: 6px 0 8px; padding-inline-start: 18px; line-height: 1.6; }
+.le-src a { color: #777; text-decoration: underline; }
+.le-src p { margin: 0; }
+@media (max-width: 640px) {
+  .le-table table { min-width: 0; }
+  .le-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .le-table tr, .le-table th, .le-table td { display: block; }
+  .le-table tbody th { background: #171717; color: #fff; }
+  .le-table td { border-bottom: 1px solid #eee; }
+  .le-table td::before { content: attr(data-label); display: block; font-size: .78rem; font-weight: 800; letter-spacing: .03em; color: #777; margin-bottom: 2px; }
+}
 @media (max-width: 860px) { .pt-ex-grid { grid-template-columns: 1fr; } }
 
 /* About us + editorial policy page */
