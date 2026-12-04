@@ -189,3 +189,31 @@
   - Next runs: TÜİK November house sales (mid-Dec) for the pillar's market line; spokes *tax number Turkey foreigner*
     and *earthquake-safe apartment Istanbul*; Secure Payment mandatory date (Yeni Asır 30 Nov still calls it mandatory,
     the ministry says optional).
+- 2026-12-04 (afternoon run, commit 4286d0a, pushed; **NOT deployed**: the Hostinger connector refused the connection twice
+  (sign-in needs to be renewed by the owner in the claude.ai connector settings), so `hosting_git_deploy-website-repository`
+  could not be called and `_private/autoblog-status.json` could not be read. The next successful deploy (morning run or the
+  owner) installs this commit): jobs 3 + 2 + 1 (fact fix).
+  - `/turkish-citizenship-eligibility/` (EN/AR/RU; was ~227 words, now ~1,100): static rules table (route / minimum / holding
+    period or term / legal basis), three labelled example results ($420k family, $250k home, $170k investor), 4 visible FAQ
+    with FAQPage schema, related guides (citizenship, $150k permit, apartment pillar, closed areas, title deed fee, property
+    tax calculator) and dated sources; lead now "rules in force on 4 December 2026". Table stacks into cards on phones
+    (screenshots 390/1280 px, no horizontal page scroll). Facts: Decision 5554 (12 May 2022, RG 13 May 2022 No. 31834:
+    Art. 20(2)(b) 250,000 → 400,000, in force one month later; new $500k private pension route; text via Alo Maliye);
+    SPK page ($500k fund shares, 3 years); $200k residence for homes acquired since 16 Oct 2023, all cities, judged on the
+    title deed sale price at the CBRT selling rate of the deed date, valuation report not accepted, 26 Apr 2022–15 Oct 2023
+    purchases keep $75k/$50k (Göç İdaresi change via Cumhuriyet, Yeni Şafak, Politikam, all 30 Oct 2023, quoting Dr. Mustafa
+    Koçak); Decision 11994 ($150k → 3 yrs, $200k → 5 yrs, half the term, spouse + minor children, Art. 4 excludes Art. 12 of
+    Law 5901; Diken 18 Nov, Geçmez Hukuk 19 Nov 2026; Diken's headline says "dört yıl" but its body says five).
+    Resmî Gazete PDF and TKGM citizenship guide could not be fetched today.
+  - News checks: no Interior Ministry procedure for Decision 11994 found (Müşavirler Kulübü page updated 4 Dec still says
+    "beklenmektedir"); no mandatory date for the Secure Payment System (only older "1 Aralık'ta zorunlu" articles).
+  - Fact fix (wording only, no `updated` bump): Saudi guide (EN/AR/RU) said the valuation report evidences the $200,000
+    residence threshold, and the closed-areas guide said "check the valuation" → the title deed sale price counts (sources
+    above); Cumhuriyet added to both posts' sources.
+  - Internal links to the 4 Dec apartment pillar (had 2 incoming): citizenship-2026 ("Choosing the right property"),
+    $150k permit ("Which route fits you?"), Iraqi (money steps), Saudi (purchase steps) (EN/AR/RU, no `updated` bump),
+    the eligibility page and the homepage FAQ "Can foreigners buy property in Turkey?". Mock build: 33 pages link to it.
+  - Mock installer run outside the repo (IndexNow disabled in the copy): ok, 48 pages, 0 missing internal links on the
+    eligibility pages, JSON-LD parses.
+  - Next runs: deploy this commit if the morning run has not; Decision 11994 procedure; TÜİK November house sales (mid-Dec);
+    shorter tool-page titles; refresh buy-land guide (26 Nov).
