@@ -19,8 +19,8 @@ Rules for picking the next topic:
 Each money page needs 4–6 supporting articles that link to it and to each other. Published → planned (next picks first).
 
 - **Citizenship** — money page: `/blog/turkish-citizenship-by-investment-2026/` + eligibility check.
-  Published: residence $150k, citizenship revoked. Next: *Turkish citizenship valuation report 2026* (SPK firms, Web Tapu),
-  off-plan for citizenship, selling after the 3-year lock, bank deposit vs property.
+  Published: residence $150k, citizenship revoked, valuation report (2026-12-05). Next: off-plan for citizenship,
+  selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
 - **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas. Next: *tax number Turkey foreigner*, earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
@@ -58,7 +58,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
 - [x] apartment — Title deed fee in Turkey 2026–2027: 4%, the minimum base (emlak vergisi değeri), Law 7566 penalty and who pays — *title deed fee in Turkey* (2026-11-30)
 - [ ] apartment — Getting a Turkish tax number and bank account as a foreign buyer — *tax number Turkey foreigner*
-- [ ] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu, 12-month validity — *Turkish citizenship valuation report*
+- [x] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu (owner orders it), 12-month validity, price/DAB/TTB test, off-plan permit-age limits, GYO/KAP rule — *Turkish citizenship valuation report* (2026-12-05)
 - [x] citizenship — (news) Closed areas for residence permits in Istanbul: the June 2026 reopening (no official list; Fatih/Esenyurt disputed), how to check an address — *closed areas residence permit Istanbul* (2026-12-01)
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
 - [ ] apartment — Buying property in Istanbul remotely with a power of attorney — *buy property in Turkey remotely*

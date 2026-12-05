@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1107,7 +1107,131 @@ def style_floorplan(p, rng, W=1600, H=900):
     return finish(base.convert("RGB"), W, H)
 
 
+def style_appraisal(p, rng, W=1600, H=900):
+    """A property valuation report on a desk: photo of the house, comparable-sales bars with a threshold line,
+    three signature lines, an official round stamp, a tape measure and coin stacks
+    (valuation reports, appraisal, pricing and investment-confirmation posts)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    deco_circles(d, W, H, p, rng, 4)
+    base = img.convert("RGBA")
+    dark_bg = sum(p["bg"]) < 400
+    flip = rng.random() < 0.5
+    gold, gold_d = (232, 190, 96), (190, 146, 60)
+
+    # coin stacks (behind the report)
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    cdr = ImageDraw.Draw(lay)
+    sx = 1180 if not flip else 150
+    for i, n in enumerate((7, 11, 5)):
+        x0 = sx + i * 96
+        for k in range(n):
+            y = 760 - k * 22
+            cdr.ellipse([x0 * S, (y - 2) * S, (x0 + 86) * S, (y + 26) * S], fill=gold_d)
+            cdr.ellipse([x0 * S, (y - 10) * S, (x0 + 86) * S, (y + 18) * S], fill=gold)
+        top = 760 - (n - 1) * 22
+        cdr.ellipse([(x0 + 14) * S, (top - 5) * S, (x0 + 72) * S, (top + 13) * S], outline=gold_d, width=3 * S)
+    soft_shadow(base, lay, (10, 12), 10, 80)
+
+    # the report sheet
+    rx0 = 380 if not flip else 560
+    rx1, ry0, ry1 = rx0 + 660, 70, 840
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    paper = p["light"]
+    ink = p["ink"]
+    faint = mix(paper, ink, 0.16)
+    rrect(ld, [rx0 * S, ry0 * S, rx1 * S, ry1 * S], 12 * S, fill=paper)
+    head = p["c"] if not dark_bg else p["bg2"]
+    if sum(head) > 600:
+        head = p["b"]
+    rrect(ld, [rx0 * S, ry0 * S, rx1 * S, (ry0 + 92) * S], 12 * S, fill=head)
+    ld.rectangle([rx0 * S, (ry0 + 60) * S, rx1 * S, (ry0 + 92) * S], fill=head)
+    ld.rounded_rectangle([(rx0 + 36) * S, (ry0 + 30) * S, (rx0 + 330) * S, (ry0 + 56) * S], radius=10 * S, fill=mix(head, paper, 0.75))
+    ld.rectangle([(rx1 - 110) * S, (ry0 + 26) * S, (rx1 - 36) * S, (ry0 + 62) * S], fill=RED)
+    # photo of the property
+    fx0, fy0, fx1, fy1 = rx0 + 36, ry0 + 124, rx0 + 336, ry0 + 344
+    vgrad(ld, [fx0 * S, fy0 * S, fx1 * S, fy1 * S], mix(p["b"], paper, 0.35), mix(p["b"], paper, 0.7))
+    ld.rectangle([fx0 * S, (fy1 - 40) * S, fx1 * S, fy1 * S], fill=mix(p["c"], (90, 140, 90), 0.5))
+    hx0, hy0, hx1 = fx0 + 70, fy0 + 92, fx0 + 230
+    ld.rectangle([hx0 * S, hy0 * S, hx1 * S, (fy1 - 30) * S], fill=p["a"])
+    ld.polygon([((hx0 - 22) * S, hy0 * S), ((hx0 + hx1) / 2 * S, (fy0 + 26) * S), ((hx1 + 22) * S, hy0 * S)], fill=ink)
+    for wx in (hx0 + 20, hx0 + 96):
+        for wy in (hy0 + 18, hy0 + 62):
+            ld.rectangle([wx * S, wy * S, (wx + 34) * S, (wy + 28) * S], fill=mix(p["light"], (120, 170, 210), 0.5))
+    ld.rectangle([(hx0 + 62) * S, (fy1 - 78) * S, (hx0 + 92) * S, (fy1 - 30) * S], fill=shade(p["a"], 0.6))
+    ld.rectangle([fx0 * S, fy0 * S, fx1 * S, fy1 * S], outline=faint, width=3 * S)
+    # text lines beside the photo
+    for k in range(6):
+        y = fy0 + 8 + k * 38
+        w = rng.randint(170, 250) if k else 150
+        ld.rounded_rectangle([(fx1 + 30) * S, y * S, (fx1 + 30 + w) * S, (y + 16) * S], radius=7 * S,
+                             fill=mix(paper, ink, 0.55 if k == 0 else 0.2))
+    # comparable sales bars with a threshold line
+    cx0, cy0, cx1, cy1 = rx0 + 36, ry0 + 390, rx1 - 36, ry0 + 600
+    ld.rectangle([cx0 * S, cy0 * S, cx1 * S, cy1 * S], fill=mix(paper, p["bg2"], 0.12))
+    n = 6
+    bw = (cx1 - cx0 - 60) / n
+    hi = rng.randrange(1, n - 1)
+    for i in range(n):
+        h = rng.uniform(0.45, 0.8) * (cy1 - cy0 - 40) if i != hi else 0.9 * (cy1 - cy0 - 40)
+        x = cx0 + 30 + i * bw
+        col = RED if i == hi else mix(p["b"] if not dark_bg else p["c"], ink, 0.25)
+        ld.rectangle([(x + 10) * S, (cy1 - h) * S, (x + bw - 10) * S, cy1 * S], fill=col)
+    ty = cy0 + 0.3 * (cy1 - cy0)
+    x = cx0 + 10
+    while x < cx1 - 10:
+        ld.line([(x * S, ty * S), (min(x + 22, cx1 - 10) * S, ty * S)], fill=ink, width=4 * S)
+        x += 36
+    ld.line([(cx0 * S, cy1 * S), (cx1 * S, cy1 * S)], fill=ink, width=3 * S)
+    # three signatures at the bottom
+    for i in range(3):
+        sx0 = rx0 + 50 + i * 200
+        sy = ry1 - 92
+        pts = []
+        for t in range(16):
+            pts.append(((sx0 + t * 9) * S, (sy + 14 * math.sin(t * rng.uniform(0.8, 1.3)) - t * 1.2) * S))
+        ld.line(pts, fill=mix(ink, p["glass"], 0.4), width=4 * S, joint="curve")
+        ld.line([(sx0 * S, (sy + 34) * S), ((sx0 + 150) * S, (sy + 34) * S)], fill=faint, width=3 * S)
+    lay = lay.rotate(rng.uniform(-3.5, 3.5), resample=Image.BICUBIC, center=((rx0 + rx1) / 2 * S, (ry0 + ry1) / 2 * S))
+    soft_shadow(base, lay, (18, 24), 22, 110)
+
+    # official round stamp over the corner
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(lay)
+    stx = rx1 - 40 if not flip else rx0 + 40
+    sty, r = ry1 - 230, 112
+    sd.ellipse([(stx - r) * S, (sty - r) * S, (stx + r) * S, (sty + r) * S], outline=RED + (230,), width=14 * S)
+    sd.ellipse([(stx - r + 26) * S, (sty - r + 26) * S, (stx + r - 26) * S, (sty + r - 26) * S], outline=RED + (210,), width=5 * S)
+    for a in range(0, 360, 24):
+        ax = stx + (r - 13) * math.cos(math.radians(a))
+        ay = sty + (r - 13) * math.sin(math.radians(a))
+        sd.ellipse([(ax - 3) * S, (ay - 3) * S, (ax + 3) * S, (ay + 3) * S], fill=(255, 255, 255, 160))
+    sd.line([((stx - 42) * S, (sty + 2) * S), ((stx - 10) * S, (sty + 34) * S), ((stx + 48) * S, (sty - 30) * S)],
+            fill=RED + (235,), width=16 * S, joint="curve")
+    lay = lay.rotate(rng.uniform(-18, 18), resample=Image.BICUBIC, center=(stx * S, sty * S))
+    base.paste(lay, (0, 0), lay)
+
+    # tape measure across the bottom
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    td = ImageDraw.Draw(lay)
+    yel, yel_d = (246, 202, 52), (196, 150, 20)
+    tx0 = 150 if not flip else 1000
+    tw, ty0 = 520, 790
+    td.rectangle([tx0 * S, ty0 * S, (tx0 + tw) * S, (ty0 + 46) * S], fill=yel)
+    for k in range(0, tw, 13):
+        h = 22 if k % 65 == 0 else 11
+        td.line([((tx0 + k) * S, ty0 * S), ((tx0 + k) * S, (ty0 + h) * S)], fill=ink, width=2 * S)
+    td.rectangle([(tx0 + tw - 8) * S, (ty0 - 6) * S, (tx0 + tw + 6) * S, (ty0 + 52) * S], fill=yel_d)
+    cxm = tx0 - 10 if not flip else tx0 + tw + 70
+    rrect(td, [(cxm - 80) * S, (ty0 - 70) * S, (cxm + 60) * S, (ty0 + 66) * S], 34 * S, fill=mix(p["c"], ink, 0.35) if not dark_bg else mix(p["a"], ink, 0.3))
+    td.ellipse([(cxm - 40) * S, (ty0 - 32) * S, (cxm + 22) * S, (ty0 + 30) * S], fill=yel_d)
+    soft_shadow(base, lay, (10, 12), 10, 90)
+    return finish(base.convert("RGB"), W, H)
+
+
 STYLES = {
+    "appraisal": style_appraisal,
     "floorplan": style_floorplan,
     "passport": style_passport,
     "facade": style_facade,
