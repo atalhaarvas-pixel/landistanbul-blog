@@ -220,3 +220,34 @@
   selected; the site is verified by the homepage meta tag, no DNS TXT, so properties are URL-prefix). Owner then got the
   sitemap read with **83 pages discovered**, which matches the live sitemap exactly (83 URLs, all https://landistanbul.com/).
   Advised: use the https://landistanbul.com/ property for URL inspection; request indexing ~10 money pages a day.
+- 2026-12-05 (afternoon run, commit c2d257d, deployed, status ok, errors [], IndexNow 20 URLs (HTTP 200); live
+  `/turkey-property-tax-calculator/` title checked): jobs 1 + 2 + 3 (titles).
+  - Intent check: "buy land in Istanbul as a foreigner" / "can foreigners buy land in Turkey 2026" / SERP = generic
+    guides (globalpropertyguide, Mondaq, Wise 31 Mar 2026, globalcitizensolutions, law-firm blogs, gov.uk), no tool /
+    winnable yes with current sourced rules / refresh `/blog/buy-land-in-istanbul/` (no new URL). Wise covers land
+    tax, financing, prices, building on your land; we added land tax (no prices: nothing sourced).
+  - Buy-land refresh (EN/AR/RU, `updated` → 2026-12-05: real changes): costs table said the Secure Payment fee was
+    "still to be announced" → ₺600 per sale under TKGM's guide, system optional in its first phase (Onedio 30 Nov,
+    AA/Memurlar 30 Nov 2026); rules-table payment row said "through the Secure Payment System" → optional + fee;
+    annual property tax on land 0.6% arsa / 0.2% arazi inside metropolitan municipalities, 0.3% / 0.1% elsewhere
+    (PwC Türkiye "2026 Emlak Vergisi Oranları", released 18 Feb 2026) with link to `/turkey-property-tax-calculator/`
+    (the post had no link to it) + note that a plot pays 3× a home's rate; new FAQ "How much property tax do you pay
+    on land in Istanbul?"; residence paragraph: $200,000 title-deed-price rule for homes bought since 16 Oct 2023
+    (Cumhuriyet 30 Oct 2023) and the $400,000 deed price / payments / valuation test for citizenship, linking the
+    apartment pillar and the valuation report guide; link to the sell pillar; "as of November" → December;
+    descriptions 152–157 chars. Not added (could not verify): which nationalities cannot buy, Zoning Law Art. 21
+    building-permit wording (mevzuat.gov.tr not fetchable), any district where the 10% foreign cap is full.
+  - Internal links to the 5 Dec valuation report guide (had 1 incoming, from citizenship-2026): title deed fee,
+    citizenship revoked, apartment pillar (EN/AR/RU, wording only, no `updated` bump), buy-land, and the eligibility
+    page related guides. Mock build: 33 pages link to it.
+  - Tool-page titles ≤ 60 chars (were 65–71, brand or keywords cut in results): `/tax-calculator/` EN/RU dropped the
+    " | Land Istanbul" suffix (taxcalc.php builds its own <title>, so page_head's auto-drop never applied);
+    `/turkey-property-tax-calculator/` EN "…Annual Tax & Deed Fees", RU now leads with "Налог на недвижимость в Турции
+    2026"; `/free-property-valuation/ru/` shortened. AR titles left (58–62 chars, narrow glyphs).
+  - News checks: Secure Payment still optional (no ministry/TKGM date; Milli Gazete 1 Dec quotes a private expert
+    calling it mandatory — not official, ignored); no Interior Ministry procedure for Decision 11994 found.
+  - Mock installer run outside the repo (new mock in /home/claude/mock, IndexNow disabled in the copy): ok, 82 pages,
+    0 new broken internal links (only the 2 old admin posts that exist live), all JSON-LD parses.
+  - Next runs: Monday 7 Dec technical check + GBP post for the week of 7 Dec; refresh Esenyurt selling guide (26 Nov)
+    and Saudi guide (27 Nov) next; TÜİK November house sales (mid-Dec); Decision 11994 procedure; Secure Payment
+    mandatory date.
