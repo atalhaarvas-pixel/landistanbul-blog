@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-05",
+  "slug": "kuwait-buyers-guide",
+  "pillar": "country-guide",
+  "topic": "Buying property in Türkiye from Kuwait: Article 11 of Kuwait's Nationality Law (voluntary foreign nationality without authorization = loss of Kuwaiti citizenship), Decree-Law No. 52 of 2026 (published 13 Apr 2026; naturalised citizens must renounce other nationality within 3 months, Art. 11 bis), 36 citizenships revoked in one April 2026 decision under the dual-nationality rule; what still works: buying (up to 30 ha), owner residence permit (Law 6458), investor permit $150K/3 yrs and $200K/5 yrs in deposits, bonds or funds (RG 33434, 18 Nov 2026); checklist",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "Country guide · Kuwait · Dec 2026",
+      "title": "Kuwaiti?\nA Turkish\npassport can\ncost you *yours*",
+      "lead": "Read this before you buy in Türkiye for citizenship.",
+      "chips": [
+        "Article 11",
+        "Decree-Law 52/2026",
+        "What still works"
+      ],
+      "say": "Kuwaiti, and thinking of buying in Türkiye? A Turkish passport could cost you your Kuwaiti one."
+    },
+    {
+      "type": "bignum",
+      "kick": "Kuwait's Nationality Law",
+      "big": "Art. 11",
+      "lead": "**A Kuwaiti who voluntarily takes a foreign nationality without authorization loses Kuwaiti citizenship.**",
+      "rows": [
+        {
+          "icon": "§",
+          "style": "k",
+          "text": "Amiri Decree No. 15 of 1959",
+          "sub": "Kuwait's Nationality Law"
+        },
+        {
+          "icon": "!",
+          "text": "Still applies after the 2026 changes",
+          "sub": "Revised Article 11"
+        }
+      ],
+      "note": "Source: Arab Times (22 Apr 2026); Wego (15 Apr 2026).",
+      "say": "Under Article eleven of Kuwait's nationality law, a Kuwaiti who voluntarily takes another nationality without authorization loses Kuwaiti citizenship."
+    },
+    {
+      "type": "bignum",
+      "theme": "dark",
+      "kick": "New in 2026 · Decree-Law No. 52",
+      "big": "3 months",
+      "lead": "**Naturalised Kuwaitis must give up any other nationality within 3 months.**",
+      "rows": [
+        {
+          "icon": "13",
+          "style": "k",
+          "text": "Published 13 April 2026",
+          "sub": "In force the same day"
+        },
+        {
+          "icon": "✗",
+          "style": "no",
+          "text": "Miss it: naturalisation void",
+          "sub": "From the date it was granted"
+        }
+      ],
+      "note": "Source: KPMG GMS Flash Alert 2026-111 (23 Apr 2026).",
+      "say": "And since April twenty twenty-six, naturalised Kuwaitis must give up any other nationality within three months."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "It is enforced",
+      "title": "36 people\nlost Kuwaiti\ncitizenship in\none decision.",
+      "size": 88,
+      "lead": "April 2026. The decision cited Article 11, the dual-nationality rule.",
+      "huge": "36",
+      "huge_label": "citizenships\nrevoked",
+      "say": "In one decision in April, thirty-six people lost Kuwaiti citizenship under this rule.",
+      "note": "Source: Arab Times, 22 Apr 2026."
+    },
+    {
+      "type": "grid",
+      "kick": "So what still works?",
+      "title": "Buy for the home,\nnot the passport",
+      "cards": [
+        {
+          "title": "Buy a home",
+          "sub": "Foreigners can buy where private property is allowed, up to 30 ha"
+        },
+        {
+          "title": "Owner residence",
+          "sub": "Renewable short-term permit if conditions are met (Law 6458)"
+        },
+        {
+          "title": "$150K → 3 years",
+          "sub": "Investor permit: deposit, bonds or funds, not property"
+        },
+        {
+          "title": "$200K → 5 years",
+          "sub": "Same route; keep it for at least half the term"
+        }
+      ],
+      "note": "Source: Invest in Türkiye (Aug 2026); Official Gazette 33434 (18 Nov 2026).",
+      "say": "What still works: buy the home to live in, get an owner's residence permit, or an investor permit from one hundred and fifty thousand dollars."
+    },
+    {
+      "type": "list",
+      "kick": "Before you pay",
+      "title": "Do this",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Ask the Kuwaiti authorities first",
+          "sub": "Before any second-nationality step"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Plan for residence, not a passport",
+          "sub": "Unless Kuwait authorises it"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check the title deed first",
+          "sub": "Owner, debts, liens, permits"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Pay by bank, never in cash",
+          "sub": "Keep every receipt"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Ask for the broker's licence",
+          "sub": "Ours: no. 3408945"
+        }
+      ],
+      "say": "Before you pay: ask the Kuwaiti authorities first, plan for residence, check the title deed, and pay by bank."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "From Kuwait to Istanbul",
+      "title": "A home in\n*Istanbul*,\nyour passport\nsafe",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "ع",
+          "text": "Guide in Arabic and English"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"KUWAIT\"*",
+      "sources": [
+        "KPMG (23 Apr 2026); Arab Times (22 Apr 2026); Wego (15 Apr 2026)",
+        "Official Gazette 33434 (18 Nov 2026)",
+        "Invest in Türkiye (Aug 2026)"
+      ],
+      "say": "Save this, and send us a DM with the word Kuwait for our guide in Arabic and English."
+    }
+  ],
+  "caption_instagram": "Kuwaiti? A Turkish passport can cost you yours. 🇰🇼🛂\n\n⚠️ Kuwait's Nationality Law, Article 11: a Kuwaiti who voluntarily takes a foreign nationality without authorization loses Kuwaiti citizenship (Amiri Decree No. 15 of 1959)\n⚠️ Decree-Law No. 52 of 2026 (published 13 April 2026): naturalised Kuwaitis must give up any other nationality within 3 months, or the naturalisation is void\n⚠️ It is enforced: in one April 2026 decision, 36 people lost Kuwaiti citizenship under the dual-nationality rule\n✅ What still works in Türkiye: buy a home where private property is allowed (up to 30 ha per person); property owners can get a renewable short-term residence permit (Law 6458; value and use conditions apply)\n✅ Investor residence permit since 18 Nov 2026: $150,000 → 3 years, $200,000 → 5 years, in a Turkish bank deposit, government bonds or fund units (not property), kept for at least half the term\n\nSave this 📌 Send it to a Kuwaiti friend who is looking at Istanbul.\n\nDM us \"KUWAIT\" for our guide in Arabic and English.\nFull guide: landistanbul.com → Buying Property in Turkey From Kuwait\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: KPMG GMS Flash Alert 2026-111 (23 Apr 2026); Gulf News (13 Apr 2026); Arab Times (22 Apr 2026); Wego (15 Apr 2026); Official Gazette No. 33434 via Memurlar.net and TimeTürk (18 Nov 2026); Invest in Türkiye (Aug 2026).\nGeneral information, not legal advice. Check your own status with the Kuwaiti authorities.\n\n#Kuwait #Kuwaiti #KuwaitCity #Istanbul #MoveToTurkey #InvestInTurkey #IstanbulRealEstate #BuyPropertyInTurkey #TurkeyResidencePermit #PropertyInTurkey #TurkeyRealEstate #ExpatLife #RealEstate",
+  "caption_tiktok": "Kuwaiti? A Turkish passport can cost you yours. 🇰🇼🛂\n\n⚠️ Kuwait's Nationality Law Art. 11: voluntary foreign nationality without authorization = loss of Kuwaiti citizenship\n⚠️ Decree-Law 52/2026 (13 Apr 2026): naturalised Kuwaitis must drop other nationalities within 3 months\n⚠️ April 2026: 36 people lost Kuwaiti citizenship in one decision\n✅ Still works: buy a home + owner residence permit (Law 6458, conditions apply)\n✅ Investor permit: $150K → 3 yrs, $200K → 5 yrs (deposit, bonds, funds; RG 18 Nov 2026)\n\nSave this 📌 DM us \"KUWAIT\" for our Arabic + English guide. Land Istanbul · licensed broker no. 3408945\n\nSource: KPMG (23 Apr 2026); Arab Times (22 Apr 2026); Official Gazette 33434 (18 Nov 2026). General information, not legal advice.\n\n#Kuwait #Kuwaiti #Istanbul #MoveToTurkey #BuyPropertyInTurkey #TurkeyResidencePermit #IstanbulRealEstate #fyp",
+  "tiktok_title": "Kuwaiti? A Turkish passport can cost you yours",
+  "youtube_title": "Kuwaiti buying in Türkiye? A Turkish passport can cost you yours #Shorts",
+  "youtube_description": "Kuwaiti and buying property in Türkiye? A Turkish passport can cost you your Kuwaiti one. 🇰🇼🛂\n\n⚠️ Kuwait's Nationality Law, Article 11: a Kuwaiti who voluntarily takes a foreign nationality without authorization loses Kuwaiti citizenship (Amiri Decree No. 15 of 1959)\n⚠️ Decree-Law No. 52 of 2026, published 13 April 2026: naturalised Kuwaitis must give up any other nationality within 3 months, or the naturalisation is void\n⚠️ In one April 2026 decision, 36 people lost Kuwaiti citizenship under the dual-nationality rule\n✅ What still works: buy a home where private property is allowed (up to 30 ha per person); property owners can get a renewable short-term residence permit (Law 6458; value and use conditions apply)\n✅ Investor residence permit since 18 November 2026: $150,000 → 3 years, $200,000 → 5 years, in a Turkish bank deposit, government bonds or fund units (not property), kept for at least half the term\n\nComment \"KUWAIT\" or message us for our guide in Arabic and English: https://landistanbul.com/buy-property-in-turkey/kuwait/\nArabic: https://landistanbul.com/buy-property-in-turkey/kuwait/ar/\nInvestor residence permit guide: https://landistanbul.com/blog/turkey-investor-residence-permit-150000/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: KPMG GMS Flash Alert 2026-111 (23 Apr 2026); Gulf News (13 Apr 2026); Arab Times (22 Apr 2026); Wego (15 Apr 2026); Official Gazette No. 33434 via Memurlar.net and TimeTürk (18 Nov 2026); Invest in Türkiye (Aug 2026).\nGeneral information, not legal advice. Check your own status with the Kuwaiti authorities.\n\n#Shorts #Kuwait #Kuwaiti #Istanbul #BuyPropertyInTurkey #TurkeyResidencePermit #IstanbulRealEstate",
+  "sources": [
+    {
+      "title": "KPMG GMS Flash Alert 2026-111: Kuwait Decree-Law No. (52) of 2026 amends the Citizenship Law (published 13 April 2026), 23 April 2026",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-111.html"
+    },
+    {
+      "title": "Gulf News: Kuwait issues major amendments to citizenship law under new decree, 13 April 2026",
+      "url": "https://gulfnews.com/world/gulf/kuwait/kuwait-issues-major-amendments-to-citizenship-law-under-new-decree-1.500504946"
+    },
+    {
+      "title": "Arab Times: Kuwait revokes citizenship of 36 for holding dual nationality (Decision 6/37 of 2026 citing Article 11), 22 April 2026",
+      "url": "https://www.arabtimesonline.com/news/kuwait-revokes-citizenship-of-36-for-holding-dual-nationality/"
+    },
+    {
+      "title": "Wego: Kuwait's dual citizenship rule explained, how the 2026 law change affects you, 15 April 2026",
+      "url": "https://blog.wego.com/kuwaits-dual-citizenship-rule-explained/"
+    },
+    {
+      "title": "Memurlar.net: Yabancı yatırımcıya 150 bin dolara 3 yıl ikamet izni (Official Gazette 33434, Presidential Decision 11994), 18 November 2026",
+      "url": "https://www.memurlar.net/haber/1184464/"
+    },
+    {
+      "title": "TimeTürk: Yabancı yatırımcıya 150 bin dolara 3, 200 bin dolara 5 yıl ikamet, 18 November 2026",
+      "url": "https://www.timeturk.com/yabanci-yatirimciya-150-bin-dolara-3-200-bin-dolara-5-yil-ikamet"
+    },
+    {
+      "title": "Invest in Türkiye: Acquiring property and citizenship (30 ha limit, residence permits under Law 6458, $400,000 citizenship route), updated 11 August 2026",
+      "url": "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+    }
+  ]
+}

@@ -211,5 +211,28 @@
    "youtube": "6b1271b9cdf2d3a0413bf552"
   },
   "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 39.4 s; media deployed and confirmed on server (sizes match); links: /blog/buy-apartment-in-istanbul-as-a-foreigner/ and /blog/sell-property-in-turkey-as-a-foreigner/; no failed Buffer posts in the last 2 days"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "kuwait-buyers-guide",
+  "pillar": "country-guide",
+  "topic": "Buying property in Türkiye from Kuwait: Kuwait Nationality Law Art. 11 (voluntary foreign nationality without authorization = loss of Kuwaiti citizenship; Arab Times 22 Apr 2026, Wego 15 Apr 2026); Decree-Law No. 52 of 2026 published 13 Apr 2026, naturalised citizens must renounce other nationality within 3 months or naturalisation void (KPMG 23 Apr 2026); 36 citizenships revoked in one April 2026 decision citing Art. 11 (Arab Times 22 Apr 2026); what still works: buy (up to 30 ha, owner residence permit under Law 6458, conditions apply; Invest in Türkiye Aug 2026), investor permit $150K/3 yrs, $200K/5 yrs in deposits, bonds or funds, not property, held at least half the term (RG 33434, 18 Nov 2026 via Memurlar.net/TimeTürk); checklist (carousel + short)",
+  "hook": "Kuwaiti? A Turkish passport can cost you yours",
+  "sources": [
+   "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-111.html",
+   "https://gulfnews.com/world/gulf/kuwait/kuwait-issues-major-amendments-to-citizenship-law-under-new-decree-1.500504946",
+   "https://www.arabtimesonline.com/news/kuwait-revokes-citizenship-of-36-for-holding-dual-nationality/",
+   "https://blog.wego.com/kuwaits-dual-citizenship-rule-explained/",
+   "https://www.memurlar.net/haber/1184464/",
+   "https://www.timeturk.com/yabanci-yatirimciya-150-bin-dolara-3-200-bin-dolara-5-yil-ikamet",
+   "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+  ],
+  "scheduled_for": "2026-12-05T12:00:00+03:00",
+  "posts": {
+   "instagram": null,
+   "tiktok": null,
+   "youtube": null
+  },
+  "status": "media built; scheduling pending"
  }
 ]
