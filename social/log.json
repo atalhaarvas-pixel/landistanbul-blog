@@ -229,10 +229,10 @@
   ],
   "scheduled_for": "2026-12-05T12:00:00+03:00",
   "posts": {
-   "instagram": null,
-   "tiktok": null,
-   "youtube": null
+   "instagram": "6b13c455791eaf0af2636567",
+   "tiktok": "6b13c4557dfe7571aa3e2f41",
+   "youtube": "6b13c456791eaf0af26365c3"
   },
-  "status": "media built; scheduling pending"
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 41.2 s; media deployed and confirmed on server (sizes match); links: /buy-property-in-turkey/kuwait/ (+ /ar/) and /blog/turkey-investor-residence-permit-150000/; no failed Buffer posts in the last 2 days; visa claim left out on purpose: Turkish Embassy Kuwait page says Kuwaiti ordinary passports get a free 3-month multiple-entry e-Visa, while system/countries.php (kuwait, qatar source) says visa-free since 2017; mfa.gov.tr visa page could not be opened; flagged to owner, page not edited (not this task's scope)"
  }
 ]
