@@ -33,7 +33,7 @@ function tc_loc($base, $lang) { return $base . ($lang === 'en' ? '' : $lang . '/
 function tc_t($lang) {
     $en = [
         'locale' => 'en_US', 'date_locale' => 'en-GB', 'num_locale' => 'en-US', 'lang_name' => 'English',
-        'title' => 'Turkey Property Capital Gains Tax Calculator 2026 | Land Istanbul',
+        'title' => 'Turkey Property Capital Gains Tax Calculator 2026',
         'desc' => 'Free 2026 calculator: capital gains tax when you sell property in Turkey. 5-year rule, PPI indexing, ₺150,000 exemption and 15–40% rates, in Turkish lira.',
         'og_title' => 'Turkey Property Capital Gains Tax Calculator 2026',
         'og_desc' => 'Selling property in Turkey? See in 30 seconds whether you owe capital gains tax, how much, and when your sale becomes tax-free.',
@@ -209,7 +209,7 @@ function tc_t($lang) {
     ];
     $ru = [
         'locale' => 'ru_RU', 'date_locale' => 'ru-RU', 'num_locale' => 'ru-RU', 'lang_name' => 'Русский',
-        'title' => 'Калькулятор налога с продажи недвижимости в Турции 2026 | Land Istanbul',
+        'title' => 'Калькулятор налога с продажи недвижимости в Турции 2026',
         'desc' => 'Бесплатный калькулятор 2026: налог с продажи недвижимости в Турции. Правило 5 лет, индексация по Yİ-ÜFE, льгота ₺150 000 и ставки 15–40%, всё в лирах.',
         'og_title' => 'Калькулятор налога с продажи недвижимости в Турции 2026',
         'og_desc' => 'Продаёте недвижимость в Турции? За 30 секунд узнайте, нужно ли платить налог, сколько и с какой даты продажа освобождается от налога.',

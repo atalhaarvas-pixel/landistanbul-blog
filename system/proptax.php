@@ -22,7 +22,7 @@ function pt_url($lang) { return SITE_URL . '/turkey-property-tax-calculator/' . 
 
 function pt_t($lang) {
     $en = [
-        'seo_title' => 'Turkey Property Tax Calculator 2026: Annual Tax & Title Deed Fees',
+        'seo_title' => 'Turkey Property Tax Calculator 2026: Annual Tax & Deed Fees',
         'description' => 'Free 2026 calculator: annual property tax (emlak vergisi), valuable housing tax and title deed fees when you buy property in Turkey. Official rates, in Turkish lira.',
         'tag' => 'Free calculator · 2026 rates', 'crumb' => 'Property tax calculator',
         'h1' => 'Turkey property tax calculator 2026',
@@ -108,7 +108,7 @@ function pt_t($lang) {
         'privacy' => 'نستخدم بياناتك فقط للرد عليك.', 'wa_text' => 'مرحباً Land Istanbul، أرغب في قائمة التكاليف الكاملة لشراء عقار.',
     ];
     $ru = [
-        'seo_title' => 'Калькулятор налога на недвижимость в Турции 2026: налог и сбор ТАПУ',
+        'seo_title' => 'Налог на недвижимость в Турции 2026: калькулятор и сбор ТАПУ',
         'description' => 'Бесплатный калькулятор 2026: ежегодный налог на недвижимость (emlak vergisi), налог на дорогое жильё и сбор за ТАПУ при покупке в Турции. Официальные ставки, в лирах.',
         'tag' => 'Бесплатный калькулятор · ставки 2026', 'crumb' => 'Калькулятор налога на недвижимость',
         'h1' => 'Калькулятор налога на недвижимость в Турции 2026',
