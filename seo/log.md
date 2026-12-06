@@ -270,3 +270,6 @@
     forex to the Central Bank" — check against the TCMB instruction in the next citizenship run (eligibility texts quote
     only the USD thresholds, which are unchanged); imidaily: second sham-sale revocation operation (1,070 citizenships).
   - Next runs: sell segment (documents to sell / inherited property); TÜİK November house sales (mid-Dec).
+  - Deployed commit b692b51: status ok, errors [], 54 pages from 18 files, images copied 7, IndexNow 15 URLs (HTTP 200).
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 3 added (Switzerland ×2, Malta);
+    Azerbaijan candidates could not be verified on their own sites today (retry: villa.az, uniestate.az).
