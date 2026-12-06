@@ -273,3 +273,31 @@
   - Deployed commit b692b51: status ok, errors [], 54 pages from 18 files, images copied 7, IndexNow 15 URLs (HTTP 200).
   - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 3 added (Switzerland ×2, Malta);
     Azerbaijan candidates could not be verified on their own sites today (retry: villa.az, uniestate.az).
+- 2026-12-06 (afternoon run, commit eaaf80b, deployed, status ok, errors [], `installed: /admin/includes/proptax.php`,
+  54 pages, IndexNow 12 URLs (HTTP 200)): jobs 1 + 3 + 2.
+  - Pick: title deed fee guide (GSC pos 7, SEO.md priority; never refreshed). News check found a real 2027 change.
+  - Refresh `/blog/title-deed-fee-turkey/` (EN/AR/RU, `updated` → 2026-12-06: real change): on 1 Jan 2027 municipal
+    tax values (the fee's minimum base) rise by the FULL revaluation rate 27.83%, not half — Law 7566 Art. 11 amended
+    Property Tax Law Art. 29 (PwC bulletin 8 Dec 2025, Alomaliye/Mahmut Esen 21 Dec 2025, Hukukçular Evi 24 Nov 2026,
+    Hisse.net 27 Nov 2026); rate confirmed by VUK General Communiqué No. 599, RG 24 Nov 2026 No. 33440 (AA via
+    İstiklal and Hukukçular Evi, 24 Nov 2026). Example: 2026 tax value ₺5,000,000 → ₺6,391,500, 4% at the floor
+    ₺255,660 instead of ₺200,000; President may lower the increase, no decision reported by 6 Dec. 4% rate itself
+    unchanged ("as of 6 December 2026"). Annual-tax bullet now includes the 10% cultural heritage contribution.
+    FAQ "Does the title deed fee change in 2027?" rewritten. 4 sources added.
+  - `/turkey-property-tax-calculator/` (EN/AR/RU): result and worked example now show the 10% cultural heritage
+    contribution collected with the property tax (Law 2863 Art. 12; regulation RG 22 Aug 2015 No. 29453) and the
+    yearly total (₺5M tax value: ₺10,000 + ₺1,000 = ₺11,000, two instalments of ₺5,500); new FAQ "Will property tax
+    in Turkey go up in 2027?" (+27.83%, ₺10,000 → ₺12,783 for the example); fixed the answer that said the value
+    increase is "capped since 2026" (the 2×2025 cap was for the 2026 reassessment only); sources line updated.
+    Calculator still uses 2026 figures (PT_DATA) — January job: 2027 TKGM fee, DKV threshold, confirm values.
+  - Internal links to the emsal/zoning guide (published this morning, 1 incoming): agricultural land guide (zoning
+    plan paragraph) and urban transformation guide (investor paragraph), EN/AR/RU, wording only, no `updated` bump.
+    Mock build: 12 pages link to it.
+  - Checked, not changed: no 2027 change to the 4% rate; 2027 TKGM service fee tariff not yet published; the
+    "tapu harcı +88%" headlines are a 2027 budget revenue target, not a rate change.
+  - Mock installer run outside the repo (new mock in /home/claude/mock, IndexNow disabled in the copy): ok, 54 posts,
+    JSON-LD parses, calculator JS tested in Chromium (EN/AR/RU, 390 px, no errors, no horizontal scroll), 0 new
+    broken internal links (only server-side assets and the 2 old admin posts that exist live).
+  - Next runs: Monday 7 Dec technical check + GBP post for the week of 7 Dec (candidate: property tax 2027 / calculator);
+    refresh Esenyurt selling guide (26 Nov) with TÜİK November data (mid-Dec) and Saudi guide (27 Nov); Yeni Şafak
+    2 Dec "citizenship investors must sell forex to the CBRT" check; Decision 11994 procedure.
