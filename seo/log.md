@@ -251,3 +251,22 @@
   - Next runs: Monday 7 Dec technical check + GBP post for the week of 7 Dec; refresh Esenyurt selling guide (26 Nov)
     and Saudi guide (27 Nov) next; TÜİK November house sales (mid-Dec); Decision 11994 procedure; Secure Payment
     mandatory date.
+- 2026-12-06 (daily autopilot): new land spoke *emsal and zoning in Turkey* (`/blog/emsal-zoning-turkey/`, EN/AR/RU, segment
+  land; cover isometric/navy — aerial_land/teal was a near-copy of the buy-land pillar cover). Intent check: "emsal zoning
+  Turkey" / "what is emsal Turkey" / "check zoning status land Turkey" / SERP = deal-tr guide with calculator (30 Nov 2026,
+  no legal citations, no exclusion cap, no lookup process), old Mondaq notes (2017–2018), academic PDFs, 2base glossary /
+  winnable yes with article-level rules / new URL (narrower than the buy-land pillar, which links to it now).
+  - Facts sourced today: PAİY Art. 4 KAKS=emsal and TAKS definitions, Art. 5(5) net parcel, 5(6) TAKS 40% default,
+    5(8) excluded areas ≤30% of emsal-basis area, 5(12) no permit before parcellation is registered, 5(14) road frontage,
+    Art. 23 setbacks 5/3/3 m (Alo Maliye consolidated PDF to 1 Jul 2026); July 2026 amendment (RG 1 Jul 2026: lifts 4+
+    floors, pergolas/ornamental pools excluded up to 20% of garden, office→home within a year with 60% cap, re-permit after
+    2 years; Evrensel); Jan 2026 amendment (fire escapes in setbacks 3.00/1.50 m, garage canopies; Hukuki Haber); DOP 45% cap
+    kept, PARSİD, 30-day objections (CMS, RG 11 Sep 2025); e-Devlet district "İmar Durum Bilgisi Sorgulama" (Arnavutköy,
+    Büyükçekmece, Esenyurt, Çekmeköy, Sancaktepe…), Büyükçekmece plan on display 26 Nov–25 Dec 2026; İBB E-Plan (1/5000,
+    not official); invest.gov.tr 30 ha / 10% / 2-year project rule. Not used (could not verify verbatim): Art. 22 list of
+    excluded spaces, the Jan 2026 parking/insulation wording, the RG text itself (resmigazete.gov.tr fetch not approved).
+  - Internal link to the new guide from the buy-land pillar (EN/AR/RU, wording only, no `updated` bump).
+  - News seen, not acted on (citizenship segment ran yesterday): Yeni Şafak 2 Dec 2026 "citizenship investors must sell
+    forex to the Central Bank" — check against the TCMB instruction in the next citizenship run (eligibility texts quote
+    only the USD thresholds, which are unchanged); imidaily: second sham-sale revocation operation (1,070 citizenships).
+  - Next runs: sell segment (documents to sell / inherited property); TÜİK November house sales (mid-Dec).

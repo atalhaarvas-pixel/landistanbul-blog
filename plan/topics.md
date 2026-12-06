@@ -28,8 +28,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   *tax number Turkey foreigner*, full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
   Next: documents to sell, inherited property, sell from abroad.
-- **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02). Next: *can foreigners buy land in Turkey* (area limits),
-  emsal/zoning, Arnavutköy.
+- **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06).
+  Next: Arnavutköy / airport corridor, Silivri–Çatalca, Gulf investors buying land, Canal Istanbul land (facts vs hype).
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
 ## Queue
@@ -47,7 +47,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] citizenship — Off-plan property for Turkish citizenship: rules and risks — *off-plan property Turkish citizenship*
 - [ ] sell — How to price your Istanbul apartment for a fast sale — *sell my apartment in Istanbul*
 - [ ] apartment — Turkish title deeds (tapu) explained: kat mülkiyeti vs kat irtifakı — *tapu title deed Turkey*
-- [ ] land — Can foreigners buy land in Turkey? Limits, zoning and permissions — *can foreigners buy land in Turkey*
+- [ ] land — Can foreigners buy land in Turkey? Limits, zoning and permissions — *can foreigners buy land in Turkey* (intent now served by the buy-land pillar, refreshed 2026-12-05: do not publish a separate URL; improve the pillar instead)
 - [x] land — (news) Buying agricultural land in Turkey in 2026: hobby-garden law (No. 7584), new farmland regulation, bağ evi from 2 ha — *buy agricultural land in Turkey* (2026-11-28)
 - [ ] citizenship — What Turkish citizenship gives your family (education, business, travel, healthcare) — *benefits of Turkish citizenship*
 - [ ] sell — Selling inherited property in Turkey from abroad (power of attorney, inheritance certificate) — *sell inherited property in Turkey*
@@ -62,7 +62,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] citizenship — (news) Closed areas for residence permits in Istanbul: the June 2026 reopening (no official list; Fatih/Esenyurt disputed), how to check an address — *closed areas residence permit Istanbul* (2026-12-01)
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
 - [ ] apartment — Buying property in Istanbul remotely with a power of attorney — *buy property in Turkey remotely*
-- [ ] land — Zoning and floor-area ratio (emsal): how developers value land in Istanbul — *emsal zoning Turkey*
+- [x] land — Emsal and zoning in Turkey: reading an imar durumu, emsal/TAKS worked examples, 30% exclusion cap, Art. 18 DOP 45%, e-Devlet/İBB E-Plan checks, Jan + Jul 2026 regulation changes, price per buildable m² — *emsal zoning Turkey* (2026-12-06)
 - [ ] sell — Selling a property with a mortgage or lien in Turkey — *sell mortgaged property Turkey*
 - [ ] citizenship — Bank deposit vs property: comparing Turkish citizenship routes — *Turkish citizenship bank deposit*
 - [ ] apartment — Sea-view apartments in Istanbul: Bosphorus vs Marmara vs Golden Horn — *sea view apartment Istanbul*
