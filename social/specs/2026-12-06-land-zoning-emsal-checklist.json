@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-06",
+  "slug": "land-zoning-emsal-checklist",
+  "pillar": "smart-buyer",
+  "topic": "Read a plot's zoning before you buy land in Türkiye: Article 18 parcellation deduction (DOP) capped at 45% of the pre-parcellation area, only for public uses (roads, parks, schools…), earlier deductions counted (Zoning Law 3194 Art. 18 via Kulaçoğlu Law, updated 1 Nov 2026); emsal (KAKS) = total floor area ÷ zoned parcel area, TAKS = footprint ÷ zoned parcel area (Planned Areas Zoning Regulation Art. 4), both on the net parcel (Art. 5(5)), TAKS max 40% in detached/block layouts unless the implementation plan says otherwise (Art. 5(6), amended to RG 1 Jul 2026 no. 33297); illustrative example 1,000 m² × 1.50 = 1,500 m²; foreigners: land with no building → apply with a development project within 2 years, 30 ha per person (Invest in Türkiye, 11 Aug 2026); 5-point checklist; companion to the 6 Dec 2026 blog post",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "Smart buyer · Land in Türkiye",
+      "title": "Your 1,000 m²\nfield can\nshrink to\n*550 m²*",
+      "lead": "How to read a plot's zoning before you pay a deposit.",
+      "chips": [
+        "Emsal",
+        "TAKS",
+        "The 45% rule"
+      ],
+      "say": "Buying land in Turkey? Your thousand square metre field can shrink to five hundred and fifty."
+    },
+    {
+      "type": "bignum",
+      "kick": "Rule 1 · Parcellation (Article 18)",
+      "big": "45%",
+      "lead": "**The most** that can be deducted from raw land when it is parcelled into zoned plots.",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "k",
+          "text": "Only for public uses",
+          "sub": "Roads, parks, schools, car parks…"
+        },
+        {
+          "icon": "↺",
+          "style": "k",
+          "text": "Earlier deductions count",
+          "sub": "The total can't pass 45%"
+        }
+      ],
+      "note": "Source: Zoning Law 3194, Art. 18 (Kulaçoğlu Law, updated 1 Nov 2026).",
+      "say": "When a field is parcelled, up to forty-five percent can be deducted for roads, parks and schools."
+    },
+    {
+      "type": "grid",
+      "theme": "dark",
+      "kick": "Read the imar durumu",
+      "title": "What the zoning\ncertificate tells you",
+      "cards": [
+        {
+          "title": "Land use",
+          "sub": "Housing, commerce, tourism…"
+        },
+        {
+          "title": "Emsal (KAKS)",
+          "sub": "Total floor area ÷ net plot"
+        },
+        {
+          "title": "TAKS",
+          "sub": "Building footprint ÷ net plot"
+        },
+        {
+          "title": "Height & notes",
+          "sub": "Floors, setbacks, plan notes"
+        }
+      ],
+      "say": "The zoning certificate, the imar durumu, shows land use, emsal, TAKS and height."
+    },
+    {
+      "type": "bignum",
+      "kick": "Emsal math · example",
+      "big": "1,500 m²",
+      "lead": "**1,000 m²** net plot × emsal **1.50** = total floor area you may build.",
+      "rows": [
+        {
+          "icon": "▢",
+          "style": "k",
+          "text": "TAKS 0.40 → 400 m² footprint",
+          "sub": "40% cap in detached layouts, unless the plan says otherwise"
+        },
+        {
+          "icon": "≈",
+          "style": "k",
+          "text": "About 4 floors",
+          "sub": "1,500 ÷ 400 = 3.75, if the height limit allows"
+        }
+      ],
+      "note": "Illustrative figures. Gross area is not sellable area. Zoning Regulation Art. 4, 5(5), 5(6).",
+      "say": "Emsal times the net plot is your floor area: a thousand square metres at one point five gives fifteen hundred."
+    },
+    {
+      "type": "vs",
+      "kick": "Same emsal, different value",
+      "title": "Which plot are\nyou buying?",
+      "cols": [
+        {
+          "title": "Share of a field",
+          "color": "#d90a0a",
+          "points": [
+            "Not parcelled yet",
+            "Up to 45% can go",
+            "Emsal applies after that",
+            "\"Zoning will come\" is a hope"
+          ]
+        },
+        {
+          "title": "Zoned parcel",
+          "color": "#178a3e",
+          "points": [
+            "Its own ada / parsel no.",
+            "Parcellation done",
+            "Registered at the tapu",
+            "Ask about road access"
+          ]
+        }
+      ],
+      "say": "A share of a field still has to be parcelled. A registered parcel is ready. Price them differently."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "For foreign buyers",
+      "title": "Empty land\ncomes with\na deadline.",
+      "size": 92,
+      "lead": "No building on it? The foreign owner must apply with a project within **2 years**.",
+      "huge": "2",
+      "huge_label": "years to apply\nwith a project",
+      "say": "For foreigners: if the land has no building, you must apply with a development project within two years."
+    },
+    {
+      "type": "list",
+      "kick": "Before you pay a deposit",
+      "title": "Check this",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the ada and parsel numbers",
+          "sub": "From the title deed or TKGM Parsel Sorgu"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Look at the 1/5000 plan",
+          "sub": "İBB E-Plan app, for information only"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the official imar durumu",
+          "sub": "From the district municipality"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Registered parcel? Road access?",
+          "sub": "And any plan change on public display"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Let an architect run the numbers",
+          "sub": "Before you sign anything"
+        }
+      ],
+      "say": "Before you pay: get the parcel numbers, the official imar durumu, and an architect's check."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Buying land in Istanbul?",
+      "title": "Check the\n*zoning* first",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "→",
+          "text": "Full guide on landistanbul.com"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"ZONING\"*",
+      "sources": [
+        "Zoning Law 3194 Art. 18 (Kulaçoğlu Law, 1 Nov 2026)",
+        "Planned Areas Zoning Regulation (RG 1 Jul 2026)",
+        "Invest in Türkiye (11 Aug 2026)"
+      ],
+      "say": "Save this, and DM us the word zoning for our full guide."
+    }
+  ],
+  "caption_instagram": "Your 1,000 m² field can shrink to 550 m². 📐🇹🇷\n\nBuying land in Türkiye? Read the zoning before you pay a deposit:\n⚠️ When raw land is parcelled under Article 18 of Zoning Law 3194, up to 45% can be deducted for public uses such as roads, parks and schools, and earlier deductions count toward that 45%\n✅ Emsal (KAKS) = total floor area ÷ net zoned parcel. Example: 1,000 m² net × emsal 1.50 = 1,500 m² of floor area\n✅ TAKS = building footprint ÷ net parcel. In detached or block layouts it can't exceed 40% unless the implementation plan says otherwise\n⚠️ \"Zoning will come\" is a hope, not a fact: ask for a registered zoned parcel (imar parseli) with its own ada and parsel number\n⚠️ Foreign buyers: if the land has no building, the owner must apply with a development project within 2 years (limit: 30 hectares per person)\n\nSave this 📌 Send it to someone looking at land in Istanbul.\n\nDM us \"ZONING\" for our step-by-step guide.\nFull guide: landistanbul.com → Emsal and Zoning in Turkey\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: Zoning Law 3194 Art. 18 (Kulaçoğlu Law, updated 1 Nov 2026); Planned Areas Zoning Regulation Art. 4, 5(5), 5(6) (amended to Official Gazette 1 Jul 2026, no. 33297); Invest in Türkiye (11 Aug 2026). Example figures are illustrative. General information, not legal advice.\n\n#Istanbul #InvestInTurkey #MoveToTurkey #RealEstate #IstanbulRealEstate #BuyPropertyInTurkey #TurkeyRealEstate #LandInvestment #BuyLand #TurkishProperty #PropertyInvestment #ExpatLife #IstanbulLand",
+  "caption_tiktok": "Your 1,000 m² field can shrink to 550 m². 📐🇹🇷\n\n⚠️ Article 18 parcellation: up to 45% of raw land can be deducted for roads, parks, schools\n✅ Emsal = total floor area ÷ net plot (1,000 m² × 1.50 = 1,500 m²)\n✅ TAKS = footprint ÷ net plot, max 40% in detached layouts unless the plan says otherwise\n⚠️ \"Zoning will come\" is a hope: buy a registered zoned parcel\n⚠️ Foreigners: land with no building → apply with a project within 2 years\n\nSave this 📌 DM us \"ZONING\" for our guide. Land Istanbul · licensed broker no. 3408945\n\nSource: Zoning Law 3194 Art. 18 (Kulaçoğlu Law, 1 Nov 2026); Zoning Regulation (RG 1 Jul 2026); Invest in Türkiye (11 Aug 2026). General information, not legal advice.\n\n#Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #InvestInTurkey #LandInvestment #RealEstate #fyp",
+  "tiktok_title": "Your 1,000 m² field can shrink to 550 m²",
+  "youtube_title": "Buying land in Türkiye? Your 1,000 m² field can shrink to 550 m² #Shorts",
+  "youtube_description": "Buying land in Türkiye? Your 1,000 m² field can shrink to 550 m². Here is how to read a plot's zoning (imar durumu) before you pay a deposit. 📐🇹🇷\n\n⚠️ When raw land is parcelled under Article 18 of Zoning Law 3194, up to 45% can be deducted for public uses such as roads, parks and schools; earlier deductions count toward that 45%\n✅ Emsal (KAKS) = total floor area ÷ net zoned parcel. Example: 1,000 m² net × emsal 1.50 = 1,500 m² of floor area\n✅ TAKS = building footprint ÷ net parcel. In detached or block layouts it can't exceed 40% unless the implementation plan says otherwise\n⚠️ \"Zoning will come\" is a hope, not a fact: ask for a registered zoned parcel with its own ada and parsel number\n⚠️ Foreign buyers: if the land has no building, the owner must apply with a development project within 2 years (limit: 30 hectares per person)\n\nChecklist: ada and parsel numbers → 1/5000 plan (İBB E-Plan, information only) → official imar durumu from the district municipality → registered parcel, road access, plans on public display → an architect's calculation.\n\nComment \"ZONING\" or message us. Full guide: https://landistanbul.com/blog/emsal-zoning-turkey/\nBuying land in Istanbul: https://landistanbul.com/blog/buy-land-in-istanbul/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · https://landistanbul.com\n\nSources: Zoning Law 3194 Art. 18 (Kulaçoğlu Law, updated 1 Nov 2026); Planned Areas Zoning Regulation Art. 4, 5(5), 5(6) (amended to Official Gazette 1 Jul 2026, no. 33297); Invest in Türkiye, acquiring property (11 Aug 2026). Example figures are illustrative. General information, not legal advice.\n\n#Shorts #Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #InvestInTurkey #LandInvestment",
+  "sources": [
+    {
+      "title": "Kulaçoğlu Law: Düzenleme ortaklık payı (DOP) kesintisi nedir? Article 18 of Zoning Law 3194: DOP at most 45% of the pre-parcellation area, only for listed public uses, earlier deductions counted (published 23 Oct 2021, updated 1 Nov 2026)",
+      "url": "https://kulacoglu.av.tr/duzenleme-ortaklik-payi-dop-kesintisi-nedir/"
+    },
+    {
+      "title": "Alo Maliye: Planlı Alanlar İmar Yönetmeliği, consolidated text with amendments to Official Gazette 1 July 2026 no. 33297 (Art. 4 KAKS/emsal and TAKS definitions; Art. 5(5) net parcel; Art. 5(6) TAKS max 40% in detached/block layouts)",
+      "url": "https://www.alomaliye.com/wp-content/uploads/2017/07/planli-alanlar-01-07-2026.pdf"
+    },
+    {
+      "title": "Alo Maliye: Official Gazette 11 September 2025 no. 33014, amendment to the Regulation on Land and Plot Arrangements",
+      "url": "https://www.alomaliye.com/?p=171863"
+    },
+    {
+      "title": "Invest in Türkiye (Presidency Investment Office): acquiring property, 30-hectare and 10%-of-district limits, two-year development-project rule for land without buildings (updated 11 August 2026)",
+      "url": "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+    }
+  ]
+}

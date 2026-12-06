@@ -234,5 +234,21 @@
    "youtube": "6b13c456791eaf0af26365c3"
   },
   "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 41.2 s; media deployed and confirmed on server (sizes match); links: /buy-property-in-turkey/kuwait/ (+ /ar/) and /blog/turkey-investor-residence-permit-150000/; no failed Buffer posts in the last 2 days; visa claim left out on purpose: Turkish Embassy Kuwait page says Kuwaiti ordinary passports get a free 3-month multiple-entry e-Visa, while system/countries.php (kuwait, qatar source) says visa-free since 2017; mfa.gov.tr visa page could not be opened; flagged to owner, page not edited (not this task's scope)"
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "land-zoning-emsal-checklist",
+  "pillar": "smart-buyer",
+  "topic": "Read a plot's zoning before you buy land in Türkiye: Article 18 parcellation deduction (DOP) max 45% of the pre-parcellation area, only for public uses, earlier deductions counted (Zoning Law 3194 Art. 18 via Kulaçoğlu Law, updated 1 Nov 2026); emsal (KAKS) and TAKS definitions (Planned Areas Zoning Regulation Art. 4), both on the net zoned parcel (Art. 5(5)), TAKS max 40% in detached/block layouts unless the implementation plan says otherwise (Art. 5(6), text amended to RG 1 Jul 2026 no. 33297); illustrative 1,000 m² × 1.50 = 1,500 m², TAKS 0.40 = 400 m², ~4 floors; share of a field vs registered zoned parcel; foreigners: land with no building → apply with a development project within 2 years, 30 ha per person (Invest in Türkiye, 11 Aug 2026); 5-point checklist (carousel + short); companion to the 6 Dec 2026 blog post /blog/emsal-zoning-turkey/",
+  "hook": "Your 1,000 m² field can shrink to 550 m²",
+  "sources": [
+   "https://kulacoglu.av.tr/duzenleme-ortaklik-payi-dop-kesintisi-nedir/",
+   "https://www.alomaliye.com/wp-content/uploads/2017/07/planli-alanlar-01-07-2026.pdf",
+   "https://www.alomaliye.com/?p=171863",
+   "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
+  ],
+  "scheduled_for": "2026-12-06T12:00:00+03:00",
+  "posts": {},
+  "status": "media built and pushed; Buffer scheduling pending"
  }
 ]
