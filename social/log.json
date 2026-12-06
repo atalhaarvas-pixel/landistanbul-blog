@@ -248,7 +248,11 @@
    "https://invest.gov.tr/en/InvestmentGuide/Pages/acquiring-property-and-citizenship.aspx"
   ],
   "scheduled_for": "2026-12-06T12:00:00+03:00",
-  "posts": {},
-  "status": "media built and pushed; Buffer scheduling pending"
+  "posts": {
+   "instagram": "6b1515bb1c202fc1dc667eb0",
+   "tiktok": "6b1515bc8f3fff7d72cf1bda",
+   "youtube": "6b1515bd1c202fc1dc667f5e"
+  },
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.5 s; media deployed and confirmed on server (sizes match); links: /blog/emsal-zoning-turkey/ (today's post) and /blog/buy-land-in-istanbul/; no failed Buffer posts in the last 2 days; left out on purpose: default 5 m / 3 m setbacks (Art. 23), road-frontage and parcellation-before-permit rules (could not read those articles verbatim in the regulation PDF this run); CMS and Resmî Gazete pages could not be opened (fetch permission / robots), 45% DOP cap sourced from Kulaçoğlu Law's Art. 18 commentary instead"
  }
 ]
