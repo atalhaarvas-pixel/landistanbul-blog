@@ -317,7 +317,17 @@ try {
     if (file_exists($sitemapFile)) {
         $sm = file_get_contents($sitemapFile);
         $clean = preg_replace('~\s*<url>\s*<loc>[^<]*#[^<]*</loc>.*?</url>~s', '', $sm);
-        if ($clean !== null && $clean !== $sm) { li_write_atomic($sitemapFile, $clean); li_log('sitemap: removed #fragment URLs'); }
+        if ($clean === null) $clean = $sm;
+        // Static entries outside the generated block (homepage, capital gains calculator) kept lastmod 2026-04-20 although
+        // both pages changed since. Use the page file's real modification date (both files are only rewritten on a change).
+        foreach (['/' => '/index.html', '/tax-calculator/' => '/tax-calculator/index.html'] as $u => $f) {
+            if (!is_file($site . $f)) continue;
+            $d = date('Y-m-d', filemtime($site . $f));
+            $re = '~(<loc>https://landistanbul\.com' . preg_quote($u, '~') . '</loc>\s*<lastmod>)[0-9-]+(</lastmod>)~';
+            $next = preg_replace($re, '${1}' . $d . '${2}', $clean);
+            if ($next !== null) $clean = $next;
+        }
+        if ($clean !== $sm) { li_write_atomic($sitemapFile, $clean); li_log('sitemap: static entries / #fragments updated'); }
     }
 
     $hash = li_inputs_hash($repo, $site);

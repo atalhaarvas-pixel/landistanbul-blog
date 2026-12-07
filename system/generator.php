@@ -86,7 +86,7 @@ function li_t($lang) {
             'en' => [
                 'lang_name' => 'English', 'dir' => 'ltr', 'locale' => 'en_US',
                 'all_articles' => '← All Articles', 'blog_title' => 'Market Blog', 'blog_seo_title' => 'Istanbul Property Guides for Foreign Buyers | Land Istanbul', 'blog_tag' => 'Insights',
-                'blog_desc' => 'Istanbul real estate insights, investment guides, and market analysis from Land Istanbul.',
+                'blog_desc' => 'Guides for foreign buyers and sellers in Istanbul: citizenship, residence permits, title deed fees, taxes, land and selling, checked against official sources.',
                 'read_more' => 'Read Article →', 'related' => 'Related Articles', 'faq' => 'Frequently Asked Questions',
                 'updated' => 'Updated', 'sources' => 'Sources',
                 'disclaimer' => 'This article is for general information only and is not legal, tax or financial advice. Rules and fees change; always confirm the details for your case with a qualified professional.',
@@ -118,8 +118,8 @@ function li_t($lang) {
             ],
             'ar' => [
                 'lang_name' => 'العربية', 'dir' => 'rtl', 'locale' => 'ar_AR',
-                'all_articles' => '→ جميع المقالات', 'blog_title' => 'مدونة العقارات', 'blog_tag' => 'رؤى',
-                'blog_desc' => 'مقالات وأدلة حول الاستثمار العقاري في إسطنبول والجنسية التركية من لاند إسطنبول.',
+                'all_articles' => '→ جميع المقالات', 'blog_title' => 'مدونة العقارات', 'blog_seo_title' => 'أدلة العقارات في إسطنبول للمشترين الأجانب | لاند إسطنبول', 'blog_tag' => 'رؤى',
+                'blog_desc' => 'أدلة للمشترين والبائعين الأجانب في إسطنبول: الجنسية التركية والإقامة ورسوم الطابو والضرائب والأراضي والبيع، مع مصادر رسمية مؤرخة.',
                 'read_more' => 'اقرأ المقال ←', 'related' => 'مقالات ذات صلة', 'faq' => 'الأسئلة الشائعة',
                 'updated' => 'آخر تحديث', 'sources' => 'المصادر',
                 'disclaimer' => 'هذا المقال لأغراض المعلومات العامة فقط ولا يُعد استشارة قانونية أو ضريبية أو مالية. القواعد والرسوم قد تتغير، لذا تأكد دائماً من تفاصيل حالتك مع مختص مؤهل.',
@@ -151,8 +151,8 @@ function li_t($lang) {
             ],
             'ru' => [
                 'lang_name' => 'Русский', 'dir' => 'ltr', 'locale' => 'ru_RU',
-                'all_articles' => '← Все статьи', 'blog_title' => 'Блог о недвижимости', 'blog_tag' => 'Аналитика',
-                'blog_desc' => 'Статьи и руководства о недвижимости в Стамбуле, инвестициях и гражданстве Турции от Land Istanbul.',
+                'all_articles' => '← Все статьи', 'blog_title' => 'Блог о недвижимости', 'blog_seo_title' => 'Недвижимость в Стамбуле: гиды для иностранцев | Land Istanbul', 'blog_tag' => 'Аналитика',
+                'blog_desc' => 'Гиды для иностранных покупателей и продавцов в Стамбуле: гражданство, ВНЖ, сбор ТАПУ, налоги, земля и продажа, со ссылками на официальные источники.',
                 'read_more' => 'Читать статью →', 'related' => 'Похожие статьи', 'faq' => 'Часто задаваемые вопросы',
                 'updated' => 'Обновлено', 'sources' => 'Источники',
                 'disclaimer' => 'Статья носит общий информационный характер и не является юридической, налоговой или финансовой консультацией. Правила и сборы меняются, поэтому всегда уточняйте детали вашей ситуации у квалифицированного специалиста.',
@@ -755,7 +755,7 @@ function blog_card_html(array $p, $lang, $first = false) {
     $date = !empty($p['published']) ? li_format_date($p['published'], $lang) : $p['date'];
     return '<a class="blog-card" href="' . htmlspecialchars($p['url']) . '">' .
         '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($p['image']) . $load . '><div class="blog-date">' . htmlspecialchars($date) . '</div></div>' .
-        '<h3>' . htmlspecialchars($p['title']) . '</h3>' .
+        '<h2>' . htmlspecialchars($p['title']) . '</h2>' .
         '<p>' . htmlspecialchars($p['excerpt']) . '</p>' .
         '<div class="read-more">' . htmlspecialchars($t['read_more']) . '</div>' .
         '</a>';

@@ -327,3 +327,41 @@
   - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 4 added (Germany ×2 Turkish-inheritance
     law firms, Azerbaijan ×2 agencies; DMA Group marked weak). villa.az / uniestate.az still not verifiable on their own sites.
   - Next runs: apartment or citizenship segment (citizenship: check the CBRT forex rule); TÜİK November house sales (mid-Dec).
+- 2026-12-07 (afternoon run, Monday): jobs 6 (technical check) + 1 (refresh) + 2 (links) + GBP draft.
+  - Technical check on a fresh mock outside the repo (/home/claude/mock, stub homepage + stub sitemap, IndexNow disabled
+    in the copy): 89 pages, 89 sitemap URLs (every page listed, no loc without a page), 85 JSON-LD blocks all parse,
+    0 Critical. claude-seo was not cloned (this session's GitHub access is limited to our repo), so the same checks ran
+    with a local script: title/description/canonical/robots/viewport/one H1/heading levels/hreflang reciprocity +
+    x-default/JSON-LD/HowTo+AggregateRating/img width+height+alt/lazy first image/internal links/sitemap coverage.
+    Live homepage head checked through the connector (title, description, canonical, viewport, OG/Twitter ok); live
+    robots.txt allows all + sitemap line. Only leftovers: the 2 old admin posts and 3 root images (exist live), 2 Unsplash
+    legacy card images without dimensions (inside a fixed 4:3 box, no layout shift).
+  - Fixed in templates: blog index EN/AR/RU jumped H1 → H3 (card titles) → cards are H2 now, same look via
+    `.blog-list-grid .blog-card h2` in blog-extra.css (copy of the live `.blog-card h3` rule, Arabic rule extended);
+    AR/RU blog index titles were "مدونة العقارات — Land Istanbul" / "Блог о недвижимости — Land Istanbul" → keyword titles
+    like EN; all three index descriptions rewritten (EN one was generic "insights… market analysis"); property tax
+    calculator descriptions EN 165 → 156, RU 166 → 156 chars; sitemap lastmod of the two static entries (/ and
+    /tax-calculator/) was frozen at 2026-04-20 → installer now writes each file's real modification date (both files
+    are only rewritten on a change, so no fake freshness). Mock re-run: idempotent, sitemap untouched on 2nd run.
+  - Intent check: "Saudis buying property in Istanbul" / SERP = news (Hürriyet Daily News, Sabq, Daily Sabah 2023) and
+    agency guides (deal-tr 2025, antalyahomes, emlakplatform, skylineholding) / winnable yes / refresh
+    `/blog/saudis-buying-property-in-istanbul/` (no new URL).
+  - Saudi guide refresh (EN/AR/RU, `updated` → 2026-12-07: real changes): holiday-let fines were the 2023 statutory
+    amounts → 2026 amounts ₺180,617 per home, ₺903,088, then ₺1,806,177 (Alo Maliye 19 Dec 2025, 25.49% revaluation,
+    VUK 585; Av. Mert Çelik 9 Aug 2026 for the per-home sequence; arithmetic checked: 100,000 × 1.4393 × 1.2549);
+    new rule since 31 Dec 2025: online listings must show the permit number, platforms remove unpermitted ads within
+    24 h of a warning (CNN Türk 31 Dec 2025); "not among the top nationalities" → "not in the top five" + September 2025
+    Saudis 6th with 72 homes (Sabq 19 Oct 2025, TÜİK) + October 2026 leaders Russia 477 / Iran 193 / Iraq 159 (NTV
+    17 Nov 2026); November 2025: 70,979 Saudi visitors, first among Arab countries (Sabq 11 Jan 2026); title deed step
+    now says the fee base is never below the municipal tax value and that floor rises in January 2027 (link to the
+    title deed fee guide; PwC bulletin 2025/35 added); running costs: two property-tax instalments (by 31 May / 30 Nov)
+    + link to `/turkey-property-tax-calculator/`; selling: link to the non-resident tax guide; new FAQ "What does it
+    cost each year to keep a home in Istanbul?"; holiday-let FAQ mentions the permit number; "as of November" →
+    December. 6 sources added. Not used: PwC property-tax rate page (fetch not approved) → no rate restated in this
+    post, the calculator link carries it; emlakkulisi "₺124 million fines" (page not readable).
+  - Pending item closed: Yeni Şafak 2 Dec "citizenship investors must sell forex to the CBRT" — article not found;
+    search results point to the existing rule (TCMB instruction on forex sales for citizenship; Medyascope 6 Jan 2022,
+    not opened) and the citizenship guide already covers it (bank converts the currency, DAB certificate). No change.
+  - GBP post drafted for the week of 7 Dec: title deed fee and the 1 January 2027 tax-value rise (seo/gbp-posts.md).
+  - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; refresh citizenship
+    revoked (27 Nov) and agricultural land (28 Nov) guides; January: 2027 TKGM fee, DKV threshold, Law 7464 fines.

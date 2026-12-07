@@ -28,7 +28,7 @@ function pt_url($lang) { return SITE_URL . '/turkey-property-tax-calculator/' . 
 function pt_t($lang) {
     $en = [
         'seo_title' => 'Turkey Property Tax Calculator 2026: Annual Tax & Deed Fees',
-        'description' => 'Free 2026 calculator: annual property tax (emlak vergisi), valuable housing tax and title deed fees when you buy property in Turkey. Official rates, in Turkish lira.',
+        'description' => 'Free 2026 calculator: annual property tax (emlak vergisi), valuable housing tax and title deed fees for property in Turkey. Official rates, in Turkish lira.',
         'tag' => 'Free calculator · 2026 rates', 'crumb' => 'Property tax calculator',
         'h1' => 'Turkey property tax calculator 2026',
         'lead' => 'In Istanbul and the other metropolitan cities a home pays 0.2% of its municipal tax value in property tax every year, and buying it costs a 4% title deed fee on the declared price (2% buyer, 2% seller by law). Work out both for your property below with the official 2026 rates, in Turkish lira.',
@@ -118,7 +118,7 @@ function pt_t($lang) {
     ];
     $ru = [
         'seo_title' => 'Налог на недвижимость в Турции 2026: калькулятор и сбор ТАПУ',
-        'description' => 'Бесплатный калькулятор 2026: ежегодный налог на недвижимость (emlak vergisi), налог на дорогое жильё и сбор за ТАПУ при покупке в Турции. Официальные ставки, в лирах.',
+        'description' => 'Бесплатный калькулятор 2026: налог на недвижимость (emlak vergisi), налог на дорогое жильё и сбор за ТАПУ при покупке в Турции. Официальные ставки, в лирах.',
         'tag' => 'Бесплатный калькулятор · ставки 2026', 'crumb' => 'Калькулятор налога на недвижимость',
         'h1' => 'Калькулятор налога на недвижимость в Турции 2026',
         'lead' => 'В Стамбуле и других мегаполисах жильё ежегодно облагается налогом 0,2% от налоговой стоимости в муниципалитете, а при покупке платится сбор за ТАПУ 4% от заявленной цены (по закону 2% покупатель и 2% продавец). Рассчитайте оба платежа для своего объекта ниже по официальным ставкам 2026 года, в турецких лирах.',

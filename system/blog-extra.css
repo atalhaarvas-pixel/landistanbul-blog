@@ -120,12 +120,18 @@
 .li-related { margin-top: 56px; }
 .li-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .li-related .blog-card h3 { font-size: 1rem; padding: 0 12px; }
+/* Blog index cards use H2 (H1 "Market Blog" -> card titles; was H3 = skipped level). Same look as the old .blog-card h3. */
+.blog-list-grid .blog-card h2 {
+  font-size: 1.15rem; font-weight: 900; text-transform: uppercase;
+  line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 8px; transition: color .2s;
+}
+.blog-list-grid .blog-card:hover h2 { color: var(--third); }
 .li-related .read-more { padding: 0 12px 14px; }
 @media (max-width: 768px) { .li-related-grid { grid-template-columns: 1fr; } }
 
 /* ─── Arabic (RTL) ─── */
 .lang-ar, .lang-ar input, .lang-ar select, .lang-ar textarea, .lang-ar button { font-family: 'Cairo', 'Roboto Condensed', sans-serif; }
-.lang-ar .blog-hero-text h1, .lang-ar .blog-body h2, .lang-ar .li-lead h3, .lang-ar .blog-card h3,
+.lang-ar .blog-hero-text h1, .lang-ar .blog-body h2, .lang-ar .li-lead h3, .lang-ar .blog-card h3, .lang-ar .blog-card h2,
 .lang-ar .li-faq h2, .lang-ar .li-sources h2, .lang-ar .li-related h2, .lang-ar .blog-index-header h1 {
   text-transform: none; letter-spacing: 0; line-height: 1.35;
 }
