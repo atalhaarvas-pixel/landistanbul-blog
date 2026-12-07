@@ -327,7 +327,10 @@
   - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 4 added (Germany ×2 Turkish-inheritance
     law firms, Azerbaijan ×2 agencies; DMA Group marked weak). villa.az / uniestate.az still not verifiable on their own sites.
   - Next runs: apartment or citizenship segment (citizenship: check the CBRT forex rule); TÜİK November house sales (mid-Dec).
-- 2026-12-07 (afternoon run, Monday): jobs 6 (technical check) + 1 (refresh) + 2 (links) + GBP draft.
+- 2026-12-07 (afternoon run, Monday, commit 665296f, deployed, status ok, errors [], IndexNow 88 URLs (HTTP 200: the
+  blog-extra.css hash changed on every page); push first failed with GitHub 403 until the owner reconnected the Claude
+  GitHub app; live sitemap now shows lastmod 2026-12-04 for / and 2026-12-05 for /tax-calculator/):
+  jobs 6 (technical check) + 1 (refresh) + 2 (links) + GBP draft.
   - Technical check on a fresh mock outside the repo (/home/claude/mock, stub homepage + stub sitemap, IndexNow disabled
     in the copy): 89 pages, 89 sitemap URLs (every page listed, no loc without a page), 85 JSON-LD blocks all parse,
     0 Critical. claude-seo was not cloned (this session's GitHub access is limited to our repo), so the same checks ran
