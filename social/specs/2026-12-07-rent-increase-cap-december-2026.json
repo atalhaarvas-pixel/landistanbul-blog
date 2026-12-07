@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-07",
+  "slug": "rent-increase-cap-december-2026",
+  "pillar": "market-data",
+  "topic": "December 2026 legal rent increase cap in Türkiye: 31.13% (12-month average CPI to November 2026, TÜİK 3 Dec 2026) vs annual CPI 30.08% and monthly 1.11%; applies to residential and workplace leases renewing in December 2026; worked example ₺20,000 → max ₺26,226; TBK Art. 344: cap in renewal years, court can set a fair rent after 5 years (344/3), foreign-currency rents cannot be changed before 5 years (344/4); disputes: mediation first; checklist (carousel + short)",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kick": "Market data · December 2026",
+      "title": "Lease renewing\nin December?\nMax rise:\n*31.13%*",
+      "lead": "Türkiye's legal rent cap, in 30 seconds.",
+      "chips": [
+        "TÜİK data",
+        "Homes & shops",
+        "3 Dec 2026"
+      ],
+      "say": "Renewing a lease in Türkiye this December? The legal maximum rent rise is thirty-one point one three percent."
+    },
+    {
+      "type": "bignum",
+      "kick": "The cap · December 2026",
+      "big": "31.13%",
+      "lead": "**12-month average CPI change** to November 2026, published by TÜİK on 3 Dec 2026.",
+      "rows": [
+        {
+          "icon": "⌂",
+          "style": "k",
+          "text": "Homes and workplaces",
+          "sub": "Leases renewing in December 2026"
+        },
+        {
+          "icon": "↓",
+          "style": "k",
+          "text": "Lower is allowed",
+          "sub": "It is a ceiling, not a target"
+        }
+      ],
+      "note": "Source: TÜİK consumer prices, November 2026 (3 Dec 2026), via HalkArz and Haber Gazetesi.",
+      "say": "That's the twelve-month average inflation rate, published on December third. Less is fine, more is not."
+    },
+    {
+      "type": "vs",
+      "theme": "dark",
+      "kick": "Which inflation number?",
+      "title": "Not the\nheadline rate",
+      "cols": [
+        {
+          "title": "Annual CPI",
+          "color": "#8a8f98",
+          "points": [
+            "**30.08%**",
+            "Nov 2026 vs Nov 2025",
+            "Not the rent cap"
+          ]
+        },
+        {
+          "title": "12-month average",
+          "color": "#d90a0a",
+          "points": [
+            "**31.13%**",
+            "Average of the last 12 months",
+            "This is the cap"
+          ]
+        }
+      ],
+      "note": "Source: TÜİK, November 2026 CPI (monthly +1.11%). Rule: Turkish Code of Obligations Art. 344.",
+      "say": "Careful: the headline annual rate is thirty point zero eight percent, but the law uses the twelve-month average."
+    },
+    {
+      "type": "grid",
+      "kick": "Worked example",
+      "title": "₺20,000 rent\nin December",
+      "cards": [
+        {
+          "title": "₺20,000",
+          "sub": "Current monthly rent"
+        },
+        {
+          "title": "+₺6,226",
+          "sub": "Maximum increase (31.13%)"
+        },
+        {
+          "title": "₺26,226",
+          "sub": "Maximum new rent"
+        },
+        {
+          "title": "Less is fine",
+          "sub": "If both sides agree"
+        }
+      ],
+      "note": "Example: Haber Gazetesi, 3 Dec 2026.",
+      "say": "On twenty thousand lira, the most you can add is six thousand two hundred and twenty-six."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "After 5 years",
+      "title": "Year 5+?\nA court can\nreset the rent",
+      "lead": "For leases longer than 5 years, or renewed after 5 years, a judge can set a fair rent using CPI, the property's condition and comparable rents. Source: Turkish Code of Obligations Art. 344/3.",
+      "say": "After five years, a court can set a fair rent based on inflation, condition and comparable rents."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kick": "Rules people miss",
+      "title": "Read before\nyou sign",
+      "rows": [
+        {
+          "icon": "$",
+          "style": "k",
+          "text": "Rent in dollars or euros?",
+          "sub": "No change before 5 years (Art. 344/4)"
+        },
+        {
+          "icon": "⚖",
+          "style": "k",
+          "text": "Disagree on the rent?",
+          "sub": "Mediation first, then the peace court"
+        },
+        {
+          "icon": "30",
+          "style": "k",
+          "text": "Mind the 30 days",
+          "sub": "Notice or a case before the new year starts"
+        }
+      ],
+      "note": "Sources: TBK Art. 344 (av-saimincekas.com, Aug 2026); Kulaçoğlu Law on rent cases (Nov 2026).",
+      "say": "Rent in dollars or euros can't be raised for five years, and disputes go to mediation first."
+    },
+    {
+      "type": "list",
+      "kick": "Renewing this month?",
+      "title": "Do this\nfirst",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Check your renewal date",
+          "sub": "The cap is set by that month"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Do the maths: rent × 1.3113",
+          "sub": "That is the maximum for December"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Put the new rent in writing",
+          "sub": "Signed by both sides"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Year 5+ or foreign currency?",
+          "sub": "Get advice before you agree"
+        }
+      ],
+      "say": "Check your renewal date, multiply by one point three one one three, and get it in writing."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Own or rent in Istanbul?",
+      "title": "Rent it out\nwith the\n*right numbers*",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "✉",
+          "text": "Ask us before you renew"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"RENT\"*",
+      "sources": [
+        "TÜİK CPI, Nov 2026 (3 Dec 2026)",
+        "Turkish Code of Obligations Art. 344",
+        "via HalkArz, Haber Gazetesi"
+      ],
+      "say": "Save this, and DM us the word rent."
+    }
+  ],
+  "caption_instagram": "Renewing a lease in Türkiye this December? The legal maximum rent rise is 31.13% 🏠📈\n\n✅ 31.13% = the 12-month average CPI change to November 2026, published by TÜİK on 3 Dec 2026\n✅ It applies to homes and workplaces renewing in December 2026. Lower is allowed, higher is not\n⚠️ Not the headline rate: annual CPI is 30.08% (monthly +1.11%), but the rent cap uses the 12-month average\n✅ Example: ₺20,000 rent → at most ₺26,226\n⚠️ After 5 years a court can set a fair rent (Art. 344/3); rents in USD or EUR can't be changed before 5 years (Art. 344/4)\n\nSave this 📌 Send it to someone who rents or lets a flat in Istanbul.\n\nDM us \"RENT\" before you renew or buy to let.\nFull guide for buyers: landistanbul.com → Buy an apartment in Istanbul as a foreigner\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: TÜİK (Turkish Statistical Institute) Consumer Price Index, November 2026, published 3 Dec 2026 (via HalkArz and Haber Gazetesi, 3 Dec 2026); Turkish Code of Obligations (TBK) Art. 344; Kulaçoğlu Law, rent determination cases (updated 1 Nov 2026).\nGeneral information, not legal advice.\n\n#Istanbul #IstanbulRealEstate #TurkeyRealEstate #RentInTurkey #RentalProperty #Landlord #Tenant #BuyPropertyInTurkey #InvestInTurkey #MoveToTurkey #ExpatLife #ExpatsInTurkey #RealEstate",
+  "caption_tiktok": "Renewing a lease in Türkiye this December? Max rent rise: 31.13% 🏠📈\n\n✅ 12-month average CPI to Nov 2026 (TÜİK, 3 Dec 2026)\n✅ Homes and workplaces renewing in December\n⚠️ Not the 30.08% annual rate\n✅ ₺20,000 → at most ₺26,226\n⚠️ After 5 years a court can reset the rent\n\nSave this 📌 DM us \"RENT\". Land Istanbul · licensed broker no. 3408945\n\nSource: TÜİK CPI, Nov 2026 (3 Dec 2026); Turkish Code of Obligations Art. 344. General information, not legal advice.\n\n#Istanbul #RentInTurkey #IstanbulRealEstate #TurkeyRealEstate #ExpatLife #MoveToTurkey #fyp",
+  "tiktok_title": "Lease renewing in December? Max rise: 31.13%",
+  "youtube_title": "Türkiye rent cap for December 2026: 31.13%, not 30.08% #Shorts",
+  "youtube_description": "Renewing a lease in Türkiye this December? The legal maximum rent rise is 31.13%. 🏠📈\n\n✅ 31.13% = the 12-month average CPI change to November 2026, published by TÜİK on 3 Dec 2026\n✅ Applies to homes and workplaces renewing in December 2026. Lower is allowed, higher is not\n⚠️ Not the headline rate: annual CPI is 30.08% (monthly +1.11%); the rent cap uses the 12-month average (Turkish Code of Obligations Art. 344)\n✅ Example: ₺20,000 rent → at most ₺26,226\n⚠️ Leases longer than 5 years or renewed after 5 years: a court can set a fair rent using CPI, the property's condition and comparable rents (Art. 344/3)\n⚠️ Rent agreed in a foreign currency cannot be changed before 5 years (Art. 344/4)\n⚠️ Disputes: mediation first, then the peace court; notice or a case at least 30 days before the new rental year\n\nComment \"RENT\" or message us before you renew or buy to let: https://landistanbul.com\nGuide: https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: TÜİK (Turkish Statistical Institute) Consumer Price Index, November 2026, published 3 Dec 2026 (via HalkArz and Haber Gazetesi, 3 Dec 2026); Turkish Code of Obligations (TBK) Art. 344 (text via av-saimincekas.com, updated 2 Aug 2026); Kulaçoğlu Law, rent determination cases (updated 1 Nov 2026).\nGeneral information, not legal advice.\n\n#Shorts #Istanbul #RentInTurkey #TurkeyRealEstate #IstanbulRealEstate #Landlord",
+  "sources": [
+    {
+      "title": "HalkArz: TÜİK açıkladı: Kasım'da enflasyon aylık %1,11, yıllık %30,08 (12-month average 31.13%), 3 December 2026",
+      "url": "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/"
+    },
+    {
+      "title": "Haber Gazetesi: Kasım ayı enflasyonu açıklandı, Aralık kira zammı belli (31.13% cap for residential and workplace leases renewing in December 2026; ₺20,000 → ₺26,226), 3 December 2026",
+      "url": "https://www.habergazetesi.com.tr/son-dakika-kasim-ayi-enflasyonu-aciklandi-tuik-ve-enag-rakamlari-arasindaki-fark-dikkat-cekti-aralik-kira-zammi-belli"
+    },
+    {
+      "title": "Türk Borçlar Kanunu Madde 344 (text and commentary), updated 2 August 2026",
+      "url": "https://av-saimincekas.com/kanun/turk-borclar-kanunu/madde-344-tbk/"
+    },
+    {
+      "title": "Kulaçoğlu Hukuk: Kira tespit davaları (TBK 344/3 five-year rule, TBK 345 timing, mandatory mediation), updated 1 November 2026",
+      "url": "https://kulacoglu.av.tr/kira-tespit-davalari/"
+    }
+  ]
+}

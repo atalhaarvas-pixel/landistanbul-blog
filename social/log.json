@@ -254,5 +254,21 @@
    "youtube": "6b1515bd1c202fc1dc667f5e"
   },
   "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.5 s; media deployed and confirmed on server (sizes match); links: /blog/emsal-zoning-turkey/ (today's post) and /blog/buy-land-in-istanbul/; no failed Buffer posts in the last 2 days; left out on purpose: default 5 m / 3 m setbacks (Art. 23), road-frontage and parcellation-before-permit rules (could not read those articles verbatim in the regulation PDF this run); CMS and Resmî Gazete pages could not be opened (fetch permission / robots), 45% DOP cap sourced from Kulaçoğlu Law's Art. 18 commentary instead"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "rent-increase-cap-december-2026",
+  "pillar": "market-data",
+  "topic": "December 2026 legal rent increase cap in Türkiye: 31.13% = 12-month average CPI change to November 2026 (TÜİK, 3 Dec 2026), vs annual CPI 30.08% and monthly +1.11%; residential and workplace leases renewing in December 2026 (Haber Gazetesi); worked example ₺20,000 → max ₺26,226; TBK Art. 344: renewal-year cap (344/1), court sets fair rent for leases longer than / renewed after 5 years using CPI, condition and comparable rents (344/3), foreign-currency rent cannot be changed before 5 years (344/4); disputes: mandatory mediation then peace court, 30-day timing (Kulaçoğlu Law, updated 1 Nov 2026); 4-point checklist (carousel + short)",
+  "hook": "Lease renewing in December? Max rise: 31.13%",
+  "sources": [
+   "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/",
+   "https://www.habergazetesi.com.tr/son-dakika-kasim-ayi-enflasyonu-aciklandi-tuik-ve-enag-rakamlari-arasindaki-fark-dikkat-cekti-aralik-kira-zammi-belli",
+   "https://av-saimincekas.com/kanun/turk-borclar-kanunu/madde-344-tbk/",
+   "https://kulacoglu.av.tr/kira-tespit-davalari/"
+  ],
+  "scheduled_for": "2026-12-07T12:00:00+03:00",
+  "posts": {},
+  "status": "media built; scheduling pending"
  }
 ]
