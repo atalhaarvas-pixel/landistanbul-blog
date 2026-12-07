@@ -301,3 +301,29 @@
   - Next runs: Monday 7 Dec technical check + GBP post for the week of 7 Dec (candidate: property tax 2027 / calculator);
     refresh Esenyurt selling guide (26 Nov) with TÜİK November data (mid-Dec) and Saudi guide (27 Nov); Yeni Şafak
     2 Dec "citizenship investors must sell forex to the CBRT" check; Decision 11994 procedure.
+- 2026-12-07 (daily autopilot): new sell spoke *sell inherited property in Turkey* (`/blog/sell-inherited-property-in-turkey/`,
+  EN/AR/RU, segment sell; cover keys/terracotta — make_cover picked chart via "tax", keys fits the topic and was not used in the
+  last 4). Intent check: "sell inherited property in Turkey" / SERP = portal guides (propertyturkey, tekce, dda), law-firm notes
+  (kulacoglu, IBA), globalpropertyguide; none combines 2026 tax figures, the court route for foreign heirs, co-heir options and
+  the Law 7589 auction change / winnable yes / new URL (narrower than the sell pillar's one-bullet "Inherited" case).
+  - Facts sourced today: notaries' regulation (RG 4 Oct 2011 No. 28074) Art. 5 — no notary certificate for foreigners/foreign
+    element → sulh hukuk; foreign certificates need recognition (IBA 9 Jun 2026, Kulaçoğlu); MÖHUK Art. 20 Turkish law for
+    immovables; TMK 495 children equal; 3-month rejection; VİVK Art. 1 scope, Art. 8 consulate filing, Art. 9 deadlines 4/6/8
+    months, Art. 10(b) real estate at emlak vergisine esas değer (Lexpera); 2026 exemptions ₺2,907,136 / ₺5,817,845 and
+    brackets 3M/7M/15M/30M/55M at 1/3/5/7/10% (Communiqué 57, RG 31 Dec 2025 No. 33124; KPMG, PwC); 6 instalments May/Nov
+    and transfer only after full payment or guarantee (GİB heirs guide); no tapu harcı on intikal, service fee only, documents
+    (Kazım Ceylan, FFK); Art. 35 limits/liquidation and 2-year registry rule (IBA); elbirliği unanimity, share transfer, conversion
+    (Kulaçoğlu); mediation before partition since 1 Sep 2023 (Law 7445, HUAK 18/B); Law 7589 in force 31 Jul 2026: heirs-only
+    first e-auction at 100% of appraised value, second auction from 50%, deposit, 5% fine, applies to auctions announced from
+    31 Jul 2026, not if any share was bought/gifted (Milliyet 2 Aug, CNBC-e 14 Aug, Hukukçular Evi); GVK Mük. 80 inherited
+    property not a capital gain (GİB guide 548, Example 2). Not used (unverified): TKGM 2026 intikal service fee amount
+    (₺2,227 × coefficient per one law firm only), TMK 733 pre-emption time limits, typical court durations.
+  - Internal links to the new guide from the sell pillar (special cases → Inherited) and the non-resident tax guide
+    (inherited bullet), EN/AR/RU, wording only, no `updated` bump.
+  - News check: no new rule for foreign sales/citizenship found today; Yeni Şafak 2 Dec "citizenship investors must sell forex
+    to the CBRT" still pending a check in the next citizenship run.
+  - Deployed commit 968ec7e: status ok, errors [], 57 pages from 19 files, images copied 7, IndexNow 18 URLs (HTTP 200).
+  - Section 7: November Yİ-ÜFE already in tax-data (added 4 Dec). No lead-tool threshold changed.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 4 added (Germany ×2 Turkish-inheritance
+    law firms, Azerbaijan ×2 agencies; DMA Group marked weak). villa.az / uniestate.az still not verifiable on their own sites.
+  - Next runs: apartment or citizenship segment (citizenship: check the CBRT forex rule); TÜİK November house sales (mid-Dec).
