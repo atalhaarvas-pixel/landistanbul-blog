@@ -268,7 +268,11 @@
    "https://kulacoglu.av.tr/kira-tespit-davalari/"
   ],
   "scheduled_for": "2026-12-07T12:00:00+03:00",
-  "posts": {},
-  "status": "media built; scheduling pending"
+  "posts": {
+   "instagram": "6b16663434ef1bbed70ed42a",
+   "tiktok": "6b166635d51de05ba6658b2d",
+   "youtube": "6b16663666486dea50b353bd"
+  },
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 38.9 s; media deployed and confirmed on server (all 9 files, sizes match); link: /blog/buy-apartment-in-istanbul-as-a-foreigner/ (no rent-specific page on the site yet); no failed Buffer posts in the last 2 days; figures cross-checked in two 3 Dec 2026 reports (HalkArz, Haber Gazetesi); TÜİK press page itself not opened; Paratic page discarded (showed the 2025 figures 0.87% / 35.91%)"
  }
 ]
