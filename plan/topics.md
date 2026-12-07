@@ -27,7 +27,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30). Next:
   *tax number Turkey foreigner*, full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
-  Next: documents to sell, inherited property, sell from abroad.
+  Published: inherited property (2026-12-07). Next: documents to sell, sell from abroad, sell mortgaged property.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06).
   Next: Arnavutköy / airport corridor, Silivri–Çatalca, Gulf investors buying land, Canal Istanbul land (facts vs hype).
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
@@ -50,7 +50,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] land — Can foreigners buy land in Turkey? Limits, zoning and permissions — *can foreigners buy land in Turkey* (intent now served by the buy-land pillar, refreshed 2026-12-05: do not publish a separate URL; improve the pillar instead)
 - [x] land — (news) Buying agricultural land in Turkey in 2026: hobby-garden law (No. 7584), new farmland regulation, bağ evi from 2 ha — *buy agricultural land in Turkey* (2026-11-28)
 - [ ] citizenship — What Turkish citizenship gives your family (education, business, travel, healthcare) — *benefits of Turkish citizenship*
-- [ ] sell — Selling inherited property in Turkey from abroad (power of attorney, inheritance certificate) — *sell inherited property in Turkey*
+- [x] sell — Selling inherited property in Turkey: court certificate for foreign heirs, 2026 inheritance tax (₺2,907,136 exemption, 1–10%), intikal, co-heirs (mediation, Law 7589 heirs-only first auction), no gains tax, power of attorney from abroad — *sell inherited property in Turkey* (2026-12-07)
 - [ ] apartment — Earthquake-safe buildings in Istanbul: how to check before you buy — *earthquake resistant apartment Istanbul*
 - [ ] apartment — Rental yields in Istanbul in 2026: where renting out works — *Istanbul rental yield*
 - [x] land — (news) Urban transformation in Istanbul 2026: risky-building report, 50%+1 land-share rule, Feb 2026 regulation (RG 33158), Yarısı Bizden extended to 31.12.2027 (Decision 11902), taxes and options for foreign owners/investors — *urban transformation Istanbul* (2026-12-02)
