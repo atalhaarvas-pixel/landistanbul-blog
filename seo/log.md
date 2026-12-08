@@ -398,3 +398,37 @@
     backups not added: Mirage International Property Consultants (Qatar), DM Consultant Kuwait.
   - Next runs: citizenship or land segment (land: Arnavutköy / airport corridor; citizenship: off-plan for citizenship);
     TÜİK November house sales (mid-Dec).
+- 2026-12-08 (afternoon run, commit e03e6f1, deployed, status ok, errors [], 60 pages from 20 files, IndexNow 18 URLs
+  (HTTP 200); live `/blog/turkish-citizenship-revoked/` checked: new description, modified_time 2026-12-08): jobs 1 + 2 + 5.
+  - Intent check: "Turkish citizenship revoked" / SERP = news (Gulf News, Türkiye Today, IMI Daily, Daily Sabah), law-firm
+    explainers (istanbullawyerfirm 12 Oct, Serka), Wikipedia, NVİ law PDF / winnable yes with dated legal detail none of the
+    news pages give / refresh `/blog/turkish-citizenship-revoked/` (no new URL).
+  - Citizenship-revoked refresh (EN/AR/RU, `updated` → 2026-12-08: real changes): new H2 + FAQ "Do you lose your property
+    in Turkey if your citizenship is cancelled?" — Law 5901 Art. 33: liquidation within one year only if the decision orders
+    it, otherwise Treasury sale with proceeds in the owner's name (not confiscation), a lawsuit postpones it (33/2), binds
+    only the named person, no start date in the law; criminal seizures (1,045 + 2,011 properties) separate (Hukukçular Evi
+    2 Nov 2026; Art. 33 text quoted in Hukuki Haber 23 Sep 2026). Law table: two decisions / two courts (Presidential
+    decision → Danıştay; eligibility certificate → administrative court), 60 days from the day after written notice,
+    filing does not stop the decision (İYUK 27), Regulation Art. 58 exceptions (child born later, spouse by marriage) as
+    lawyers read it; new paragraph on Danıştay 10th Chamber 24 Sep 2025 (E. 2025/384, K. 2025/4034): spouse/children
+    may sue against the investor's principal decision. Timeline: Babatak indictment 25 Feb 2026 (Sept 2025 operation,
+    451 investors / 1,198 people, USD 181.2M, 105 defendants, Büyükçekmece 5th Criminal Court; Sabah); 21 Sep operation
+    corrected to AA figures (13 provinces, 73 detained not 72, 263 investors + 807 family, USD 72.25M) + 33 remanded
+    (NTV 25 Sep). "As of late November" → explicit check line "8 December: no new operation or ministry figure since
+    21 September"; "no settled court practice" → "no published ruling on a 2026-operation buyer found". Descriptions
+    mention property (146/147/153 chars). 6 sources added. Not used: "since 11 Feb 2026: 458 investors / 1,393 people"
+    (law firms disagree: 443/1,358); NVİ law PDF (robots unreachable) → Art. 33 via two law-firm sources.
+  - Internal links to the tax-number guide (published this morning, had 2 incoming): citizenship-2026 (tax number step),
+    Iraqi and Saudi guides (tax number step), sell pillar (documents table: 99 ID may be the number on file), revoked
+    checklist (payment row), EN/AR/RU, wording only, no `updated` bump. Mock: 30 pages link to it.
+  - Quality pass on the agricultural land guide (EN/AR/RU, wording only, no `updated` bump: rules re-checked, nothing
+    newer than the 4 Aug 2026 bağ evi amendment): unsourced "most guides were written before" claim → "guides written
+    before 2026 do not reflect these changes"; EN comma splice in the zoning-plan paragraph fixed; step 7 now budgets
+    the 4% title deed fee (link to the title deed fee guide); inherited-farmland paragraph links the inherited-property
+    guide. Alt texts checked (cover + infographic describe the content).
+  - Mock installer run outside the repo (new /home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy):
+    ok, 60 pages, 1 H1 each, JSON-LD parses, heading order H1 → H2 on the revoked page, 0 new missing internal links
+    (only server-side assets and the 2 old admin posts that exist live). GBP post for the week of 7 Dec already drafted.
+  - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; refresh non-resident
+    tax guide (29 Nov, GSC pos 40) and urban transformation (2 Dec); Monday 14 Dec technical check + GBP post;
+    January: 2027 TKGM fee, DKV threshold, Law 7464 fines.
