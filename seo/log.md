@@ -368,3 +368,27 @@
   - GBP post drafted for the week of 7 Dec: title deed fee and the 1 January 2027 tax-value rise (seo/gbp-posts.md).
   - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; refresh citizenship
     revoked (27 Nov) and agricultural land (28 Nov) guides; January: 2027 TKGM fee, DKV threshold, Law 7464 fines.
+- 2026-12-08 (daily autopilot): new apartment spoke *Turkish tax number for foreigners* (`/blog/turkish-tax-number-for-foreigners/`,
+  EN/AR/RU, segment apartment; cover passport/plum — make_cover would pick chart via "tax", passport fits the topic and was not
+  used in the last 4). Intent check: "Turkish tax number for foreigners" / SERP = agency and law-firm guides (tekce updated
+  7 Dec 2026, ikamet, Ongur/Mondaq, corpenza), university how-tos, the GİB form / winnable yes (none combines the online form's
+  entry-record check, the 99-number rule, the June 2026 MASAK remote-onboarding rule and the Secure Payment bank link) / new URL
+  (the buy-apartment pillar covers it in three sentences and now links down to it).
+  - Facts sourced today: GİB FAQ (Digital Tax Office menu + query menu); Sabancı IRO (fill per passport, leave foreigner ID
+    empty, dd.mm.yy, name as at entry, PDF; tax office desk); Uludağ (free, PDF letter, tax offices take applicants after
+    a failed online check; passport + copy + petition); GİB KVDB (petition + notarised passport copy; no tax number needed
+    with a foreigner ID); VKN Communiqué No. 4 (RG 22 May 2010 No. 27588) foreigner ID = tax number from 1 Jul 2010 (Alo
+    Maliye, article body via summary); FFK (27 Jul 2026) many foreigners hold both numbers, banks may ask for either/both, YKN
+    11 digits; Ongur (same day in person, free, proxy); MASAK Communiqué No. 32 (RG 27 Jun 2026 No. 33293): NFC passport +
+    video, address within 3 months, no transfers/withdrawals before, own-name accounts in/out, risky countries refused
+    (AA via Memurlar.net, Alo Maliye); Hukukçular Evi (19 Nov 2026) residence permit not a legal requirement, source-of-funds
+    documents, DAB; Hesapkurdu (8 Oct 2026) documents incl. hotel booking address, remote opening not yet widespread.
+    Not used (unverified): TKGM 2022 forex-conversion circular and Circular 2019/11 (fetch not approved) → DAB mentioned only
+    for citizenship; consulates as a tax-number channel (konsolosluk.gov.tr FAQ silent); SPK Sept 2026 remote-ID rule
+    (Resmî Gazete page unreadable; applies to brokers, not banks); "90-day" need threshold (no legal source).
+  - Internal links to the new guide from the buy-apartment pillar (tax number step) and the Secure Payment guide (foreign
+    buyers need an account), EN/AR/RU, wording only, no `updated` bump.
+  - News check: no new rule for foreign buyers/citizenship found today; Milli Gazete 5 Dec: 2027 döner sermaye tariff not
+    final yet (title deed fee rate unchanged at 4%) → January check.
+  - Section 7: November Yİ-ÜFE already in tax-data (added 4 Dec). No lead-tool threshold changed.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: Qatar ×2, Kuwait ×1, Iraq ×2.

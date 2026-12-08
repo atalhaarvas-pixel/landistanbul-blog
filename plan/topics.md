@@ -23,9 +23,9 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
-- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas. Next: *tax number Turkey foreigner*, earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
-- **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30). Next:
-  *tax number Turkey foreigner*, full cost of buying.
+- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08). Next: earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
+- **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30), Turkish tax number for foreigners (2026-12-08). Next:
+  full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
   Published: inherited property (2026-12-07). Next: documents to sell, sell from abroad, sell mortgaged property.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06).
@@ -57,7 +57,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] sell — Selling after citizenship: what happens when the 3-year lock ends — *sell property after Turkish citizenship*
 - [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
 - [x] apartment — Title deed fee in Turkey 2026–2027: 4%, the minimum base (emlak vergisi değeri), Law 7566 penalty and who pays — *title deed fee in Turkey* (2026-11-30)
-- [ ] apartment — Getting a Turkish tax number and bank account as a foreign buyer — *tax number Turkey foreigner*
+- [x] apartment — Turkish tax number for foreigners + bank account: GİB online form (PDF, free), tax office after a failed check, representative route, 99 foreigner ID = tax number (Communiqué No. 4, 1 Jul 2010), bank documents, MASAK Communiqué No. 32 remote onboarding (27 Jun 2026), Secure Payment / DAB links — *Turkish tax number for foreigners* (2026-12-08)
 - [x] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu (owner orders it), 12-month validity, price/DAB/TTB test, off-plan permit-age limits, GYO/KAP rule — *Turkish citizenship valuation report* (2026-12-05)
 - [x] citizenship — (news) Closed areas for residence permits in Istanbul: the June 2026 reopening (no official list; Fatih/Esenyurt disputed), how to check an address — *closed areas residence permit Istanbul* (2026-12-01)
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
