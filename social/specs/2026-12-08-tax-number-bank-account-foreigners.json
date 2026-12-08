@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-08",
+  "slug": "tax-number-bank-account-foreigners",
+  "pillar": "rules",
+  "topic": "Tax number and bank account for foreign buyers in Türkiye: a residence permit is not a legal requirement to open a bank account, though some banks ask for one in practice (Hukukçular Evi, updated 19 Nov 2026; Hesapkurdu, updated 8 Oct 2026); documents: original passport, tax number or foreigner ID number, notification address, Turkish mobile number at most banks, source-of-funds papers depending on amount; the 'potential tax number' for foreigners is free, online via the GİB Digital Tax Office (fill in as in the passport, leave the foreigner ID field empty, PDF letter), or in person at a tax office with original passport, copy and signed petition if the online check fails (GİB FAQ; Bursa Uludağ University, updated 3 Dec 2026; Sabancı University); with a foreigner ID number from a residence permit card no separate tax number is needed (Uludağ; Tax ID Communiqué No. 4, RG 22 May 2010 no. 27588); MASAK Communiqué No. 32 (RG 27 Jun 2026 no. 33293): banks may identify non-Turkish nationals remotely with an NFC-chip passport and video call, address must be verified within 3 months, no transfers or cash withdrawals before that, money in only from own-name accounts abroad (AA via Memurlar.net / GZT, 27 Jun 2026); remote opening for foreigners not yet widespread (Hesapkurdu, 8 Oct 2026); 5-point checklist (carousel + short); companion to the 8 Dec 2026 blog post /blog/turkish-tax-number-for-foreigners/",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "Rules · December 2026",
+      "title": "Bank account\nin Türkiye\n*without* a\nresidence permit?",
+      "lead": "Yes, legally. Here's what you actually need.",
+      "chips": [
+        "Tax number",
+        "Passport",
+        "Free"
+      ],
+      "say": "Want a Turkish bank account to buy property, but no residence permit? Legally, you don't need one."
+    },
+    {
+      "type": "bignum",
+      "kick": "Step 1 · Tax number",
+      "big": "₺0",
+      "lead": "**A Turkish tax number for foreigners is free.**",
+      "rows": [
+        {
+          "icon": "⌨",
+          "style": "k",
+          "text": "Online: GİB Digital Tax Office",
+          "sub": "\"Potential Tax ID Number for Foreigners\""
+        },
+        {
+          "icon": "▤",
+          "style": "k",
+          "text": "You get it as a PDF letter",
+          "sub": "Fill it in exactly as in your passport"
+        }
+      ],
+      "note": "Sources: GİB (Revenue Administration) FAQ; Bursa Uludağ University, updated 3 Dec 2026.",
+      "say": "Step one is a tax number. It's free, and you can get it online from the Revenue Administration as a PDF."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kick": "Online didn't work?",
+      "title": "Go to a\ntax office",
+      "rows": [
+        {
+          "icon": "!",
+          "style": "k",
+          "text": "\"Identity could not be verified\"",
+          "sub": "Then the tax office route applies"
+        },
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "Original passport",
+          "sub": "Plus a copy of the photo page"
+        },
+        {
+          "icon": "2",
+          "style": "k",
+          "text": "Signed tax ID petition",
+          "sub": "Desk for foreigners' tax numbers"
+        },
+        {
+          "icon": "=",
+          "style": "k",
+          "text": "Details must match",
+          "sub": "Same as your entry record at the airport"
+        }
+      ],
+      "note": "Sources: Bursa Uludağ University (3 Dec 2026); Sabancı University International Relations Office.",
+      "say": "If the online check fails, take your passport, a copy and a signed petition to a tax office."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Already a resident?",
+      "title": "Your foreigner\nID number is\nyour tax number",
+      "lead": "Have a residence permit card? Then you don't need a separate tax number.",
+      "note": "Sources: Bursa Uludağ University (3 Dec 2026); Tax ID Communiqué No. 4, Official Gazette 22 May 2010, No. 27588.",
+      "say": "Already have a residence permit card? Your foreigner ID number works as your tax number."
+    },
+    {
+      "type": "vs",
+      "kick": "Step 2 · Bank account",
+      "title": "The law vs\nthe bank desk",
+      "cols": [
+        {
+          "title": "The law",
+          "color": "#1f8a4c",
+          "points": [
+            "**No residence permit needed**",
+            "Passport + tax number",
+            "An address for notices"
+          ]
+        },
+        {
+          "title": "In practice",
+          "color": "#d90a0a",
+          "points": [
+            "**Some banks ask for a permit**",
+            "Turkish mobile number",
+            "Source-of-funds papers"
+          ]
+        }
+      ],
+      "note": "Sources: Hukukçular Evi (updated 19 Nov 2026); Hesapkurdu (updated 8 Oct 2026).",
+      "say": "For the bank, the law asks for your passport and tax number. In practice, some banks still want a permit and a Turkish phone number."
+    },
+    {
+      "type": "bignum",
+      "theme": "dark",
+      "kick": "New since 27 June 2026",
+      "big": "3 months",
+      "lead": "**Remote ID for foreigners: chip passport + video call.** Your address must be confirmed within 3 months.",
+      "rows": [
+        {
+          "icon": "✕",
+          "style": "no",
+          "text": "No transfers or cash before that",
+          "sub": "Until the address is confirmed"
+        },
+        {
+          "icon": "⇄",
+          "style": "k",
+          "text": "Money in from your own account",
+          "sub": "An account abroad in your name"
+        }
+      ],
+      "note": "Source: MASAK Communiqué No. 32, Official Gazette 27 Jun 2026 (AA). Still rare at banks (Hesapkurdu, Oct 2026).",
+      "say": "Since June, banks may open accounts for foreigners remotely, with a chip passport and a video call, but your address must be confirmed within three months."
+    },
+    {
+      "type": "list",
+      "kick": "Before you send money",
+      "title": "Your\nchecklist",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Get the free tax number",
+          "sub": "GİB Digital Tax Office, PDF"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Original passport + Turkish SIM",
+          "sub": "Most banks ask for a local number"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "An address you can prove",
+          "sub": "A recent bill or residence record"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Source-of-funds documents",
+          "sub": "The bank may ask, by amount"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Send from your own account",
+          "sub": "In your name, abroad"
+        }
+      ],
+      "say": "So: tax number, passport, Turkish SIM, proof of address, source of funds, and send from your own account."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Buying in Istanbul?",
+      "title": "Get the\n*paperwork*\nright first",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "✉",
+          "text": "Full guide on landistanbul.com"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"TAX\"*",
+      "sources": [
+        "GİB Digital Tax Office FAQ",
+        "MASAK Communiqué No. 32 (27 Jun 2026)",
+        "Hesapkurdu · Hukukçular Evi · Uludağ University"
+      ],
+      "say": "Save this, and DM us the word tax for our full guide."
+    }
+  ],
+  "tiktok_title": "Bank account in Türkiye, no residence permit?",
+  "youtube_title": "Turkish bank account without a residence permit? Tax number first #Shorts",
+  "caption_instagram": "Bank account in Türkiye without a residence permit? Legally, yes. 🏦🇹🇷\n\n✅ A residence permit is not a legal requirement to open a bank account, but some banks ask for one in practice\n✅ Step 1: a tax number. For foreigners it's free, online at the GİB Digital Tax Office (\"Potential Tax ID Number for Foreigners\"), issued as a PDF letter\n⚠️ Online check failed? Go to a tax office with your original passport, a copy and a signed petition\n✅ Residence permit card holders: your foreigner ID number works as your tax number\n⚠️ New since 27 June 2026: banks may verify foreigners remotely with a chip passport and video call, but the address must be confirmed within 3 months, and there are no transfers or cash withdrawals until then. Still not common at banks\n\nSave this 📌 Send it to someone planning to buy in Istanbul.\n\nDM us \"TAX\" for our step-by-step guide.\nFull guide: landistanbul.com → Turkish Tax Number for Foreigners\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: GİB (Turkish Revenue Administration) FAQ; Bursa Uludağ University (updated 3 Dec 2026); Sabancı University; Tax ID Communiqué No. 4 (Official Gazette 22 May 2010); MASAK Communiqué No. 32 (Official Gazette 27 Jun 2026, via AA); Hukukçular Evi (19 Nov 2026); Hesapkurdu (8 Oct 2026).\nGeneral information, not legal advice.\n\n#Istanbul #BuyPropertyInTurkey #IstanbulRealEstate #TurkeyRealEstate #InvestInTurkey #MoveToTurkey #ExpatLife #ExpatsInTurkey #LivingInTurkey #TurkeyResidencePermit #BankingInTurkey #RealEstate",
+  "caption_tiktok": "Bank account in Türkiye without a residence permit? Legally, yes. 🏦🇹🇷\n\n✅ Permit not required by law (some banks still ask)\n✅ Tax number: free, online at GİB, PDF\n⚠️ Online failed? Tax office + passport + petition\n✅ Residence card? Your foreigner ID = tax number\n⚠️ Remote opening (since 27 Jun 2026): address check within 3 months\n\nSave this 📌 DM us \"TAX\". Land Istanbul · licensed broker no. 3408945\nFull guide: landistanbul.com\n\nSource: GİB; MASAK Communiqué No. 32 (27 Jun 2026); Hesapkurdu (8 Oct 2026). General information, not legal advice.\n\n#Istanbul #BuyPropertyInTurkey #MoveToTurkey #ExpatLife #IstanbulRealEstate #fyp",
+  "youtube_description": "Want a Turkish bank account to buy property, but no residence permit? Legally, you don't need one. 🏦🇹🇷\n\n✅ A residence permit is not a legal requirement to open a bank account in Türkiye; some banks ask for one in practice (Hukukçular Evi, updated 19 Nov 2026; Hesapkurdu, updated 8 Oct 2026)\n✅ What banks ask for: original passport, a tax number (or foreigner ID number), an address for notices; most also want a Turkish mobile number, and source-of-funds papers depending on the amount\n✅ The tax number for foreigners is free: apply online at the GİB Digital Tax Office (\"Potential Tax Identification Number for Foreigners\"), fill it in exactly as in your passport, download the PDF letter\n⚠️ If you get \"identity could not be verified\", apply at a tax office with your original passport, a copy and a signed petition\n✅ With a residence permit card, your foreigner ID number works as your tax number\n⚠️ Since 27 June 2026 (MASAK Communiqué No. 32): banks may identify non-Turkish nationals remotely with a chip (NFC) passport and a video call; the address must be verified within 3 months, no transfers or cash withdrawals until then, and money can come in only from accounts in your own name abroad. Remote opening for foreigners is not yet widespread\n\nComment \"TAX\" or message us. Full guide: https://landistanbul.com/blog/turkish-tax-number-for-foreigners/\nBuying an apartment as a foreigner: https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · https://landistanbul.com\n\nSources: GİB (Turkish Revenue Administration) FAQ; Bursa Uludağ University, tax ID information (updated 3 Dec 2026); Sabancı University International Relations Office; Tax ID General Communiqué No. 4 (Official Gazette 22 May 2010, No. 27588, via Alo Maliye); MASAK General Communiqué No. 32 (Official Gazette 27 Jun 2026, No. 33293, via Alo Maliye; AA via Memurlar.net and GZT, 27 Jun 2026); Hukukçular Evi (19 Nov 2026); Hesapkurdu (8 Oct 2026).\nGeneral information, not legal advice.\n\n#Shorts #Istanbul #BuyPropertyInTurkey #MoveToTurkey #IstanbulRealEstate #ExpatsInTurkey",
+  "sources": [
+    {
+      "title": "GİB (Turkish Revenue Administration): FAQ, potential tax identification number for foreigners via the Digital Tax Office",
+      "url": "https://gib.gov.tr/en/references-and-resources/frequently-asked-questions"
+    },
+    {
+      "title": "GİB Digital Tax Office: Potential Tax Number Application for Foreigners",
+      "url": "https://dijital.gib.gov.tr/foreigners/kimlikNoBasvuru"
+    },
+    {
+      "title": "Bursa Uludağ University: Tax identification number information (free, PDF letter, tax office route after a failed online check; last modified 3 Dec 2026)",
+      "url": "https://uludag.edu.tr/en/uluyos/tax-identification-number-information-69202"
+    },
+    {
+      "title": "Sabancı University International Relations Office: Obtaining a tax number in Turkey (passport details, leave the ID field empty, PDF; tax office with original passport and copy)",
+      "url": "https://iro.sabanciuniv.edu/en/how-obtain-tax-id"
+    },
+    {
+      "title": "Alo Maliye: Tax ID Number General Communiqué No. 4 (Official Gazette 22 May 2010, No. 27588)",
+      "url": "https://www.alomaliye.com/2010/05/22/vergi-kimlik-numarasi-genel-tebligi-seri-no4/"
+    },
+    {
+      "title": "Alo Maliye: MASAK General Communiqué No. 32 (Official Gazette 27 June 2026, No. 33293), in force on publication",
+      "url": "https://www.alomaliye.com/2026/06/27/mali-suclari-arastirma-kurulu-genel-tebligi-sira-no-32/"
+    },
+    {
+      "title": "Memurlar.net (AA): MASAK, non-Turkish nationals can be identified remotely with an NFC passport; address within 3 months; own-name transfers (27 June 2026)",
+      "url": "https://www.memurlar.net/haber/1171281/masak-turk-uyruklu-olmayan-kisilerin-kimlik-tespiti-uzaktan-yapilabilecek.html"
+    },
+    {
+      "title": "GZT (AA): MASAK decision, remote ID of foreigners, address verification within 3 months (27 June 2026)",
+      "url": "https://www.gzt.com/gundem/masak-karari-resmi-gazetede-yabancilar-icin-uzaktan-kimlik-tespitinde-3-aylik-fatura-sarti-ekonomi-haberleri-4236226"
+    },
+    {
+      "title": "Hukukçular Evi: bank accounts for foreign property buyers, residence permit not required as a rule, documents, source of funds (updated 19 November 2026)",
+      "url": "https://hukukcularevi.com/yabanci-uyruklu-banka-hesabi-gayrimenkul-masak/"
+    },
+    {
+      "title": "Hesapkurdu: how a foreign national opens a bank account in Turkey, no residence permit required by law, documents, remote opening not yet widespread (updated 8 October 2026)",
+      "url": "https://www.hesapkurdu.com/uzaktan-musteri-edinimi/rehber/yabanci-uyruklu-kisi-turkiyede-banka-hesabi-acma"
+    }
+  ]
+}
