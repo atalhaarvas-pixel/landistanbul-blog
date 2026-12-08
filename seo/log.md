@@ -391,4 +391,10 @@
   - News check: no new rule for foreign buyers/citizenship found today; Milli Gazete 5 Dec: 2027 döner sermaye tariff not
     final yet (title deed fee rate unchanged at 4%) → January check.
   - Section 7: November Yİ-ÜFE already in tax-data (added 4 Dec). No lead-tool threshold changed.
-  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: Qatar ×2, Kuwait ×1, Iraq ×2.
+  - Deployed commit be0d102: status ok, errors [], 60 pages from 20 files, images copied 7, IndexNow 27 URLs (HTTP 200);
+    EN/AR/RU pages present on the server.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 5 added (Qatar: International Law
+    Chambers, Just Real Estate; Kuwait: North Immigration; Iraq: Roya IQ (Erbil), Chestertons Iraq (Baghdad)). Verified
+    backups not added: Mirage International Property Consultants (Qatar), DM Consultant Kuwait.
+  - Next runs: citizenship or land segment (land: Arnavutköy / airport corridor; citizenship: off-plan for citizenship);
+    TÜİK November house sales (mid-Dec).
