@@ -295,10 +295,10 @@
     ],
     "scheduled_for": "2026-12-08T12:00:00+03:00",
     "posts": {
-      "instagram": null,
-      "tiktok": null,
-      "youtube": null
+      "instagram": "6b17b8d4548a6570a3a01c32",
+      "tiktok": "6b17b8d5ee2d0d4882247319",
+      "youtube": "6b17b8d715d3c4d817c36551"
     },
-    "status": "pending"
+    "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 43.1 s; media deployed and confirmed on server (all 9 files, sizes match); link: /blog/turkish-tax-number-for-foreigners/ (companion to today's blog post); no failed Buffer posts in the last 2 days; first web-fetch attempts on repo-sourced URLs failed (permission not answered), re-fetched after web searches; Mondaq page redirected to Legal500 and was not used; no source opened confirms a tax number is required for the title deed itself, so the post does not claim it; MASAK No. 32 RG number and the Communiqué No. 4 1 July 2010 rule read from Alo Maliye page summaries, consistent with AA reports"
   }
 ]
