@@ -432,3 +432,34 @@
   - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; refresh non-resident
     tax guide (29 Nov, GSC pos 40) and urban transformation (2 Dec); Monday 14 Dec technical check + GBP post;
     January: 2027 TKGM fee, DKV threshold, Law 7464 fines.
+- 2026-12-09 (daily autopilot): new citizenship spoke *off-plan property for Turkish citizenship*
+  (`/blog/off-plan-property-turkish-citizenship/`, EN/AR/RU, segment citizenship; cover construction/terracotta, picked by
+  make_cover via "off-plan", not in the last 4). Intent check: "off-plan property Turkish citizenship" / SERP = invest.gov.tr,
+  law-firm and agency guides (istanbullawyerfirm Aug 2026, corpenza Aug 2026, Mondaq, antalyahomes, istanbulhomes,
+  propertyturkey) / winnable yes (none quotes Art. 20(2)(b) with the two routes, the TKGM 2024/2 permit-age limits and the
+  Law 6502 exit-rights vs 3-year-lock conflict) / new URL (citizenship-2026 and valuation-report cover off-plan in one line
+  each; both now link down to it).
+  - Facts sourced today: Citizenship Regulation Art. 20(2)(b) (Lexpera consolidated v8, last amended 12 Dec 2023, RG 32397):
+    kat mülkiyeti/kat irtifakı, notarised sale promise, ≥ $400k paid "peşin", 3-year no transfer/terkin commitment annotated;
+    NVİ Usul ve Esaslar Art. 8 (conditions kept for the period, else cancellation under Law Art. 31); TKGM 2024/2 (as in the
+    valuation guide); Law 6502 (TSB text): Art. 40(2) info form 1 day, 40(3) permit first, 41 notary/registry, 43 14 days,
+    45 24 months with 2/4/6/8% + fees, refund 180 days; Law 7392 (RG 1 Apr 2022 No. 31796) Art. 44(1) 48 months from
+    1 Oct 2022 (was 36); Pre-paid Housing Regulation (Lexpera, 2022 version) Art. 6 (no payment before contract, void
+    otherwise), Art. 12 (30+ homes: completion insurance or bank letter / hakediş / linked loan); single-contract rule via
+    Corpenza (citing TKGM FAQ, 3 Aug 2026) and Mondaq/Paldimoglu (20 Aug 2026); 5-year annotation (Tapu Kanunu 26) and
+    TMK 1009 via Av. Bilal Alyar (12 Nov 2026), attributed as "as lawyers summarise it".
+    Not used: TKGM Kılavuz/SSS PDFs (fetch returned site shell); Tapu Kanunu 26 verbatim (PDF unreadable) → attributed;
+    Yargıtay view that the annotation is not removed automatically (old, conflicting) → left out; "renewable annotation"
+    (istanbullawyerfirm, unsupported); Hürriyet "1 extra year" (bill text, not enacted) → left out.
+  - News check: no new citizenship/foreign-buyer rule found (TEMOBİR and Ekonomi Gazetesi items are old; IMI Daily June 2026:
+    no CBI threshold change). Section 7: nothing due (November Yİ-ÜFE added 4 Dec). No lead-tool threshold changed.
+  - Internal links to the new guide from the citizenship-2026 guide (off-plan bullet) and the valuation-report guide
+    (off-plan promises bullet), EN/AR/RU, wording only, no `updated` bump.
+  - Deployed commit 6ad165b: status ok, errors [], 63 pages from 21 files, images copied 7, IndexNow 21 URLs (HTTP 200);
+    EN/AR/RU pages present on the server. Follow-up commit: Art. 6 regulation citation added to the "invalid" sentence.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 5 added (UK: La Vida Golden Visas,
+    Collyer Bristow Turkey practice, Spot Blue International Property; UAE/Abu Dhabi: CIC Creative Integrated Consultancy;
+    Saudi Arabia/Jeddah: ISS Relocations). Verified but not added: Fly High Abroad (weak Turkey mention), Reportage
+    (developer, competitor), Benham and Reeves Turkey Desk (London property only). Austria/Belgium/Sweden: none verifiable today.
+  - Next runs: land segment (Arnavutköy / airport corridor) or sell (documents to sell property in Turkey); TÜİK November
+    house sales (mid-Dec).
