@@ -19,8 +19,8 @@ Rules for picking the next topic:
 Each money page needs 4–6 supporting articles that link to it and to each other. Published → planned (next picks first).
 
 - **Citizenship** — money page: `/blog/turkish-citizenship-by-investment-2026/` + eligibility check.
-  Published: residence $150k, citizenship revoked, valuation report (2026-12-05). Next: off-plan for citizenship,
-  selling after the 3-year lock, bank deposit vs property.
+  Published: residence $150k, citizenship revoked, valuation report (2026-12-05), off-plan for citizenship (2026-12-09).
+  Next: selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
 - **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08). Next: earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
@@ -44,7 +44,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] sell — Tax on selling property in Turkey as a non-resident: the 15-day return, which tax office, paying from abroad (5-year rule and calculation → link `/tax-calculator/`, do not duplicate it) — *tax on selling property in Turkey non-resident* (2026-11-29)
 - [ ] apartment — Best Istanbul districts for foreign buyers in 2026 (by budget and goal) — *best areas to buy property in Istanbul*
 - [ ] land — Arnavutköy and the airport corridor: what land buyers should check — *Arnavutköy land for sale*
-- [ ] citizenship — Off-plan property for Turkish citizenship: rules and risks — *off-plan property Turkish citizenship*
+- [x] citizenship — Off-plan property for Turkish citizenship: Art. 20(2)(b) two routes (kat irtifakı title deed vs notarised sale promise, $400k up front, one contract, 3-year annotation), TKGM 2024/2 permit-age valuation limits, Law 6502 pre-paid sales (permit, notary, 30+ unit guarantee, 48-month cap via Law 7392, 14-day/24-month exit vs the citizenship lock), six checks, completion and the 5-year annotation — *off-plan property Turkish citizenship* (2026-12-09)
 - [ ] sell — How to price your Istanbul apartment for a fast sale — *sell my apartment in Istanbul*
 - [ ] apartment — Turkish title deeds (tapu) explained: kat mülkiyeti vs kat irtifakı — *tapu title deed Turkey*
 - [ ] land — Can foreigners buy land in Turkey? Limits, zoning and permissions — *can foreigners buy land in Turkey* (intent now served by the buy-land pillar, refreshed 2026-12-05: do not publish a separate URL; improve the pillar instead)
