@@ -321,7 +321,11 @@
       "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/"
     ],
     "scheduled_for": "2026-12-09T12:00:00+03:00",
-    "posts": {},
-    "status": "pending: media built (8 slides + short 40.8 s), voice Speko google-tts (gemini-3.8-flash-lite-tts); link /blog/buying-apartment-basaksehir-istanbul-guide/"
+    "posts": {
+      "instagram": "6b190a8a15c75033616c0d8e",
+      "tiktok": "6b190aa07d652fbdc823a26d",
+      "youtube": "6b190aa3329a6542f16d4bdc"
+    },
+    "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 40.8 s; media deployed and confirmed on server (all 9 files, sizes match); link: /blog/buying-apartment-basaksehir-istanbul-guide/ (Başakşehir buyer guide); no failed Buffer posts in the last 2 days; Buffer upload_asset refused (connector needs additional permissions), posts created with the media URLs directly as on earlier days; population figure dropped (no opened source named Başakşehir: Halk TV fetch blocked, citypopulation robots-disallowed, NTV/Sözcü/Karar pages did not list it); hospital bed count dropped (sources disagree: 2,682 / 2,720 / 2,755); İBB earthquake-ground quote and CKAY/Hukukçular Evi pages not opened (fetch permission not answered), so not used; Kayaşehir–airport journey time not published, slides give only Halkalı–Airport 30 min with Kayaşehir and Olimpiyatköy 'on the way'"
   }
 ]
