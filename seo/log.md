@@ -463,3 +463,40 @@
     (developer, competitor), Benham and Reeves Turkey Desk (London property only). Austria/Belgium/Sweden: none verifiable today.
   - Next runs: land segment (Arnavutköy / airport corridor) or sell (documents to sell property in Turkey); TÜİK November
     house sales (mid-Dec).
+- 2026-12-09 (afternoon run, commit dfdf6a0, deployed, status ok, errors [], `installed: /admin/includes/eligibility.php`,
+  images copied 3, 63 pages from 21 files, IndexNow 12 URLs (HTTP 200); live `/blog/tax-on-selling-property-in-turkey-non-resident/`
+  checked: new description): jobs 1 + 2 + 4.
+  - Intent check: "tax on selling property in Turkey non-resident" / SERP = guides (Wise ×2, propertyturkey 5-year rule EN/RU,
+    globalpropertyguide, iworld, globalcitizensolutions, nomadcapitalist), no tool / winnable yes with dated GİB rules and 2027
+    figures / refresh `/blog/tax-on-selling-property-in-turkey-non-resident/` (never refreshed; GSC pos 40), no new URL.
+  - Non-resident tax refresh (EN/AR/RU, `updated` → 2026-12-09: real changes): new H2 "Selling around 1 January 2027": exemption
+    per calendar year (GİB guide 591), 2027 amounts rise with the 27.83% revaluation rate (VUK Communiqué 599, RG 24 Nov 2026
+    No. 33440; Hukukçular Evi), 2027 exemption ₺191,745 per news calculation (CNBC-e, Ekonomist, Timeturk, all 3 Nov 2026),
+    official figure not published by 9 Dec (2026 figures came on 31 Dec 2025), title deed fee floor rises 27.83% (link to the
+    title deed fee guide), five-year date in early 2027, calculator uses 2026 figures for a 2027 date and says so (checked in
+    taxcalc.php `not_pub`); acquisition date for off-plan / notarised sale promise = title registration, exception for proven
+    earlier actual use (GİB guide 591 Example 10 + p. 12–13); below-exemption filing: guide 548 p. 13 "no annual return",
+    p. 14 15-day rule has no threshold → accountant confirms (was "guide does not spell out"); 2026 tariff now cites
+    Communiqué No. 332 (PwC bulletin 2026/02, KPMG 2 Jan 2026); 2 FAQ (off-plan five-year date, 2027 exemption); descriptions
+    mention 2027 (154/141/149 chars); infographic step 3 "goes through" → "can go through" the Secure Payment System (optional
+    in its first phase), regenerated EN/AR/RU. 3 sources added. Not used: Bloomberg Tax 20 Feb 2026 on GİB Publication 583
+    (paywalled); 2027 income tax brackets (only estimates found); penalty amounts for a late one-off return (not in the guides).
+  - Internal links to the off-plan citizenship guide (2 incoming this morning): non-resident guide (five-year bullet), apartment
+    pillar ("Put the deal in writing" step), `/turkish-citizenship-eligibility/` related guides (EN/AR/RU, wording only, no
+    `updated` bump on the pillar); the off-plan guide now links the non-resident guide (sell-after-lock paragraph). Mock: 27 pages
+    link to it.
+  - plan/topics.md (job 4, last done 28 Nov): clusters header updated; SERP checks today: "documents needed to sell property in
+    Turkey" → same general selling guides as the pillar (Wise, TKGM procedures guide, Mondaq) → no separate URL, improve the sell
+    pillar's documents section; "sell property in Turkey from abroad power of attorney" → consulate POA templates + POA guides →
+    merged "buy remotely" + "sell from abroad" into one POA topic; "can foreigners get a mortgage in Turkey" → guides + bank
+    pages, winnable → added (apartment). Country sell pieces must stay country-specific and link the non-resident guide.
+  - Mock installer run outside the repo (/home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy): ok, 63 pages,
+    1 H1 each on the edited pages, heading order fine, JSON-LD parses, 0 new missing internal links (only server-side assets and
+    the 2 old admin posts that exist live).
+  - Open check for a later run: the apartment pillar says the foreigner valuation report is "valid for three months", the valuation
+    report guide says 12 months (TKGM 2024/2 as updated 28 Sep 2026). Could not verify today (memurlar.net PDF fetch not approved);
+    re-check the circular and align both posts.
+  - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; urban transformation refresh
+    (2 Dec); valuation validity check above; Monday 14 Dec technical check + GBP post for the week of 14 Dec; late Dec / January:
+    GVK communiqué with the official 2027 exemption and brackets → tax-data.json, `/tax-calculator/`, this guide; 2027 TKGM fee,
+    DKV threshold.
