@@ -90,6 +90,7 @@ function le_t($lang) {
         'rel' => [
             ['/blog/turkish-citizenship-by-investment-2026/', 'Turkish citizenship by investment in 2026: the $400,000 property route step by step'],
             ['/blog/turkish-citizenship-valuation-report/', 'The citizenship valuation report: who prepares it, the $400,000 test and 12-month validity'],
+            ['/blog/off-plan-property-turkish-citizenship/', 'Off-plan property for Turkish citizenship: the two legal routes and checks before you pay'],
             ['/blog/turkey-residence-permit-150000-investor-2026/', 'The $150,000 investor residence permit compared with buying a home'],
             ['/blog/buy-apartment-in-istanbul-as-a-foreigner/', 'How to buy an apartment in Istanbul as a foreigner: steps, costs and rules'],
             ['/blog/closed-areas-residence-permit-istanbul/', 'Closed areas for residence permits in Istanbul: how to check an address'],
@@ -186,6 +187,7 @@ function le_t($lang) {
         'rel' => [
             ['/blog/ar/turkish-citizenship-by-investment-2026/', 'الجنسية التركية عن طريق الاستثمار في 2026: مسار العقار بقيمة 400 ألف دولار خطوة بخطوة'],
             ['/blog/ar/turkish-citizenship-valuation-report/', 'تقرير التقييم العقاري للجنسية: من يعدّه وشرط 400 ألف دولار وصلاحية 12 شهراً'],
+            ['/blog/ar/off-plan-property-turkish-citizenship/', 'شراء عقار على المخطط للحصول على الجنسية: المساران القانونيان وما يجب فحصه قبل الدفع'],
             ['/blog/ar/turkey-residence-permit-150000-investor-2026/', 'إقامة المستثمر بـ150 ألف دولار مقارنةً بشراء منزل'],
             ['/blog/ar/buy-apartment-in-istanbul-as-a-foreigner/', 'شراء شقة في إسطنبول للأجانب: الخطوات والتكاليف والقواعد'],
             ['/blog/ar/closed-areas-residence-permit-istanbul/', 'المناطق المغلقة أمام الإقامة في إسطنبول: كيف تتحقق من العنوان'],
@@ -282,6 +284,7 @@ function le_t($lang) {
         'rel' => [
             ['/blog/ru/turkish-citizenship-by-investment-2026/', 'Гражданство Турции за инвестиции в 2026 году: путь через недвижимость за $400 000 шаг за шагом'],
             ['/blog/ru/turkish-citizenship-valuation-report/', 'Оценка недвижимости для гражданства: кто её делает, порог $400 000 и срок 12 месяцев'],
+            ['/blog/ru/off-plan-property-turkish-citizenship/', 'Строящаяся недвижимость для гражданства: два законных пути и проверки до оплаты'],
             ['/blog/ru/turkey-residence-permit-150000-investor-2026/', 'ВНЖ инвестора от $150 000 в сравнении с покупкой жилья'],
             ['/blog/ru/buy-apartment-in-istanbul-as-a-foreigner/', 'Как купить квартиру в Стамбуле иностранцу: шаги, расходы и правила'],
             ['/blog/ru/closed-areas-residence-permit-istanbul/', 'Закрытые районы для ВНЖ в Стамбуле: как проверить адрес'],

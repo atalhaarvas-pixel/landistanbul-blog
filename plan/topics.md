@@ -14,7 +14,7 @@ Rules for picking the next topic:
    `/turkish-citizenship-eligibility/` owns *Turkish citizenship eligibility*. Articles on those subjects target a narrower
    question, link the tool in their first section and send readers there for the calculation.
 
-## Clusters (SEO, updated 2026-11-28)
+## Clusters (SEO, updated 2026-12-09)
 
 Each money page needs 4–6 supporting articles that link to it and to each other. Published → planned (next picks first).
 
@@ -23,11 +23,15 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   Next: selling after the 3-year lock, bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
-- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08). Next: earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget.
+- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08), off-plan for citizenship (2026-12-09, linked from the pillar). Next: earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget, mortgage for foreigners (SERP checked 2026-12-09, see queue).
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30), Turkish tax number for foreigners (2026-12-08). Next:
   full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
-  Published: inherited property (2026-12-07). Next: documents to sell, sell from abroad, sell mortgaged property.
+  Published: inherited property (2026-12-07). Next: sell mortgaged property, power of attorney from abroad (one merged buy/sell topic, see queue),
+  selling after the 3-year citizenship lock. *Documents to sell* gets NO separate URL: the SERP (9 Dec 2026) ranks the same general
+  selling guides (Wise, TKGM procedures guide, Mondaq) for it, so it is one intent with the sell pillar — improve the pillar's documents
+  section instead. Country pieces (*sell from Iraq / Germany*) must stay country-specific (that country's POA/apostille route, home-country
+  tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06).
   Next: Arnavutköy / airport corridor, Silivri–Çatalca, Gulf investors buying land, Canal Istanbul land (facts vs hype).
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
@@ -61,15 +65,16 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] citizenship — The citizenship valuation report in 2026: SPK-licensed firms, Web Tapu (owner orders it), 12-month validity, price/DAB/TTB test, off-plan permit-age limits, GYO/KAP rule — *Turkish citizenship valuation report* (2026-12-05)
 - [x] citizenship — (news) Closed areas for residence permits in Istanbul: the June 2026 reopening (no official list; Fatih/Esenyurt disputed), how to check an address — *closed areas residence permit Istanbul* (2026-12-01)
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
-- [ ] apartment — Buying property in Istanbul remotely with a power of attorney — *buy property in Turkey remotely*
+- [ ] sell — Power of attorney for property in Turkey: buying or selling from abroad (Turkish consulate vs local notary + apostille, what the POA must authorise incl. receiving the price and the Secure Payment System, translation, revoking) — *power of attorney Turkey property* (merged 2026-12-09 from "buy remotely" + "sell from abroad": SERP shows consulate POA templates and POA guides (propertyturkey, antalyahomes, realestateallturkey) as one intent; link the sell and apartment pillars)
 - [x] land — Emsal and zoning in Turkey: reading an imar durumu, emsal/TAKS worked examples, 30% exclusion cap, Art. 18 DOP 45%, e-Devlet/İBB E-Plan checks, Jan + Jul 2026 regulation changes, price per buildable m² — *emsal zoning Turkey* (2026-12-06)
 - [ ] sell — Selling a property with a mortgage or lien in Turkey — *sell mortgaged property Turkey*
 - [ ] citizenship — Bank deposit vs property: comparing Turkish citizenship routes — *Turkish citizenship bank deposit*
 - [ ] apartment — Sea-view apartments in Istanbul: Bosphorus vs Marmara vs Golden Horn — *sea view apartment Istanbul*
-- [ ] sell — Documents you need to sell property in Turkey (rayiç bedel, DASK, tapu, power of attorney) — *documents to sell property in Turkey*
+- [ ] sell — ~~Documents you need to sell property in Turkey~~ — do not publish: same intent as the sell pillar (SERP 9 Dec 2026); the afternoon run improves the pillar's documents section instead
 - [ ] citizenship — Renewing a residence permit as a property owner in Istanbul — *renew residence permit Turkey property*
 - [ ] land — Land near Canal Istanbul: facts, plans and hype — *Canal Istanbul land*
 - [ ] apartment — New-build vs resale apartments in Istanbul: VAT, prices, risks — *new build vs resale Istanbul*
+- [ ] apartment — Mortgage in Turkey for foreigners: which banks lend, loan-to-value rules, documents, why most foreigners pay cash — *mortgage in Turkey for foreigners* (SERP 9 Dec 2026: guides (Wise, Expat Focus, Türkiye Today, propertyturkey, tekce) + bank pages (Yapı Kredi, Türkiye Finans); winnable with sourced BDDK rules and bank terms; quote no interest rate without a dated official or bank source)
 - [ ] sell — Selling to a foreign buyer vs a local buyer: what changes for the seller — *sell property to foreigner Turkey*
 
 ## Location guides
