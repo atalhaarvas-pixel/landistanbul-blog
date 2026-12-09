@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-09",
+  "slug": "basaksehir-district-spotlight",
+  "pillar": "district-spotlight",
+  "topic": "District spotlight: Başakşehir (west Istanbul) for foreign buyers: three metro lines (M3 Bakırköy–Kirazlı–Başakşehir–Kayaşehir, 6.2 km / 4-station Kayaşehir extension opened 8 Apr 2023, CNN Türk; M11 Halkalı–Istanbul Airport section opened 19 Jun 2026, service from 20 Jun, stations İbn Haldun Üniversitesi, Kayaşehir, Olimpiyatköy, Halkalı–Airport 30 min, Halkalı–Gayrettepe 57 min, Metrokent–Kağıthane 48 min, NTV / CNN Türk / Milliyet; M9 Ataköy–İkitelli–Olimpiyat from Olimpiyatköy); Başakşehir Çam and Sakura City Hospital on 2,068 seismic isolators, 'world's largest seismically isolated building' (hospital site; TRT Haber 27 Apr 2025; Ekonomist 17 Feb 2023), own M3 station Şehir Hastanesi; residence-permit address: Başakşehir closed to first applications 7 Oct 2022 (Daily Sabah), most closed areas reported open from June 2026 with no published decision or list and Başakşehir not named (Türkiye Today 6 Jun 2026; Turk.Estate updated 11 Nov 2026); 5-point checklist (carousel + short); links to the Başakşehir buyer guide",
+  "slides": [
+    {
+      "type": "cover",
+      "kick": "District spotlight · Başakşehir",
+      "title": "*3 metro*\nlines. One\ngoes to the\nairport.",
+      "lead": "Başakşehir in 60 seconds: what a foreign buyer should know, and check, in 2026.",
+      "chips": [
+        "West Istanbul",
+        "M3 · M11 · M9",
+        "City hospital"
+      ],
+      "say": "Başakşehir has three metro lines, and since June, one goes to Istanbul Airport."
+    },
+    {
+      "type": "bignum",
+      "kick": "New since June 2026 · M11",
+      "big": "30 min",
+      "lead": "**Halkalı → Istanbul Airport by metro**, with Kayaşehir and Olimpiyatköy on the way.",
+      "rows": [
+        {
+          "icon": "↗",
+          "style": "k",
+          "text": "Başakşehir stops: İbn Haldun Univ., Kayaşehir, Olimpiyatköy"
+        },
+        {
+          "icon": "57",
+          "style": "k",
+          "text": "Halkalı → Gayrettepe: 57 min",
+          "sub": "Passenger service since 20 June 2026"
+        }
+      ],
+      "note": "Source: journey times announced at the opening, 19 Jun 2026 (NTV; CNN Türk; Milliyet).",
+      "say": "The new M eleven runs from Halkalı to the airport in about thirty minutes, stopping in Kayaşehir and Olimpiyatköy."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kick": "Rail in Başakşehir",
+      "title": "3 lines,\nnot one",
+      "rows": [
+        {
+          "icon": "M3",
+          "style": "k",
+          "text": "Kirazlı–Başakşehir–Kayaşehir",
+          "sub": "+6.2 km, 4 stations in April 2023"
+        },
+        {
+          "icon": "M11",
+          "style": "k",
+          "text": "Gayrettepe–Airport–Halkalı",
+          "sub": "Change to M3 at Kayaşehir"
+        },
+        {
+          "icon": "M9",
+          "style": "k",
+          "text": "Olimpiyatköy → Ataköy",
+          "sub": "Change to M11 at Olimpiyatköy"
+        },
+        {
+          "icon": "48",
+          "style": "k",
+          "text": "Metrokent → Kağıthane: 48 min",
+          "sub": "Announced at the M11 opening"
+        }
+      ],
+      "note": "Sources: CNN Türk (8 Apr 2023); NTV (19 and 21 Jun 2026).",
+      "say": "M three and M nine serve the district too."
+    },
+    {
+      "type": "bignum",
+      "kick": "Başakşehir City Hospital",
+      "big": "2,068",
+      "lead": "**seismic isolators under the main building of Çam & Sakura City Hospital.**",
+      "rows": [
+        {
+          "icon": "1",
+          "style": "k",
+          "text": "\"World's largest seismically isolated building\"",
+          "sub": "The hospital's own description"
+        },
+        {
+          "icon": "M3",
+          "style": "k",
+          "text": "Own metro stop: Şehir Hastanesi",
+          "sub": "Opened April 2023"
+        }
+      ],
+      "note": "Sources: hospital website (Our History); TRT Haber (27 Apr 2025); CNN Türk (8 Apr 2023).",
+      "say": "The public city hospital stands on two thousand and sixty-eight earthquake isolators."
+    },
+    {
+      "type": "statement",
+      "theme": "red",
+      "kick": "Before you fall for a new tower",
+      "title": "The hospital\nhas isolators.\nYour flat?",
+      "size": 104,
+      "lead": "Ask for the **building permit date**, the **occupancy permit (iskan)** and the **soil survey**. New is not the same as safe.",
+      "say": "So ask what's under your flat: the permit date, the occupancy permit and the soil survey."
+    },
+    {
+      "type": "vs",
+      "kick": "Residence permit · address check",
+      "title": "Closed in 2022.\nOpen now?",
+      "cols": [
+        {
+          "title": "Known",
+          "color": "#0a8f3c",
+          "points": [
+            "Closed to first applications in **Oct 2022**",
+            "Most closed areas reported **open since June 2026**",
+            "Areas close when foreigners pass **20%**"
+          ]
+        },
+        {
+          "title": "Not known",
+          "color": "#d90a0a",
+          "points": [
+            "**No published** decision or list",
+            "Başakşehir **not named** in those reports",
+            "So check the **exact address** first"
+          ]
+        }
+      ],
+      "note": "Sources: Daily Sabah (7 Oct 2022); Türkiye Today (6 Jun 2026); Turk.Estate (updated 11 Nov 2026).",
+      "say": "Need a residence permit? Başakşehir closed to new applications in twenty twenty-two. Most areas reportedly reopened in June, but there's no official list."
+    },
+    {
+      "type": "list",
+      "kick": "Before you buy in Başakşehir",
+      "title": "Check\nthese 5",
+      "rows": [
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Time the walk to M3 or M11",
+          "sub": "Then ride your real commute at 8 am"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Building permit date & iskan",
+          "sub": "Ask for the file, not the brochure"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Monthly compound fee (aidat)",
+          "sub": "Pools and security are paid every month"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Test the address on e-İkamet",
+          "sub": "If you need a residence permit"
+        },
+        {
+          "icon": "✓",
+          "style": "ok",
+          "text": "Licensed valuation before you pay",
+          "sub": "Not just the listing price"
+        }
+      ],
+      "say": "Before you buy, time the walk to the station, check permits and fees, test the address, and get a valuation."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kick": "Looking at Başakşehir?",
+      "title": "Check it\n*before* the\ndeposit",
+      "rows": [
+        {
+          "icon": "✓",
+          "text": "Licensed broker · no. 3408945"
+        },
+        {
+          "icon": "⌂",
+          "text": "Office in Beylikdüzü, Istanbul"
+        }
+      ],
+      "cta": "Save this 📌\n*DM us \"BASAKSEHIR\"*",
+      "sources": [
+        "NTV; CNN Türk; Milliyet (Jun 2026)",
+        "CNN Türk (Apr 2023); hospital site; TRT",
+        "Daily Sabah (2022); Türkiye Today (2026)"
+      ],
+      "say": "Looking at Başakşehir? Save this, and DM us before you pay a deposit."
+    }
+  ],
+  "tiktok_title": "Başakşehir: 3 metro lines, one to the airport",
+  "youtube_title": "Başakşehir, Istanbul: 3 metro lines, one to the airport (2026) #Shorts",
+  "caption_instagram": "Başakşehir has 3 metro lines, and since June 2026 one of them goes to Istanbul Airport 🚇✈️\n\n✅ M11: Halkalı → Istanbul Airport in about 30 minutes, with stops at İbn Haldun Üniversitesi, Kayaşehir and Olimpiyatköy; Halkalı → Gayrettepe about 57 minutes (times announced at the opening, 19 June 2026; passenger service from 20 June)\n✅ M3 Kirazlı–Başakşehir–Kayaşehir: the 6.2 km, 4-station extension to Kayaşehir opened in April 2023. M9 starts at Olimpiyatköy and runs towards Ataköy\n✅ Başakşehir Çam and Sakura City Hospital stands on 2,068 seismic isolators and has its own metro stop (Şehir Hastanesi)\n⚠️ A new tower is not automatically safe: ask for the building permit date, the occupancy permit (iskan) and the soil survey\n⚠️ Residence permit? Başakşehir was closed to first applications in October 2022. Most closed areas were reported open again from June 2026, but no decision or list has been published and those reports don't name Başakşehir. Check the exact address on e-İkamet before you pay a deposit.\n\nBefore you buy: time the walk to M3 or M11, check the permits, ask the monthly compound fee (aidat), test the address, and get a licensed valuation.\n\nSave this 📌 Send it to someone looking at west Istanbul.\n\nDM us \"BASAKSEHIR\" and we'll help you check a flat before the deposit.\nFull guide: landistanbul.com, \"Buying an Apartment in Başakşehir\"\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · landistanbul.com\n\nSource: NTV (19 and 21 Jun 2026); CNN Türk (8 Apr 2023; 20 Jun 2026); Milliyet (19 Jun 2026); Başakşehir Çam and Sakura City Hospital website; TRT Haber (27 Apr 2025); Daily Sabah (7 Oct 2022); Türkiye Today (6 Jun 2026); Turk.Estate (updated 11 Nov 2026).\nGeneral information, not legal advice.\n\n#Basaksehir #Istanbul #IstanbulRealEstate #BuyPropertyInTurkey #MoveToTurkey #LivingInIstanbul #ExpatsInTurkey #ExpatLife #TurkeyRealEstate #InvestInTurkey #RealEstate #PropertyInTurkey #TurkeyResidencePermit #IstanbulMetro",
+  "caption_tiktok": "Başakşehir: 3 metro lines, one goes to Istanbul Airport 🚇✈️\n\n✅ M11 since June 2026: Halkalı → Airport about 30 min, stops in Kayaşehir & Olimpiyatköy\n✅ City hospital on 2,068 seismic isolators, with its own metro stop\n⚠️ New tower ≠ safe: ask for the permit date, iskan and soil survey\n⚠️ Residence permit? No official list of reopened areas yet: check the exact address\n\nSave this 📌 DM us \"BASAKSEHIR\". Full guide: landistanbul.com\nLand Istanbul · licensed broker no. 3408945\n\nSource: NTV (Jun 2026); CNN Türk (2023, 2026); hospital website; Daily Sabah (2022); Türkiye Today (Jun 2026).\n\n#Basaksehir #Istanbul #IstanbulRealEstate #MoveToTurkey #ExpatsInTurkey #BuyPropertyInTurkey #fyp",
+  "youtube_description": "Başakşehir has 3 metro lines, and since June 2026 one of them goes to Istanbul Airport 🚇✈️\n\n✅ M11: Halkalı → Istanbul Airport in about 30 minutes, with stops at İbn Haldun Üniversitesi, Kayaşehir and Olimpiyatköy; Halkalı → Gayrettepe about 57 minutes; Metrokent → Kağıthane about 48 minutes (times announced at the opening, 19 June 2026; passenger service from 20 June)\n✅ M3 Kirazlı–Başakşehir–Kayaşehir: the 6.2 km, 4-station extension to Kayaşehir opened in April 2023. M9 starts at Olimpiyatköy and runs towards Ataköy\n✅ Başakşehir Çam and Sakura City Hospital stands on 2,068 seismic isolators and has its own metro stop (Şehir Hastanesi)\n⚠️ A new tower is not automatically safe: ask for the building permit date, the occupancy permit (iskan) and the soil survey\n⚠️ Residence permit? Başakşehir was closed to first applications in October 2022. Most closed areas were reported open again from June 2026, but no decision or list has been published and those reports don't name Başakşehir. Check the exact address on e-İkamet before you pay a deposit.\n\nComment \"BASAKSEHIR\" or message us before you pay a deposit: https://landistanbul.com\nFull Başakşehir buyer guide: https://landistanbul.com/blog/buying-apartment-basaksehir-istanbul-guide/\nLand Istanbul by Math Investment · licensed broker, licence no. 3408945 · WhatsApp +90 546 891 63 49\n\nSource: NTV (19 and 21 Jun 2026); CNN Türk (8 Apr 2023; 20 Jun 2026); Milliyet (19 Jun 2026); Başakşehir Çam and Sakura City Hospital website; TRT Haber (27 Apr 2025); Daily Sabah (7 Oct 2022); Türkiye Today (6 Jun 2026); Turk.Estate (updated 11 Nov 2026).\nGeneral information, not legal advice.\n\n#Shorts #Basaksehir #Istanbul #IstanbulRealEstate #MoveToTurkey #BuyPropertyInTurkey",
+  "sources": [
+    {
+      "title": "NTV: Halkalı–Istanbul Airport metro opens (stations İbn Haldun Üniversitesi, Kayaşehir, Olimpiyatköy, Halkalı Stadı, Halkalı; Halkalı–Airport 30 min, Halkalı–Gayrettepe 57 min; transfers at Kayaşehir and Olimpiyatköy; free until 31 July), 19 Jun 2026",
+      "url": "https://www.ntv.com.tr/turkiye/halkali-istanbul-havalimani-metro-hatti-31-temmuza-kadar-ucretsiz-1729273"
+    },
+    {
+      "title": "NTV: Türkiye's longest and fastest metro line opened (service from 20 June; Metrokent–Kağıthane 48 min), 21 Jun 2026",
+      "url": "https://www.ntv.com.tr/turkiye/turkiyenin-en-uzun-ve-en-hizli-metro-hatti-acildi-bir-gunde-10-binden-fazla-yolcu-tasidi-1729521"
+    },
+    {
+      "title": "CNN Türk: Halkalı–Istanbul Airport (Arnavutköy) metro stations and route 2026 (station order), 20 Jun 2026",
+      "url": "https://www.cnnturk.com/turkiye/halkali-istanbul-havalimani-arnavutkoy-metro-duraklari-ve-guzergahi-2026-3432812"
+    },
+    {
+      "title": "Milliyet: Halkalı–Istanbul Airport metro opens (İbn Haldun Üniversitesi, Kayaşehir, Olimpiyatköy on the Başakşehir side), 19 Jun 2026",
+      "url": "https://www.milliyet.com.tr/galeri/31-temmuza-kadar-ucretsiz-halkali-istanbul-havalimani-metro-hatti-aciliyor-halkali-arnavutkoy-arasi-kac-dakika-oldu-7607800"
+    },
+    {
+      "title": "CNN Türk: Başakşehir–Kayaşehir metro line opens (6.2 km; Onurkent, Şehir Hastanesi, Kayaşehir Toplu Konutlar, Kayaşehir Meydan), 8 Apr 2023",
+      "url": "https://www.cnnturk.com/turkiye/basaksehir-kayasehir-metro-hatti-bugun-aciliyor-1908754"
+    },
+    {
+      "title": "Başakşehir Çam and Sakura City Hospital: Our History (2,068 seismic isolators; 'World's Largest Seismically Isolated Building'), page dated 1 Sep 2025",
+      "url": "https://camsakurasehir.saglik.gov.tr/EN-1314972/our-history.html"
+    },
+    {
+      "title": "TRT Haber: Istanbul hospitals keep running in an earthquake with isolators (Çam and Sakura: 2,068 isolators), 27 Apr 2025",
+      "url": "https://www.trthaber.com/haber/saglik/istanbuldaki-hastaneler-deprem-aninda-izolatorlerle-kesintisiz-hizmet-sunuyor-905363.html"
+    },
+    {
+      "title": "Ekonomist: 'Our hospital has 2,068 seismic isolators', 17 Feb 2023",
+      "url": "https://www.ekonomist.com.tr/haberler/hastanemizde-2-bin-68-sismik-izolator-var-38881"
+    },
+    {
+      "title": "Daily Sabah: Türkiye closes 8 more Istanbul districts to foreign residency permits (incl. Başakşehir; Fatih and Esenyurt already closed), 7 Oct 2022",
+      "url": "https://www.dailysabah.com/politics/turkiye-closes-8-more-istanbul-districts-to-foreign-residency-permits/news"
+    },
+    {
+      "title": "Türkiye Today: Türkiye reportedly removes neighborhood restrictions for foreign residents (no decision cited; Fatih and Esenyurt exceptions), 6 Jun 2026",
+      "url": "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437"
+    },
+    {
+      "title": "Turk.Estate: Residence permits in Turkey's restricted areas, which locations reopened in 2026 (no decree or published list; 20% rule), 12 Jun 2026, updated 11 Nov 2026",
+      "url": "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/"
+    }
+  ]
+}

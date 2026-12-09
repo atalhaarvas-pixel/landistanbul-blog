@@ -300,5 +300,28 @@
       "youtube": "6b17b8d715d3c4d817c36551"
     },
     "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 43.1 s; media deployed and confirmed on server (all 9 files, sizes match); link: /blog/turkish-tax-number-for-foreigners/ (companion to today's blog post); no failed Buffer posts in the last 2 days; first web-fetch attempts on repo-sourced URLs failed (permission not answered), re-fetched after web searches; Mondaq page redirected to Legal500 and was not used; no source opened confirms a tax number is required for the title deed itself, so the post does not claim it; MASAK No. 32 RG number and the Communiqué No. 4 1 July 2010 rule read from Alo Maliye page summaries, consistent with AA reports"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "basaksehir-district-spotlight",
+    "pillar": "district-spotlight",
+    "topic": "District spotlight: Başakşehir (west Istanbul) for foreign buyers: three metro lines (M3 Bakırköy–Kirazlı–Başakşehir–Kayaşehir, 6.2 km / 4-station Kayaşehir extension opened 8 Apr 2023, CNN Türk; M11 Halkalı–Istanbul Airport section opened 19 Jun 2026, service from 20 Jun, stations İbn Haldun Üniversitesi, Kayaşehir, Olimpiyatköy, Halkalı–Airport 30 min, Halkalı–Gayrettepe 57 min, Metrokent–Kağıthane 48 min, NTV / CNN Türk / Milliyet; M9 Ataköy–İkitelli–Olimpiyat from Olimpiyatköy); Başakşehir Çam and Sakura City Hospital on 2,068 seismic isolators, 'world's largest seismically isolated building' (hospital site; TRT Haber 27 Apr 2025; Ekonomist 17 Feb 2023), own M3 station Şehir Hastanesi; residence-permit address: Başakşehir closed to first applications 7 Oct 2022 (Daily Sabah), most closed areas reported open from June 2026 with no published decision or list and Başakşehir not named (Türkiye Today 6 Jun 2026; Turk.Estate updated 11 Nov 2026); 5-point checklist (carousel + short); links to the Başakşehir buyer guide",
+    "hook": "3 metro lines. One goes to the airport.",
+    "sources": [
+      "https://www.ntv.com.tr/turkiye/halkali-istanbul-havalimani-metro-hatti-31-temmuza-kadar-ucretsiz-1729273",
+      "https://www.ntv.com.tr/turkiye/turkiyenin-en-uzun-ve-en-hizli-metro-hatti-acildi-bir-gunde-10-binden-fazla-yolcu-tasidi-1729521",
+      "https://www.cnnturk.com/turkiye/halkali-istanbul-havalimani-arnavutkoy-metro-duraklari-ve-guzergahi-2026-3432812",
+      "https://www.milliyet.com.tr/galeri/31-temmuza-kadar-ucretsiz-halkali-istanbul-havalimani-metro-hatti-aciliyor-halkali-arnavutkoy-arasi-kac-dakika-oldu-7607800",
+      "https://www.cnnturk.com/turkiye/basaksehir-kayasehir-metro-hatti-bugun-aciliyor-1908754",
+      "https://camsakurasehir.saglik.gov.tr/EN-1314972/our-history.html",
+      "https://www.trthaber.com/haber/saglik/istanbuldaki-hastaneler-deprem-aninda-izolatorlerle-kesintisiz-hizmet-sunuyor-905363.html",
+      "https://www.ekonomist.com.tr/haberler/hastanemizde-2-bin-68-sismik-izolator-var-38881",
+      "https://www.dailysabah.com/politics/turkiye-closes-8-more-istanbul-districts-to-foreign-residency-permits/news",
+      "https://www.turkiyetoday.com/nation/turkiye-reportedly-removes-neighborhood-restrictions-for-foreign-residents-3221437",
+      "https://turk.estate/en/question-answer/residence-permits-in-turkey-restricted-areas-2026/"
+    ],
+    "scheduled_for": "2026-12-09T12:00:00+03:00",
+    "posts": {},
+    "status": "pending: media built (8 slides + short 40.8 s), voice Speko google-tts (gemini-3.8-flash-lite-tts); link /blog/buying-apartment-basaksehir-istanbul-guide/"
   }
 ]
