@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+/* hook */
+#hook{top:330px;text-align:center}
+#hook .k{font:900 64px 'Inter Display','Inter';letter-spacing:.02em;text-transform:uppercase;opacity:.92}
+#hook h1{font-family:'Anton';font-weight:400;font-size:178px;line-height:.98;text-transform:uppercase;margin-top:26px}
+#hook h1 s{text-decoration:none;position:relative;display:inline-block}
+#hook h1 s::after{content:"";position:absolute;left:-10px;right:-10px;top:52%;height:16px;background:#fff;transform-origin:left;transform:scaleX(var(--strike,0))}
+#tagprice{position:absolute;left:50%;top:1010px;width:700px;margin-left:-350px;height:250px;background:#fff;color:#111;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#tagprice::before{content:"";position:absolute;left:-36px;top:50%;margin-top:-36px;width:72px;height:72px;border-radius:50%;background:#b8070f;box-shadow:inset 0 0 0 14px #fff}
+#tagprice .l{font:800 30px 'Inter';letter-spacing:.14em;color:#d90a0a;text-transform:uppercase}
+#tagprice .v{font:900 112px 'Inter Display','Inter';letter-spacing:-.02em}
+/* receipt */
+#rc{position:absolute;left:110px;width:860px;top:440px;background:#fbfaf7;color:#141414;border-radius:22px;padding:46px 52px 40px;box-shadow:0 40px 100px rgba(0,0,0,.5);transform-origin:50% 0}
+#rc .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px dashed #cfcac0;padding-bottom:22px;margin-bottom:10px}
+#rc .hd b{font:900 46px 'Inter Display','Inter';letter-spacing:.02em}
+#rc .hd span{font:700 24px 'Inter';color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+.ln{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:2px solid #ebe7df;font:700 38px 'Inter';overflow:hidden}
+.ln small{display:block;font:600 25px 'Inter';color:#8a857c;margin-top:4px}
+.ln .p{font:900 44px 'Inter Display','Inter';white-space:nowrap}
+.ln.price .p{color:#8a857c}
+.ln .free{color:#0a8a3a}
+.ln .chk{color:#d90a0a}
+#tot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding:26px 30px;background:#141414;color:#fff;border-radius:16px}
+#tot .a{font:800 32px 'Inter';text-transform:uppercase;letter-spacing:.08em}
+#tot .a small{display:block;font:600 24px 'Inter';color:#ff8a80;letter-spacing:.04em;text-transform:none;margin-top:6px}
+#tot .b{font:900 64px 'Inter Display','Inter'}
+#ex{font:600 23px 'Inter';color:#8a857c;margin-top:18px}
+/* big counter */
+#big{position:absolute;left:0;right:0;top:180px;text-align:center}
+#big .t{font:800 34px 'Inter';letter-spacing:.16em;text-transform:uppercase;color:#ff6b61}
+#big .n{font:900 130px 'Inter Display','Inter';letter-spacing:-.02em;line-height:1.05}
+#stamp{position:absolute;left:640px;top:960px;width:280px;height:280px;border:10px solid #d90a0a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#d90a0a;font:900 44px 'Inter Display','Inter';text-transform:uppercase;text-align:center;line-height:1.05;background:rgba(251,250,247,.0)}
+#stamp small{font:800 26px 'Inter';letter-spacing:.12em}
+/* yearly */
+#yr{top:300px;text-align:center}
+#yr .k{font:900 60px 'Inter Display','Inter';letter-spacing:.14em;text-transform:uppercase;color:#ff6b61}
+#yr .n{font-family:'Anton';font-size:300px;line-height:1;margin-top:10px}
+#yr .s{font:700 40px 'Inter';opacity:.9;margin-top:6px}
+#bars{position:absolute;left:150px;right:150px;top:1010px;height:360px;display:flex;align-items:flex-end;gap:90px;justify-content:center}
+.bar{width:260px;border-radius:18px 18px 6px 6px;position:relative;background:#3a3a42}
+.bar.b2{background:linear-gradient(180deg,#ff3b30,#b8070f)}
+.bar .lb{position:absolute;bottom:-70px;left:0;right:0;text-align:center;font:800 40px 'Inter'}
+.bar .vl{position:absolute;top:-78px;left:-40px;right:-40px;text-align:center;font:900 56px 'Inter Display','Inter'}
+/* cta */
+#cta{top:430px;text-align:center;padding:0 70px}
+#cta .k{font:900 56px 'Inter Display','Inter';letter-spacing:.06em;text-transform:uppercase}
+#cta h2{font-family:'Anton';font-weight:400;font-size:150px;line-height:1;text-transform:uppercase;margin-top:24px}
+#cta .url{display:inline-block;margin-top:70px;background:#fff;color:#c50000;font:900 50px 'Inter Display','Inter';padding:28px 44px;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+#cta .sub{margin-top:30px;font:700 36px 'Inter';opacity:.92}
+#cta .lic{margin-top:90px;font:700 28px 'Inter';opacity:.85}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Istanbul · 2026</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Buying a home in Istanbul?</div><h1>The price<br>is <s>not</s> the<br>bill</h1></div>
+<div id="tagprice"><div class="l">Asking price (example)</div><div class="v">₺10,000,000</div></div>
+
+<div id="rc">
+  <div class="hd"><b>YOUR BILL</b><span>Buyer's side</span></div>
+  <div class="ln price" id="l0"><div>Apartment price<small>example</small></div><div class="p">₺10,000,000</div></div>
+  <div class="ln" id="l1"><div>Title deed fee<small>2% buyer · 2% seller</small></div><div class="p">₺200,000</div></div>
+  <div class="ln" id="l2"><div>Agent's fee<small>legal cap: 2% + 20% VAT per side</small></div><div class="p">≤ ₺240,000</div></div>
+  <div class="ln" id="l3"><div>Valuation report</div><div class="p chk">required</div></div>
+  <div class="ln" id="l4"><div>Earthquake insurance (DASK)</div><div class="p chk">compulsory</div></div>
+  <div class="ln" id="l5"><div>Turkish tax number</div><div class="p free">FREE</div></div>
+  <div id="tot"><div class="a">On top of the price<small>at least, before report &amp; insurance</small></div><div class="b" id="totv">₺440,000</div></div>
+  <div id="ex">Example at the legal maximum agent's fee. Your figures depend on the price and the deal.</div>
+</div>
+<div id="stamp"><small>Capped</small>by law</div>
+<div id="big"><div class="t" id="bigt"></div><div class="n" id="bign"></div></div>
+
+<div id="yr" class="abs"><div class="k">Every year</div><div class="n">0.2%</div><div class="s">property tax on a home in Istanbul,<br>on its municipal tax value</div></div>
+<div id="bars"><div class="bar" id="ba"><div class="vl">100</div><div class="lb">2026</div></div><div class="bar b2" id="bb"><div class="vl" id="bbv">127.83</div><div class="lb">2027</div></div></div>
+
+<div id="cta" class="abs"><div class="k">Work out yours</div><h2>Free<br>calculator</h2><div class="url">landistanbul.com</div><div class="sub">Property tax &amp; title deed fee calculator</div><div class="lic">Land Istanbul by Math Investment · licensed broker, licence no. 3408945</div></div>
+
+<div id="cap"></div>
+<div id="src">Sources: Fees Law (Harçlar Kanunu) · Regulation on Real Estate Trade · Property Tax Law · VUK Communiqué 599 (27.83%)</div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const fmt = n=>'₺'+Math.round(n).toLocaleString('en-US');
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+// scene windows
+const S={hook:[0,6.65],r:[6.7,27.4],yr:[27.5,34.4],cta:[34.4,40]};
+function render(t){
+  // backgrounds
+  const red = (t<6.65)?1:(t>=34.4?lin(t,34.4,34.8):0) ;
+  $('bgRed').style.opacity = t<6.65 ? 1-lin(t,6.35,6.7) : red;
+  // hook
+  const h=$('hook'); const hin=eo(lin(t,0,.45)), hout=lin(t,6.3,6.7);
+  vis(h,hin*(1-hout),(1-hin)*60-hout*80,1);
+  h.querySelector('s').style.setProperty('--strike',eo(lin(t,1.95,2.35)));
+  const tp=$('tagprice'); const tin=eb(lin(t,3.3,3.85));
+  tp.style.opacity=lin(t,3.3,3.5)*(1-hout);
+  tp.style.transform=`translateY(${(1-tin)*260 - hout*120}px) rotate(${(1-tin)*-8 -3}deg)`;
+  // receipt
+  const rc=$('rc'); const rin=eo(lin(t,6.7,7.25)), rout=lin(t,27.1,27.5);
+  rc.style.opacity=rin*(1-rout);
+  rc.style.transform=`translateY(${(1-rin)*300 - rout*200}px) rotate(${(1-rin)*4}deg)`;
+  const lines=[[6.75],[7.9],[12.2],[18.3],[19.4],[20.7]];
+  lines.forEach((a,i)=>{const e=$('l'+i);const x=eo(lin(t,a[0],a[0]+.35));e.style.opacity=x;e.style.transform=`translateX(${(1-x)*-60}px)`;e.style.maxHeight=(i==0?140:140*eo(lin(t,a[0]-.05,a[0]+.3)))+'px';e.style.paddingTop=e.style.paddingBottom=(i==0?20:20*eo(lin(t,a[0]-.05,a[0]+.3)))+'px';e.style.borderBottomWidth=(x>0.02||i==0)?'2px':'0';
+    const hl = (i==1&&t>7.9&&t<11.7)||(i==2&&t>12.2&&t<18.2)||(i>=3&&i<=5&&t>18.3&&t<22.1);
+    e.style.background = hl?'rgba(217,10,10,.07)':'transparent';});
+  const tot=$('tot'); const tx=eo(lin(t,22.3,22.7)); tot.style.opacity=tx; tot.style.transform=`scale(${.9+.1*tx})`; tot.style.display=t<22.25?'none':'flex'; $('ex').style.display=t<22.25?'none':'block';
+  $('totv').textContent=fmt(440000*eo(lin(t,23.6,24.8)));
+  $('ex').style.opacity=lin(t,22.6,23);
+  // stamp
+  const st=$('stamp'); const sx=lin(t,13.4,13.7); const so=1-lin(t,17.9,18.2);
+  st.style.opacity=(sx>0?1:0)*so*.92; st.style.transform=`rotate(-14deg) scale(${sx>0?2.2-1.2*eo(sx):0})`;
+  // big counter
+  let bt='',bn='',bo=0;
+  if(t>7.9&&t<11.8){bt='Title deed fee · you pay';bn=fmt(200000*eo(lin(t,8.4,10.4)));bo=lin(t,7.9,8.2)*(1-lin(t,11.5,11.8));}
+  else if(t>12.2&&t<18.2){bt="Agent's fee · up to";bn=fmt(240000*eo(lin(t,14.0,16.8)));bo=lin(t,12.2,12.5)*(1-lin(t,17.9,18.2));}
+  else if(t>22.3&&t<27.2){bt='+4.4% on top of the price';bn=fmt(440000*eo(lin(t,23.6,24.8)));bo=lin(t,25.3,25.6)*(1-lin(t,26.9,27.2));}
+  $('bigt').textContent=bt;$('bign').textContent=bn;$('big').style.opacity=bo;
+  // yearly
+  const yi=eo(lin(t,27.6,28.1)), yo=lin(t,34.1,34.45);
+  vis($('yr'),yi*(1-yo),(1-yi)*80-yo*80,.9+.1*yi);
+  const bs=$('bars'); bs.style.opacity=lin(t,28.9,29.2)*(1-yo);
+  $('ba').style.height=(250*eo(lin(t,29.0,29.6)))+'px';
+  const g=eo(lin(t,31.7,32.9)); $('bb').style.height=(250+70*g)*eo(lin(t,29.2,29.8))+'px';
+  $('bbv').textContent=(100+27.83*g).toFixed(2); $('bbv').style.opacity=lin(t,29.4,29.7);
+  // cta
+  const ci=eo(lin(t,34.5,35.0)); vis($('cta'),ci,(1-ci)*80,1);
+  $('cta').querySelector('.url').style.transform=`scale(${1+.05*Math.sin(Math.max(0,t-35.6)*5)*lin(t,35.6,35.9)})`;
+  // tag + src
+  $('src').style.opacity = t>6.7&&t<34.4 ? .6 : 0;
+  // captions
+  let gi=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi=i;break;}}
+  const cap=$('cap');
+  if(gi<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.top = (t>=34.4)? '1600px' : (t<6.65 ? '1500px':'1640px');
+}
+window.render=render; render(0);
+</script></body></html>

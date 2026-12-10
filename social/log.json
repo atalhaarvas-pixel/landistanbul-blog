@@ -327,5 +327,22 @@
       "youtube": "6b190aa3329a6542f16d4bdc"
     },
     "status": "scheduled (confirmed with get_post) for 12:00 Istanbul; voice: Speko google-tts (gemini-3.8-flash-lite-tts), short 40.8 s; media deployed and confirmed on server (all 9 files, sizes match); link: /blog/buying-apartment-basaksehir-istanbul-guide/ (Başakşehir buyer guide); no failed Buffer posts in the last 2 days; Buffer upload_asset refused (connector needs additional permissions), posts created with the media URLs directly as on earlier days; population figure dropped (no opened source named Başakşehir: Halk TV fetch blocked, citypopulation robots-disallowed, NTV/Sözcü/Karar pages did not list it); hospital bed count dropped (sources disagree: 2,682 / 2,720 / 2,755); İBB earthquake-ground quote and CKAY/Hukukçular Evi pages not opened (fetch permission not answered), so not used; Kayaşehir–airport journey time not published, slides give only Halkalı–Airport 30 min with Kayaşehir and Olimpiyatköy 'on the way'"
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "istanbul-buying-costs-2026",
+    "pillar": "Thu costs & taxes",
+    "format": "motion video (first, owner-approved style)",
+    "topic": "Real cost of buying a home in Istanbul: title deed fee 2%+2%, agent fee cap 2%+VAT per side, valuation report, DASK, free tax number; property tax 0.2% (Istanbul homes), 2027 revaluation 27.83%. Worked example ₺10M.",
+    "sources": [
+      "Fees Law tariff 4 / PwC on Law 7566",
+      "Ministry of Trade: Regulation on Real Estate Trade (4% fee cap)",
+      "İstiklal/AA 24 Nov 2026: 2027 revaluation rate 27.83%"
+    ],
+    "page_url": "https://landistanbul.com/turkey-property-tax-calculator/",
+    "posts": {
+      "note": "posted manually by the owner on 10 Dec 2026"
+    },
+    "media": "media/istanbul-buying-costs-2026.mp4"
   }
 ]

@@ -1,7 +1,7 @@
 # Daily social autopilot — Land Istanbul (Instagram · TikTok · YouTube)
 
-Goal: every day at **12:00 Istanbul** publish ONE informative, current, share-worthy post in **English** on
-Instagram (carousel), TikTok (photo carousel) and YouTube (Short with voice-over), so that foreign buyers and
+Goal: every day at **12:00 Istanbul** publish ONE informative, current, share-worthy **motion video** in **English** on
+Instagram (Reel), TikTok (video) and YouTube (Short), so that foreign buyers and
 investors **trust** Land Istanbul and **contact** us (DM, WhatsApp +90 546 891 63 49, landistanbul.com forms).
 Brand line: **Land Istanbul by Math Investment** · licensed broker, licence no. 3408945 · Beylikdüzü, Istanbul.
 
@@ -35,47 +35,50 @@ Never repeat a topic or angle from `social/log.json` in the last 30 days.
 - **Every number on a slide must be sourced and dated.** No invented prices, yields, "X% growth", rankings,
   testimonials, client stories, guarantees or "best agency" claims. If a figure can't be confirmed, drop it.
 - Rules and taxes: state the condition precisely (e.g. "held 3 years", "spouse + children under 18").
-- Last slide lists 1–3 short source names; the captions carry "Source: …".
+- The video's small source line names 1–3 sources; the captions carry "Source: …".
 
-## 3. Write the spec → `social/specs/<YYYY-MM-DD>-<slug>.json`
+## 3–4. Motion video format (owner decision 10 Dec 2026 — replaces carousels and slide Shorts)
 
-Copy `social/specs/EXAMPLE.json`. `slug` = short English kebab-case, unique (add the date if needed).
-6–8 slides, English, very short text (a slide is read in 2–3 seconds):
+One 30–45 s vertical video (1080×1920, 30 fps) in the HyperFrames style: HTML scenes animated frame by frame,
+voice-over, word-by-word captions. The reference is `tools/social/motion/example-buying-costs.html`
+(10 Dec 2026, "the price is not the bill"; the owner liked it). Look at its stills before designing.
 
-1. `cover` (always rendered in brand red by the builder — owner request 2 Dec 2026): scroll-stopping hook — a surprising true number, a question, or "X things nobody tells you".
-   `title` ≤ 5 short lines; `*word*` = red highlight; 2–3 chips; lead = the promise.
-2–6. one idea per slide: `bignum` (one big sourced number), `list` (3–5 rows), `grid` (4–6 cards), `vs` (two columns),
-   `statement` (theme red, one bold line). Mix types; alternate light/dark; ≤ 5 rows; ≤ 45 characters per row title.
-7. a practical "what to do / checklist" slide (this is what people save).
-8. `cta` (theme dark): soft next step + "Save this 📌" + DM keyword (e.g. *DM us "PERMIT"*) + `sources`.
+**a. Spec** `social/specs/<YYYY-MM-DD>-<slug>.json` (for the log and the link check): `date`, `slug`, `pillar`,
+`topic` (with sources and dates), `script`, `sources` [{title,url}], `caption_instagram`, `caption_tiktok`,
+`youtube_title`, `youtube_description`, `page_url` (the matching landistanbul.com page).
 
-Each slide has `say`: 1–2 short spoken sentences for the YouTube voice-over (whole script 25–45 s, numbers written
-as words, e.g. "four hundred thousand dollars").
+**b. Script** 70–110 words (≈ 32–42 s after tempo). Structure: hook (2–3 s, a true surprising fact or question) →
+3–5 beats, one fact each, every number sourced → one practical takeaway → CTA ("Work out yours / Read the full
+guide at land istanbul dot com"). Numbers in words ("two hundred thousand lira"). Examples are said as examples.
 
-Build and LOOK at it:
-```
-python3 tools/social/make_social.py social/specs/<file>.json
-```
-Open `build/social/<slug>/slide*.png` with Read. Fix any WARNING (text overflow), cramped or cut text, wrong facts,
-typos. Rebuild until clean.
-
-## 4. Voice-over + Short
-
-Speko `audio_synthesize` (do not pin a voice/provider; ElevenLabs needs credit):
-`{"text": <all "say" lines joined>, "intent": {"language": "en-GB", "optimizeFor": "accuracy"}, "speed": 1.15,
+**c. Voice** — Speko `audio_synthesize`:
+`{"text": <script>, "intent": {"language": "en-GB", "optimizeFor": "accuracy"}, "speed": 1.15,
 "instructions": "Energetic, clear social-media narrator. Fast pace, confident, short pauses. Same single voice."}`
-Copy the WAV from the tool-result path, then:
-```
-ffmpeg -y -v error -i speech.wav -af "atempo=1.08,apad=pad_dur=0.8" -ar 48000 build/voice.wav
-python3 tools/social/make_social.py social/specs/<file>.json --short build/voice.wav
-```
-If Speko fails, skip voice: `ffmpeg -f lavfi -i anullsrc=r=48000:cl=mono -t 30 build/voice.wav` and continue.
-Check one frame of the MP4 (ffmpeg → PNG → Read). No music.
+Copy the WAV from the tool-result path to `build/motion/speech.wav`, then
+`ffmpeg -y -v error -i build/motion/speech.wav -af "atempo=1.08,apad=pad_dur=1.2" -ar 48000 build/motion/voice.wav`.
+Word timings: `audio_transcribe` on the synthesis download URL with `word_timestamps: true`; save its `words`
+array as `build/motion/words.json`; then
+`python3 tools/social/motion/captions.py build/motion/words.json build/motion/cap.json --fix 'wrong=>right' ...`
+(captions must match the script spelling: ₺ amounts, "valuation", "agent's", "landistanbul.com").
+If Speko fails, stop and report: a motion video without voice is not posted.
+
+**d. Scenes** — copy the example to `tools/social/motion/<date>-<slug>.html` and redesign the scenes for today's
+topic. Keep the system: brand-red cover scene (Anton headline, Inter/Inter Display text), dark scenes with the red
+glow + grid, white Math logo top right, pill tag top left, captions block lower third, small source line, red CTA
+end scene with landistanbul.com + licence line. Vary the centrepiece per topic: a bill/receipt that fills up, counters
+that count, bars, a checklist that ticks, a map pin, a timeline, a myth→fact flip, a document with stamps. Everything is
+driven by `render(t)` (no CSS transitions, timers or Date.now). Scene boundaries follow the word timings in cap.json.
+
+**e. Look before rendering** (mandatory):
+`python3 tools/social/motion/render.py tools/social/motion/<file>.html build/motion/cap.json build/motion/voice.wav media/<slug>-video.mp4 --stills 1.5,<one time per scene>`
+Open every still with Read: no overflow, no overlap with captions, numbers correct, counters finished when the voice
+says the number. Fix and repeat. Then the full render (same command without `--stills`, ~2 min). Check 3 stills of
+the final MP4 (`ffmpeg -ss <t> -i ... -frames:v 1`) and the duration.
 
 ## 5. Publish the files
 
 Add a line to `social/log.json` (date, slug, pillar, topic, hook, sources, post ids — filled after step 6),
-then `git add media/<slug>-* social/ && git commit && git pull --rebase && git push`, then deploy with the Hostinger
+then `git add media/<slug>-video.mp4 tools/social/motion/ social/ && git commit && git pull --rebase && git push`, then deploy with the Hostinger
 connector `hosting_git_deploy-website-repository` (username `u786344181`, domain `landistanbul.com`,
 repository `https://github.com/atalhaarvas-pixel/landistanbul-blog.git`, branch `main`, directory `autoblog`).
 Confirm with `hosting_files_list-website-and-directories` (directory `media`) that the files exist.
@@ -96,12 +99,12 @@ Copy page URLs from the post's `translations.<lang>.slug` — never type a slug 
 `create_post`, `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: "<today>T12:00:00+03:00"`.
 (If it is already after 11:50, use the next free quarter hour today, e.g. 12:15.)
 
-- **Instagram**: assets = the N slide JPG URLs `https://landistanbul.com/media/<slug>-<i>.jpg` (each with altText),
-  `metadata.instagram = {"type": "post", "shouldShareToFeed": true}`.
-- **TikTok**: same images, `metadata.tiktok = {"title": <≤ 60 chars hook>}`.
-- **YouTube**: asset = `https://landistanbul.com/media/<slug>-short.mp4`, `metadata.youtube = {"type": "short",
-  "title": <hook ≤ 90 chars, ends with #Shorts>, "categoryId": "19", "privacy": "public", "madeForKids": false,
-  "isAiGenerated": true, "notifySubscribers": true}`.
+All three use the same asset `{"video": {"url": "https://landistanbul.com/media/<slug>-video.mp4", "metadata": {"thumbnailOffset": 1500}}}`
+(thumbnail at 1.5 s = the red cover):
+- **Instagram**: `metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}`.
+- **TikTok**: `metadata.tiktok = {"title": <≤ 60 chars hook>, "isAiGenerated": true}`.
+- **YouTube**: `metadata.youtube = {"type": "short", "title": <hook ≤ 90 chars, ends with #Shorts>, "categoryId": "19",
+  "privacy": "public", "madeForKids": false, "isAiGenerated": true, "notifySubscribers": true}`.
 
 Captions (English, honest, viral but never clickbait-false):
 - Line 1 = the hook (number/question + 1–2 emoji). Then 3–5 ✅/⚠️ bullet facts. Then "Save this 📌 / Send it to
