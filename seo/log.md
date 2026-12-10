@@ -538,3 +538,36 @@
     Continental Europe: none verifiable today; SUNSHINE HOMES s.r.o. (Prague) to re-check (own site did not open).
   - Next runs: TÜİK November house sales (mid-Dec); land: Silivri–Çatalca or Gulf investors buying land; re-check the
     November 2025 reserve-area stay and the readjustment's registration for a Canal Istanbul refresh.
+- 2026-12-10 (afternoon run, commit 98f5192, deployed, status ok, errors [], 66 pages from 22 files, IndexNow 12 URLs
+  (HTTP 200); live `/blog/urban-transformation-istanbul/` head checked): jobs 1 + 5 (fact consistency) + 2.
+  - Intent check: "urban transformation Istanbul foreign owners" / SERP = academic papers and news (bianet, nextcity),
+    no owner or buyer guide / winnable yes / refresh `/blog/urban-transformation-istanbul/` (never refreshed), no new URL.
+  - Urban transformation refresh (EN/AR/RU, `updated` → 2026-12-10: real changes): amounts now cited to the consolidated
+    text of Presidential Decision No. 8189 (Lexpera, last amended 27 Feb 2026) instead of law-firm summaries; added from the
+    decision text: no income or credit-score check for the loan (Art. 3(10)); grant and loan paid to the contractor in three
+    instalments by construction stage (Art. 3(7)); contracts only for buildings approved as risky under Law 6306
+    (Art. 3(13)); the ₺125,000 tahliye support goes to whoever lives in or uses the unit, owners, tenants or limited-right
+    holders (Art. 3(6)). Foreign-owner note rewritten: the beneficiary is the owner (Art. 2(g)), natural or legal persons
+    (Art. 3(1)), no nationality or T.C. ID condition in the text, no official statement either way → ask in writing; new FAQ
+    "Can foreign owners get Yarısı Bizden support in Istanbul?"; "as of" date → 10 December. Extension to 31 Dec 2027 by
+    Decision No. 11902 (RG 20 Oct 2026) re-confirmed by Medya Hattı (20 Oct 2026) and devrimbozkurt.av.tr (Yeniçağ says
+    "September", outlier). News check: no new Law 6306 change after 20 Oct 2026 (Şantiye, Doğayı Dinle 16 Nov 2026 still
+    show the same amounts; the Oct 2025 tax bill's special-account item is old). 2 sources added.
+    Not used: Feb 2026 amending decision number/RG issue (10960 / 33181 read from Lexpera tags only, unverified);
+    Doğayı Dinle 30/30/30/10 payment split (conflicts with the decision's three stages); mevzuat.gov.tr PDF (robots block).
+  - Valuation report fact fix (open check from 9 Dec), apartment pillar + sell pillar, EN/AR/RU, wording only, no `updated`
+    bump: "valid for three months" (2019 rule) → usable in land registry transactions for 12 months under TKGM circular
+    2024/2 as updated 28 Sep 2026 (III.1 "kullanım süresi 12 aydır"); "the buyer usually orders it" → the owner/seller
+    applies on Web Tapu (circular III.1), buyer and seller agree who pays; "declared price cannot be lower" → "should not be
+    lower" (circular III.2.k: market value is the basis; the explicit rule is only in the 2019 reports). Circular 2024/2 added
+    as a source to both posts; the sell pillar now links the valuation report guide. Both pillars now match the valuation
+    and citizenship guides.
+  - Internal links: urban transformation guide → Canal Istanbul land guide (reserve building areas under the same law) and
+    back (Law 6306 anchor in the reserve-area section), EN/AR/RU. Mock: Canal Istanbul guide linked from 7 pages, urban
+    transformation from 13.
+  - Mock installer run outside the repo (fresh /home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy):
+    ok, 66 pages, 1 H1 each on the edited pages, no heading jumps, JSON-LD parses (8 FAQ questions on the urban page), 0 new
+    missing internal links (only server-side favicon/CSS assets that exist live). GBP post for the week of 7 Dec already drafted.
+  - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; closed-areas guide refresh
+    (1 Dec, never refreshed); Monday 14 Dec technical check + GBP post for the week of 14 Dec; late Dec / January: official
+    2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
