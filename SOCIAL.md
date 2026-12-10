@@ -48,8 +48,9 @@ voice-over, word-by-word captions. The reference is `tools/social/motion/example
 `youtube_title`, `youtube_description`, `page_url` (the matching landistanbul.com page).
 
 **b. Script** 70–110 words (≈ 32–42 s after tempo). Structure: hook (2–3 s, a true surprising fact or question) →
-3–5 beats, one fact each, every number sourced → one practical takeaway → CTA ("Work out yours / Read the full
-guide at land istanbul dot com"). Numbers in words ("two hundred thousand lira"). Examples are said as examples.
+3–5 beats, one fact each, every number sourced → one practical takeaway → CTA: only "Message us for details" (e.g.
+"Want the numbers for your home? Send us a message for details."). Owner rule 10 Dec 2026: no Land Istanbul / Math
+Investment promotion at the end, no website, no phone number in the video. Numbers in words ("two hundred thousand lira"). Examples are said as examples.
 
 **c. Voice** — Speko `audio_synthesize`:
 `{"text": <script>, "intent": {"language": "en-GB", "optimizeFor": "accuracy"}, "speed": 1.15,
@@ -65,7 +66,7 @@ If Speko fails, stop and report: a motion video without voice is not posted.
 **d. Scenes** — copy the example to `tools/social/motion/<date>-<slug>.html` and redesign the scenes for today's
 topic. Keep the system: brand-red cover scene (Anton headline, Inter/Inter Display text), dark scenes with the red
 glow + grid, white Math logo top right, pill tag top left, captions block lower third, small source line, red CTA
-end scene with landistanbul.com + licence line. Vary the centrepiece per topic: a bill/receipt that fills up, counters
+end scene that only says "Message us for details 📩" (no brand name, website, licence or phone: owner rule 10 Dec 2026; the small corner logo stays). Vary the centrepiece per topic: a bill/receipt that fills up, counters
 that count, bars, a checklist that ticks, a map pin, a timeline, a myth→fact flip, a document with stamps. Everything is
 driven by `render(t)` (no CSS transitions, timers or Date.now). Scene boundaries follow the word timings in cap.json.
 
@@ -106,9 +107,12 @@ All three use the same asset `{"video": {"url": "https://landistanbul.com/media/
 - **YouTube**: `metadata.youtube = {"type": "short", "title": <hook ≤ 90 chars, ends with #Shorts>, "categoryId": "19",
   "privacy": "public", "madeForKids": false, "isAiGenerated": true, "notifySubscribers": true}`.
 
-Captions (English, honest, viral but never clickbait-false):
+Captions (English, honest, viral but never clickbait-false). Owner rule 10 Dec 2026: end with "Message us for details 📩"
+(Instagram/TikTok: "DM us for details 📩"); no phone number anywhere in captions or descriptions, no "Land Istanbul /
+Math Investment / licensed broker" promo lines. The YouTube description may still give the matching page URL as
+"Full guide: <url>" (distribution rule), nothing more.
 - Line 1 = the hook (number/question + 1–2 emoji). Then 3–5 ✅/⚠️ bullet facts. Then "Save this 📌 / Send it to
-  someone who…". Then the DM keyword CTA (YouTube: "Comment …" + landistanbul.com + a relevant page link).
+  someone who…". Then "DM us for details 📩" (YouTube: "Message us for details 📩" + "Full guide: <page url>").
   Then "Source: …". Then "General information, not legal advice." when it is about law/tax.
 - Hashtags: Instagram 10–15, TikTok 5–8 (+ #fyp), YouTube 4–7 (+ #Shorts). Only relevant ones; mix broad
   (#Istanbul #MoveToTurkey #InvestInTurkey #ExpatLife #RealEstate) with niche (#TurkishCitizenship
