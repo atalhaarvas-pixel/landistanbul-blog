@@ -500,3 +500,39 @@
     (2 Dec); valuation validity check above; Monday 14 Dec technical check + GBP post for the week of 14 Dec; late Dec / January:
     GVK communiqué with the official 2027 exemption and brackets → tax-data.json, `/tax-calculator/`, this guide; 2027 TKGM fee,
     DKV threshold.
+- 2026-12-10 (daily autopilot): new land spoke *Canal Istanbul land* (`/blog/canal-istanbul-land/`, EN/AR/RU, segment land;
+  cover aerial_land/sage, picked by make_cover via "land", not in the last 4). News-driven: the Ministry's Art. 18 land
+  readjustment in the Yenişehir reserve building area (approved 14 Oct 2026, displayed 11 Nov 2026 for 15 days). Intent check:
+  "Canal Istanbul land investment" / SERP = news only (Duvar, bianet, al-monitor, BirGün, National Geographic) + one tekce
+  listing, no buyer guide / winnable yes / new URL (no post mentioned Kanal İstanbul). "Arnavutköy land for sale" SERP =
+  listings only (rightmove, aplaceinthesun, tekce, emlakjet) → Arnavutköy topic narrowed in plan/topics.md. Rubric (EN):
+  content 28, SEO 23, E-E-A-T 13, technical 15, AI citation 13 = 92, zero P0.
+  - Facts sourced today: Uraloğlu "not a primary priority", built "when financing eases" (Karar 13 Mar 2026); "not on our
+    agenda today… will definitely do it", $15–20 bn, foundation summer 2021 (Daily Sabah 1 May 2025); Sazlıdere bridge as the
+    start (CNN Türk Sep 2023); stage-1 plans approved 15 Jul 2021, annulled by Istanbul 11th Adm. Court 14 Feb 2024 (İBB
+    suit), final 1 Jul 2024 (bianet); 5th Adm. Court annulment of reserve-area decision + 1/100,000 change 23 Dec 2024, lifted
+    on appeal 4 Feb 2025 (Nefes); 5th Adm. Court stay of the "European Side Reserve Building Area" decisions, ÇED case pending
+    at Danıştay (Evrensel 23 Nov 2025); Art. 18 readjustment for stages 1–3 approved 10 Jan 2022 (Sözcü 17 Jan 2022), withdrawn
+    Jul 2022 (Emlak Manşet); Feb 2026 plan changes Boyalık/Baklalı/Dursunköy (Karar 14 Feb 2026); Nov 2026 readjustment:
+    12 neighbourhoods per Arnavutköy municipality (Yeniçağ, 12punto 14 Nov 2026), 15 neighbourhoods, ~10,800 ha, approval
+    14 Oct 2026, local estimates on 45% and shared parcels, registration, Ministry warning 16 Nov (Emlak Manşet 21 Nov 2026);
+    Kurum "only social housing" (12punto); reserve area under Law 6306: Presidency plans + readjusts, 15-day display, urgent
+    expropriation, 30 days to sue (Kulaçoğlu Law 1 Nov 2026); 45% DOP cap (CMS 2025); foreigner rules (invest.gov.tr); İSKİ:
+    water refused to "kaçak" TOKİ homes (BirGün 18 May 2025), projects fail basin regulation, dam = 14% of European side's
+    water, 713 permits challenged at 9th Adm. Court per İBB sources (Karar 13 Aug 2026); Kuwaiti developer's 164,446 m² plot,
+    forged board decision, assets frozen (IntelliNews 31 May 2025).
+    Not used: istanbul.csb.gov.tr askı notice (fetch not approved in time) → news reports cited, directorate named without a
+    link; parcel counts 14,374 → 8,083 (a local outlet's own calculation) → only "local estimates" wording; Kurum's "1.7 million
+    homes" (implausible, unverified); İBB's $65 bn / 500 bn TL figures (claims); 2022–2023 TOKİ tender details (old); route
+    length (no source opened).
+  - Internal links to the new guide from the buy-land pillar ("future zoning" pricing bullet) and the emsal guide (45% example),
+    EN/AR/RU, wording only, no `updated` bump.
+  - News check: no new foreigner-purchase, citizenship or residence rule found today. Section 7: nothing due (November Yİ-ÜFE
+    added 4 Dec; 2027 exemption/tariff not yet official). No lead-tool threshold changed.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 3 added (Russia/Moscow: Mircare,
+    Intermark Real Estate; Kazakhstan/Almaty office: REVERA law group). Checked but not added: iWorld (Istanbul office, partial
+    competitor), Astons and Gurcan Partners (Istanbul offices), Terra Real Estate and RestProperty (Turkey-based), Migronis
+    (conflicting thresholds, no contacts), Passportivity (Dubai only; candidate for a Gulf day), Kazakhstan Sotheby's (no Turkey).
+    Continental Europe: none verifiable today; SUNSHINE HOMES s.r.o. (Prague) to re-check (own site did not open).
+  - Next runs: TÜİK November house sales (mid-Dec); land: Silivri–Çatalca or Gulf investors buying land; re-check the
+    November 2025 reserve-area stay and the readjustment's registration for a Canal Istanbul refresh.

@@ -32,8 +32,10 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   selling guides (Wise, TKGM procedures guide, Mondaq) for it, so it is one intent with the sell pillar — improve the pillar's documents
   section instead. Country pieces (*sell from Iraq / Germany*) must stay country-specific (that country's POA/apostille route, home-country
   tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
-- **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06).
-  Next: Arnavutköy / airport corridor, Silivri–Çatalca, Gulf investors buying land, Canal Istanbul land (facts vs hype).
+- **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06),
+  Canal Istanbul land (2026-12-10, covers the Yenişehir neighbourhoods of Arnavutköy/Başakşehir). Next: Silivri–Çatalca, Gulf investors buying land.
+  The Arnavutköy topic is narrowed to the airport corridor outside Yenişehir (SERP 10 Dec 2026 for *Arnavutköy land for sale* = listings
+  only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
 ## Queue
@@ -47,7 +49,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [x] citizenship — (news) Turkish citizenship revoked: why 6,134 people lost it in 2026 and how to buy safely — *Turkish citizenship revoked* (2026-11-27)
 - [x] sell — Tax on selling property in Turkey as a non-resident: the 15-day return, which tax office, paying from abroad (5-year rule and calculation → link `/tax-calculator/`, do not duplicate it) — *tax on selling property in Turkey non-resident* (2026-11-29)
 - [ ] apartment — Best Istanbul districts for foreign buyers in 2026 (by budget and goal) — *best areas to buy property in Istanbul*
-- [ ] land — Arnavutköy and the airport corridor: what land buyers should check — *Arnavutköy land for sale*
+- [ ] land — Arnavutköy and the airport corridor (outside Yenişehir): what land buyers should check — *Arnavutköy land for sale* (SERP 10 Dec 2026 = listings only; find a guide-type phrase first; Yenişehir neighbourhoods are covered by the Canal Istanbul guide)
 - [x] citizenship — Off-plan property for Turkish citizenship: Art. 20(2)(b) two routes (kat irtifakı title deed vs notarised sale promise, $400k up front, one contract, 3-year annotation), TKGM 2024/2 permit-age valuation limits, Law 6502 pre-paid sales (permit, notary, 30+ unit guarantee, 48-month cap via Law 7392, 14-day/24-month exit vs the citizenship lock), six checks, completion and the 5-year annotation — *off-plan property Turkish citizenship* (2026-12-09)
 - [ ] sell — How to price your Istanbul apartment for a fast sale — *sell my apartment in Istanbul*
 - [ ] apartment — Turkish title deeds (tapu) explained: kat mülkiyeti vs kat irtifakı — *tapu title deed Turkey*
@@ -72,7 +74,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] apartment — Sea-view apartments in Istanbul: Bosphorus vs Marmara vs Golden Horn — *sea view apartment Istanbul*
 - [ ] sell — ~~Documents you need to sell property in Turkey~~ — do not publish: same intent as the sell pillar (SERP 9 Dec 2026); the afternoon run improves the pillar's documents section instead
 - [ ] citizenship — Renewing a residence permit as a property owner in Istanbul — *renew residence permit Turkey property*
-- [ ] land — Land near Canal Istanbul: facts, plans and hype — *Canal Istanbul land*
+- [x] land — (news) Land near Canal Istanbul: canal not under construction (Uraloğlu Mar 2026), Yenişehir reserve building area (Law 6306), dated timeline of plans and court rulings 2021–2026, the Art. 18 readjustment displayed 11 Nov 2026 (12/15 neighbourhoods, 45% DOP cap, shared parcels), foreigner rules + 2-year project rule, Sazlıdere water basin, company-takeover fraud case, 7 risks and 6 checks — *Canal Istanbul land* (2026-12-10)
 - [ ] apartment — New-build vs resale apartments in Istanbul: VAT, prices, risks — *new build vs resale Istanbul*
 - [ ] apartment — Mortgage in Turkey for foreigners: which banks lend, loan-to-value rules, documents, why most foreigners pay cash — *mortgage in Turkey for foreigners* (SERP 9 Dec 2026: guides (Wise, Expat Focus, Türkiye Today, propertyturkey, tekce) + bank pages (Yapı Kredi, Türkiye Finans); winnable with sourced BDDK rules and bank terms; quote no interest rate without a dated official or bank source)
 - [ ] sell — Selling to a foreign buyer vs a local buyer: what changes for the seller — *sell property to foreigner Turkey*
