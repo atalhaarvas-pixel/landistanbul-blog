@@ -86,6 +86,11 @@ Every post points to the matching page on landistanbul.com (the guide or tool it
 gets the full URL; Instagram/TikTok captions say "Full guide: landistanbul.com" + the page name (links in captions are
 not clickable there). Pick topics that have a page; brand searches after a video are how the site gains clicks.
 
+### Link check (mandatory)
+Copy page URLs from the post's `translations.<lang>.slug` — never type a slug from memory. Before scheduling run
+`python3 tools/check_social_links.py social/specs/<today>.json`; it must print `ok`. (On 5 Dec a guessed URL,
+/blog/turkey-investor-residence-permit-150000/, went out in a YouTube description and showed up in Search Console as a 404.)
+
 ## 6. Schedule in Buffer — 12:00 Istanbul
 
 `create_post`, `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: "<today>T12:00:00+03:00"`.

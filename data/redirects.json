@@ -1,0 +1,5 @@
+{
+  "_note": "301 redirects for wrong or old URLs (old path -> live path). Written into the managed .htaccess block by system/install.php. Add a line whenever Search Console reports a 404 for a URL that has a live equivalent.",
+  "/blog/turkey-investor-residence-permit-150000/": "/blog/turkey-residence-permit-150000-investor-2026/",
+  "/blog/iraqis-buying-property-in-turkey/": "/blog/iraqis-buying-property-in-turkey-2026/"
+}

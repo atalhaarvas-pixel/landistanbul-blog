@@ -343,7 +343,15 @@ try {
     // 3b) One canonical host: www.landistanbul.com served the same pages as landistanbul.com (duplicate host).
     //     301 www -> apex. Host-only rule, so it cannot loop behind a proxy or CDN. Managed block, rest of the file kept.
     $ht = $site . '/.htaccess';
-    $rule = "# BEGIN LI-CANONICAL-HOST\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTP_HOST} ^www\\.landistanbul\\.com$ [NC]\nRewriteRule ^(.*)$ https://landistanbul.com/$1 [R=301,L]\n</IfModule>\n# END LI-CANONICAL-HOST\n";
+    $redir = '';
+    $rmap = is_file($repo . '/data/redirects.json') ? (json_decode(file_get_contents($repo . '/data/redirects.json'), true) ?: []) : [];
+    foreach ($rmap as $from => $to) {
+        if ($from[0] !== '/' || !is_string($to) || $to === '' || $to[0] !== '/') continue;
+        $pat = preg_quote(trim($from, '/'), '~');
+        $pat = str_replace(['~', ' '], ['', ''], $pat);
+        $redir .= 'RewriteRule ^' . $pat . '/?$ https://landistanbul.com' . $to . " [R=301,L]\n";
+    }
+    $rule = "# BEGIN LI-CANONICAL-HOST\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTP_HOST} ^www\\.landistanbul\\.com$ [NC]\nRewriteRule ^(.*)$ https://landistanbul.com/$1 [R=301,L]\n" . $redir . "</IfModule>\n# END LI-CANONICAL-HOST\n";
     $cur = is_file($ht) ? file_get_contents($ht) : '';
     $new = preg_replace('~# BEGIN LI-CANONICAL-HOST.*?# END LI-CANONICAL-HOST\n?~s', '', $cur);
     $new = $rule . ($new !== '' ? "\n" . ltrim($new) : '');
