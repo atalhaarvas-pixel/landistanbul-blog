@@ -525,6 +525,8 @@
     link; parcel counts 14,374 → 8,083 (a local outlet's own calculation) → only "local estimates" wording; Kurum's "1.7 million
     homes" (implausible, unverified); İBB's $65 bn / 500 bn TL figures (claims); 2022–2023 TOKİ tender details (old); route
     length (no source opened).
+  - Deployed commit d76ad5a: status ok, errors [], 66 pages from 22 files, images copied 7, IndexNow 18 URLs (HTTP 200);
+    EN/AR/RU pages present on the server (titles checked).
   - Internal links to the new guide from the buy-land pillar ("future zoning" pricing bullet) and the emsal guide (45% example),
     EN/AR/RU, wording only, no `updated` bump.
   - News check: no new foreigner-purchase, citizenship or residence rule found today. Section 7: nothing due (November Yİ-ÜFE
