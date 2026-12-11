@@ -655,3 +655,26 @@
   - Next runs: Monday 14 Dec technical check + GBP post for the week of 14 Dec; TÜİK November house sales (mid-Dec) → Esenyurt
     selling guide + Iraqi/Saudi figures; valuation-report price wording (open check above); late Dec / January: official 2027
     exemption and brackets, 2027 TKGM fee, DKV threshold.
+- 2026-12-11 (owner sent Search Console exports: Performance + Generative AI features, 10 Sep–9 Dec 2026; commit ade6bda,
+  deployed, status ok, errors [], IndexNow 10 URLs (HTTP 200)): job 7 (9.4 striking-distance push) + 9.8 (first AI report).
+  - Facts recorded in SEO.md "Update 11 Dec 2026" (totals, weekly trend, brand pos 6.7, striking-distance pages, per language
+    EN/AR/RU 1,762/102/31 impressions, countries, AI features 334 impressions incl. closed areas AR 22).
+  - 9.4 start values (10 Sep–9 Dec export; leave both pages alone until ~5 Jan 2027, compare whole weeks):
+    `/blog/title-deed-fee-turkey/` EN 30 impr, 2 clicks (CTR 6.7%), pos 19.3; `/blog/ar/closed-areas-residence-permit-istanbul/`
+    30 impr, 0 clicks, pos 9.7 (+ 22 AI-feature impressions).
+  - Title deed fee: SERP "title deed fee turkey 2026" (US results) = Chambers practice guide (authority), RestProperty news
+    on fee changes (freshness: 8 Dec 2025 "3×" piece and 14 May 2026 "progressive TAPU fee" draft, no source), GİB FAQ
+    (official), tekce purchase costs (cost table + example, updated 11 Dec 2026). Gap we could close: nobody states the status
+    of the rate-change talk. Added FAQ (EN/AR/RU) "Is Turkey cutting the 4% title deed fee or making it progressive?": TBMM bill
+    2/3511 (6 Feb 2026, Murat Çan, CHP) would cut 2% → 0.5% per side, submitted/referred, not adopted (bill PDF read); 4% total
+    unchanged unless a new law, revaluation raises the base not the rate (Milli Gazete 5 Dec 2026); the May 2026 "progressive"
+    report named no bill. 2 sources. No `updated` bump (no fact changed). Not used: TÜGEM's "360k → 460k" example (Hisse.net,
+    Dünya 27 Nov 2026; does not match 4%), Milli Gazete's 2027 döner sermaye estimate ₺2,846.78 (TKGM has not published it).
+  - Closed areas AR: SERP "المناطق المغلقة للأجانب في اسطنبول 2026" = emlakplatform AR ×2 ("المناطق المغلقة في إسطنبول",
+    "المناطق المحظورة…"), Enab Baladi 2023 news, skylineholding, turk.estate. They win on wording (للأجانب, المحظورة) in the title.
+    Changed only: AR title "…أمام إقامة الأجانب…", seo_title "المناطق المغلقة للأجانب في إسطنبول 2026: الإقامة وما فُتح" (57),
+    description with "(المحظورة)" (145), one intro sentence naming the terms people use («المناطق المحظورة» / «المغلقة على
+    النفوس»). EN/RU unchanged.
+  - Not acted on: top-5 pages with weak CTR (`/tax-calculator/ru/` 13 impr, Saudi AR guide 9 impr): too few impressions to judge.
+    Brand query pos 6.7: off-site (GBP posts, reviews, Bing Places/Apple Business, NAP), owner's side.
+  - Mock installer run outside the repo: ok, 69 post pages, title deed EN/AR/RU 8 FAQ in schema, AR closed-areas title live.
