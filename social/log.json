@@ -359,8 +359,13 @@
   ],
   "page_url": "https://landistanbul.com/blog/off-plan-property-turkish-citizenship/",
   "scheduled_for": "2026-12-11T12:00:00+03:00",
-  "posts": {},
+  "posts": {
+   "instagram": "6b1baec5623bb285405675d0",
+   "tiktok": "6b1baec6f8a960ad80f734ed",
+   "youtube": "6b1baec604d05f6a737ad30c",
+   "buffer_asset": "6b1baeb2f165ec0acb2999ed"
+  },
   "media": "media/off-plan-5-rules-turkey-video.mp4",
-  "status": "rendered 31.7 s (voice: Speko google-tts gemini-3.8-flash-lite-tts, captions from gemini transcribe); posts pending"
+  "status": "scheduled (confirmed with get_post) for 12:00 Istanbul (09:00 UTC); 31.7 s motion video, voice: Speko google-tts (gemini-3.8-flash-lite-tts), word timings from Speko transcribe; deployed and confirmed on server (media/off-plan-5-rules-turkey-video.mp4, 4,479,317 bytes, same as local); link check ok; no failed Buffer posts in the last 2 days; last YouTube upload via Buffer 9 Dec 12:00 (>24 h). Law 6502 PDF on mevzuat.gov.tr could not be opened (robots), so rules are cited from the consolidated regulation text (Lexpera)."
  }
 ]
