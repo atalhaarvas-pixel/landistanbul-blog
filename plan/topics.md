@@ -19,16 +19,16 @@ Rules for picking the next topic:
 Each money page needs 4–6 supporting articles that link to it and to each other. Published → planned (next picks first).
 
 - **Citizenship** — money page: `/blog/turkish-citizenship-by-investment-2026/` + eligibility check.
-  Published: residence $150k, citizenship revoked, valuation report (2026-12-05), off-plan for citizenship (2026-12-09).
-  Next: selling after the 3-year lock, bank deposit vs property.
+  Published: residence $150k, citizenship revoked, valuation report (2026-12-05), off-plan for citizenship (2026-12-09),
+  selling after the 3-year lock (2026-12-11, sell segment). Next: bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
 - **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08), off-plan for citizenship (2026-12-09, linked from the pillar). Next: earthquake-safe buildings, kat mülkiyeti vs kat irtifakı, best districts by budget, mortgage for foreigners (SERP checked 2026-12-09, see queue).
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30), Turkish tax number for foreigners (2026-12-08). Next:
   full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
-  Published: inherited property (2026-12-07). Next: sell mortgaged property, power of attorney from abroad (one merged buy/sell topic, see queue),
-  selling after the 3-year citizenship lock. *Documents to sell* gets NO separate URL: the SERP (9 Dec 2026) ranks the same general
+  Published: inherited property (2026-12-07), selling after Turkish citizenship (2026-12-11, linked from the sell pillar and the citizenship pillar).
+  Next: sell mortgaged property, power of attorney from abroad (one merged buy/sell topic, see queue). *Documents to sell* gets NO separate URL: the SERP (9 Dec 2026) ranks the same general
   selling guides (Wise, TKGM procedures guide, Mondaq) for it, so it is one intent with the sell pillar — improve the pillar's documents
   section instead. Country pieces (*sell from Iraq / Germany*) must stay country-specific (that country's POA/apostille route, home-country
   tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
@@ -60,7 +60,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] apartment — Earthquake-safe buildings in Istanbul: how to check before you buy — *earthquake resistant apartment Istanbul*
 - [ ] apartment — Rental yields in Istanbul in 2026: where renting out works — *Istanbul rental yield*
 - [x] land — (news) Urban transformation in Istanbul 2026: risky-building report, 50%+1 land-share rule, Feb 2026 regulation (RG 33158), Yarısı Bizden extended to 31.12.2027 (Decision 11902), taxes and options for foreign owners/investors — *urban transformation Istanbul* (2026-12-02)
-- [ ] sell — Selling after citizenship: what happens when the 3-year lock ends — *sell property after Turkish citizenship*
+- [x] sell — Selling after citizenship: the 3-year annotation (TKGM guide in force 1 Feb 2024: lifted on the owner's request, early lifting reported to the population directorate, transfer back to the previous owner reported), identity update (99 number → T.C. ID, NVİ name-equivalence document), once-only rule and the buyer pool (Oct 2026: 1.7% of sales to foreigners), 5-year tax rule, FX pricing as a new citizen, Secure Payment — *sell property after Turkish citizenship* (2026-12-11)
 - [ ] apartment — The full cost of buying property in Turkey: fees, taxes and hidden extras (link `/turkey-property-tax-calculator/` in the first section) — *cost of buying property in Turkey*
 - [x] apartment — Title deed fee in Turkey 2026–2027: 4%, the minimum base (emlak vergisi değeri), Law 7566 penalty and who pays — *title deed fee in Turkey* (2026-11-30)
 - [x] apartment — Turkish tax number for foreigners + bank account: GİB online form (PDF, free), tax office after a failed check, representative route, 99 foreigner ID = tax number (Communiqué No. 4, 1 Jul 2010), bank documents, MASAK Communiqué No. 32 remote onboarding (27 Jun 2026), Secure Payment / DAB links — *Turkish tax number for foreigners* (2026-12-08)
