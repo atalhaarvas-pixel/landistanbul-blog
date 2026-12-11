@@ -10,6 +10,30 @@ findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), 
 Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
 Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
 
+## Update 11 Dec 2026 (GSC exports 10 Sep–9 Dec: Performance + Generative AI features)
+- Totals: 68 clicks, 1,867 impressions. Last 28 days (12 Nov–9 Dec) 59 clicks / 755 impressions vs 1 / 328 the 28 days
+  before. Weekly impressions 25 (16 Nov) → 132 → 336 → 233 in the 3 days 7–9 Dec. Clicks still ~all brand:
+  "land istanbul" 40 clicks, 156 impr, **pos 6.7** (brand must be #1: entity/GBP work, PLAYBOOK 7), "landistanbul" pos 3.9.
+- Non-brand: "property tax calculator turkey" 505 impr pos 9.9, 0 clicks (almost all in the week of 21 Sep, on
+  `/tax-calculator/`); `/turkey-property-tax-calculator/` now 75 impr pos 43.8 (right page, no authority yet; 16 pages link
+  to it). "turkey capital gains tax" 198 impr pos 66; "selling property in turkey" 50 impr pos 55; "istanbul land" 15 impr pos 9.5.
+- Pages in striking distance (pos 8–20): title deed fee EN 30 impr pos 19.3 (2 clicks); **closed areas AR 30 impr pos 9.7**
+  (queries "الاماكن المغلقة في اسطنبول" pos 14.5, "ما هي المناطق المفتوحة في اسطنبول" pos 12, "المناطق المحظورة من النفوس…" pos 31);
+  closed areas EN 13 pos 13.3; citizenship revoked EN 7 pos 15; emsal 4 pos 16.5; `/tax-calculator/ar/` 7 pos 14.7.
+  Just outside: citizenship-2026 EN 55 pos 26.1, AR 26 pos 24.1 ("turkey citizenship by investment 2026" pos 20.9);
+  apartment pillar AR 7 pos 22.9. Top-5 with few impressions (too few to judge CTR, do not touch yet):
+  `/tax-calculator/ru/` 13 pos 4.6, Saudi country guide AR 9 pos 5.3, AR revoked 5 pos 3.4 (2 clicks, "سحب الجنسية التركية").
+- Per language (9.7): EN pages 66 clicks / 1,762 impr; AR 2 / 102; RU 0 / 31. No translation gaps behind the AR/RU numbers:
+  all posts exist in 3 languages; AR/RU pages are young and mostly not indexed yet.
+- Countries: Türkiye 653 impr (64 clicks); UK 198 (pos 37), US 197 (pos 41, "capital gains" noise), France 151 (pos 9.8),
+  Spain 89, Germany 75, Netherlands 34 (3 clicks), Belgium 24; Gulf/region: Saudi 23, Iraq 13, Pakistan 12, Egypt 12, UAE 11.
+- **Generative AI features report** (first export, 9.8): 334 impressions, 1 click. `/tax-calculator/` 176, homepage 47,
+  **closed areas AR 22**, citizenship-2026 EN 17 / AR 15, $150k permit 7, `/tax-calculator/ru/` 7. By language EN 273 / AR 50 /
+  RU 12: Arabic pages get a larger share of AI impressions (15%) than of web impressions (5%). Weekly 2 (16 Nov) → 20 → 64 → 51.
+- Acted on 11 Dec (9.4, start values above; leave both 3–4 weeks): title deed fee guide + FAQ on the proposed rate cut /
+  "progressive fee" reports (gap vs the results above us); closed areas AR: title, SEO title and description now use
+  "المناطق المغلقة للأجانب" and "المحظورة", the words Arabic searchers use.
+
 ## Update 3 Dec 2026 (GSC export 2 Sep–1 Dec)
 - Clicks: 1 in the 30 days before 24 Nov → 36 in 24–30 Nov; still ~all brand. Daily impressions 5 → 20–33.
 - Pages with impressions: `/` (362, pos 8.2), `/tax-calculator/` (961, pos 21, 3 clicks), citizenship-2026 post (29, pos 25),

@@ -47,6 +47,14 @@
     {
       "title": "Regulation on the contribution for protecting immovable cultural heritage (Official Gazette 22 August 2015, No. 29453): 10% of the assessed property tax, collected by municipalities together with it (Law No. 2863 Art. 12)",
       "url": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/IcSite/strateji/yikob-panel/mevzuat/Atiflar/5-_-Tasinmaz-Kultur-Varliklarinin-Korunmasina-Ait-Katki-Payina-Dair-Yonetmelik.pdf"
+    },
+    {
+      "title": "TBMM: bill proposal amending the Fees Law No. 492 (Esas No. 2/3511, 6 February 2026, submitted by Murat Çan, CHP Samsun) — would cut the title deed fee from 2% to 0.5% for each party; submitted and referred to committee, not adopted",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T2/WebOnergeMetni/66063ade-d111-4f6b-a933-5a637cb63e95.pdf"
+    },
+    {
+      "title": "Milli Gazete (5 December 2026): 2027 title deed fee — the 4% total rate does not change unless a new regulation is made; the revaluation rate raises the base, not the rate",
+      "url": "https://www.milligazete.com.tr/2027-tapu-harci-ne-kadar-olacak-1-3-ve-5-milyon-tllik-evlerin-masrafi-alici-ve-saticinin-odeyecegi-tutarlar"
     }
   ],
   "infographics": [
@@ -174,6 +182,10 @@
           "a": "The 4% rate does not change: as of 6 December 2026 no change has been announced. What rises on 1 January 2027 is the minimum base: municipal tax values go up by the full 2027 revaluation rate of 27.83% (Law No. 7566 ended the old half-rate rule), and the land registry service fee is updated by the new TKGM tariff."
         },
         {
+          "q": "Is Turkey cutting the 4% title deed fee or making it progressive?",
+          "a": "Not as of 11 December 2026. The rate is set in tariff No. 4 of the Fees Law, 2% each for buyer and seller, and only a new law can change it; the 2027 revaluation raises the minimum base, not the rate (Milli Gazete, 5 December 2026). An opposition bill submitted to parliament on 6 February 2026 (No. 2/3511) would cut each side's 2% to 0.5%, but it has not been passed, and a property portal's May 2026 report of a draft with progressive rates named no bill or official source."
+        },
+        {
           "q": "Do foreigners pay a higher title deed fee in Turkey?",
           "a": "No, the rate is the same 4%. Foreign individuals usually also need a valuation report from an SPK-licensed firm, and the declared price cannot be lower than the value in that report. A sworn translator is needed at signing if they do not speak Turkish."
         },
@@ -221,6 +233,10 @@
           "a": "نسبة 4% لا تتغير: حتى 6 ديسمبر 2026 لم يُعلَن أي تغيير عليها. أما ما يرتفع في 1 يناير 2027 فهو الحد الأدنى للحساب: تزيد القيم الضريبية لدى البلديات بكامل معدل إعادة التقييم لعام 2027 البالغ 27.83% (ألغى القانون رقم 7566 قاعدة نصف المعدل القديمة)، وتُحدَّث رسوم خدمة السجل العقاري بتعرفة TKGM الجديدة."
         },
         {
+          "q": "هل ستخفّض تركيا رسوم الطابو البالغة 4% أو تجعلها تصاعدية؟",
+          "a": "لا، حتى 11 ديسمبر 2026. النسبة محددة في التعرفة رقم 4 من قانون الرسوم، 2% على المشتري و2% على البائع، ولا يغيّرها إلا قانون جديد، وإعادة التقييم لعام 2027 ترفع الحد الأدنى للأساس لا النسبة نفسها (صحيفة Milli Gazete، 5 ديسمبر 2026). وقد قُدّم إلى البرلمان في 6 فبراير 2026 مقترح قانون من المعارضة (رقم 2/3511) يخفض حصة كل طرف من 2% إلى 0.5%، لكنه لم يُقرّ، أما ما نشره موقع عقاري في مايو 2026 عن مسودة بنسب تصاعدية فلم يذكر أي مقترح قانون أو مصدر رسمي."
+        },
+        {
           "q": "هل يدفع الأجانب رسوم طابو أعلى في تركيا؟",
           "a": "لا، النسبة نفسها 4%. لكن الفرد الأجنبي يحتاج عادةً إلى تقرير تقييم من شركة مرخّصة من SPK، ولا يجوز أن يقل السعر المصرّح به عن قيمة التقرير، ويحتاج إلى مترجم محلّف عند التوقيع إن لم يكن يتحدث التركية."
         },
@@ -266,6 +282,10 @@
         {
           "q": "Изменится ли сбор за ТАПУ в 2027 году?",
           "a": "Ставка 4% не меняется: на 6 декабря 2026 года изменений не объявлено. С 1 января 2027 года растёт минимальная база: налоговые стоимости в муниципалитетах увеличиваются на полный коэффициент переоценки 27,83% (Закон № 7566 отменил прежнее правило половины коэффициента), а сбор за услуги реестра обновляется новым тарифом TKGM."
+        },
+        {
+          "q": "Снизит ли Турция сбор за тапу 4% или сделает его прогрессивным?",
+          "a": "Нет, по состоянию на 11 декабря 2026 года. Ставка установлена тарифом № 4 Закона о сборах — по 2% с покупателя и продавца — и изменить её может только новый закон; переоценка 2027 года повышает минимальную базу, а не ставку (Milli Gazete, 5 декабря 2026). Оппозиционный законопроект, внесённый в парламент 6 февраля 2026 года (№ 2/3511), предлагает снизить долю каждой стороны с 2% до 0,5%, но он не принят, а майская публикация одного портала о проекте с прогрессивной шкалой не называла ни законопроекта, ни официального источника."
         },
         {
           "q": "Платят ли иностранцы более высокий сбор за ТАПУ?",
