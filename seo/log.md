@@ -571,3 +571,40 @@
   - Next runs: TÜİK November house sales (mid-Dec) → Esenyurt selling guide + Iraqi/Saudi figures; closed-areas guide refresh
     (1 Dec, never refreshed); Monday 14 Dec technical check + GBP post for the week of 14 Dec; late Dec / January: official
     2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
+- 2026-12-11 (daily autopilot): new sell spoke *Selling property after Turkish citizenship*
+  (`/blog/sell-property-after-turkish-citizenship/`, EN/AR/RU, segment sell; rotation: last sell post 7 Dec, land yesterday).
+  Cover appraisal/navy (make_cover first picked chart/navy; switched to appraisal because the valuation-report scene matches the
+  "price against comparables" advice and the valuation CTA; not in the last 4). Intent check: "sell property after Turkish
+  citizenship" / SERP = law-firm and consultancy guides (istanbullawyerfirm, deal-tr, emlakplatform, IMI Daily, uglobal Q&A),
+  no tool / winnable yes / new URL (pillars only mentioned the lock in one line each). Rubric (EN): content 27, SEO 23,
+  E-E-A-T 14, technical 14, AI citation 14 = 92, zero P0. EN 2,127 words, 7 H2, 7 FAQ, 8 outbound links.
+  - Facts sourced today: TKGM guide to the citizenship regulation (Lexpera text, "geçerli 01/02/2024"): annotation wording
+    "3 yıl içerisinde satılmayacağı yönünde taahhüdü vardır"; terkin "üç yıllık sürenin dolması halinde malikin talebi üzerine";
+    early terkin on request after the certificate, population directorate informed "ivedilikle"; transfer back to the previous
+    owner after the period reported for review (item 8); "Bir taşınmaz sadece bir kez vatandaşlık edinimine konu edilebilir"
+    (item 7); properties registered to TVK 12(1)(b) citizens excluded (item 4) and second-hand ones transferred by them or any
+    foreigner to a Turkish citizen/company in the last 3 years (item 3). ER&GUN&ER (12 Oct 2026): 3 years from registration or
+    later commitment date, identity update to T.C. ID before lifting/selling, documents, service fee only. Hukukçular Evi
+    (2 Nov 2026) vs ER&GUN&ER on early-sale consequences (shown as a disagreement). IMI Daily (25 Nov 2026): citizenship does
+    not expire because the investor sells. NVİ name-equivalence instruction (18 May 2022, no expiry). Reused from siblings:
+    GİB 591 (₺150,000, 5 years, Yİ-ÜFE ≥10%), CNBC-e ₺191,745 for 2027 (pending official), PwC 15–40%, Treasury FAQ on Decree 32,
+    VAT 13/i 3-year rule, Sabah Oct 2026 TÜİK 2,259/131,072, Secure Payment optional + ₺600, EİDS 15 Feb 2026, Law 7566 penalty,
+    $200,000 deed-price residence rule.
+    Not used: TKGM PDFs on tkgm.gov.tr (served as HTML, no text) → Lexpera copy of the guide; Regulation Art. 20 on Lexpera
+    (fetch not approved in time) → quoted only through the guide; any claim on how many citizenship buyers' locks end in 2026
+    (no source) → "owners who bought in late 2023" only; a dollar/lira worked example (rates not sourced) → explained in words.
+  - Deployed commit 60ded9d: status ok, errors [], 69 pages from 23 files, images copied 7, IndexNow 24 URLs (HTTP 200);
+    EN/AR/RU pages present on the server (head checked), 7 images in blog-images/auto.
+  - Internal links to the new guide from the sell pillar (citizenship special case) and the citizenship pillar ("sell after
+    three years"), EN/AR/RU, wording only, no `updated` bump.
+  - News check: no new foreigner-purchase, citizenship, residence or seller-tax rule today (NTV "tapuları 31 Aralık'a kadar
+    alın" item is from Dec 2025; 2027 exemption still a press calculation). Section 7: nothing due (November Yİ-ÜFE added 4 Dec).
+    No lead-tool threshold changed.
+  - No new site leads (leads.jsonl still 1 line, already in the sheet). Partner prospects: 4 added (Gulf: Reach Immigration,
+    Riyadh/Jeddah/Khobar/Kuwait, note: also a Başakşehir branch; Europe: Guard Advokater AB Stockholm, Advokat Wien Vienna,
+    M & S Molina Abogados Málaga — inheritance/Turkish-desk law firms that suit the sell segment). Checked but not added:
+    Uinvest Group (Muscat, but sells Turkish property with its own Istanbul office: competitor), Marg Holding (Bahrain, 2023 page,
+    Şişli office), Alhuda / Baytak (Istanbul HQ), Migrate World (Dubai HQ; backup for a UAE day), Top Real Estate Group Kuwait
+    and bestcitizens (sites not checked), ECE Zerey Abogados (no contact data). No Belgian/Danish/Italian firm verifiable today.
+  - Next runs: TÜİK November house sales (mid-Dec) → update the Oct 2026 figures in the sell spokes; apartment or citizenship
+    tomorrow (rotation); POA topic (merged buy/sell) and sell mortgaged property still open in the sell queue.
