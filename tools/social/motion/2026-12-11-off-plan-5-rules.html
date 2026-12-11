@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+/* hook */
+#hook{top:250px;text-align:center}
+#hook .k{font:900 62px 'Inter Display','Inter';letter-spacing:.02em;text-transform:uppercase;line-height:1.08;opacity:.95}
+#hook h1{font-family:'Anton';font-weight:400;font-size:270px;line-height:1;margin-top:10px;letter-spacing:.01em}
+#hook .s{font:700 36px 'Inter';opacity:.92;margin-top:4px}
+#cmp{position:absolute;left:110px;width:860px;top:900px;background:#fff;color:#141414;border-radius:24px;padding:34px 40px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#cmp .row{display:flex;align-items:center;gap:22px;margin:10px 0}
+#cmp .yr{font:900 36px 'Inter Display','Inter';width:100px}
+#cmp .track{flex:1;height:58px;position:relative}
+#cmp .fill{position:absolute;left:0;top:0;bottom:0;border-radius:12px;display:flex;align-items:center;justify-content:flex-end;padding-right:18px;font:900 34px 'Inter Display','Inter';color:#fff;white-space:nowrap}
+#f25{background:#9b968d}
+#f26{background:linear-gradient(90deg,#ff3b30,#b8070f)}
+#cmp .nt{font:600 23px 'Inter';color:#8a857c;margin-top:12px}
+#late{position:absolute;left:50%;top:1230px;transform:translateX(-50%);white-space:nowrap;background:#141414;color:#fff;border-radius:999px;padding:22px 40px;font:900 40px 'Inter Display','Inter';box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#late b{color:#ff6b61}
+/* title */
+#ttl{top:560px;text-align:center}
+#ttl .k{font:900 66px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;color:#ff6b61}
+#ttl h1{font-family:'Anton';font-weight:400;font-size:230px;line-height:1;text-transform:uppercase;margin-top:20px}
+#ttl .s{font:700 40px 'Inter';opacity:.85;margin-top:26px}
+/* document */
+#doc{position:absolute;left:90px;width:900px;top:205px;background:#fbfaf7;color:#141414;border-radius:24px;padding:34px 44px 22px;box-shadow:0 40px 100px rgba(0,0,0,.5);transform-origin:50% 0}
+#doc .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px dashed #cfcac0;padding-bottom:18px;margin-bottom:4px}
+#doc .hd b{font:900 42px 'Inter Display','Inter';letter-spacing:.02em}
+#doc .hd span{font:700 23px 'Inter';color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+.rl{display:flex;align-items:center;gap:26px;padding:17px 16px;border-bottom:2px solid #ebe7df;border-radius:14px;overflow:hidden}
+.rl:last-child{border-bottom:0}
+.rl .n{flex:0 0 74px;height:74px;border-radius:50%;border:5px solid #d6d1c7;display:flex;align-items:center;justify-content:center;font:900 36px 'Inter Display','Inter';color:#b3ada2;position:relative}
+.rl .n i{position:absolute;inset:-5px;border-radius:50%;background:#d90a0a;display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font:900 40px 'Inter'}
+.rl .tx{flex:1;min-width:0}
+.rl .tx b{display:block;font:800 39px 'Inter';letter-spacing:-.01em;white-space:nowrap}
+.rl .tx small{display:block;font:600 26px 'Inter';color:#6f6a62;margin-top:4px;white-space:nowrap}
+.rl .ar{font:700 22px 'Inter';color:#a39d92;white-space:nowrap;align-self:flex-start;margin-top:8px}
+/* callouts */
+.co{position:absolute;left:0;right:0;top:1195px;height:370px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.paper{position:relative;width:660px;background:#fbfaf7;color:#141414;border-radius:18px;padding:30px 36px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.paper .pt{font:900 34px 'Inter Display','Inter';letter-spacing:.06em;text-transform:uppercase}
+.paper .pl{height:14px;background:#e6e1d7;border-radius:7px;margin-top:16px}
+.paper .ps{font:600 25px 'Inter';color:#6f6a62;margin-top:8px}
+.stamp{position:absolute;right:-50px;bottom:-46px;padding:12px 26px;border:9px solid #d90a0a;border-radius:16px;color:#d90a0a;font:900 66px 'Inter Display','Inter';letter-spacing:.08em;background:rgba(251,250,247,.85)}
+#noPay{margin-top:78px;font:900 40px 'Inter Display','Inter';background:#d90a0a;color:#fff;border-radius:999px;padding:16px 34px}
+#houses{display:grid;grid-template-columns:repeat(10,58px);gap:12px}
+.hs{width:58px;height:58px;position:relative}
+.hs::before{content:"";position:absolute;left:6px;right:6px;bottom:0;height:34px;background:#fff;border-radius:4px}
+.hs::after{content:"";position:absolute;left:0;top:2px;border-left:29px solid transparent;border-right:29px solid transparent;border-bottom:26px solid #fff}
+#hlab{font:900 44px 'Inter Display','Inter';letter-spacing:.04em;margin-bottom:20px}
+#hlab b{color:#ff6b61}
+#shield{margin-top:26px;font:900 36px 'Inter Display','Inter';background:#fff;color:#c50000;border-radius:999px;padding:16px 34px}
+#c4 .big{font-family:'Anton';font-size:250px;line-height:.95}
+#c4 .lb{font:900 50px 'Inter Display','Inter';letter-spacing:.12em;text-transform:uppercase;color:#ff6b61}
+#cal{display:grid;grid-template-columns:repeat(7,74px);gap:12px;margin-bottom:24px}
+.cd{width:74px;height:62px;border-radius:12px;border:4px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font:800 26px 'Inter';color:rgba(255,255,255,.5)}
+.cd.on{background:#fff;border-color:#fff;color:#c50000}
+#c5 .lb{font:900 56px 'Inter Display','Inter';letter-spacing:.06em;text-transform:uppercase}
+#chips{display:flex;gap:22px;margin-top:20px}
+#chips div{font:900 36px 'Inter Display','Inter';background:#d90a0a;color:#fff;border-radius:999px;padding:14px 30px}
+/* cta */
+#cta{top:520px;text-align:center;padding:0 70px}
+#cta .k{font:900 58px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+#cta h2{font-family:'Anton';font-weight:400;font-size:170px;line-height:1;text-transform:uppercase;margin-top:34px}
+#cta .url{display:inline-block;margin-top:70px;background:#fff;color:#c50000;font:900 56px 'Inter Display','Inter';padding:28px 50px;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Türkiye · 2026</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Complaints about<br>home builders</div><h1 id="pct">+127%</h1><div class="s">in 2026, vs the same period of 2025</div></div>
+<div id="cmp">
+  <div class="row"><div class="yr">2025</div><div class="track"><div class="fill" id="f25">1,482</div></div></div>
+  <div class="row"><div class="yr">2026</div><div class="track"><div class="fill" id="f26">3,363</div></div></div>
+  <div class="nt">Complaints filed on Şikayetvar, same period of each year</div>
+</div>
+<div id="late">⏳ Top complaint: <b>LATE DELIVERY</b></div>
+
+<div id="ttl" class="abs"><div class="k">Buying off-plan?</div><h1>Know<br>5 rules</h1><div class="s">Turkish consumer law, December 2026</div></div>
+
+<div id="doc">
+  <div class="hd"><b>OFF-PLAN HOME</b><span>Your 5 rules</span></div>
+  <div class="rl" id="r0"><div class="n">1<i>✓</i></div><div class="tx"><b>Building permit first</b><small>No permit, no sales contract</small></div><div class="ar">Art. 6</div></div>
+  <div class="rl" id="r1"><div class="n">2<i>✓</i></div><div class="tx"><b>Notary or land registry</b><small>Otherwise void · no payment before it</small></div><div class="ar">Art. 6</div></div>
+  <div class="rl" id="r2"><div class="n">3<i>✓</i></div><div class="tx"><b>30+ homes: a guarantee</b><small>Completion insurance, bank letter…</small></div><div class="ar">Art. 12</div></div>
+  <div class="rl" id="r3"><div class="n">4<i>✓</i></div><div class="tx"><b>Delivery: 48 months max</b><small>From the contract date, at the latest</small></div><div class="ar">Art. 10</div></div>
+  <div class="rl" id="r4"><div class="n">5<i>✓</i></div><div class="tx"><b>14 days to cancel</b><small>No reason, no penalty</small></div><div class="ar">Art. 8</div></div>
+</div>
+
+<div class="co" id="c1"><div class="paper" style="transform:rotate(-2deg)"><div class="pt">Building permit</div><div class="ps">Yapı ruhsatı</div><div class="pl" style="width:90%"></div><div class="pl" style="width:70%"></div><div class="stamp" id="s1">FIRST</div></div></div>
+<div class="co" id="c2"><div class="paper" style="transform:rotate(2deg)"><div class="pt">Sales-office contract</div><div class="ps">Not at a notary or the land registry</div><div class="pl" style="width:85%"></div><div class="stamp" id="s2">VOID</div></div><div id="noPay">No payment before a valid contract</div></div>
+<div class="co" id="c3"><div id="hlab"><b id="hn">30</b> HOMES OR MORE</div><div id="houses"></div><div id="shield">🛡 Insurance or guarantee first</div></div>
+<div class="co" id="c4"><div class="big" id="n48">48</div><div class="lb">months max</div></div>
+<div class="co" id="c5"><div id="cal"></div><div class="lb">14 days to cancel</div><div id="chips"><div id="ch1">No reason</div><div id="ch2">No penalty</div></div></div>
+
+<div id="cta" class="abs"><div class="k">Looking at an<br>off-plan project?</div><h2>Message us<br>for details</h2><div class="url">📩 DM us</div></div>
+
+<div id="cap"></div>
+<div id="src"></div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+// build houses + calendar
+(function(){let h='';for(let i=0;i<30;i++)h+=`<div class="hs" id="h${i}"></div>`;$('houses').innerHTML=h;
+let c='';for(let i=1;i<=14;i++)c+=`<div class="cd" id="d${i}">${i}</div>`;$('cal').innerHTML=c;})();
+const SRC1='Source: Şikayetvar data reported by DHA, 3 Aug 2026 (2026 vs the same period of 2025)';
+const SRC2='Source: Regulation on Pre-paid Housing Sales, Arts. 6, 8, 10, 12 (version in force since 1 Oct 2022) · general information, not legal advice';
+// rule start times (voice: "One", "Two", ...)
+const R=[7.96,10.37,16.39,21.67,24.54];
+function render(t){
+  // backgrounds: red cover 0-6.15, dark, red CTA from 28.1
+  $('bgRed').style.opacity = t<7 ? 1-lin(t,5.95,6.3) : lin(t,28.05,28.45);
+  // hook
+  const h=$('hook'); const hin=eo(lin(t,0,.4)), hout=lin(t,5.95,6.3);
+  vis(h,hin*(1-hout),(1-hin)*60-hout*80,1);
+  const p=eo(lin(t,.25,1.35)); $('pct').textContent='+'+Math.round(127*p)+'%';
+  $('pct').style.transform=`scale(${1+.06*Math.sin(Math.PI*lin(t,2.04,2.6))})`;
+  const cm=$('cmp'); const ci=eb(lin(t,.2,.7)); cm.style.opacity=lin(t,.2,.4)*(1-hout); cm.style.transform=`translateY(${(1-ci)*200-hout*60}px)`;
+  const bw=lin(t,.45,1.35); $('f25').style.width=(100*1482/3363*eo(bw))+'%'; $('f26').style.width=(100*eo(bw))+'%';
+  $('f25').style.color=$('f26').style.color=bw>.85?'#fff':'transparent';
+  const lt=$('late'); const li=eb(lin(t,4.35,4.75)); lt.style.opacity=lin(t,4.35,4.5)*(1-hout); lt.style.transform=`translateX(-50%) scale(${.6+.4*li})`;
+  // title
+  const ti=eo(lin(t,6.2,6.6)), to=lin(t,7.6,7.95); vis($('ttl'),ti*(1-to),(1-ti)*80-to*60,.92+.08*ti);
+  // document
+  const d=$('doc'); const di=eo(lin(t,7.85,8.35)), dout=lin(t,27.75,28.1);
+  d.style.opacity=di*(1-dout); d.style.transform=`translateY(${(1-di)*260-dout*160}px) rotate(${(1-di)*3}deg)`;
+  R.forEach((a,i)=>{const e=$('r'+i); const x=eo(lin(t,a,a+.35));
+    e.style.opacity=.35+.65*x; const tick=$('r'+i).querySelector('i'); tick.style.opacity=lin(t,a+.15,a+.35); tick.style.transform=`scale(${.4+.6*eb(lin(t,a+.15,a+.45))})`;
+    const nx=R[i+1]||27.8; const act=t>=a&&t<nx; e.style.background=act?'rgba(217,10,10,.09)':'transparent';
+    e.style.transform=`translateX(${act?8*eo(lin(t,a,a+.3)):0}px)`;});
+  // callouts
+  const win=(el,a,b)=>{const i=eo(lin(t,a,a+.4)),o=lin(t,b-.3,b);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*80-o*40}px)`;};
+  win($('c1'),R[0]+.1,R[1]); win($('c2'),R[1]+.1,R[2]); win($('c3'),R[2]+.1,R[3]); win($('c4'),R[3]+.1,R[4]); win($('c5'),R[4]+.1,27.8);
+  const st=(el,a)=>{const x=lin(t,a,a+.22); el.style.opacity=x>0?1:0; el.style.transform=`rotate(-12deg) scale(${x>0?2-1*eo(x):0})`;};
+  st($('s1'),8.75); st($('s2'),13.70);
+  const np=$('noPay'); const ni=eb(lin(t,14.3,14.7)); np.style.opacity=lin(t,14.3,14.45); np.style.transform=`scale(${.6+.4*ni})`;
+  // houses fill 16.6 -> 17.4 (voice says "thirty" at 17.41)
+  const hf=lin(t,16.6,17.4); for(let i=0;i<30;i++){const e=$('h'+i); const on=hf*30>i; e.style.opacity=on?1:.18;}
+  $('hn').textContent=Math.max(1,Math.round(30*hf));
+  const sh=$('shield'); const si=eb(lin(t,18.5,18.9)); sh.style.opacity=lin(t,18.5,18.65); sh.style.transform=`scale(${.6+.4*si})`;
+  // 48 counter finishes at 22.59
+  $('n48').textContent=Math.round(48*eo(lin(t,21.85,22.55)));
+  // calendar fills to 14 by 25.56
+  const cf=lin(t,24.75,25.5); for(let i=1;i<=14;i++){$('d'+i).className='cd'+(cf*14>=i-.001&&cf>0?' on':'');}
+  const c1=eb(lin(t,26.39,26.75)), c2=eb(lin(t,27.13,27.45));
+  $('ch1').style.opacity=lin(t,26.39,26.5); $('ch1').style.transform=`scale(${.6+.4*c1})`;
+  $('ch2').style.opacity=lin(t,27.13,27.25); $('ch2').style.transform=`scale(${.6+.4*c2})`;
+  // cta
+  const cti=eo(lin(t,28.15,28.6)); vis($('cta'),cti,(1-cti)*80,1);
+  $('cta').querySelector('.url').style.transform=`scale(${1+.05*Math.sin(Math.max(0,t-29.4)*5)*lin(t,29.4,29.7)})`;
+  // source line
+  const sr=$('src');
+  if(t<6.2){sr.textContent=SRC1;sr.style.opacity=.75*lin(t,.3,.6)*(1-lin(t,5.95,6.2));}
+  else if(t>=7.9&&t<28.1){sr.textContent=SRC2;sr.style.opacity=.6*lin(t,7.9,8.2)*(1-lin(t,27.8,28.1));}
+  else sr.style.opacity=0;
+  // captions
+  let gi=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi=i;break;}}
+  const cap=$('cap');
+  if(gi<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.top = (t>=28.1)? '1560px' : (t<6.2 ? '1480px':'1630px');
+}
+window.render=render; render(0);
+</script></body></html>
