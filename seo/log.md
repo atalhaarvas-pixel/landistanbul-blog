@@ -615,3 +615,43 @@
   paid tools) not adopted. New `seo/facts.md` (11 shared facts, incl. the 12-month valuation report rule fixed 10 Dec)
   and `tools/facts.py` (lists every post/language/tool page stating each fact; first run: 7–60 places per fact).
   AUTOPILOT.md and SEO.md (jobs 7 and 8) point to the new rules. No page content changed, so no deploy.
+- 2026-12-11 (afternoon run, commit 7d193d7, deployed, status ok, errors [], `installed: /admin/includes/valuation.php`,
+  69 pages from 23 files, IndexNow 21 URLs (HTTP 200); live `/free-property-valuation/` checked: 7 seller guides, 8 FAQ in
+  FAQPage schema): jobs 1 + 3 + 2 (+ fact consistency).
+  - Intent check: "closed areas residence permit Istanbul" / SERP = guides and news (turk.estate, canaydin, mbany, emlakplatform,
+    Türkiye Today, restproperty, homesoverseas, ikamet.com, HDN 2023, Daily Sabah 2022) + one unofficial lookup tool / winnable
+    yes with dated official steps / refresh `/blog/closed-areas-residence-permit-istanbul/` (1 Dec, never refreshed), no new URL.
+  - Closed-areas refresh (EN/AR/RU, `updated` → 2026-12-11: real changes): "as of" → 11 December 2026; timeline now has exact
+    dates: Fatih/Esenyurt from 15 Jan 2021 with that notice's exceptions (short-term investment permits, students of local
+    universities, and in Esenyurt owners of property in Esenyurt; Posta 26 Jan 2021 quoting the migration authority), ten
+    districts from 20 Oct 2022; "no published decision" bullet: JS Vural Danışmanlık (29/30 Oct 2026) checked goc.gov.tr, the
+    Istanbul directorate and the Interior Ministry on 27 Oct 2026 and found no lifting text, our searches on 11 Dec found none
+    later; renewals section: the Oct 2022 notice excepted extensions and type changes by valid permit holders (per JS Vural's
+    review of the notices); address-check step 3: YİMER 157, five languages incl. Arabic and Russian, weekdays 08:00–18:00,
+    most calls about residence permits (Yeni Asır 21 Aug 2026), phone answer ≠ written confirmation; new FAQ "Is there an
+    official list of closed neighbourhoods in Istanbul for 2026?"; 5 sources added (Posta, HDN 17 Jul 2023, Homesoverseas
+    15 Jun 2026, JS Vural, Yeni Asır). Not used: Reptur 18 Jun 2026 and Atasa ("fully lifted", no official source; agency
+    pages), Karar 13 Feb 2021 (in-person filing, not closures), goc.gov.tr brochure and erdalnuhbasa/grupdegerleme pages
+    (fetch refused) → address-registration 20-working-day rule not added.
+  - `/free-property-valuation/` (job 3, EN/AR/RU; the sell hub): "Guides for sellers" now links all sell spokes (+ inherited,
+    + after-citizenship) and the valuation report guide; 2 FAQ: "Do I need an official valuation report to sell to a foreign
+    buyer?" (TKGM 2024/2 as updated 28 Sep 2026: owner applies on Web Tapu, 12 months, fee agreed; facts ledger, checked 10 Dec)
+    and "I bought for Turkish citizenship. When can I sell?" (3-year annotation lifted on request, once-only rule, 5-year tax,
+    as in the 11 Dec guide); "official report" answer now names sales to foreign buyers.
+  - Internal links to the sell-after-citizenship guide (PLAYBOOK 9.3: had 2 incoming): non-resident tax guide (3-vs-5-year
+    paragraph), citizenship revoked ("free to sell"), off-plan citizenship guide ("once the three years have passed"), EN/AR/RU,
+    wording only, no `updated` bump, + the valuation hub. Mock: 30 pages link to it.
+  - Fact consistency (wording only, no `updated` bump): valuation-report table rows in the buy-apartment and sell pillars still
+    said "declared price cannot be lower" and "normally the buyer's cost" → now match their own body text fixed on 10 Dec
+    (seller applies on Web Tapu, "should not be lower", fee agreed between the parties), EN/AR/RU.
+  - Open check: the title deed fee guide (5 places) and the inherited-property guide (1 place) still say the declared price
+    "cannot be lower" than the valuation report for foreign buyers, while the pillars say "should not". Circular 2024/2 text
+    (memurlar.net PDF) could not be fetched today, so neither side was changed. Next run that can open the circular: settle
+    III.2.k wording, align all pages and add the wording to seo/facts.md.
+  - Mock installer run outside the repo (/home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy): ok,
+    69 post pages / 101 pages, 1 H1 and no heading jumps on all edited pages, JSON-LD parses (closed-areas 8 FAQ, valuation
+    8 FAQ), 0 new missing internal links (only server-side assets and the 2 old admin posts that exist live). GBP post for the
+    week of 7 Dec already drafted.
+  - Next runs: Monday 14 Dec technical check + GBP post for the week of 14 Dec; TÜİK November house sales (mid-Dec) → Esenyurt
+    selling guide + Iraqi/Saudi figures; valuation-report price wording (open check above); late Dec / January: official 2027
+    exemption and brackets, 2027 TKGM fee, DKV threshold.
