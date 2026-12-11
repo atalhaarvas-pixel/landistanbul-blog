@@ -5,6 +5,9 @@ Distilled on 3 Dec 2026 from two open-source methodologies the owner asked us to
 - **claude-seo** v2.7 (github.com/AgriciDaniel/claude-seo): audits, technical, E-E-A-T, schema, local SEO, GEO/AI search, backlinks, clustering, SXO.
 - **claude-blog** (github.com/AgriciDaniel/claude-blog): research → brief → outline → write → 100-point review → schema → distribution, plus cannibalization and content-decay checks.
 
+Section 9 adds the useful rules of two more repos the owner asked us to read on 11 Dec 2026: marketingskills
+(`ai-seo`, `content-strategy`, `seo-audit`) and geo-seo-claude (`geo-citability`).
+
 Every scheduled run (AUTOPILOT.md morning, SEO.md afternoon, SOCIAL.md daily post) follows this file.
 Only the parts that fit a licensed estate agency with an English/Arabic/Russian site are kept here.
 The repos' scripts are not installed on the server. `page_checks.py` (claude-seo) can be run on the local mock build,
@@ -196,3 +199,73 @@ We draft; the owner publishes, because we never post to GBP, directories or othe
 - No hidden text, cloaking, keyword stuffing, doorway pages (location pages with only the city name swapped), bought links, link exchanges, or posting on other sites in our name.
 - No fake `updated` dates. No slug changes. No deleting the owner's content without asking.
 - No lead data or private data in this public repo.
+
+## 9. Additions from marketingskills and geo-seo-claude (read 11 Dec 2026)
+
+Read at the owner's request: github.com/coreyhaines31/marketingskills (commit 0e8a518, 10 Dec 2026; skills `ai-seo`,
+`content-strategy`, `seo-audit` with `references/rankings-push.md`, `link-building`) and
+github.com/zubair-trabzada/geo-seo-claude (commit 989cae0, 5 Oct 2026; `geo-citability`). Clone read-only into
+`/home/claude/ext/` when a job needs them. Only the rules below are adopted. Where they clash with sections 1–8
+(HowTo or AggregateRating schema, expert quotes, llms.txt or pricing.md files, paid tools), sections 1–8 win.
+
+**9.1 Information-gain gate (before writing any new post).** After the SERP check (section 3), write ONE sentence on
+what our page adds that none of the top results has: a current official figure they lack, a worked lira example, a
+tool, the land-registry step order, a trap foreign buyers or sellers miss. Put it in the run log line. If you cannot
+write it, do not write the post: improve an existing page or take the next topic.
+
+**9.2 Topic scoring (`plan/topics.md`).** Score each candidate 1–10 on four factors and sort by the weighted total;
+write the score next to the topic (e.g. "score 7.8, 11 Dec"):
+- Lead impact 40%: how likely a reader of this page is a real seller, citizenship investor or buyer who contacts us.
+- Fit 30%: matches the segment rotation, a money page or tool we can link, and what the agency really knows.
+- Search potential 20%: clear demand and a beatable top 10 (generic guides, not only listing portals or government).
+- Effort 10%: official sources exist and the figures can be checked today.
+
+**9.3 Launch checklist for a new post** (adds to AUTOPILOT section 4): at least 3 links to it from related existing
+posts or tool pages (not 1–2), descriptive anchors in each language; link up to its hub (section 2.2); unique title and
+description; in the sitemap. Before drafting, write 10 title options and pick the clearest one with the primary phrase.
+Edit in passes: structure, clarity, evidence, line edit, title and description. The owner requests indexing once
+(asking again does not speed it up).
+
+**9.4 Striking-distance push (whenever new Search Console data arrives).** Query + page, last 28 days:
+- Position 8–20 with impressions: content and links. Open the 3 results above us and name the concrete reason each wins
+  (intent match, a missing section, fresher figures, a table or a tool, more links). Make the smallest change that
+  closes the gap: answer the query in the first two sentences, add the missing section (never rewrite a page that
+  already ranks), put the query in the title/H1 if it reads naturally, add internal links from our strongest pages
+  (homepage FAQ block, `/tax-calculator/`, hubs), refresh stale figures.
+- Position 1–5 with weak click-through: change only `seo_title` and `description`, nothing else.
+- Check cannibalization first (section 5). Record the start (position, impressions, CTR, date) in `seo/log.md` and
+  leave the page alone for 3–4 weeks. If two rounds move nothing, stop editing: the limit is intent or authority.
+  If we cannot name why a result beats us, do not guess with a rewrite.
+
+**9.5 Passages AI search can quote (geo-citability, ai-seo).** Adds to section 4 "Self-contained sections":
+- The first 40–60 words of each H2 answer its heading on their own and contain one specific, dated figure.
+- Do not start a section with "But", "However" or "And". Paragraphs of 2–4 sentences, one idea each.
+- Tables for comparisons of 3+ items, numbered steps for processes.
+- Never write separate "AI versions", never chop pages into fragments, never stuff keywords (measured as harmful in the
+  Princeton GEO study). Quotations help only when real: quote the Resmî Gazete, an official statement or the owner's own
+  words; never invent a quote, an expert or a client.
+
+**9.6 Facts ledger.** Thresholds, rates and fees used on many pages (citizenship USD 400,000, residence USD 200,000,
+investor residence USD 150,000/200,000, title deed fee 4%, capital gains exemption, valuable housing tax threshold...)
+are listed in `seo/facts.md` with their source of truth. `python3 tools/facts.py` lists every post, language, tool page
+and legacy post that states each one. When a figure changes (news, January tariffs, a new decision), fix every listed
+place in the same run, including `le_t()` / `tc_t()` texts and `data/tax-data.json`, then update the ledger.
+
+**9.7 Languages.** Report Search Console and SERP findings per language (EN, AR, RU) separately. Name the gap type:
+translation gap (the page exists only in some languages), information gap (nobody answers the question in that market:
+a topic idea), entity gap (our name, address or figures differ between languages or profiles: fix with the ledger and
+the NAP in section 7).
+
+**9.8 AI search visibility (cheap checks, no paid tools).**
+- First SEO run of each month: WebSearch 10 of our primary phrases (EN, plus 2–3 AR and RU), note whether
+  landistanbul.com appears and which sites are cited, and log it in `seo/log.md`. Compare month to month.
+- Ask the owner for Search Console's Generative AI report (AI Overviews / AI Mode impressions and clicks, added
+  1 Dec 2026) together with the normal Performance data.
+- Bing Webmaster Tools and Bing Places (section 7) matter for ChatGPT and Copilot, which draw on Bing's index.
+- Assistants recommend agencies by third-party consensus (reviews, directories, press), not only our own pages: keep
+  the same name, licence, address and description everywhere (section 7).
+
+**9.9 Link-earning data pages.** Curated, regularly updated data pages earn the most links (a vendor study measured
+statistics pages at about 4x their share of links). Our candidates: the monthly TÜİK foreign-sales data post and a
+maintained "Turkey property costs and thresholds" page fed by `seo/facts.md`, each with official sources and a check
+date. Pitch them through the owner only (section 7).

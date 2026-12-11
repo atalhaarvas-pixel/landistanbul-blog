@@ -608,3 +608,10 @@
     and bestcitizens (sites not checked), ECE Zerey Abogados (no contact data). No Belgian/Danish/Italian firm verifiable today.
   - Next runs: TÜİK November house sales (mid-Dec) → update the Oct 2026 figures in the sell spokes; apartment or citizenship
     tomorrow (rotation); POA topic (merged buy/sell) and sell mortgaged property still open in the sell queue.
+- 2026-12-11 (owner's request: rules from other SEO skills, from the owner's PDF patch): PLAYBOOK section 9 added
+  (information-gain gate, topic scoring by lead impact, launch checklist with 3+ links in and 10 title options,
+  striking-distance push for Search Console data, quotable passages, facts ledger, per-language reporting, monthly AI
+  search check, link-earning data pages). Clashing rules (HowTo/AggregateRating, invented quotes, llms.txt/pricing.md,
+  paid tools) not adopted. New `seo/facts.md` (11 shared facts, incl. the 12-month valuation report rule fixed 10 Dec)
+  and `tools/facts.py` (lists every post/language/tool page stating each fact; first run: 7–60 places per fact).
+  AUTOPILOT.md and SEO.md (jobs 7 and 8) point to the new rules. No page content changed, so no deploy.

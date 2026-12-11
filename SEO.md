@@ -48,14 +48,15 @@ Each run also drafts this week's Google Business Profile post text into `seo/gbp
 1. **Refresh one article** (oldest first, or one that is out of date): re-check every number and rule against
    current official sources; fix anything outdated; add a missing question searchers ask; tighten the intro so the
    first 2 sentences answer the query; make sure title/seo_title/description contain the primary phrase.
-   Set `updated` to today ONLY when the content really changed. Edit all three languages.
+   Set `updated` to today ONLY when the content really changed. Edit all three languages. Run `python3 tools/facts.py`
+   and fix every page that states a changed figure (PLAYBOOK 9.6).
 2. **Internal links**: every article links to 2–4 related articles (same topic cluster) and to the matching tool
    (valuation, eligibility, property tax calculator, capital gains calculator) with descriptive anchor text in the
    article's language. Add links from older posts to newer ones and back. No link stuffing.
 3. **Tool pages** (`system/taxcalc.php`, `system/proptax.php`, `system/eligibility.php`): add a worked example,
    1–2 FAQ that real searchers ask, clearer intro text. Keep rates current (January: new tariffs, DKV threshold,
    TKGM fee; first days of each month: Yİ-ÜFE for the capital gains tool — see AUTOPILOT section 7).
-4. **Topic clusters**: update `plan/topics.md` so the morning run fills gaps around our money pages
+4. **Topic clusters**: score topics with PLAYBOOK 9.2 and update `plan/topics.md` so the morning run fills gaps around our money pages
    (citizenship, residence permits, buying costs/taxes, selling, land, districts, country guides). Prefer
    long-tail questions foreigners really type ("can foreigners buy land in Turkey", "title deed fee Turkey 2026").
 5. **Quality pass** on one article: remove filler, repeated sentences and generic AI phrasing; make sure each H2
@@ -63,6 +64,8 @@ Each run also drafts this week's Google Business Profile post text into `seo/gbp
 6. **Technical check** (weekly, Mondays): sitemap has all live URLs; no page is missing a title, description,
    canonical or hreflang; no broken internal links (scan the generated HTML in a local mock run of the installer
    copy, never in the repo folder); page weight of images is reasonable.
+7. **Search Console data** (whenever the owner sends it): striking-distance push, PLAYBOOK 9.4, first.
+8. **AI search check** (first SEO run of each month): PLAYBOOK 9.8.
 
 ## Never
 - Never invent facts, prices, yields, statistics, reviews or client stories. Every figure has a dated source.

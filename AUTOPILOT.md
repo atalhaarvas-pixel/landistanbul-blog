@@ -27,6 +27,7 @@ otherwise fix it or publish nothing today.
   TÜİK yabancılara konut satışı). A real, recent change that affects buyers or sellers beats the queue.
 - Otherwise take the next open topic in `plan/topics.md` that fits the rotation. Never repeat a published topic.
 - Choose ONE primary search phrase (English) and its natural Arabic and Russian equivalents.
+- Information-gain gate (PLAYBOOK 9.1): one sentence on what our page adds that the top results lack. No sentence, no post.
 
 ## 3. Research (no invented facts)
 
@@ -34,6 +35,8 @@ otherwise fix it or publish nothing today.
   tkgm.gov.tr, goc.gov.tr, gib.gov.tr, nvi.gov.tr, invest.gov.tr, tuik.gov.tr, tcmb.gov.tr, ticaret.gov.tr; then law
   firms and major outlets. Note the date of every figure. Conflicting sources → say so or use the official one.
 - Never invent prices, yields, statistics, client stories or testimonials. If a number cannot be sourced, leave it out.
+- Every threshold, rate or fee already in `seo/facts.md` must match it; if today's source shows a change, fix all
+  pages listed by `python3 tools/facts.py` the same day (PLAYBOOK 9.6).
 - Keep 3–6 sources for the `sources` list (title + URL).
 
 ## 4. Write the post JSON
@@ -44,6 +47,8 @@ Copy the structure of `posts/2026-11-24-turkish-citizenship-by-investment-2026.j
 - `group` = `slug` = English kebab-case of the primary phrase (same slug in all three languages).
 - `segment`, `published` = today (Europe/Istanbul), `updated` = today, `sources`.
 - English body 1,400–2,200 words; Arabic and Russian are complete, native-quality versions (not word-for-word):
+- Write 10 title options first and pick the clearest (PLAYBOOK 9.3). Each H2's first 40–60 words answer it on their
+  own with one dated figure (PLAYBOOK 9.5). After publishing, add links to the new post from at least 3 related pages.
   localized keywords in title, first paragraph, one H2 and the description; Russian quotes «…»; Arabic punctuation.
 - `title` contains the primary phrase; `seo_title` ≤ 60 chars; `og_title` ≤ 70 chars; `description` 140–160 chars;
   `excerpt` 2–3 sentences that promise the answer; `image_alt` describes the illustration; `keywords` 4–6.
