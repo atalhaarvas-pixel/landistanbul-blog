@@ -367,5 +367,23 @@
   },
   "media": "media/off-plan-5-rules-turkey-video.mp4",
   "status": "scheduled (confirmed with get_post) for 12:00 Istanbul (09:00 UTC); 31.7 s motion video, voice: Speko google-tts (gemini-3.8-flash-lite-tts), word timings from Speko transcribe; deployed and confirmed on server (media/off-plan-5-rules-turkey-video.mp4, 4,479,317 bytes, same as local); link check ok; no failed Buffer posts in the last 2 days; last YouTube upload via Buffer 9 Dec 12:00 (>24 h). Law 6502 PDF on mevzuat.gov.tr could not be opened (robots), so rules are cited from the consolidated regulation text (Lexpera)."
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "saudi-buyers-turkey",
+  "pillar": "Sat country guide",
+  "format": "motion video (HyperFrames style)",
+  "topic": "Buying in Istanbul from Saudi Arabia: Gulf buyers' share of m² bought by foreigners 15% (H1 2025) → 33% (H1 2026) (EVA Gayrimenkul Değerleme via Hürriyet Daily News, 23 Jul 2026); ordinary Saudi passports visa-free 90 days in any 180 since Dec 2023 (Presidential Decision under Law 6458 Art. 18; Bloomberg HT 23 Dec 2023; the June 2026 agreement covers only diplomatic/special passports, Euronews 13 Jun 2026); residence permit through a home worth at least $200,000 at the acquisition date, used as the owner's home, up to 2 years each time (Law 6458 Art. 31/1-b; Hukukçular Evi 19 Nov 2026); Saudi Nationality Law: prior permission before acquiring another nationality (Saudipedia).",
+  "hook": "Gulf buyers took 1/3 of the floor space foreigners bought in Türkiye in H1 2026",
+  "sources": [
+   "https://www.hurriyetdailynews.com/one-third-of-foreign-property-sales-in-turkiye-go-to-gulf-buyers-224697",
+   "https://www.bloomberght.com/alti-ulke-icin-vize-muafiyeti-resmi-gazete-de-2344519",
+   "https://hukukcularevi.com/ev-alarak-ikamet-izni-tasinmaz-200-bin-dolar-edinim-tarihi-kapali-mahalle-es-cocuk-uzatma-ret-6458-31-1-b-2026/",
+   "https://saudipedia.com/en/saudi-nationality-law",
+   "https://tr.euronews.com/2026/06/13/turkiye-ve-suudi-arabistan-arasinda-vize-muafiyeti-karari-kimler-yararlanabilecek"
+  ],
+  "page_url": "https://landistanbul.com/blog/saudis-buying-property-in-istanbul/",
+  "media": "media/saudi-buyers-turkey-video.mp4",
+  "status": "rendered, not yet scheduled"
  }
 ]

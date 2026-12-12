@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+/* hook */
+#hook{top:240px;text-align:center}
+#hook .k{font:900 62px 'Inter Display','Inter';letter-spacing:.02em;text-transform:uppercase;line-height:1.08;opacity:.95}
+#hook h1{font-family:'Anton';font-weight:400;font-size:300px;line-height:1;margin-top:6px;letter-spacing:.01em}
+#hook .s{font:700 38px 'Inter';opacity:.92;margin-top:6px;line-height:1.25}
+#cmp{position:absolute;left:110px;width:860px;top:930px;background:#fff;color:#141414;border-radius:24px;padding:34px 40px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#cmp .row{display:flex;align-items:center;gap:22px;margin:12px 0}
+#cmp .yr{font:900 34px 'Inter Display','Inter';width:150px;white-space:nowrap}
+#cmp .track{flex:1;height:62px;position:relative;background:#efebe4;border-radius:12px}
+#cmp .fill{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+#cmp .val{position:absolute;top:0;bottom:0;display:flex;align-items:center;font:900 36px 'Inter Display','Inter';color:#141414;padding-left:16px;white-space:nowrap}
+#f25{background:#9b968d}
+#f26{background:linear-gradient(90deg,#ff3b30,#b8070f)}
+#cmp .nt{font:600 23px 'Inter';color:#8a857c;margin-top:14px}
+/* title */
+#ttl{top:560px;text-align:center}
+#ttl .k{font:900 72px 'Inter Display','Inter';letter-spacing:.03em;text-transform:uppercase;color:#ff6b61;line-height:1.1}
+#ttl h1{font-family:'Anton';font-weight:400;font-size:250px;line-height:1;text-transform:uppercase;margin-top:30px}
+/* progress pills */
+#steps{position:absolute;left:64px;right:64px;top:210px;display:flex;gap:16px}
+#steps .st{flex:1;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:999px;border:3px solid rgba(255,255,255,.25);font:800 25px 'Inter';letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap}
+#steps .st b{flex:0 0 40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:900 24px 'Inter';color:#fff}
+#steps .st.on{background:#d90a0a;border-color:#d90a0a;color:#fff}
+#steps .st.on b{background:#fff;color:#c50000}
+#steps .st.done{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.5)}
+/* fact scenes */
+.sc{position:absolute;left:0;right:0;top:390px;height:1220px;display:flex;flex-direction:column;align-items:center}
+.lbl{font:900 54px 'Inter Display','Inter';letter-spacing:.03em;text-transform:uppercase;text-align:center;line-height:1.1}
+.lbl small{display:block;font:700 32px 'Inter';letter-spacing:0;text-transform:none;opacity:.75;margin-top:12px}
+/* f1 ring */
+#ring{position:relative;width:700px;height:700px;margin-top:40px}
+#ring svg{position:absolute;inset:0}
+#ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#ring .c .n{font-family:'Anton';font-size:290px;line-height:.95}
+#ring .c .u{font:900 44px 'Inter Display','Inter';letter-spacing:.1em;text-transform:uppercase}
+#ring .c .o{font:700 34px 'Inter';opacity:.75;margin-top:8px}
+.stampW{position:absolute;padding:12px 28px;border:9px solid #fff;border-radius:16px;color:#fff;font:900 70px 'Inter Display','Inter';letter-spacing:.08em;background:#d90a0a;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+#nov{left:50%;bottom:-70px}
+/* f2 price tag */
+#house{position:relative;width:420px;height:300px;margin-top:60px}
+#house .roof{position:absolute;left:0;top:0;border-left:210px solid transparent;border-right:210px solid transparent;border-bottom:150px solid #fff}
+#house .body{position:absolute;left:45px;right:45px;top:146px;bottom:0;background:#fff;border-radius:0 0 14px 14px}
+#house .door{position:absolute;left:50%;bottom:0;width:70px;height:80px;margin-left:-35px;background:#d90a0a;border-radius:12px 12px 0 0}
+#house .win{position:absolute;top:172px;width:56px;height:50px;background:#d90a0a;border-radius:8px}
+#ptag{margin-top:40px;background:#d90a0a;border:6px solid #fff;border-radius:26px;padding:6px 44px 14px;font-family:'Anton';font-size:190px;line-height:1.05;box-shadow:0 30px 70px rgba(0,0,0,.45);white-space:nowrap}
+#ptag small{display:block;font:800 30px 'Inter';letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:10px 0 -14px;opacity:.9}
+#permit{margin-top:44px;background:#fff;color:#141414;border-radius:999px;padding:20px 40px;font:900 42px 'Inter Display','Inter';white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#permit b{color:#c50000}
+/* f3 deed */
+#deed{margin-top:56px;width:880px;background:#fbfaf7;color:#141414;border-radius:24px;padding:36px 44px 30px;box-shadow:0 40px 100px rgba(0,0,0,.5);transform:rotate(-1.5deg)}
+#deed .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px dashed #cfcac0;padding-bottom:18px;margin-bottom:10px}
+#deed .hd b{font:900 46px 'Inter Display','Inter';letter-spacing:.04em}
+#deed .hd span{font:700 24px 'Inter';color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+#deed .r{display:flex;justify-content:space-between;align-items:center;padding:20px 18px;border-radius:14px;font:700 36px 'Inter';white-space:nowrap}
+#deed .r span{color:#8a857c;font-weight:600}
+#deed .r b{font-weight:900}
+#rDate{position:relative}
+#mark{position:absolute;left:-8px;right:-8px;top:0;bottom:0;border:6px solid #d90a0a;border-radius:16px;transform-origin:0 50%}
+#counted{margin-top:34px;font:900 40px 'Inter Display','Inter';background:#d90a0a;color:#fff;border-radius:999px;padding:16px 34px;white-space:nowrap}
+#live{margin-top:30px;font:900 44px 'Inter Display','Inter';background:#fff;color:#141414;border-radius:999px;padding:20px 40px;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+/* f4 passport */
+#pp{position:relative;width:520px;height:700px;margin-top:50px}
+#book{position:absolute;inset:0;background:linear-gradient(160deg,#b3121d,#6d0a10);border-radius:30px 40px 40px 30px;box-shadow:0 40px 100px rgba(0,0,0,.55),inset 18px 0 0 rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:70px}
+#book .t1{font:800 34px 'Inter';letter-spacing:.3em;color:#f1d48a}
+#book .em{width:170px;height:170px;border-radius:50%;border:8px solid #f1d48a;display:flex;align-items:center;justify-content:center;font:900 70px 'Inter';color:#f1d48a}
+#book .t2{font:900 54px 'Inter Display','Inter';letter-spacing:.28em;color:#f1d48a}
+#lock{position:absolute;left:50%;top:50%;width:180px;height:140px;margin:-70px 0 0 -90px;background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+#lock::before{content:"";position:absolute;left:36px;right:36px;top:-72px;height:100px;border:22px solid #fff;border-bottom:0;border-radius:70px 70px 0 0}
+#lock::after{content:"";position:absolute;left:50%;top:50%;width:36px;height:60px;margin:-30px 0 0 -18px;background:#d90a0a;border-radius:18px}
+#perm{left:50%;top:610px;transform-origin:50% 50%}
+/* cta */
+#cta{top:560px;text-align:center;padding:0 70px}
+#cta .k{font:900 62px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+#cta h2{font-family:'Anton';font-weight:400;font-size:180px;line-height:1;text-transform:uppercase;margin-top:40px}
+#cta .em{display:inline-block;margin-top:60px;font-size:130px;line-height:1}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Saudi buyers · 2026</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Gulf buyers took</div><h1 id="frac">1/3</h1><div class="s">of the floor space foreigners<br>bought in Türkiye, H1 2026</div></div>
+<div id="cmp">
+  <div class="row"><div class="yr">H1 2025</div><div class="track"><div class="fill" id="f25"></div><div class="val" id="v25">15%</div></div></div>
+  <div class="row"><div class="yr">H1 2026</div><div class="track"><div class="fill" id="f26"></div><div class="val" id="v26">33%</div></div></div>
+  <div class="nt">Gulf share of m² bought by foreigners, first half of each year</div>
+</div>
+
+<div id="ttl" class="abs"><div class="k">Buying from<br>Saudi Arabia?</div><h1 id="ttlN">4 facts</h1></div>
+
+<div id="steps">
+  <div class="st" id="p0"><b>1</b>Visit</div>
+  <div class="st" id="p1"><b>2</b>Stay</div>
+  <div class="st" id="p2"><b>3</b>Value</div>
+  <div class="st" id="p3"><b>4</b>Passport</div>
+</div>
+
+<div class="sc" id="f1">
+  <div class="lbl">Ordinary Saudi passport<small>Visa-free since December 2023</small></div>
+  <div id="ring">
+    <svg viewBox="0 0 700 700"><circle cx="350" cy="350" r="300" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="46"/>
+    <circle id="arc" cx="350" cy="350" r="300" fill="none" stroke="#ff3b30" stroke-width="46" stroke-linecap="round" transform="rotate(-90 350 350)" stroke-dasharray="1885" stroke-dashoffset="1885"/></svg>
+    <div class="c"><div class="n" id="n90">0</div><div class="u">days</div><div class="o" id="o180">in any 180-day period</div></div>
+    <div class="stampW" id="nov">NO VISA</div>
+  </div>
+</div>
+
+<div class="sc" id="f2">
+  <div class="lbl">To stay longer<small>Residence permit through a home</small></div>
+  <div id="house"><div class="roof"></div><div class="body"></div><div class="win" style="left:82px"></div><div class="win" style="right:82px"></div><div class="door"></div></div>
+  <div id="ptag"><small>at least</small><span id="price">$0</span></div>
+  <div id="permit">✓ <b>Residence permit</b> · up to 2 years at a time</div>
+</div>
+
+<div class="sc" id="f3">
+  <div class="lbl">How the $200,000 is judged</div>
+  <div id="deed">
+    <div class="hd"><b>TITLE DEED</b><span>Tapu</span></div>
+    <div class="r"><span>Price</span><b>$200,000 or more</b></div>
+    <div class="r" id="rDate"><span>Value counted on</span><b>the purchase date</b><div id="mark"></div></div>
+    <div class="r"><span>Use</span><b>Your own home</b></div>
+  </div>
+  <div id="counted">Not today's market value</div>
+  <div id="live">🏠 You must live in it yourself</div>
+</div>
+
+<div class="sc" id="f4">
+  <div class="lbl">Want a Turkish passport?<small>Saudi Nationality Law</small></div>
+  <div id="pp">
+    <div id="book"><div class="t1">TÜRKİYE</div><div class="em">★</div><div class="t2">PASSPORT</div></div>
+    <div id="lock"></div>
+    <div class="stampW" id="perm">PERMISSION FIRST</div>
+  </div>
+</div>
+
+<div id="cta" class="abs"><div class="k">Planning a home<br>in Istanbul?</div><h2>Message us<br>for details</h2><div class="em">📩</div></div>
+
+<div id="cap"></div>
+<div id="src"></div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+const SRCH='Source: EVA Gayrimenkul Değerleme via Hürriyet Daily News, 23 Jul 2026 (Gulf share of m² bought by foreigners, H1 2026 vs H1 2025)';
+const SRC1='Source: Presidential Decision under Law No. 6458 Art. 18, Official Gazette (Bloomberg HT, 23 Dec 2023) · tourist stays';
+const SRC2='Source: Law No. 6458 Art. 31/1-b; $200,000 applied in practice to homes bought from 16 Oct 2023 (Hukukçular Evi, 19 Nov 2026)';
+const SRC3='Source: Saudi Nationality Law, via Saudipedia (Saudi Ministry of Media) · general information, not legal advice';
+// fact start times (voice: "One", "Two", "Three", "Four") and CTA
+const F=[9.72,15.83,21.2,25.56], CTA=29.85, END_HOOK=7.55;
+function render(t){
+  // backgrounds: red hook 0-7.6, dark facts, red CTA
+  $('bgRed').style.opacity = t<9 ? 1-lin(t,END_HOOK,END_HOOK+.35) : lin(t,CTA-.05,CTA+.35);
+  // hook
+  const hin=eo(lin(t,0,.4)), hout=lin(t,END_HOOK,END_HOOK+.35);
+  vis($('hook'),hin*(1-hout),(1-hin)*60-hout*80,1);
+  $('frac').style.transform=`scale(${.7+.3*eb(lin(t,1.05,1.5))})`; $('frac').style.opacity=lin(t,1.05,1.2);
+  const cm=$('cmp'); const ci=eb(lin(t,.3,.8)); cm.style.opacity=lin(t,.3,.5)*(1-hout); cm.style.transform=`translateY(${(1-ci)*200-hout*60}px)`;
+  const b26=eo(lin(t,1.05,1.6)), b25=eo(lin(t,5.55,6.1));
+  $('f26').style.width=(33*b26)+'%'; $('f25').style.width=(15*b25)+'%';
+  $('v26').style.left=(33*b26)+'%'; $('v25').style.left=(15*b25)+'%';
+  $('v26').textContent=Math.round(33*b26)+'%'; $('v25').textContent=Math.round(15*b25)+'%';
+  $('v26').style.opacity=lin(t,1.05,1.2); $('v25').style.opacity=lin(t,5.55,5.7);
+  // title
+  const ti=eo(lin(t,7.7,8.1)), to=lin(t,9.35,9.7); vis($('ttl'),ti*(1-to),(1-ti)*80-to*60,.92+.08*ti);
+  $('ttlN').style.opacity=lin(t,8.85,9.0); $('ttlN').style.transform=`scale(${.6+.4*eb(lin(t,8.85,9.2))})`;
+  // progress pills
+  const si=eo(lin(t,F[0]-.1,F[0]+.3)), so=lin(t,CTA-.35,CTA); $('steps').style.opacity=si*(1-so); $('steps').style.transform=`translateY(${(1-si)*-40}px)`;
+  for(let i=0;i<4;i++){const a=F[i], b=F[i+1]||CTA; $('p'+i).className='st'+(t>=a&&t<b?' on':(t>=b?' done':''));}
+  // scenes
+  const win=(el,a,b)=>{const i=eo(lin(t,a,a+.4)),o=lin(t,b-.3,b);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*90-o*50}px)`;};
+  win($('f1'),F[0],F[1]); win($('f2'),F[1],F[2]); win($('f3'),F[2],F[3]); win($('f4'),F[3],CTA);
+  // f1: ring fills to half while "90 days in any 180" (13.15 -> 14.35)
+  const rf=eo(lin(t,12.2,13.6)); $('n90').textContent=Math.round(90*rf);
+  $('arc').setAttribute('stroke-dashoffset', 1885*(1-.5*rf));
+  $('o180').style.opacity=.35+.65*lin(t,14.3,14.5);
+  const nv=lin(t,15.15,15.37); $('nov').style.opacity=nv>0?1:0; $('nov').style.transform=`translateX(-50%) rotate(-6deg) scale(${nv>0?2-eo(nv):0})`;
+  // f2: price counts to 200,000 by 19.3 ("two hundred thousand dollars" 18.33-19.35)
+  const pi=eb(lin(t,16.2,16.6)); $('house').style.transform=`scale(${.6+.4*pi})`; $('house').style.opacity=lin(t,16.2,16.35);
+  const pt=$('ptag'); const pti=eb(lin(t,17.2,17.6)); pt.style.opacity=lin(t,17.2,17.35); pt.style.transform=`scale(${.6+.4*pti}) rotate(-3deg)`;
+  const pc=eo(lin(t,18.2,19.25)); $('price').textContent='$'+(Math.round(200*pc)*1000).toLocaleString('en-US');
+  const pm=$('permit'); const pmi=eb(lin(t,19.85,20.25)); pm.style.opacity=lin(t,19.85,20); pm.style.transform=`scale(${.6+.4*pmi})`;
+  // f3: deed, highlight the date at "purchase date" (22.59)
+  const mk=eo(lin(t,22.5,22.9)); $('mark').style.opacity=mk>0?1:0; $('mark').style.transform=`scaleX(${mk})`;
+  $('rDate').style.background= t>=22.5 ? 'rgba(217,10,10,.08)' : 'transparent';
+  const ct=$('counted'); const cti=eb(lin(t,23.0,23.4)); ct.style.opacity=lin(t,23.0,23.15); ct.style.transform=`scale(${.6+.4*cti})`;
+  const lv=$('live'); const lvi=eb(lin(t,23.95,24.35)); lv.style.opacity=lin(t,23.95,24.1); lv.style.transform=`scale(${.6+.4*lvi})`;
+  // f4: passport, lock at "prior permission" (28.33), stamp at "permission" (28.7)
+  const lk=eb(lin(t,27.4,27.8)); $('lock').style.opacity=lin(t,27.4,27.55); $('lock').style.transform=`scale(${.5+.5*lk})`;
+  const ps=lin(t,28.65,28.87); $('perm').style.opacity=ps>0?1:0; $('perm').style.transform=`translateX(-50%) rotate(-8deg) scale(${ps>0?2-eo(ps):0})`;
+  // cta
+  const cti2=eo(lin(t,CTA+.05,CTA+.5)); vis($('cta'),cti2,(1-cti2)*80,1);
+  $('cta').querySelector('.em').style.transform=`scale(${1+.08*Math.sin(Math.max(0,t-31.2)*5)*lin(t,31.2,31.5)})`;
+  // source line
+  const sr=$('src');
+  if(t<END_HOOK+.35){sr.textContent=SRCH;sr.style.opacity=.75*lin(t,.3,.6)*(1-lin(t,END_HOOK,END_HOOK+.3));}
+  else if(t>=F[0]&&t<F[1]){sr.textContent=SRC1;sr.style.opacity=.65*lin(t,F[0],F[0]+.3)*(1-lin(t,F[1]-.3,F[1]));}
+  else if(t>=F[1]&&t<F[3]){sr.textContent=SRC2;sr.style.opacity=.65*lin(t,F[1],F[1]+.3)*(1-lin(t,F[3]-.3,F[3]));}
+  else if(t>=F[3]&&t<CTA){sr.textContent=SRC3;sr.style.opacity=.65*lin(t,F[3],F[3]+.3)*(1-lin(t,CTA-.3,CTA));}
+  else sr.style.opacity=0;
+  // captions
+  let gi=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi=i;break;}}
+  const cap=$('cap');
+  if(gi<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.fontSize = CAP.groups[gi].map(k=>CAP.words[k].t).join(' ').length>22 ? '54px' : '64px';
+  cap.style.top = (t>=CTA)? '1560px' : (t<9.7 ? '1480px':'1630px');
+}
+window.render=render; render(0);
+</script></body></html>
