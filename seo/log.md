@@ -704,3 +704,50 @@
     rebar) added to `tools/scenes.py` and the `earthquake/seismic/deprem` keyword in `make_cover.py`; this post: seismic/slate.
   - Links to the new post (EN/AR/RU, wording only, no `updated` bump): buy-apartment pillar ("Check the flat and the title" step),
     Başakşehir guide (engineer step), urban transformation guide (after the risky-building steps).
+- 2026-12-12 (afternoon run, commit 9d77a2e, deployed, status ok, errors [], `installed: /admin/includes/eligibility.php`,
+  images copied 3, 72 pages from 24 files, IndexNow 18 URLs (HTTP 200); live citizenship-2026 head checked): jobs 1 + 5
+  (fact consistency) + 2.
+  - Intent check: "turkish citizenship by investment 2026" / SERP = adviser guides (Global Citizen Solutions, updated 2 Oct
+    2026; Immigrant Invest fast-track 1 Apr 2026; Property Turkey 6 Sep 2026), Legal 500 / Kurucuk, IMI Daily, citizenx;
+    no tool / winnable with dated status + sourced timeline / refresh `/blog/turkish-citizenship-by-investment-2026/`
+    (GSC 11 Dec: EN 55 impr pos 26.1, AR 26 pos 24.1, query pos 20.9; just outside 9.4 range). What they win on: GCS has
+    fee lists, a document checklist and a 12-month timeline; Property Turkey answers "is the $400k route ending"; none
+    states the threshold status after the 18 Nov decision. Not copied: their non-official fee figures ($400 application,
+    $500 passport, $700 health), the "VIP same-day" claim (unverified), Property Turkey's "district restrictions lifted
+    10 June 2026" (no official text; see closed-areas log 11 Dec).
+  - Citizenship-2026 refresh (EN/AR/RU, `updated` → 2026-12-12: real changes): "as of" → 12 December 2026; timeline
+    section rewritten answer-first: about 8–12 months, from Immigrant Invest 1 Apr 2026 ("The processing time for a
+    passport is 8 months") and Global Citizen Solutions 2 Oct 2026 ("takes an average of 12 months"); NVİ citizenship FAQ
+    gives no processing time for investor files (read today); the old unsourced "3–4 months in 2019–2021 / batches" claim
+    removed; table row, FAQ and facts infographic (regenerated with tools/make_infographic.py) changed 6–12 → 8–12 months.
+    New FAQ "Is Turkey raising the $400,000 citizenship threshold?": no increase announced as of 12 Dec; Decision 11994
+    (RG 33434, 18 Nov 2026) Art. 4: investor permits not assessed under Art. 12; Property Turkey 19 Nov 2026 forecast of
+    a rise/closure before 2028 shown as opinion. $150k sentence notes the permit does not count towards citizenship.
+    New paragraph after the steps: dual nationality check, links to the Iraqi and Saudi guides. "earthquake-resistant
+    construction" links the 12 Dec earthquake guide. 5 sources added. 9 FAQ in schema (mock + live).
+    Not used: NVİ document list (official pages are 2014–2018 and list only the general file), NVİ FAQ item 32 (POA for
+    all steps; undated, conflicts with in-person biometrics), Property Turkey "3–12 months" (only in the fetch summary,
+    not verbatim), Mondaq 2026 (redirects to Legal 500).
+  - Fact consistency: revoked guide (body + FAQ, EN/AR/RU, `updated` → 2026-12-12: figure changed; "slower processing" /
+    "сроки выросли" unsourced comparison removed) and `system/eligibility.php` result text now say about 8–12 months.
+  - Valuation-report price wording (open check from 11 Dec, settled): circular 2024/2 as updated 28 Sep 2026 (memurlar.net
+    PDF + Lexpera, read today) has no "cannot be lower" sentence; III.2.k: "Tapu ve Kadastro işlemlerinde Piyasa Değeri
+    esas alınır"; III.1: owner applies on Web Tapu, 12 months. "Cannot be lower / higher price recorded as declared" is
+    only Bloomberg HT / Timeturk 25 Feb 2019 press wording. Title deed fee guide (intro, Floor 2 paragraph, under-declaring
+    paragraph, FAQ 1/3/6, cost table payer row "Usually the buyer" → agreed between the parties, owner applies on Web Tapu)
+    and inherited guide (fees bullet), EN/AR/RU, now say "should not be lower than the report's market value"; the 2019
+    rule is shown as what the press reported then. Wording only, no `updated` bump; title deed fee page otherwise left
+    alone (9.4 window until ~5 Jan 2027). Circular added to both pages' sources.
+  - seo/facts.md: 2 new rows (declared price vs valuation report wording; citizenship time from purchase to passport
+    8–12 months). facts.py: 0 pages still state "cannot be lower" for the report; timeline listed on 7 places, all 8–12.
+  - Internal links (incoming-link audit, EN post bodies): Iraqi and Saudi guides had 2 each (lowest). Added from the
+    citizenship pillar (dual nationality) and the tax-number guide (source of money / moving the money), EN/AR/RU, links
+    only, no `updated` bump on the tax-number guide. Now 4 each. Next lowest: agricultural land (3), Canal Istanbul (3),
+    inherited (3).
+  - Mock installer run outside the repo (fresh /home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy):
+    ok, errors [], 72 post pages; 1 H1 and no heading jumps on all edited pages; JSON-LD parses (citizenship 9 FAQ, title
+    deed 8, revoked 8); earthquake guide now linked from 13 generated pages; 0 new missing internal links (only server-side
+    assets and the 2 old admin posts that exist live). GBP post for the week of 7 Dec already drafted.
+  - Next runs: Monday 14 Dec technical check + GBP post for the week of 14 Dec; TÜİK November house sales (mid-Dec) →
+    Esenyurt selling guide (oldest, never refreshed) + Iraqi/Saudi figures; inbound links for agricultural land and Canal
+    Istanbul guides; late Dec / January: official 2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
