@@ -678,3 +678,29 @@
   - Not acted on: top-5 pages with weak CTR (`/tax-calculator/ru/` 13 impr, Saudi AR guide 9 impr): too few impressions to judge.
     Brand query pos 6.7: off-site (GBP posts, reviews, Bing Places/Apple Business, NAP), owner's side.
   - Mock installer run outside the repo: ok, 69 post pages, title deed EN/AR/RU 8 FAQ in schema, AR closed-areas title live.
+- 2026-12-12 (daily autopilot): new apartment spoke *Earthquake-resistant apartments in Istanbul: how to check a building*
+  (`/blog/earthquake-resistant-apartment-istanbul/`, EN/AR/RU, segment apartment; rotation: last apartment post 8 Dec, sell
+  yesterday). News check (Resmî Gazete, Göç İdaresi, citizenship, TÜİK, foreign sales): nothing new since the 18 Nov investor
+  residence decision; Yeni Şafak "forex to central bank" item is from 7 Jan 2022, not news; TÜİK November house sales not out yet;
+  November Yİ-ÜFE already in `data/tax-data.json`. Intent check: "earthquake resistant apartment Istanbul" / "how to check if a
+  building is earthquake safe in Istanbul" / SERP = agency guides (istanbulproperty Oct 2026, deal-tr Sep 2026, restproperty Sep
+  2026, turkeyhomes, skylineholding), uglobal Q&A, no tool / winnable yes / new URL (only the Başakşehir guide had a district
+  section). Information gain: none of the top three names the official checks in order (title-deed riskli yapı annotation, İBB
+  rapid scan, e-Devlet Riskli Yapı Tespiti, AFAD map, municipality file), says what each does NOT prove, maps permit dates to code
+  eras (Law 4708 13 Jul 2001, 2007 regulation, TBDY 2018 in force 1 Jan 2019) or gives contract clauses. Rubric (EN): content 27,
+  SEO 23, E-E-A-T 13, technical 15, AI citation 14 = 92, zero P0. EN 1,787 words, 7 H2, 2 tables, 6 steps, 7 FAQ, 12 sources.
+  - Facts sourced today: TBDY RG 18.03.2018 No. 30364 Mükerrer, Art. 5 in force 1/1/2019, repeals the 6/3/2007 regulation No.
+    26454, scope includes assessing/strengthening existing buildings (aile.gov.tr text); Law 4708 RG 13 Jul 2001 (Alomaliye);
+    Karar 11 Sep 2026 (İBB data): ~40,000 buildings inspected Jul 2020–Jul 2026, 10,432 high + 8,368 very high risk (article's
+    "20 bin" total does not match its own parts, so the parts are quoted), most risky built before 1999, Avcılar/Zeytinburnu top,
+    Şile/Beykoz/Çekmeköy/Başakşehir/Sarıyer bottom (district percentages left out: the article's two lists disagree and the
+    measure is unclear); Milli Gazete 8 Oct 2026: e-Devlet query is not a soundness test, no annotation ≠ safe, rapid scan ≠
+    formal decision, karot = concrete strength only, Law 6306 assessment ordered by owners from licensed institutions, one owner
+    can be enough, no fixed fee; Türkiye Gazetesi 24 Apr 2025: İBB scan free for owners and tenants; Sözcü 24 Feb 2023: scan
+    method + earthquake safety ratio; Bloomberg HT 20 Mar 2018: tdth.afad.gov.tr hazard by address, soil considered; NTV/AA
+    31 Dec 2025: DASK max ₺2,095,462 from 1 Jan 2026, raised monthly; Habertürk 30 Oct 2020: DASK covers structure, not contents.
+    Not used: DASK page tariff table (stored copy with placeholder text), Gazete Oksijen "79 bin bina" (not fetched).
+  - New cover style `seismic` (frame building with a braced bay on soil layers, seismograph trace, lens on a column section with
+    rebar) added to `tools/scenes.py` and the `earthquake/seismic/deprem` keyword in `make_cover.py`; this post: seismic/slate.
+  - Links to the new post (EN/AR/RU, wording only, no `updated` bump): buy-apartment pillar ("Check the flat and the title" step),
+    Başakşehir guide (engineer step), urban transformation guide (after the risky-building steps).

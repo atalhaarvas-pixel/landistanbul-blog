@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1230,7 +1230,106 @@ def style_appraisal(p, rng, W=1600, H=900):
     return finish(base.convert("RGB"), W, H)
 
 
+# ───────────────────────── 14. seismic: frame building, soil layers and a lens on a column ─────────────────────────
+
+def style_seismic(p, rng, W=1600, H=900):
+    dark_bg = sum(p["bg"]) < 400
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    vgrad(d, [0, 0, W * S, H * S], p["bg2"], p["bg"])
+    deco_circles(d, W, H, p, rng, n=4)
+    ground = H - 230
+    # soil layers with wavy boundaries
+    layers = [mix(p["b"], p["ink"], 0.25), mix(p["a"], p["ink"], 0.35), mix(p["c"], p["ink"], 0.55), mix(p["ink"], p["bg"], 0.2)]
+    ph = rng.uniform(0, math.pi)
+    for i, col in enumerate(layers):
+        top = ground + i * 58
+        pts = [(0, H * S)]
+        for x in range(0, W + 20, 20):
+            y = top + 9 * math.sin(x / 120 + ph + i) + 5 * math.sin(x / 47 + i * 2)
+            pts.append((x * S, y * S))
+        pts.append((W * S, H * S))
+        d.polygon(pts, fill=col)
+    # pebbles in the soil
+    for _ in range(40):
+        px, py = rng.uniform(0, W) * S, rng.uniform(ground + 70, H - 20) * S
+        r = rng.uniform(4, 10) * S
+        d.ellipse([px - r, py - r * 0.7, px + r, py + r * 0.7], fill=mix(p["ink"], p["light"], rng.uniform(0.15, 0.35)))
+    # seismograph trace along the ground surface
+    trace = []
+    for x in range(0, W + 4, 4):
+        dist = abs(x - W * 0.5) / (W * 0.5)
+        amp = 70 * max(0.0, 1 - dist) ** 2.2 + 3
+        y = ground - 26 + amp * math.sin(x / 7.0 + ph) * math.sin(x / 23.0)
+        trace.append((x * S, y * S))
+    d.line(trace, fill=mix(p["light"], p["bg"], 0.25), width=4 * S)
+    base = img.convert("RGBA")
+    # reinforced-concrete frame building
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    flip = rng.random() < 0.5
+    bx0, bays, floors = (860, 4, 7) if flip else (300, 4, 7)
+    bay_w, fl_h = 118, 78
+    bw, top = bays * bay_w, ground - floors * fl_h - 30
+    concrete = p["light"] if dark_bg else mix(p["light"], p["c"], 0.12)
+    infill = mix(concrete, p["ink"], 0.12)
+    ld.rectangle([(bx0 - 24) * S, (ground - 30) * S, (bx0 + bw + 24) * S, (ground + 40) * S], fill=mix(concrete, p["ink"], 0.3))
+    for f in range(floors):
+        y0 = top + f * fl_h
+        for b in range(bays):
+            x0 = bx0 + b * bay_w
+            ld.rectangle([(x0 + 12) * S, (y0 + 12) * S, (x0 + bay_w - 12) * S, (y0 + fl_h) * S], fill=infill)
+            lit = rng.random() < 0.35
+            glass = mix(p["glass"], (255, 214, 140), 0.7) if lit else p["glass"]
+            ld.rectangle([(x0 + 30) * S, (y0 + 26) * S, (x0 + bay_w - 30) * S, (y0 + fl_h - 14) * S], fill=glass)
+            ld.line([(x0 + bay_w / 2) * S, (y0 + 26) * S, (x0 + bay_w / 2) * S, (y0 + fl_h - 14) * S], fill=infill, width=3 * S)
+    brace_bay = 0 if flip else bays - 1
+    bxb = bx0 + brace_bay * bay_w
+    shear = mix(p["a"], p["ink"], 0.15)
+    ld.rectangle([(bxb + 12) * S, (top + 12) * S, (bxb + bay_w - 12) * S, (ground - 30) * S], fill=shear)
+    for f in range(floors):
+        y0 = top + f * fl_h
+        ld.line([(bxb + 16) * S, (y0 + 16) * S, (bxb + bay_w - 16) * S, (y0 + fl_h - 2) * S], fill=shade(shear, 0.75), width=6 * S)
+        ld.line([(bxb + bay_w - 16) * S, (y0 + 16) * S, (bxb + 16) * S, (y0 + fl_h - 2) * S], fill=shade(shear, 0.75), width=6 * S)
+    for b in range(bays + 1):
+        x = bx0 + b * bay_w
+        ld.rectangle([(x - 12) * S, top * S, (x + 12) * S, (ground - 30) * S], fill=concrete)
+    for f in range(floors + 1):
+        y = top + f * fl_h
+        ld.rectangle([(bx0 - 16) * S, (y - 8) * S, (bx0 + bw + 16) * S, (y + 12) * S], fill=concrete)
+    ld.rectangle([(bx0 + bw / 2 - 40) * S, (top - 26) * S, (bx0 + bw / 2 + 40) * S, (top - 8) * S], fill=RED)
+    soft_shadow(base, lay, (16, 14), 16, 100)
+    # magnifying glass over a column section with rebar
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(lay)
+    cx = (bx0 - 250) if flip else (bx0 + bw + 260)
+    cy, r = ground - 330, 165
+    handle = mix(p["b"], p["ink"], 0.35)
+    ang = math.radians(rng.uniform(40, 55)) if not flip else math.radians(rng.uniform(125, 140))
+    hx0, hy0 = cx + (r + 6) * math.cos(ang), cy + (r + 6) * math.sin(ang)
+    hx1, hy1 = cx + (r + 190) * math.cos(ang), cy + (r + 190) * math.sin(ang)
+    gd.line([(hx0 * S, hy0 * S), (hx1 * S, hy1 * S)], fill=handle, width=34 * S)
+    gd.ellipse([(cx - r - 16) * S, (cy - r - 16) * S, (cx + r + 16) * S, (cy + r + 16) * S], fill=handle)
+    gd.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=mix(p["light"], p["bg2"], 0.15))
+    sq = 96
+    gd.rectangle([(cx - sq) * S, (cy - sq) * S, (cx + sq) * S, (cy + sq) * S], fill=mix(concrete, p["ink"], 0.18))
+    gd.rectangle([(cx - sq + 18) * S, (cy - sq + 18) * S, (cx + sq - 18) * S, (cy + sq - 18) * S], outline=mix(p["ink"], p["c"], 0.3), width=5 * S)
+    for i in range(4):
+        for j in range(4):
+            if 0 < i < 3 and 0 < j < 3:
+                continue
+            rx, ry = cx - sq + 34 + i * ((2 * sq - 68) / 3), cy - sq + 34 + j * ((2 * sq - 68) / 3)
+            gd.ellipse([(rx - 11) * S, (ry - 11) * S, (rx + 11) * S, (ry + 11) * S], fill=mix(p["ink"], p["a"], 0.25))
+    # check badge
+    bxc, byc = cx + (r - 20) * (1 if not flip else -1), cy - r + 10
+    gd.ellipse([(bxc - 38) * S, (byc - 38) * S, (bxc + 38) * S, (byc + 38) * S], fill=RED)
+    gd.line([((bxc - 17) * S, (byc + 2) * S), ((bxc - 4) * S, (byc + 16) * S), ((bxc + 19) * S, (byc - 14) * S)], fill=(255, 255, 255), width=9 * S, joint="curve")
+    soft_shadow(base, lay, (14, 18), 18, 110)
+    return finish(base.convert("RGB"), W, H)
+
+
 STYLES = {
+    "seismic": style_seismic,
     "appraisal": style_appraisal,
     "floorplan": style_floorplan,
     "passport": style_passport,

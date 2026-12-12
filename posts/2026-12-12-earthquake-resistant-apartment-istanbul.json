@@ -1,0 +1,304 @@
+{
+ "group": "earthquake-resistant-apartment-istanbul",
+ "segment": "apartment",
+ "published": "2026-12-12",
+ "updated": "2026-12-12",
+ "sources": [
+  {
+   "title": "Türkiye Building Earthquake Regulation (TBDY 2018): Resmî Gazete 18 March 2018, No. 30364 (repeat issue), in force 1 January 2019; repeals the regulation of 6 March 2007 (text on the Ministry of Family and Social Services site)",
+   "url": "https://www.aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/turkiye-bina-deprem-yonetmeligi/"
+  },
+  {
+   "title": "Law No. 4708 on Building Inspection (Resmî Gazete 13 July 2001): construction supervised by ministry-licensed building-inspection firms under a contract with the owner (Alomaliye)",
+   "url": "https://www.alomaliye.com/2001/07/13/yapi-denetimi-hakkinda-kanun-4708-sayili-kanun/"
+  },
+  {
+   "title": "Karar (11 September 2026): İBB data — about 40,000 buildings inspected on request between July 2020 and July 2026, 10,432 rated high-risk and 8,368 very high-risk, most built before 1999",
+   "url": "https://www.karar.com/guncel-haberler/korkutan-rapor-2071182"
+  },
+  {
+   "title": "Türkiye Gazetesi (24 August 2024): İBB earthquake risk department on Istanbul's riskier and safer districts and the estimate of about 200,000 heavily damaged or collapsed buildings",
+   "url": "https://www.turkiyegazetesi.com.tr/gundem/ibbden-deprem-aciklamasi-iste-istanbulun-en-riskli-ve-guvenli-ilceleri-1058978"
+  },
+  {
+   "title": "Milli Gazete (8 October 2026): e-Devlet building checks, the Law No. 6306 risky-building assessment (owners apply to licensed institutions and pay, no fixed fee) and what core samples do not show",
+   "url": "https://www.milligazete.com.tr/e-devlet-bina-saglamlik-testi-2026-evim-depreme-dayanikli-mi-riskli-yapi-sorgulama-nasil-yapilir-ucretsiz-test-var-mi"
+  },
+  {
+   "title": "Türkiye Gazetesi (24 April 2025): ways to check a building — İBB's free rapid scan for owners and tenants, AFAD hazard map, limits of an e-Devlet query",
+   "url": "https://www.turkiyegazetesi.com.tr/haberler/depremden-once-onlem-alin-binam-depreme-dayanikli-mi-ogrenmenin-yollari-1111012"
+  },
+  {
+   "title": "Sözcü (24 February 2023): how İBB's building scan works — rebound hammer, rebar checks, floor plan survey and an earthquake safety ratio",
+   "url": "https://www.sozcu.com.tr/ibb-bina-tespiti-basvurusu-nasil-yapilir-ucretli-mi-wp7601956"
+  },
+  {
+   "title": "Bloomberg HT (20 March 2018): AFAD's earthquake hazard query by address or coordinates at tdth.afad.gov.tr, based on the 2018 hazard map",
+   "url": "https://www.bloomberght.com/deprem-riski-sorgulama-hizmeti-kullanima-acildi-2104572"
+  },
+  {
+   "title": "e-Devlet: services of the Ministry of Environment, Urbanisation and Climate Change, including Riskli Yapı Tespiti",
+   "url": "https://turkiye.gov.tr/cevre-ve-sehircilik-bakanligi?lang=en_US"
+  },
+  {
+   "title": "NTV / Anadolu Agency (31 December 2025): maximum DASK cover for a home raised to ₺2,095,462 from 1 January 2026, increased monthly",
+   "url": "https://www.ntv.com.tr/turkiye/zorunlu-deprem-sigortasi-azami-teminat-tutari-yukseltildi-1705568"
+  },
+  {
+   "title": "Habertürk (30 October 2020): what compulsory earthquake insurance (DASK) covers and excludes — the structure, not contents",
+   "url": "https://www.haberturk.com/deprem-sigortasi-neleri-kapsiyor-2853828-ekonomi"
+  },
+  {
+   "title": "Gazete Vatan (21 August 2026): new DASK rule — the seller's policy ends on the registration date and the buyer takes out a new one",
+   "url": "https://gazetevatan.com/gundem/daskta-yeni-donem-ev-alip-satacaklar-dikkat-kural-degisti-2399742"
+  }
+ ],
+ "infographics": [
+  {
+   "name": "checks",
+   "type": "steps",
+   "title": {
+    "en": "Earthquake checks before you buy in Istanbul",
+    "ar": "فحوصات الزلازل قبل الشراء في إسطنبول",
+    "ru": "Проверка на сейсмостойкость до покупки"
+   },
+   "items": {
+    "en": [
+     [
+      "Permit date and code",
+      "Before 2001, 2007 rules or TBDY 2018 (from 1 Jan 2019)"
+     ],
+     [
+      "Title deed record",
+      "Look for a riskli yapı annotation (Law 6306)"
+     ],
+     [
+      "Scan or risk report",
+      "Ask for İBB's rapid-scan result or a 6306 report"
+     ],
+     [
+      "Ground hazard",
+      "AFAD map: the ground, not the building"
+     ],
+     [
+      "Engineer",
+      "Older, altered or undocumented buildings"
+     ],
+     [
+      "Contract and DASK",
+      "Conditional deposit; new DASK in your name"
+     ]
+    ],
+    "ar": [
+     [
+      "تاريخ الرخصة والكود",
+      "قبل 2001، لائحة 2007 أو TBDY 2018 (منذ 1/1/2019)"
+     ],
+     [
+      "سجل الطابو",
+      "ابحث عن شرح riskli yapı (القانون 6306)"
+     ],
+     [
+      "المسح أو تقرير المخاطر",
+      "اطلب نتيجة مسح البلدية أو تقرير 6306"
+     ],
+     [
+      "خطورة الأرض",
+      "خريطة AFAD: الأرض لا المبنى"
+     ],
+     [
+      "المهندس",
+      "للمباني القديمة أو المعدّلة أو بلا ملف"
+     ],
+     [
+      "العقد وتأمين DASK",
+      "عربون مشروط ووثيقة DASK جديدة باسمك"
+     ]
+    ],
+    "ru": [
+     [
+      "Дата разрешения и нормы",
+      "До 2001, нормы 2007 или TBDY 2018 (с 01.01.2019)"
+     ],
+     [
+      "Выписка из тапу",
+      "Нет ли отметки riskli yapı (закон № 6306)"
+     ],
+     [
+      "Обследование или отчёт",
+      "Результат экспресс-проверки İBB или отчёт по 6306"
+     ],
+     [
+      "Опасность грунта",
+      "Карта AFAD: грунт, а не здание"
+     ],
+     [
+      "Инженер",
+      "Старые, перестроенные дома и дома без досье"
+     ],
+     [
+      "Договор и DASK",
+      "Условный задаток; новый полис DASK на вас"
+     ]
+    ]
+   }
+  }
+ ],
+ "translations": {
+  "en": {
+   "slug": "earthquake-resistant-apartment-istanbul",
+   "title": "Earthquake-Resistant Apartments in Istanbul (2026): How to Check a Building Before You Buy",
+   "seo_title": "Earthquake-Resistant Apartments in Istanbul: 2026 Checks",
+   "og_title": "Earthquake-Resistant Apartments in Istanbul: How to Check a Building",
+   "description": "How to check if an Istanbul apartment is earthquake-resistant: permit date and the 2019 code, the risky-building title note, İBB's free scan and an engineer.",
+   "excerpt": "No single certificate proves an Istanbul apartment is earthquake-resistant. This guide shows the checks that do tell you something, from the permit date and the title deed record to İBB's free rapid scan and an engineer's report, what each one cannot prove, and how to protect your deposit.",
+   "image_alt": "Illustration of a white seven-storey reinforced-concrete apartment block with one cross-braced bay, standing on layered soil with a seismograph line running along the ground, and a magnifying glass showing a column cross-section with its steel bars and a red check mark, for a guide to checking earthquake resistance before buying in Istanbul",
+   "keywords": [
+    "earthquake-resistant apartment Istanbul",
+    "earthquake safe building Istanbul",
+    "check building earthquake safety Turkey",
+    "Istanbul earthquake risk buying property",
+    "riskli yapı annotation title deed"
+   ],
+   "body_html": "<h2>How to tell if an Istanbul apartment is earthquake-resistant (December 2026)</h2>\n<p>No single document proves that an apartment in Istanbul is earthquake-resistant. You find out by combining five checks: the building permit date (it tells you which earthquake code the design followed; the current code has applied since 1 January 2019), the building-inspection file, the title deed record, any İBB rapid-scan or official risk assessment and, for older or altered buildings, an independent engineer's assessment.</p>\n<p>Each official tool answers a narrower question than buyers expect. The table shows what each check tells you as of December 2026, and what it does not. The steps of the purchase itself are in our <a href=\"/blog/buy-apartment-in-istanbul-as-a-foreigner/\">step-by-step guide to buying an apartment in Istanbul as a foreigner</a>.</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>Check</th><th>Where</th><th>What it tells you</th><th>What it does not prove</th></tr></thead><tbody>\n<tr><td>Building permit and occupancy permit dates</td><td>District municipality archive; the seller's documents</td><td>Which earthquake code and inspection rules applied</td><td>That the rules were followed on site</td></tr>\n<tr><td>Title deed record</td><td>A current extract (the owner's e-Devlet account or the land registry)</td><td>Whether a \"risky building\" annotation under Law No. 6306 is registered</td><td>No annotation does not mean the building is safe</td></tr>\n<tr><td>İBB rapid scan (<em>Hızlı Tarama</em>)</td><td>Istanbul Metropolitan Municipality; free, requested by owners or tenants</td><td>An approximate risk rating for that building</td><td>It is not an official risky-building decision</td></tr>\n<tr><td>Official risky-building assessment</td><td>An institution licensed by the ministry; paid by the owners</td><td>A formal decision under Law No. 6306</td><td>It starts a legal process; it is not a buyer's survey</td></tr>\n<tr><td>AFAD hazard map</td><td>tdth.afad.gov.tr</td><td>Expected ground shaking at the address</td><td>Anything about the building itself</td></tr>\n<tr><td>Engineer's assessment</td><td>A licensed engineer or institution, with the owner's consent</td><td>Concrete, rebar, structural system and alterations against the current code</td><td>A few core samples alone do not measure earthquake performance</td></tr>\n</tbody></table></div>\n\n<h2>What the official figures say about Istanbul's buildings</h2>\n<p>Istanbul Metropolitan Municipality (İBB) inspected about 40,000 buildings at residents' request between July 2020 and July 2026 and rated 10,432 of them high-risk and 8,368 very high-risk, according to İBB data reported by <a href=\"https://www.karar.com/guncel-haberler/korkutan-rapor-2071182\" rel=\"noopener\">Karar on 11 September 2026</a>. Most of the risky buildings had been built before 1999.</p>\n<p>These are buildings whose residents asked for a check, not a random sample of the city, so the figures do not give a citywide failure rate. They do show a pattern: in the same report Avcılar and Zeytinburnu topped the district list, while Şile, Beykoz, Çekmeköy, Başakşehir and Sarıyer were near the bottom.</p>\n<p>Ground conditions add to the picture. In August 2024 the head of İBB's earthquake risk department said northern Istanbul stands on firmer ground and named the southern belt (Avcılar, Küçükçekmece, Büyükçekmece, Esenyurt, Silivri) as riskier; he estimated that around 200,000 buildings across the city would be heavily damaged or collapse in an earthquake of magnitude 7.5 or more (<a href=\"https://www.turkiyegazetesi.com.tr/gundem/ibbden-deprem-aciklamasi-iste-istanbulun-en-riskli-ve-guvenli-ilceleri-1058978\" rel=\"noopener\">Türkiye Gazetesi, 24 August 2024</a>). A safer district does not make a weak building safe, so the rest of this guide is about the building. If you are looking in the north-west, our <a href=\"/blog/buying-apartment-basaksehir-istanbul-guide/\">guide to buying an apartment in Başakşehir</a> applies these checks to one district.</p>\n<!--CTA-->\n\n<h2>Start with the permit date: which earthquake code applies</h2>\n<p>The building permit (<em>yapı ruhsatı</em>) date tells you which earthquake rules the design had to follow. Turkey's current Building Earthquake Regulation (TBDY 2018) was published in the Resmî Gazete on 18 March 2018 (No. 30364, repeat issue) and has applied since 1 January 2019; it replaced the regulation of 6 March 2007 (<a href=\"https://www.aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/turkiye-bina-deprem-yonetmeligi/\" rel=\"noopener\">regulation text</a>). Since Law No. 4708 of 13 July 2001, licensed building-inspection firms supervise construction under a contract with the owner (<a href=\"https://www.alomaliye.com/2001/07/13/yapi-denetimi-hakkinda-kanun-4708-sayili-kanun/\" rel=\"noopener\">Law No. 4708</a>).</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>Permit date</th><th>Design rules</th><th>Independent site inspection</th><th>What to do</th></tr></thead><tbody>\n<tr><td>Before 13 July 2001</td><td>Older earthquake codes</td><td>Before Law No. 4708 made licensed inspection firms the rule</td><td>Engineer first: most risky buildings in İBB's scans were built before 1999</td></tr>\n<tr><td>July 2001 to March 2007</td><td>The code in force before 2007</td><td>Licensed building-inspection firm</td><td>Ask for the inspection file and the soil survey</td></tr>\n<tr><td>March 2007 to 2018</td><td>The 2007 earthquake regulation</td><td>Licensed building-inspection firm</td><td>Check the file and look for later alterations</td></tr>\n<tr><td>From 1 January 2019</td><td>TBDY 2018 (current regulation)</td><td>Licensed building-inspection firm</td><td>Check the permit and occupancy permit; new is not automatically safe</td></tr>\n</tbody></table></div>\n<p>The construction year in a listing is not the permit date. Ask for the building permit and the occupancy permit (<em>yapı kullanma izin belgesi</em>, usually called <em>iskan</em>), or have the municipality archive checked. A zoning-amnesty certificate (<em>Yapı Kayıt Belgesi</em>) issued under the 2018 amnesty registered unlicensed building work; it says nothing about structural strength.</p>\n<p>A permit date tells you the rules that applied, not how well they were followed. The TBDY covers both the design of new buildings and the assessment and strengthening of existing ones, so it is also the standard an engineer should use for an older block.</p>\n\n<h2>The official checks, in order, and what each one cannot tell you</h2>\n<p>The official checks are free or cheap, and all of them should come before any deposit. As of December 2026, none of them certifies a building as earthquake-resistant: Turkish reporting on the e-Devlet services stresses that an online query does not replace a soundness test (<a href=\"https://www.milligazete.com.tr/e-devlet-bina-saglamlik-testi-2026-evim-depreme-dayanikli-mi-riskli-yapi-sorgulama-nasil-yapilir-ucretsiz-test-var-mi\" rel=\"noopener\">Milli Gazete, 8 October 2026</a>).</p>\n<ol class=\"li-steps\">\n<li><strong>Get a current title deed extract.</strong> Owners can download their record from e-Devlet's <em>Tapu Bilgileri Sorgulama</em> service; as a buyer, you ask the seller for it. A building declared risky under Law No. 6306 carries a <em>riskli yapı</em> annotation. No annotation only means that no formal decision has been registered.</li>\n<li><strong>Ask whether the building has an İBB rapid-scan result.</strong> İBB's <em>Hızlı Tarama</em> is free and open to owners and tenants (<a href=\"https://www.turkiyegazetesi.com.tr/haberler/depremden-once-onlem-alin-binam-depreme-dayanikli-mi-ogrenmenin-yollari-1111012\" rel=\"noopener\">Türkiye Gazetesi, April 2025</a>). Engineers test the concrete with a rebound hammer, expose rebar to check its diameter and corrosion and survey the floor plan; an algorithm then gives an earthquake safety ratio (<a href=\"https://www.sozcu.com.tr/ibb-bina-tespiti-basvurusu-nasil-yapilir-ucretli-mi-wp7601956\" rel=\"noopener\">Sözcü</a>). It is a screening result, not the official risk decision.</li>\n<li><strong>Check the formal risk-assessment status.</strong> The Ministry of Environment, Urbanisation and Climate Change runs a <em>Riskli Yapı Tespiti</em> service on <a href=\"https://turkiye.gov.tr/cevre-ve-sehircilik-bakanligi?lang=en_US\" rel=\"noopener\">e-Devlet</a> that follows applications and decisions. Opening it does not analyse a building.</li>\n<li><strong>Look up the ground hazard.</strong> AFAD's interactive hazard map (tdth.afad.gov.tr) shows the expected ground shaking at an address or coordinates, based on the 2018 hazard map, which considers soil as well as faults (<a href=\"https://www.bloomberght.com/deprem-riski-sorgulama-hizmeti-kullanima-acildi-2104572\" rel=\"noopener\">Bloomberg HT</a>). It says nothing about the building.</li>\n<li><strong>Read the municipality file.</strong> The approved project, the soil survey (<em>zemin etüdü</em>), the inspection firm's name and the occupancy permit are kept in the district municipality's archive. Missing pieces are a reason to slow down.</li>\n<li><strong>Walk the ground floor.</strong> Shops that removed walls or columns, added floors and enclosed balconies change how a building carries its loads. A <a href=\"https://www.yeniasir.com.tr/yasam/2026/10/08/binaniz-saglam-mi-e-devletteki-bu-detaya-bakin-o-kod-her-seyi-gosteriyor\" rel=\"noopener\">Yeni Asır guide of 8 October 2026</a> lists later column cuts and unauthorised additions among the first things to check.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/earthquake-resistant-apartment-istanbul-checks-en.jpg\" alt=\"Six earthquake checks before buying an Istanbul apartment: permit date and code, title deed annotation, İBB rapid scan or risk report, AFAD ground hazard, engineer assessment for older or altered buildings, conditional deposit and a new DASK policy\" loading=\"lazy\" width=\"1200\"></figure>\n\n<h2>When to hire an engineer, and what the report should cover</h2>\n<p>Commission an independent engineering assessment for any building permitted before 2001, any building with missing files or ground-floor alterations, and any building where cracks, damp or exposed rusty rebar are visible. In İBB's scans from 2020 to 2026, most risky buildings dated from before 1999 (Karar, 11 September 2026), so age is the strongest single warning sign.</p>\n<p>A useful report assesses the whole structure against the current regulation: concrete strength from core samples, the amount and condition of the rebar, the structural system, the soil and any alterations. Core samples (<em>karot</em>) on their own measure concrete strength; they do not determine how the building would behave in an earthquake (Milli Gazete, 8 October 2026).</p>\n<p>A formal risky-building assessment under Law No. 6306 is a different thing. Owners apply to an institution licensed by the ministry, one owner's application can be enough and the owners pay; there is no single fixed fee, because the cost depends on the building's size, number of floors, structural system and number of samples. A risky decision starts the legal process described in our <a href=\"/blog/urban-transformation-istanbul/\">guide to urban transformation in Istanbul</a>, with notices, deadlines and possible evacuation. That is why many sellers will not order one during a sale, and why a buyer's survey needs the owner's written consent and access to the building.</p>\n\n<h2>Put it in the contract: deposit, documents and DASK</h2>\n<p>Make the deposit conditional on the checks. The preliminary agreement can say that the deposit is refunded if the permit or occupancy documents are missing, if a risky-building annotation or a pending assessment comes to light, or if the agreed engineer's report finds the building below the current regulation. Ask the seller to confirm in writing any structural alterations they know of. Have a lawyer draft these clauses; this guide is not legal advice.</p>\n<p>Compulsory earthquake insurance (DASK) is still needed, but it is not a safety check. It covers the structure, such as foundations, main walls, floors, stairs and the roof, not furniture or belongings, which need separate home insurance (<a href=\"https://www.haberturk.com/deprem-sigortasi-neleri-kapsiyor-2853828-ekonomi\" rel=\"noopener\">Habertürk</a>). The maximum DASK cover for a home was raised to ₺2,095,462 from 1 January 2026 and is increased monthly (<a href=\"https://www.ntv.com.tr/turkiye/zorunlu-deprem-sigortasi-azami-teminat-tutari-yukseltildi-1705568\" rel=\"noopener\">Anadolu Agency via NTV, 31 December 2025</a>). Under a rule published on 21 August 2026, the seller's policy ends on the registration date, so you take out a new one in your name (<a href=\"https://gazetevatan.com/gundem/daskta-yeni-donem-ev-alip-satacaklar-dikkat-kural-degisti-2399742\" rel=\"noopener\">Gazete Vatan</a>).</p>\n<p>The residence-permit and citizenship rules do not test buildings either. The $200,000 residence route and the $400,000 citizenship route set value thresholds and paperwork, so a flat in an older building can qualify on price and still need an engineer. The <a href=\"/blog/turkish-citizenship-valuation-report/\">citizenship valuation report</a> confirms market value, not structural safety. If you are buying <a href=\"/blog/off-plan-property-turkish-citizenship/\">off-plan for citizenship</a>, the same checks apply to the developer's permits and inspection firm.</p>\n\n<h2>How Land Istanbul helps</h2>\n<p>Land Istanbul is a licensed estate agency in Beylikdüzü, working since 2001. When we shortlist flats for a foreign buyer, we ask the seller for the permit and occupancy dates, a current title extract and any rapid-scan or risk-assessment papers before a viewing turns into an offer. If a building needs a closer look, we arrange access for an independent engineer you choose and put the conditions into the preliminary agreement. We do not certify buildings and cannot promise how any building will perform in an earthquake; we show you the document behind each answer.</p>\n<p>If the home is also your route to a residence permit or citizenship, start with the free <a href=\"/turkish-citizenship-eligibility/\">eligibility check</a>. If you own a flat in an older building and are weighing whether to sell or wait for urban transformation, our <a href=\"/free-property-valuation/\">free property valuation</a> gives you a current market figure to decide with.</p>",
+   "faq": [
+    {
+     "q": "How can I check if a building in Istanbul is earthquake-resistant?",
+     "a": "Combine several checks: the building permit date (the current code applies to permits from 1 January 2019), a current title deed extract (look for a riskli yapı annotation under Law No. 6306), any İBB rapid-scan result, the municipality file and, for older or altered buildings, an independent engineer's assessment. No single online query certifies a building."
+    },
+    {
+     "q": "Are buildings built after 2000 in Turkey earthquake-safe?",
+     "a": "Not automatically. Since Law No. 4708 of 13 July 2001, licensed firms inspect construction, and designs permitted from 1 January 2019 follow the TBDY 2018 regulation. These rules raise the standard but do not prove a building was built to it, so check the file and any later alterations."
+    },
+    {
+     "q": "Can I check a building's earthquake risk on e-Devlet?",
+     "a": "Partly. e-Devlet shows an owner's title record, including any risky-building annotation, and the ministry's Riskli Yapı Tespiti service follows formal assessments. AFAD's map at tdth.afad.gov.tr shows the ground hazard at an address. None of them tests the building's strength."
+    },
+    {
+     "q": "Is İBB's building scan free, and can a buyer request one?",
+     "a": "İBB's rapid scan (Hızlı Tarama) is free and is requested by owners or tenants. As a buyer, ask the seller or the building management whether a result already exists, and agree in writing on access for your own engineer if it does not."
+    },
+    {
+     "q": "Does DASK earthquake insurance cover furniture and belongings?",
+     "a": "No. DASK covers the structure, such as foundations, main walls, floors, stairs and the roof. Contents need separate home insurance. The maximum DASK cover for a home was ₺2,095,462 from 1 January 2026 and is increased monthly."
+    },
+    {
+     "q": "Which parts of Istanbul have lower earthquake risk?",
+     "a": "In August 2024 İBB said the northern districts stand on firmer ground and named the southern belt (Avcılar, Küçükçekmece, Büyükçekmece, Esenyurt, Silivri) as riskier. Ground is only part of the answer: the building's age, design and condition still need checking in every district."
+    },
+    {
+     "q": "Does an older building affect a residence permit or citizenship application?",
+     "a": "The rules set value thresholds ($200,000 for a residence permit by property in Istanbul, $400,000 for citizenship), not a structural test. Check the building yourself, and find out before you buy whether a risky-building annotation or urban transformation would affect your plans."
+    }
+   ]
+  },
+  "ar": {
+   "slug": "earthquake-resistant-apartment-istanbul",
+   "title": "الشقق المقاومة للزلازل في إسطنبول (2026): كيف تفحص المبنى قبل الشراء",
+   "seo_title": "شقة مقاومة للزلازل في إسطنبول: فحوصات قبل الشراء 2026",
+   "og_title": "شقة مقاومة للزلازل في إسطنبول: كيف تتحقق من المبنى قبل الشراء",
+   "description": "كيف تعرف أن الشقة في إسطنبول مقاومة للزلازل؟ تاريخ الرخصة وكود 2019، وشرح «مبنى خطر» في الطابو، ومسح البلدية المجاني، وتقرير المهندس قبل دفع العربون.",
+   "excerpt": "لا توجد شهادة واحدة تثبت أن شقة في إسطنبول مقاومة للزلازل. يشرح هذا الدليل الفحوصات التي تكشف شيئاً فعلاً، من تاريخ الرخصة وسجل الطابو إلى مسح البلدية المجاني وتقرير المهندس، وما لا يثبته كل منها، وكيف تحمي عربونك.",
+   "image_alt": "رسم توضيحي لمبنى سكني أبيض من الخرسانة المسلحة بسبعة طوابق وفيه جزء مدعّم بأقطار متقاطعة، يقوم على طبقات من التربة يمرّ فوقها خط جهاز رصد الزلازل، وعدسة مكبرة تُظهر مقطع عمود بقضبان حديد التسليح مع علامة صح حمراء، لدليل فحص مقاومة المبنى للزلازل قبل الشراء في إسطنبول",
+   "keywords": [
+    "شقة مقاومة للزلازل في إسطنبول",
+    "مبنى آمن من الزلازل في إسطنبول",
+    "فحص مقاومة المبنى للزلازل في تركيا",
+    "شراء عقار في إسطنبول وخطر الزلزال",
+    "شرح مبنى خطر في الطابو"
+   ],
+   "body_html": "<h2>كيف تعرف أن الشقة في إسطنبول مقاومة للزلازل؟ (ديسمبر 2026)</h2>\n<p>لا توجد وثيقة واحدة تثبت أن شقة في إسطنبول مقاومة للزلازل. الجواب يأتي من خمسة فحوصات مجتمعة: تاريخ رخصة البناء (يحدد كود الزلازل الذي اتبعه التصميم، وأحدثه مطبّق منذ 1 يناير 2019)، وملف الإشراف على البناء، وسجل الطابو، وأي نتيجة لمسح بلدية إسطنبول السريع أو لتقييم رسمي للمخاطر، ثم تقييم مهندس مستقل للمباني القديمة أو المعدَّلة.</p>\n<p>كل أداة رسمية تجيب عن سؤال أضيق مما يتوقعه المشتري. يوضح الجدول ما يكشفه كل فحص وما لا يكشفه حتى ديسمبر 2026. أما خطوات الشراء نفسها فتجدها في <a href=\"/blog/ar/buy-apartment-in-istanbul-as-a-foreigner/\">دليلنا لشراء شقة في إسطنبول للأجانب خطوة بخطوة</a>.</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>الفحص</th><th>أين</th><th>ماذا يخبرك</th><th>ما لا يثبته</th></tr></thead><tbody>\n<tr><td>تاريخ رخصة البناء ورخصة الإسكان</td><td>أرشيف بلدية المنطقة ووثائق البائع</td><td>كود الزلازل وقواعد الإشراف التي طُبّقت</td><td>أن القواعد طُبّقت فعلاً في الموقع</td></tr>\n<tr><td>سجل الطابو</td><td>مستخرج حديث (حساب e-Devlet للمالك أو مديرية الطابو)</td><td>هل يوجد شرح «مبنى خطر» (riskli yapı) بموجب القانون 6306</td><td>غياب الشرح لا يعني أن المبنى آمن</td></tr>\n<tr><td>المسح السريع لبلدية إسطنبول (Hızlı Tarama)</td><td>بلدية إسطنبول الكبرى، مجاناً بطلب من المالك أو المستأجر</td><td>تقدير تقريبي لدرجة خطورة المبنى</td><td>ليس قراراً رسمياً بأن المبنى خطر</td></tr>\n<tr><td>تقييم «المبنى الخطر» الرسمي</td><td>مؤسسة مرخّصة من الوزارة، على نفقة المالكين</td><td>قرار رسمي بموجب القانون 6306</td><td>يبدأ إجراءً قانونياً، وليس فحصاً للمشتري</td></tr>\n<tr><td>خريطة مخاطر AFAD</td><td>tdth.afad.gov.tr</td><td>شدة الاهتزاز المتوقعة في العنوان</td><td>أي شيء عن المبنى نفسه</td></tr>\n<tr><td>تقييم المهندس</td><td>مهندس أو مؤسسة مرخّصة بموافقة المالك</td><td>الخرسانة والحديد والنظام الإنشائي والتعديلات وفق الكود الحالي</td><td>بضع عيّنات خرسانية وحدها لا تقيس الأداء الزلزالي</td></tr>\n</tbody></table></div>\n\n<h2>ماذا تقول الأرقام الرسمية عن مباني إسطنبول؟</h2>\n<p>فحصت بلدية إسطنبول الكبرى (İBB) نحو 40 ألف مبنى بطلب من السكان بين يوليو 2020 ويوليو 2026، وصنّفت 10,432 منها عالية الخطورة و8,368 شديدة الخطورة، وفق بيانات البلدية التي نشرتها <a href=\"https://www.karar.com/guncel-haberler/korkutan-rapor-2071182\" rel=\"noopener\">صحيفة Karar في 11 سبتمبر 2026</a>. ومعظم المباني الخطرة شُيّدت قبل عام 1999.</p>\n<p>هذه مبانٍ طلب سكانها الفحص بأنفسهم، وليست عيّنة عشوائية من المدينة، لذلك لا تعطي الأرقام نسبة عامة لإسطنبول. لكنها تكشف نمطاً واضحاً: في التقرير نفسه تصدّرت أفجلار وزيتين بورنو قائمة المناطق، بينما جاءت شيلة وبيكوز وتشكمكوي وباشاك شهير وساريير في أسفلها.</p>\n<p>وتضيف التربة جزءاً آخر من الصورة. في أغسطس 2024 قال رئيس دائرة مخاطر الزلازل في البلدية إن شمال إسطنبول يقوم على أرض أصلب، وأشار إلى الحزام الجنوبي (أفجلار، كوتشوك تشكمجة، بيوك تشكمجة، إسنيورت، سيليفري) بوصفه الأكثر خطورة، وقدّر أن نحو 200 ألف مبنى في المدينة ستتضرر بشدة أو تنهار في زلزال بقوة 7.5 درجات أو أكثر (<a href=\"https://www.turkiyegazetesi.com.tr/gundem/ibbden-deprem-aciklamasi-iste-istanbulun-en-riskli-ve-guvenli-ilceleri-1058978\" rel=\"noopener\">Türkiye Gazetesi، 24 أغسطس 2024</a>). المنطقة الأكثر أماناً لا تجعل المبنى الضعيف آمناً، لذا يدور باقي هذا الدليل حول المبنى نفسه. وإن كنت تبحث في شمال غرب المدينة، فإن <a href=\"/blog/ar/buying-apartment-basaksehir-istanbul-guide/\">دليلنا لشراء شقة في باشاك شهير</a> يطبّق هذه الفحوصات على منطقة بعينها.</p>\n<!--CTA-->\n\n<h2>ابدأ بتاريخ الرخصة: أي كود زلازل ينطبق؟</h2>\n<p>تاريخ رخصة البناء (yapı ruhsatı) يحدد قواعد الزلازل التي كان على التصميم الالتزام بها. نُشرت لائحة الزلازل الحالية للمباني في تركيا (TBDY 2018) في الجريدة الرسمية في 18 مارس 2018 (العدد 30364 مكرر)، وتُطبَّق منذ 1 يناير 2019، وحلّت محل لائحة 6 مارس 2007 (<a href=\"https://www.aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/turkiye-bina-deprem-yonetmeligi/\" rel=\"noopener\">نص اللائحة</a>). ومنذ القانون رقم 4708 الصادر في 13 يوليو 2001 تشرف شركات تفتيش بناء مرخّصة على التنفيذ بعقد مع المالك (<a href=\"https://www.alomaliye.com/2001/07/13/yapi-denetimi-hakkinda-kanun-4708-sayili-kanun/\" rel=\"noopener\">القانون 4708</a>).</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>تاريخ رخصة البناء</th><th>قواعد التصميم</th><th>الإشراف المستقل على التنفيذ</th><th>ماذا تفعل</th></tr></thead><tbody>\n<tr><td>قبل 13 يوليو 2001</td><td>أكواد زلازل أقدم</td><td>قبل أن يجعل القانون 4708 شركات التفتيش المرخّصة هي القاعدة</td><td>المهندس أولاً: معظم المباني الخطرة في مسوح البلدية بُنيت قبل 1999</td></tr>\n<tr><td>من يوليو 2001 إلى مارس 2007</td><td>الكود الساري قبل 2007</td><td>شركة تفتيش بناء مرخّصة</td><td>اطلب ملف التفتيش وتقرير دراسة التربة</td></tr>\n<tr><td>من مارس 2007 إلى 2018</td><td>لائحة الزلازل لعام 2007</td><td>شركة تفتيش بناء مرخّصة</td><td>راجع الملف وابحث عن تعديلات لاحقة</td></tr>\n<tr><td>من 1 يناير 2019</td><td>لائحة TBDY 2018 (الحالية)</td><td>شركة تفتيش بناء مرخّصة</td><td>تحقق من الرخصة ورخصة الإسكان؛ الجديد ليس آمناً تلقائياً</td></tr>\n</tbody></table></div>\n<p>سنة البناء المذكورة في الإعلان ليست تاريخ الرخصة. اطلب رخصة البناء ورخصة الإسكان (yapı kullanma izin belgesi، المعروفة باسم iskan)، أو اطلب فحص أرشيف البلدية. أما شهادة تسجيل البناء (Yapı Kayıt Belgesi) الصادرة ضمن عفو مخالفات البناء لعام 2018 فقد سجّلت أعمالاً غير مرخّصة، ولا تقول شيئاً عن متانة الهيكل.</p>\n<p>تاريخ الرخصة يخبرك بالقواعد التي طُبّقت، لا بمدى الالتزام بها. وتشمل لائحة TBDY تصميم المباني الجديدة وتقييم المباني القائمة وتدعيمها معاً، فهي أيضاً المعيار الذي ينبغي أن يعتمده المهندس عند فحص مبنى قديم.</p>\n\n<h2>الفحوصات الرسمية بالترتيب، وما لا يستطيع كل منها إثباته</h2>\n<p>الفحوصات الرسمية مجانية أو قليلة الكلفة، ويجب أن تسبق جميعها أي عربون. وحتى ديسمبر 2026 لا يمنح أيٌّ منها شهادة بأن المبنى مقاوم للزلازل؛ إذ تؤكد التقارير التركية أن الاستعلام عبر e-Devlet لا يحل محل اختبار متانة المبنى (<a href=\"https://www.milligazete.com.tr/e-devlet-bina-saglamlik-testi-2026-evim-depreme-dayanikli-mi-riskli-yapi-sorgulama-nasil-yapilir-ucretsiz-test-var-mi\" rel=\"noopener\">Milli Gazete، 8 أكتوبر 2026</a>).</p>\n<ol class=\"li-steps\">\n<li><strong>احصل على مستخرج طابو حديث.</strong> يستطيع المالك تنزيل سجله من خدمة Tapu Bilgileri Sorgulama على e-Devlet، أما المشتري فيطلبه من البائع. المبنى الذي صدر بحقه قرار «مبنى خطر» بموجب القانون 6306 يحمل شرح riskli yapı في الطابو. وغياب الشرح يعني فقط أنه لم يُسجَّل قرار رسمي.</li>\n<li><strong>اسأل إن كان للمبنى نتيجة مسح سريع من البلدية.</strong> المسح السريع (Hızlı Tarama) مجاني ومتاح للمالكين والمستأجرين (<a href=\"https://www.turkiyegazetesi.com.tr/haberler/depremden-once-onlem-alin-binam-depreme-dayanikli-mi-ogrenmenin-yollari-1111012\" rel=\"noopener\">Türkiye Gazetesi، أبريل 2025</a>). يختبر المهندسون الخرسانة بمطرقة الارتداد، ويكشفون حديد التسليح لفحص قطره وصدئه، ويرفعون مخطط الطابق، ثم يحسب برنامج «نسبة الأمان الزلزالي» للمبنى (<a href=\"https://www.sozcu.com.tr/ibb-bina-tespiti-basvurusu-nasil-yapilir-ucretli-mi-wp7601956\" rel=\"noopener\">Sözcü</a>). إنها نتيجة فرز أولي، وليست القرار الرسمي.</li>\n<li><strong>تحقق من حالة التقييم الرسمي.</strong> تدير وزارة البيئة والتطوير العمراني وتغير المناخ خدمة Riskli Yapı Tespiti على <a href=\"https://turkiye.gov.tr/cevre-ve-sehircilik-bakanligi?lang=en_US\" rel=\"noopener\">بوابة e-Devlet</a> لمتابعة الطلبات والقرارات. فتح الخدمة لا يعني تحليل المبنى.</li>\n<li><strong>اعرف خطورة الأرض.</strong> تُظهر خريطة المخاطر التفاعلية لإدارة الكوارث والطوارئ AFAD (tdth.afad.gov.tr) شدة الاهتزاز المتوقعة في عنوان أو إحداثيات، بالاعتماد على خريطة 2018 التي تراعي التربة إلى جانب الفوالق (<a href=\"https://www.bloomberght.com/deprem-riski-sorgulama-hizmeti-kullanima-acildi-2104572\" rel=\"noopener\">Bloomberg HT</a>). ولا تقول شيئاً عن المبنى.</li>\n<li><strong>اطّلع على ملف البلدية.</strong> المشروع المعتمد ودراسة التربة (zemin etüdü) واسم شركة التفتيش ورخصة الإسكان محفوظة في أرشيف بلدية المنطقة. ونقص أي منها سبب كافٍ للتمهّل.</li>\n<li><strong>افحص الطابق الأرضي بنفسك.</strong> المحلات التي أزالت جدراناً أو أعمدة، والطوابق المضافة، والشرفات المغلقة تغيّر طريقة حمل المبنى للأوزان. ويضع <a href=\"https://www.yeniasir.com.tr/yasam/2026/10/08/binaniz-saglam-mi-e-devletteki-bu-detaya-bakin-o-kod-her-seyi-gosteriyor\" rel=\"noopener\">دليل نشرته Yeni Asır في 8 أكتوبر 2026</a> قطع الأعمدة والإضافات غير المرخّصة بين أول ما يجب فحصه.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/earthquake-resistant-apartment-istanbul-checks-ar.jpg\" alt=\"ستة فحوصات زلزالية قبل شراء شقة في إسطنبول: تاريخ الرخصة والكود، شرح المبنى الخطر في الطابو، مسح البلدية السريع أو تقرير المخاطر، خطورة الأرض من AFAD، تقييم مهندس للمباني القديمة أو المعدّلة، عربون مشروط ووثيقة DASK جديدة\" loading=\"lazy\" width=\"1200\"></figure>\n\n<h2>متى تستعين بمهندس، وماذا يجب أن يتضمن التقرير؟</h2>\n<p>اطلب تقييماً هندسياً مستقلاً لأي مبنى رُخّص قبل 2001، ولأي مبنى ينقصه ملف أو أُجريت في طابقه الأرضي تعديلات، ولأي مبنى تظهر فيه تشققات أو رطوبة أو حديد صدئ مكشوف. في مسوح البلدية بين 2020 و2026 كانت معظم المباني الخطرة مشيّدة قبل 1999 (Karar، 11 سبتمبر 2026)، فالعمر هو أقوى إشارة تحذير منفردة.</p>\n<p>التقرير المفيد يقيّم الهيكل كاملاً وفق اللائحة الحالية: مقاومة الخرسانة من العيّنات الأسطوانية، وكمية حديد التسليح وحالته، والنظام الإنشائي، والتربة، وأي تعديلات. أما العيّنات الأسطوانية (karot) وحدها فتقيس مقاومة الخرسانة فقط، ولا تحدد سلوك المبنى في الزلزال (Milli Gazete، 8 أكتوبر 2026).</p>\n<p>تقييم «المبنى الخطر» الرسمي بموجب القانون 6306 أمر مختلف. يتقدم المالكون إلى مؤسسة مرخّصة من الوزارة، وقد يكفي طلب مالك واحد، والمالكون يتحملون الكلفة؛ ولا توجد رسوم ثابتة لأنها تتوقف على مساحة المبنى وعدد طوابقه ونظامه الإنشائي وعدد العيّنات. وإذا صدر قرار بأن المبنى خطر بدأ المسار القانوني الذي يشرحه <a href=\"/blog/ar/urban-transformation-istanbul/\">دليلنا للتحول العمراني في إسطنبول</a>، بإشعارات ومهل وربما إخلاء. لهذا لا يطلب كثير من البائعين هذا التقييم أثناء البيع، ولهذا يحتاج فحص المشتري إلى موافقة المالك الخطية وإتاحة الدخول إلى المبنى.</p>\n\n<h2>ثبّت ذلك في العقد: العربون والوثائق وتأمين DASK</h2>\n<p>اجعل العربون مشروطاً بالفحوصات. يمكن أن ينص الاتفاق المبدئي على استرداد العربون إذا غابت وثائق الرخصة أو الإسكان، أو ظهر شرح «مبنى خطر» أو تقييم قيد الإجراء، أو وجد تقرير المهندس المتفق عليه أن المبنى دون مستوى اللائحة الحالية. واطلب من البائع أن يقرّ كتابةً بأي تعديلات إنشائية يعرفها. دع محامياً يصوغ هذه البنود؛ فهذا الدليل ليس استشارة قانونية.</p>\n<p>تأمين الزلازل الإلزامي (DASK) ما زال مطلوباً، لكنه ليس فحصاً للسلامة. فهو يغطي هيكل المبنى، كالأساسات والجدران الرئيسية والأرضيات والسلالم والسقف، ولا يغطي الأثاث والمقتنيات التي تحتاج إلى تأمين منزلي منفصل (<a href=\"https://www.haberturk.com/deprem-sigortasi-neleri-kapsiyor-2853828-ekonomi\" rel=\"noopener\">Habertürk</a>). ورُفع الحد الأقصى لتغطية DASK للمسكن إلى 2,095,462 ليرة تركية اعتباراً من 1 يناير 2026، ويزداد شهرياً (<a href=\"https://www.ntv.com.tr/turkiye/zorunlu-deprem-sigortasi-azami-teminat-tutari-yukseltildi-1705568\" rel=\"noopener\">وكالة الأناضول عبر NTV، 31 ديسمبر 2025</a>). وبموجب قاعدة نُشرت في 21 أغسطس 2026 تنتهي وثيقة البائع في تاريخ التسجيل في الطابو، فتُصدر وثيقة جديدة باسمك (<a href=\"https://gazetevatan.com/gundem/daskta-yeni-donem-ev-alip-satacaklar-dikkat-kural-degisti-2399742\" rel=\"noopener\">Gazete Vatan</a>).</p>\n<p>ولا تفحص قواعد الإقامة والجنسية المبنى أيضاً. فمسار الإقامة بقيمة 200,000 دولار ومسار الجنسية بقيمة 400,000 دولار يحددان حداً للقيمة وأوراقاً مطلوبة، وقد تستوفي شقة في مبنى قديم شرط السعر وهي ما زالت تحتاج إلى مهندس. و<a href=\"/blog/ar/turkish-citizenship-valuation-report/\">تقرير التقييم الخاص بالجنسية</a> يؤكد القيمة السوقية لا السلامة الإنشائية. وإن كنت تشتري <a href=\"/blog/ar/off-plan-property-turkish-citizenship/\">عقاراً على المخطط بهدف الجنسية</a> فالفحوصات نفسها تنطبق على رخص المطوّر وشركة التفتيش.</p>\n\n<h2>كيف تساعدك Land Istanbul؟</h2>\n<p>Land Istanbul وكالة عقارية مرخّصة في بيليك دوزو، تعمل منذ 2001. عندما نرشّح شققاً لمشترٍ أجنبي نطلب من البائع تاريخَي الرخصة والإسكان ومستخرج طابو حديثاً وأي أوراق لمسح سريع أو تقييم للمخاطر، قبل أن تتحول المعاينة إلى عرض. وإذا احتاج المبنى إلى نظرة أدق نرتّب دخول مهندس مستقل تختاره أنت، ونضع الشروط في الاتفاق المبدئي. نحن لا نصدر شهادات للمباني ولا نستطيع أن نعد بكيفية أداء أي مبنى في الزلزال؛ بل نعرض عليك الوثيقة التي تقف خلف كل إجابة.</p>\n<p>إذا كان المنزل طريقك أيضاً إلى الإقامة أو الجنسية فابدأ بـ<a href=\"/turkish-citizenship-eligibility/ar/\">فحص الأهلية المجاني</a>. وإذا كنت تملك شقة في مبنى قديم وتفاضل بين البيع وانتظار التحول العمراني، فإن <a href=\"/free-property-valuation/ar/\">التقييم المجاني لعقارك</a> يعطيك رقماً سوقياً حالياً تبني عليه قرارك.</p>",
+   "faq": [
+    {
+     "q": "كيف أتحقق من أن مبنى في إسطنبول مقاوم للزلازل؟",
+     "a": "اجمع عدة فحوصات: تاريخ رخصة البناء (الكود الحالي ينطبق على الرخص منذ 1 يناير 2019)، ومستخرج طابو حديث (ابحث عن شرح riskli yapı بموجب القانون 6306)، وأي نتيجة لمسح البلدية السريع، وملف البلدية، ثم تقييم مهندس مستقل للمباني القديمة أو المعدّلة. لا يوجد استعلام إلكتروني واحد يمنح شهادة سلامة."
+    },
+    {
+     "q": "هل المباني المشيّدة بعد عام 2000 في تركيا آمنة من الزلازل؟",
+     "a": "ليس تلقائياً. منذ القانون 4708 الصادر في 13 يوليو 2001 تفتش شركات مرخّصة على البناء، والتصاميم المرخّصة منذ 1 يناير 2019 تتبع لائحة TBDY 2018. هذه القواعد ترفع المعيار لكنها لا تثبت أن المبنى نُفّذ وفقه، فراجع الملف وأي تعديلات لاحقة."
+    },
+    {
+     "q": "هل يمكن معرفة خطورة المبنى عبر e-Devlet؟",
+     "a": "جزئياً. يعرض e-Devlet سجل الطابو للمالك بما فيه أي شرح «مبنى خطر»، وتتابع خدمة Riskli Yapı Tespiti التابعة للوزارة التقييمات الرسمية. وتُظهر خريطة AFAD على tdth.afad.gov.tr خطورة الأرض في العنوان. لكن أياً منها لا يختبر متانة المبنى."
+    },
+    {
+     "q": "هل مسح بلدية إسطنبول مجاني، وهل يستطيع المشتري طلبه؟",
+     "a": "المسح السريع (Hızlı Tarama) مجاني، ويطلبه المالكون أو المستأجرون. بصفتك مشترياً، اسأل البائع أو إدارة المبنى إن كانت هناك نتيجة سابقة، واتفق كتابةً على دخول مهندسك الخاص إن لم توجد."
+    },
+    {
+     "q": "هل يغطي تأمين DASK الأثاث والمقتنيات؟",
+     "a": "لا. يغطي DASK هيكل المبنى، كالأساسات والجدران الرئيسية والأرضيات والسلالم والسقف. أما المحتويات فتحتاج إلى تأمين منزلي منفصل. وكان الحد الأقصى لتغطية DASK للمسكن 2,095,462 ليرة اعتباراً من 1 يناير 2026، ويزداد شهرياً."
+    },
+    {
+     "q": "ما مناطق إسطنبول الأقل خطورة في الزلازل؟",
+     "a": "في أغسطس 2024 قالت بلدية إسطنبول إن المناطق الشمالية تقوم على أرض أصلب، وأشارت إلى الحزام الجنوبي (أفجلار، كوتشوك تشكمجة، بيوك تشكمجة، إسنيورت، سيليفري) بوصفه الأكثر خطورة. لكن الأرض جزء من الجواب فقط: عمر المبنى وتصميمه وحالته تحتاج إلى فحص في كل منطقة."
+    },
+    {
+     "q": "هل يؤثر قِدم المبنى على طلب الإقامة أو الجنسية؟",
+     "a": "تحدد القواعد حداً للقيمة (200,000 دولار للإقامة عبر العقار في إسطنبول و400,000 دولار للجنسية)، لا فحصاً إنشائياً. افحص المبنى بنفسك، وتأكد قبل الشراء إن كان شرح «مبنى خطر» أو التحول العمراني سيؤثر على خططك."
+    }
+   ]
+  },
+  "ru": {
+   "slug": "earthquake-resistant-apartment-istanbul",
+   "title": "Сейсмостойкая квартира в Стамбуле (2026): как проверить дом перед покупкой",
+   "seo_title": "Сейсмостойкая квартира в Стамбуле: проверки 2026",
+   "og_title": "Сейсмостойкая квартира в Стамбуле: как проверить дом до покупки",
+   "description": "Как понять, что квартира в Стамбуле сейсмостойкая: дата разрешения и нормы 2019 года, отметка об опасном здании в тапу, бесплатная проверка İBB и инженер.",
+   "excerpt": "Ни один сертификат не доказывает, что квартира в Стамбуле сейсмостойкая. В гиде — проверки, которые действительно что-то показывают: от даты разрешения и выписки из тапу до бесплатного обследования İBB и отчёта инженера, чего каждая из них не доказывает и как защитить задаток.",
+   "image_alt": "Иллюстрация: белый семиэтажный жилой дом с железобетонным каркасом и одним пролётом с крестовыми связями стоит на слоях грунта, вдоль поверхности идёт линия сейсмограммы, а лупа показывает сечение колонны с арматурой и красной галочкой — к гиду о проверке сейсмостойкости дома перед покупкой в Стамбуле",
+   "keywords": [
+    "сейсмостойкая квартира в Стамбуле",
+    "сейсмостойкий дом Стамбул",
+    "как проверить дом на сейсмостойкость в Турции",
+    "покупка квартиры в Стамбуле землетрясение",
+    "отметка опасное здание в тапу"
+   ],
+   "body_html": "<h2>Как понять, что квартира в Стамбуле сейсмостойкая (декабрь 2026)</h2>\n<p>Ни один документ сам по себе не доказывает, что квартира в Стамбуле сейсмостойкая. Ответ складывается из пяти проверок: дата разрешения на строительство (она показывает, по каким сейсмическим нормам проектировали дом; действующие нормы применяются с 1 января 2019 года), досье строительного надзора, выписка из тапу, результат экспресс-обследования мэрии Стамбула или официальной оценки риска и, для старых или перестроенных домов, заключение независимого инженера.</p>\n<p>Каждый официальный инструмент отвечает на более узкий вопрос, чем ожидают покупатели. В таблице — что показывает каждая проверка по состоянию на декабрь 2026 года и чего она не доказывает. Сама процедура покупки описана в нашем <a href=\"/blog/ru/buy-apartment-in-istanbul-as-a-foreigner/\">пошаговом руководстве по покупке квартиры в Стамбуле для иностранцев</a>.</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>Проверка</th><th>Где</th><th>Что показывает</th><th>Чего не доказывает</th></tr></thead><tbody>\n<tr><td>Даты разрешения на строительство и на эксплуатацию</td><td>Архив районного муниципалитета, документы продавца</td><td>Какие сейсмические нормы и правила надзора действовали</td><td>Что их соблюдали на стройке</td></tr>\n<tr><td>Выписка из тапу</td><td>Свежая выписка (e-Devlet собственника или кадастр)</td><td>Есть ли отметка «опасное здание» (riskli yapı) по закону № 6306</td><td>Отсутствие отметки не значит, что дом безопасен</td></tr>\n<tr><td>Экспресс-обследование İBB (Hızlı Tarama)</td><td>Мэрия Стамбула; бесплатно, по заявке собственника или арендатора</td><td>Ориентировочная оценка риска здания</td><td>Это не официальное решение об опасном здании</td></tr>\n<tr><td>Официальная оценка «опасного здания»</td><td>Учреждение с лицензией министерства, за счёт собственников</td><td>Официальное решение по закону № 6306</td><td>Это запуск юридической процедуры, а не проверка для покупателя</td></tr>\n<tr><td>Карта сейсмической опасности AFAD</td><td>tdth.afad.gov.tr</td><td>Ожидаемая сила сотрясений по адресу</td><td>Ничего о самом здании</td></tr>\n<tr><td>Заключение инженера</td><td>Лицензированный инженер или организация с согласия собственника</td><td>Бетон, арматура, конструктивная система и перепланировки по действующим нормам</td><td>Несколько кернов сами по себе не оценивают сейсмостойкость</td></tr>\n</tbody></table></div>\n\n<h2>Что говорят официальные данные о домах Стамбула</h2>\n<p>Мэрия Стамбула (İBB) с июля 2020 по июль 2026 года обследовала по заявкам жителей около 40 000 зданий и отнесла 10 432 из них к высокому риску, а 8 368 — к очень высокому, сообщила со ссылкой на данные İBB <a href=\"https://www.karar.com/guncel-haberler/korkutan-rapor-2071182\" rel=\"noopener\">газета Karar 11 сентября 2026 года</a>. Большинство опасных зданий построено до 1999 года.</p>\n<p>Это дома, жители которых сами попросили о проверке, а не случайная выборка по городу, поэтому общий процент для Стамбула из этих цифр не вывести. Но закономерность видна: в том же отчёте список районов возглавили Авджылар и Зейтинбурну, а Шиле, Бейкоз, Чекмекёй, Башакшехир и Сарыер оказались внизу.</p>\n<p>Важен и грунт. В августе 2024 года глава управления сейсмических рисков İBB заявил, что север Стамбула стоит на более прочных грунтах, а более опасным назвал южный пояс (Авджылар, Кючюкчекмедже, Бююкчекмедже, Эсеньюрт, Силиври); по его оценке, при землетрясении магнитудой 7,5 и выше около 200 000 зданий города получат тяжёлые повреждения или обрушатся (<a href=\"https://www.turkiyegazetesi.com.tr/gundem/ibbden-deprem-aciklamasi-iste-istanbulun-en-riskli-ve-guvenli-ilceleri-1058978\" rel=\"noopener\">Türkiye Gazetesi, 24 августа 2024</a>). Более безопасный район не делает слабый дом надёжным, поэтому дальше речь пойдёт о самом здании. Если вы присматриваетесь к северо-западу города, наш <a href=\"/blog/ru/buying-apartment-basaksehir-istanbul-guide/\">гид по покупке квартиры в Башакшехире</a> применяет эти проверки к конкретному району.</p>\n<!--CTA-->\n\n<h2>Начните с даты разрешения: какие сейсмические нормы действуют</h2>\n<p>Дата разрешения на строительство (yapı ruhsatı) показывает, каким сейсмическим правилам должен был соответствовать проект. Действующий в Турции Регламент по сейсмостойкости зданий (TBDY 2018) опубликован в «Официальной газете» 18 марта 2018 года (№ 30364, повторный выпуск) и применяется с 1 января 2019 года; он заменил регламент от 6 марта 2007 года (<a href=\"https://www.aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/turkiye-bina-deprem-yonetmeligi/\" rel=\"noopener\">текст регламента</a>). А по закону № 4708 от 13 июля 2001 года за стройкой надзирают лицензированные компании строительного надзора по договору с собственником (<a href=\"https://www.alomaliye.com/2001/07/13/yapi-denetimi-hakkinda-kanun-4708-sayili-kanun/\" rel=\"noopener\">закон № 4708</a>).</p>\n<div class=\"li-table-wrap\"><table><thead><tr><th>Дата разрешения</th><th>Нормы проектирования</th><th>Независимый надзор на стройке</th><th>Что делать</th></tr></thead><tbody>\n<tr><td>До 13 июля 2001 года</td><td>Более старые сейсмические нормы</td><td>До того, как закон № 4708 сделал лицензированный надзор правилом</td><td>Сначала инженер: в обследованиях İBB большинство опасных домов построены до 1999 года</td></tr>\n<tr><td>С июля 2001 по март 2007 года</td><td>Нормы, действовавшие до 2007 года</td><td>Лицензированная компания строительного надзора</td><td>Запросите досье надзора и отчёт об изысканиях грунта</td></tr>\n<tr><td>С марта 2007 по 2018 год</td><td>Сейсмический регламент 2007 года</td><td>Лицензированная компания строительного надзора</td><td>Проверьте досье и поищите поздние перепланировки</td></tr>\n<tr><td>С 1 января 2019 года</td><td>TBDY 2018 (действующий регламент)</td><td>Лицензированная компания строительного надзора</td><td>Проверьте разрешение и iskan; новый дом не надёжен автоматически</td></tr>\n</tbody></table></div>\n<p>Год постройки в объявлении — это не дата разрешения. Попросите разрешение на строительство и разрешение на эксплуатацию (yapı kullanma izin belgesi, его называют iskan) или закажите проверку в архиве муниципалитета. Свидетельство о регистрации постройки (Yapı Kayıt Belgesi), выданное по строительной амнистии 2018 года, лишь узаконило самовольные работы и ничего не говорит о прочности конструкции.</p>\n<p>Дата разрешения говорит о том, какие правила действовали, но не о том, насколько их соблюдали. Регламент TBDY охватывает и проектирование новых зданий, и оценку и усиление существующих, поэтому именно по нему инженер должен проверять старый дом.</p>\n\n<h2>Официальные проверки по порядку — и чего каждая не покажет</h2>\n<p>Официальные проверки бесплатны или недороги, и все их нужно пройти до любого задатка. По состоянию на декабрь 2026 года ни одна из них не подтверждает сейсмостойкость: турецкие издания подчёркивают, что онлайн-запрос в e-Devlet не заменяет проверку прочности здания (<a href=\"https://www.milligazete.com.tr/e-devlet-bina-saglamlik-testi-2026-evim-depreme-dayanikli-mi-riskli-yapi-sorgulama-nasil-yapilir-ucretsiz-test-var-mi\" rel=\"noopener\">Milli Gazete, 8 октября 2026</a>).</p>\n<ol class=\"li-steps\">\n<li><strong>Получите свежую выписку из тапу.</strong> Собственник скачивает её в сервисе Tapu Bilgileri Sorgulama в e-Devlet, покупатель просит её у продавца. Здание, признанное опасным по закону № 6306, имеет в тапу отметку riskli yapı. Отсутствие отметки значит лишь, что официальное решение не зарегистрировано.</li>\n<li><strong>Спросите, проходил ли дом экспресс-обследование İBB.</strong> Hızlı Tarama бесплатна и доступна собственникам и арендаторам (<a href=\"https://www.turkiyegazetesi.com.tr/haberler/depremden-once-onlem-alin-binam-depreme-dayanikli-mi-ogrenmenin-yollari-1111012\" rel=\"noopener\">Türkiye Gazetesi, апрель 2025</a>). Инженеры проверяют бетон склерометром, вскрывают арматуру, чтобы оценить диаметр и коррозию, снимают план этажа, а затем программа рассчитывает «коэффициент сейсмической безопасности» (<a href=\"https://www.sozcu.com.tr/ibb-bina-tespiti-basvurusu-nasil-yapilir-ucretli-mi-wp7601956\" rel=\"noopener\">Sözcü</a>). Это предварительный скрининг, а не официальное решение.</li>\n<li><strong>Проверьте статус официальной оценки.</strong> Министерство окружающей среды, градостроительства и изменения климата ведёт на <a href=\"https://turkiye.gov.tr/cevre-ve-sehircilik-bakanligi?lang=en_US\" rel=\"noopener\">портале e-Devlet</a> сервис Riskli Yapı Tespiti, где отслеживаются заявки и решения. Сам сервис здание не анализирует.</li>\n<li><strong>Узнайте сейсмическую опасность участка.</strong> Интерактивная карта AFAD (tdth.afad.gov.tr) показывает ожидаемую силу сотрясений по адресу или координатам на основе карты 2018 года, которая учитывает не только разломы, но и грунт (<a href=\"https://www.bloomberght.com/deprem-riski-sorgulama-hizmeti-kullanima-acildi-2104572\" rel=\"noopener\">Bloomberg HT</a>). О самом здании она ничего не говорит.</li>\n<li><strong>Изучите досье в муниципалитете.</strong> Утверждённый проект, изыскания грунта (zemin etüdü), название компании надзора и разрешение на эксплуатацию хранятся в архиве районного муниципалитета. Если чего-то не хватает, это повод не спешить.</li>\n<li><strong>Осмотрите первый этаж.</strong> Магазины, убравшие стены или колонны, надстроенные этажи и застеклённые балконы меняют то, как здание несёт нагрузку. В <a href=\"https://www.yeniasir.com.tr/yasam/2026/10/08/binaniz-saglam-mi-e-devletteki-bu-detaya-bakin-o-kod-her-seyi-gosteriyor\" rel=\"noopener\">материале Yeni Asır от 8 октября 2026 года</a> срезанные колонны и самовольные пристройки названы среди первых пунктов проверки.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/earthquake-resistant-apartment-istanbul-checks-ru.jpg\" alt=\"Шесть проверок сейсмостойкости перед покупкой квартиры в Стамбуле: дата разрешения и нормы, отметка об опасном здании в тапу, экспресс-обследование İBB или отчёт о риске, опасность грунта по карте AFAD, инженер для старых или перестроенных домов, условный задаток и новый полис DASK\" loading=\"lazy\" width=\"1200\"></figure>\n\n<h2>Когда нужен инженер и что должно быть в отчёте</h2>\n<p>Заказывайте независимую инженерную оценку для любого дома с разрешением до 2001 года, для дома без полного досье или с перепланировками на первом этаже, а также если видны трещины, сырость или ржавая оголённая арматура. В обследованиях İBB 2020–2026 годов большинство опасных зданий были построены до 1999 года (Karar, 11 сентября 2026), так что возраст — самый сильный отдельный тревожный сигнал.</p>\n<p>Полезный отчёт оценивает всю конструкцию по действующему регламенту: прочность бетона по кернам, количество и состояние арматуры, конструктивную систему, грунт и перепланировки. Керны (karot) сами по себе показывают только прочность бетона и не определяют, как здание поведёт себя при землетрясении (Milli Gazete, 8 октября 2026).</p>\n<p>Официальная оценка «опасного здания» по закону № 6306 — другое дело. Собственники обращаются в учреждение с лицензией министерства, иногда достаточно заявления одного собственника, а платят собственники; фиксированной цены нет — она зависит от площади, этажности, конструктивной системы и числа проб. Решение об опасном здании запускает процедуру, описанную в нашем <a href=\"/blog/ru/urban-transformation-istanbul/\">гиде по городской трансформации в Стамбуле</a>: уведомления, сроки и возможное выселение. Поэтому многие продавцы не заказывают такую оценку во время продажи, а инженерному осмотру со стороны покупателя нужны письменное согласие собственника и доступ в здание.</p>\n\n<h2>Закрепите это в договоре: задаток, документы и DASK</h2>\n<p>Сделайте задаток условным. В предварительном договоре можно указать, что задаток возвращается, если нет разрешений на строительство или эксплуатацию, если обнаружится отметка «опасное здание» или незавершённая оценка, либо если согласованный инженерный отчёт покажет несоответствие действующему регламенту. Попросите продавца письменно перечислить известные ему изменения несущих конструкций. Такие пункты должен составлять юрист; этот текст — не юридическая консультация.</p>\n<p>Обязательная страховка от землетрясений (DASK) всё равно нужна, но это не проверка безопасности. Она покрывает конструкцию здания — фундамент, несущие стены, перекрытия, лестницы, крышу, — но не мебель и вещи: для них нужна отдельная страховка жилья (<a href=\"https://www.haberturk.com/deprem-sigortasi-neleri-kapsiyor-2853828-ekonomi\" rel=\"noopener\">Habertürk</a>). Максимальное покрытие DASK для жилья с 1 января 2026 года повышено до 2 095 462 лир и растёт ежемесячно (<a href=\"https://www.ntv.com.tr/turkiye/zorunlu-deprem-sigortasi-azami-teminat-tutari-yukseltildi-1705568\" rel=\"noopener\">«Анадолу» через NTV, 31 декабря 2025</a>). По правилу, опубликованному 21 августа 2026 года, полис продавца заканчивается в день регистрации сделки, и вы оформляете новый на своё имя (<a href=\"https://gazetevatan.com/gundem/daskta-yeni-donem-ev-alip-satacaklar-dikkat-kural-degisti-2399742\" rel=\"noopener\">Gazete Vatan</a>).</p>\n<p>Правила ВНЖ и гражданства здания тоже не проверяют. Маршрут ВНЖ за 200 000 долларов и гражданства за 400 000 долларов задают порог стоимости и пакет документов, поэтому квартира в старом доме может пройти по цене и всё равно требовать инженера. <a href=\"/blog/ru/turkish-citizenship-valuation-report/\">Отчёт об оценке для гражданства</a> подтверждает рыночную стоимость, а не надёжность конструкции. Если вы покупаете <a href=\"/blog/ru/off-plan-property-turkish-citizenship/\">новостройку под гражданство</a>, те же проверки касаются разрешений застройщика и компании надзора.</p>\n\n<h2>Чем поможет Land Istanbul</h2>\n<p>Land Istanbul — лицензированное агентство недвижимости в Бейликдюзю, работающее с 2001 года. Подбирая квартиры для иностранного покупателя, мы ещё до предложения цены запрашиваем у продавца даты разрешений, свежую выписку из тапу и документы экспресс-обследования или оценки риска, если они есть. Если дому нужен более внимательный взгляд, мы организуем доступ для независимого инженера, которого выберете вы, и вносим условия в предварительный договор. Мы не выдаём заключений о сейсмостойкости и не можем обещать, как поведёт себя здание при землетрясении; мы показываем документ за каждым ответом.</p>\n<p>Если квартира — ваш путь к ВНЖ или гражданству, начните с бесплатной <a href=\"/turkish-citizenship-eligibility/ru/\">проверки соответствия условиям</a>. А если у вас квартира в старом доме и вы выбираете между продажей и ожиданием городской трансформации, <a href=\"/free-property-valuation/ru/\">бесплатная оценка недвижимости</a> даст актуальную рыночную цифру для решения.</p>",
+   "faq": [
+    {
+     "q": "Как проверить, что дом в Стамбуле сейсмостойкий?",
+     "a": "Сложите несколько проверок: дату разрешения на строительство (действующие нормы применяются к разрешениям с 1 января 2019 года), свежую выписку из тапу (ищите отметку riskli yapı по закону № 6306), результат экспресс-обследования İBB, досье в муниципалитете и, для старых или перестроенных домов, заключение независимого инженера. Ни один онлайн-запрос не подтверждает сейсмостойкость."
+    },
+    {
+     "q": "Безопасны ли при землетрясении дома, построенные в Турции после 2000 года?",
+     "a": "Не автоматически. С закона № 4708 от 13 июля 2001 года стройку проверяют лицензированные компании надзора, а проекты с разрешением с 1 января 2019 года следуют регламенту TBDY 2018. Эти правила повышают планку, но не доказывают, что дом построен по ним, поэтому проверьте досье и поздние перепланировки."
+    },
+    {
+     "q": "Можно ли узнать сейсмический риск дома через e-Devlet?",
+     "a": "Частично. e-Devlet показывает собственнику выписку из тапу, включая отметку об опасном здании, а сервис министерства Riskli Yapı Tespiti отслеживает официальные оценки. Карта AFAD на tdth.afad.gov.tr показывает опасность грунта по адресу. Ни один из этих сервисов не проверяет прочность здания."
+    },
+    {
+     "q": "Бесплатно ли обследование İBB и может ли его заказать покупатель?",
+     "a": "Экспресс-обследование İBB (Hızlı Tarama) бесплатное, заявку подают собственники или арендаторы. Покупателю стоит спросить у продавца или управляющей компании, есть ли готовый результат, а если нет — письменно согласовать доступ для своего инженера."
+    },
+    {
+     "q": "Покрывает ли страховка DASK мебель и вещи?",
+     "a": "Нет. DASK покрывает конструкцию здания: фундамент, несущие стены, перекрытия, лестницы, крышу. Для имущества нужна отдельная страховка жилья. Максимальное покрытие DASK для жилья с 1 января 2026 года составляло 2 095 462 лиры и растёт ежемесячно."
+    },
+    {
+     "q": "В каких районах Стамбула сейсмический риск ниже?",
+     "a": "В августе 2024 года İBB заявила, что северные районы стоят на более прочных грунтах, а более опасным назвала южный пояс (Авджылар, Кючюкчекмедже, Бююкчекмедже, Эсеньюрт, Силиври). Но грунт — лишь часть ответа: возраст, проект и состояние дома нужно проверять в любом районе."
+    },
+    {
+     "q": "Влияет ли старый дом на получение ВНЖ или гражданства?",
+     "a": "Правила задают порог стоимости (200 000 долларов для ВНЖ по недвижимости в Стамбуле, 400 000 долларов для гражданства), а не проверку конструкции. Проверьте дом сами и до покупки выясните, не помешают ли вашим планам отметка об опасном здании или городская трансформация."
+    }
+   ]
+  }
+ },
+ "cover": {
+  "style": "seismic",
+  "palette": "slate"
+ },
+ "images": {
+  "en": "images/earthquake-resistant-apartment-istanbul-hero.jpg",
+  "ar": "images/earthquake-resistant-apartment-istanbul-hero.jpg",
+  "ru": "images/earthquake-resistant-apartment-istanbul-hero.jpg"
+ },
+ "og_images": {
+  "en": "images/earthquake-resistant-apartment-istanbul-og-en.jpg",
+  "ar": "images/earthquake-resistant-apartment-istanbul-og-ar.jpg",
+  "ru": "images/earthquake-resistant-apartment-istanbul-og-ru.jpg"
+ }
+}
