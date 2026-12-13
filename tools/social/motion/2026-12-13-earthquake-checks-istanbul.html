@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+/* hook */
+#hook{top:230px;text-align:center}
+#hook .k{font:900 58px 'Inter Display','Inter';letter-spacing:.02em;text-transform:uppercase;line-height:1.08;opacity:.95}
+#hook h1{font-family:'Anton';font-weight:400;font-size:230px;line-height:1;margin-top:10px;letter-spacing:.01em}
+#hook .s{font:700 38px 'Inter';opacity:.92;margin-top:8px;line-height:1.25}
+#waf{position:absolute;left:100px;width:880px;top:790px;background:#fff;color:#141414;border-radius:26px;padding:30px 40px 28px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#waf .top{display:flex;align-items:flex-end;gap:22px;height:150px}
+#waf .big{font-family:'Anton';font-size:150px;line-height:1;color:#c50000;white-space:nowrap}
+#waf .bl{font:900 38px 'Inter Display','Inter';line-height:1.1;padding-bottom:16px;text-transform:uppercase}
+#waf .ph{font:700 30px 'Inter';color:#8a857c;padding-bottom:20px}
+#sq{display:grid;grid-template-columns:repeat(20,32px);gap:6px;margin-top:22px}
+#sq i{display:block;width:32px;height:32px;border-radius:7px;background:#e8e3da}
+#waf .lg{display:flex;gap:26px;margin-top:22px;font:800 25px 'Inter';white-space:nowrap}
+#waf .lg span{display:flex;align-items:center;gap:10px}
+#waf .lg em{display:inline-block;width:26px;height:26px;border-radius:6px}
+#waf .nt{font:600 22px 'Inter';color:#8a857c;margin-top:14px}
+/* title */
+#ttl{top:540px;text-align:center}
+#ttl .k{font:900 76px 'Inter Display','Inter';letter-spacing:.03em;text-transform:uppercase;color:#ff6b61;line-height:1.1}
+#ttl h1{font-family:'Anton';font-weight:400;font-size:250px;line-height:1;text-transform:uppercase;margin-top:30px}
+#ttl .s{font:900 64px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;margin-top:24px}
+/* progress pills */
+#steps{position:absolute;left:64px;right:64px;top:210px;display:flex;gap:14px}
+#steps .st{flex:1;display:flex;align-items:center;gap:10px;padding:14px 14px;border-radius:999px;border:3px solid rgba(255,255,255,.25);font:800 23px 'Inter';letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap}
+#steps .st b{flex:0 0 40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:900 24px 'Inter';color:#fff}
+#steps .st.on{background:#d90a0a;border-color:#d90a0a;color:#fff}
+#steps .st.on b{background:#fff;color:#c50000}
+#steps .st.done{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.5)}
+/* fact scenes */
+.sc{position:absolute;left:0;right:0;top:390px;height:1220px;display:flex;flex-direction:column;align-items:center}
+.lbl{font:900 56px 'Inter Display','Inter';letter-spacing:.03em;text-transform:uppercase;text-align:center;line-height:1.1}
+.lbl small{display:block;font:700 32px 'Inter';letter-spacing:0;text-transform:none;opacity:.75;margin-top:12px}
+.card{background:#fbfaf7;color:#141414;border-radius:24px;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+.pill{font:900 40px 'Inter Display','Inter';border-radius:999px;padding:18px 36px;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.pW{background:#fff;color:#141414}
+.pR{background:#d90a0a;color:#fff}
+.stampW{position:absolute;padding:12px 28px;border:9px solid #fff;border-radius:16px;color:#fff;font:900 64px 'Inter Display','Inter';letter-spacing:.08em;background:#d90a0a;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+/* f1 permit + timeline */
+#prow{display:flex;gap:22px;margin-top:80px}
+#pOk b{color:#1d8a3a}
+#pNo{position:relative}
+#pNo .strike{position:absolute;left:22px;right:22px;top:50%;height:7px;margin-top:-3px;background:#d90a0a;border-radius:4px;transform-origin:0 50%}
+#tl{margin-top:90px;width:940px;padding:46px 50px 44px;transform:rotate(-1deg)}
+#tl .hd{font:900 38px 'Inter Display','Inter';letter-spacing:.06em;text-transform:uppercase;color:#8a857c;margin-bottom:40px}
+#axis{position:relative;height:320px;margin:0 40px}
+#axis .ln{position:absolute;left:0;right:0;top:160px;height:18px;border-radius:9px;background:#e3ded4}
+#axis .rd{position:absolute;top:160px;height:18px;border-radius:9px;background:linear-gradient(90deg,#ff3b30,#b8070f)}
+#axis .yr{position:absolute;top:215px;font:800 34px 'Inter';color:#8a857c;transform:translateX(-50%)}
+#axis .mk{position:absolute;top:141px;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:#fff;border:8px solid #9b968d}
+#mk19{border-color:#d90a0a!important}
+#axis .cap{position:absolute;top:0;transform:translateX(-50%);text-align:center;font:900 40px 'Inter Display','Inter';white-space:nowrap;line-height:1.15}
+#axis .cap span{display:block;font:700 28px 'Inter';color:#8a857c;margin-top:4px}
+#c19{color:#c50000}
+#tl .nt{font:600 31px 'Inter';color:#6f6a62;margin-top:8px;text-align:center;line-height:1.3}
+/* f2 deed */
+#deed{margin-top:90px;width:940px;padding:42px 48px 36px;transform:rotate(-1.5deg);position:relative}
+#deed .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px dashed #cfcac0;padding-bottom:18px;margin-bottom:10px}
+#deed .hd b{font:900 48px 'Inter Display','Inter';letter-spacing:.04em}
+#deed .hd span{font:700 24px 'Inter';color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+#deed .r{display:flex;justify-content:space-between;align-items:center;padding:30px 18px;border-radius:14px;font:700 40px 'Inter';white-space:nowrap}
+#deed .r span{color:#8a857c;font-weight:600}
+#deed .r b{font-weight:900}
+#rDec{position:relative;height:180px}
+#rDec .lab{color:#8a857c;font-weight:600}
+#rDec .lab small{display:block;font:700 22px 'Inter';text-transform:uppercase;letter-spacing:.1em;margin-top:4px}
+#noAnn{font:900 40px 'Inter Display','Inter';color:#141414}
+#risk{position:absolute;right:16px;top:22px;padding:12px 26px;border:8px solid #d90a0a;border-radius:14px;color:#d90a0a;font:900 42px 'Inter Display','Inter';letter-spacing:.06em;text-align:center;line-height:1.1;background:rgba(255,255,255,.85);white-space:nowrap}
+#risk small{display:block;font:800 24px 'Inter';letter-spacing:.12em}
+#exTag{position:absolute;right:30px;bottom:-54px;font:700 22px 'Inter';color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.12em}
+#notSafe{margin-top:130px;font-size:58px;padding:26px 54px;border:6px solid #fff}
+/* f3 scan */
+#bld{position:relative;width:540px;height:600px;margin-top:70px}
+#bld .body{position:absolute;inset:0;border:8px solid #fff;border-radius:10px;background:rgba(255,255,255,.06);display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(6,1fr);gap:16px;padding:24px}
+#bld .body i{display:block;background:rgba(255,255,255,.25);border-radius:6px}
+#beam{position:absolute;left:-30px;right:-30px;height:10px;background:#ff3b30;box-shadow:0 0 40px 12px rgba(255,59,48,.7);border-radius:5px}
+#free{left:50%;top:60px;font-size:80px}
+#res{display:flex;flex-direction:column;gap:26px;margin-top:80px;align-items:center}
+#res .pill{font-size:46px;padding:22px 44px}
+#rOk b{color:#1d8a3a}
+#rNo{position:relative}
+#rNo .strike{position:absolute;left:22px;right:22px;top:50%;height:7px;margin-top:-3px;background:#d90a0a;border-radius:4px;transform-origin:0 50%}
+/* f4 engineer */
+#cols{position:relative;width:760px;height:300px;margin-top:120px}
+#cols .slab{position:absolute;left:0;right:0;height:34px;background:#fff;border-radius:8px}
+#cols .col{position:absolute;bottom:34px;width:58px;height:232px;background:rgba(255,255,255,.85);border-radius:6px}
+#cut{position:absolute;bottom:110px;width:90px;height:70px;background:#0d0d10;border-top:7px dashed #ff3b30;border-bottom:7px dashed #ff3b30}
+#cutW{position:absolute;top:-78px;padding:8px 20px;border-radius:999px;background:#d90a0a;font:900 30px 'Inter Display','Inter';white-space:nowrap;transform-origin:50% 100%}
+#rep{margin-top:60px;width:900px;padding:34px 44px 28px;transform:rotate(1deg)}
+#rep .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px dashed #cfcac0;padding-bottom:14px;margin-bottom:6px}
+#rep .hd b{font:900 40px 'Inter Display','Inter';letter-spacing:.04em}
+#rep .hd span{font:700 22px 'Inter';color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+#rep .r{display:flex;align-items:center;gap:22px;padding:14px 6px;font:800 38px 'Inter';white-space:nowrap}
+#rep .r .bx{flex:0 0 48px;height:48px;border-radius:12px;border:5px solid #cfcac0;display:flex;align-items:center;justify-content:center;font:900 32px 'Inter';color:#fff}
+#rep .r .bx.on{background:#1d8a3a;border-color:#1d8a3a}
+#dep{margin-top:50px;font-size:46px}
+/* cta */
+#cta{top:560px;text-align:center;padding:0 70px}
+#cta .k{font:900 62px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+#cta h2{font-family:'Anton';font-weight:400;font-size:180px;line-height:1;text-transform:uppercase;margin-top:40px}
+#cta .em{display:inline-block;margin-top:60px;font-size:130px;line-height:1}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center;line-height:1.3}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Earthquake check · Istanbul</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Istanbul's municipality<br>checked</div><h1 id="n40">40,000</h1><div class="s">buildings, at residents' request</div></div>
+<div id="waf">
+  <div class="top"><div class="big" id="n188">18,800</div><div><div class="bl">high or very<br>high risk</div></div><div class="ph" id="ph">Each square = 400 buildings checked</div></div>
+  <div id="sq"></div>
+  <div class="lg"><span><em style="background:#ff6b61"></em>High 10,432</span><span><em style="background:#9e0610"></em>Very high 8,368</span><span><em style="background:#e8e3da"></em>Other</span></div>
+  <div class="nt">İBB rapid scans on request, Jul 2020 – Jul 2026 · not a random sample</div>
+</div>
+
+<div id="ttl" class="abs"><div class="k">Viewing a flat?</div><h1 id="ttlN">4 checks</h1><div class="s" id="ttlS">before you pay</div></div>
+
+<div id="steps">
+  <div class="st" id="p0"><b>1</b>Permit</div>
+  <div class="st" id="p1"><b>2</b>Deed</div>
+  <div class="st" id="p2"><b>3</b>Scan</div>
+  <div class="st" id="p3"><b>4</b>Engineer</div>
+</div>
+
+<div class="sc" id="f1">
+  <div class="lbl">Building permit date<small>Ask for the permit, not the listing's “year built”</small></div>
+  <div id="prow">
+    <div class="pill pW" id="pOk">📄 Permit date <b>✓</b></div>
+    <div class="pill pW" id="pNo">🏷️ Listing's year<div class="strike" id="pStrike"></div></div>
+  </div>
+  <div class="card" id="tl">
+    <div class="hd">Turkey's earthquake code</div>
+    <div id="axis">
+      <div class="ln"></div><div class="rd" id="rd"></div>
+      <div class="mk" style="left:25%"></div><div class="mk" id="mk19" style="left:70.6%"></div>
+      <div class="cap" style="left:25%">2007 regulation<span>previous code</span></div>
+      <div class="cap" id="c19" style="left:70.6%">1 Jan 2019<span>current code (TBDY 2018)</span></div>
+      <div class="yr" style="left:25%">2007</div><div class="yr" style="left:70.6%">2019</div><div class="yr" style="left:100%;transform:translateX(-100%)">today</div>
+    </div>
+    <div class="nt" id="tlNt">The permit date shows which rules applied,<br>not how well they were followed.</div>
+  </div>
+</div>
+
+<div class="sc" id="f2">
+  <div class="lbl">Fresh title deed extract<small>Look at the declarations section</small></div>
+  <div class="card" id="deed">
+    <div class="hd"><b>TITLE DEED EXTRACT</b><span>Tapu kaydı</span></div>
+    <div class="r"><span>Property</span><b>Flat, Istanbul</b></div>
+    <div class="r"><span>Owner</span><b>The seller</b></div>
+    <div class="r" id="rDec"><div class="lab">Declarations<small>beyanlar</small></div><div id="noAnn">No annotation</div>
+      <div id="risk">RISKY BUILDING<small>LAW NO. 6306</small></div></div>
+    <div id="exTag">Illustration</div>
+  </div>
+  <div class="pill pR" id="notSafe">No annotation ≠ safe</div>
+</div>
+
+<div class="sc" id="f3">
+  <div class="lbl">City rapid scan<small>İBB “Hızlı Tarama”, free on request</small></div>
+  <div id="bld"><div class="body" id="bBody"></div><div id="beam"></div><div class="stampW" id="free">FREE</div></div>
+  <div id="res">
+    <div class="pill pW" id="rOk">Screening <b>✓</b></div>
+    <div class="pill pW" id="rNo">Official risky-building decision<div class="strike" id="rStrike"></div></div>
+  </div>
+</div>
+
+<div class="sc" id="f4">
+  <div class="lbl">Older block or cut columns?<small>Most risky buildings in İBB's scans<br>were built before 1999</small></div>
+  <div id="cols">
+    <div class="slab" style="top:0"></div><div class="slab" style="bottom:0"></div>
+    <div class="col" style="left:40px"></div><div class="col" style="left:250px"></div><div class="col" id="colX" style="left:460px"></div><div class="col" style="left:662px"></div>
+    <div id="cut" style="left:444px"></div>
+    <div id="cutW" style="left:378px">✂ cut column</div>
+  </div>
+  <div class="card" id="rep">
+    <div class="hd"><b>ENGINEER'S REPORT</b><span>independent</span></div>
+    <div class="r"><div class="bx" id="b1">✓</div>Concrete and rebar</div>
+    <div class="r"><div class="bx" id="b2">✓</div>Load-bearing system</div>
+    <div class="r"><div class="bx" id="b3">✓</div>Later alterations</div>
+  </div>
+  <div class="pill pR" id="dep">🔒 Deposit tied to the report</div>
+</div>
+
+<div id="cta" class="abs"><div class="k">Buying in<br>Istanbul?</div><h2>Message us<br>for details</h2><div class="em">📩</div></div>
+
+<div id="cap"></div>
+<div id="src"></div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+function pop(el,a,extra=''){const p=eb(lin(t0,a,a+.4)); el.style.opacity=lin(t0,a,a+.12); el.style.transform=`scale(${.6+.4*p}) ${extra}`;}
+let t0=0;
+// waffle: 100 squares (20 x 5), each = 400 of the 40,000 buildings checked; 26 high (10,432), 21 very high (8,368)
+(function(){const s=$('sq'); for(let i=0;i<100;i++){const e=document.createElement('i'); s.appendChild(e);} })();
+(function(){const b=$('bBody'); for(let i=0;i<24;i++){b.appendChild(document.createElement('i'));} })();
+const SQ=[...document.querySelectorAll('#sq i')];
+const SRCH='Source: İBB rapid-scan data reported by Karar, 11 Sep 2026: about 40,000 buildings checked at residents\' request, Jul 2020 – Jul 2026; 10,432 high risk, 8,368 very high risk';
+const SRC1='Source: Turkish Building Earthquake Regulation, Official Gazette 18 Mar 2018 No. 30364, in force 1 Jan 2019 (Art. 5); it replaced the 2007 regulation (Art. 4)';
+const SRC2='Source: Milli Gazete, 8 Oct 2026; AA via Milliyet Uzmanpara, 13 Aug 2026 (risky-building decisions under Law No. 6306 are noted on the title deed)';
+const SRC3='Source: İBB building scan is free and a pre-assessment, not a Law No. 6306 decision (Cumhuriyet, Feb 2023; Sözcü, 24 Feb 2023)';
+const SRC4='Source: Karar, 11 Sep 2026 (most risky buildings built before 1999); Milli Gazete, 8 Oct 2026 · general information, not legal or engineering advice';
+// fact start times (voice "One", "Two", "Three", "Four") and CTA ("Buying")
+const F=[9.26,14.72,21.2,26.39], CTA=31.85, END_HOOK=6.76;
+function render(t){
+  t0=t;
+  // backgrounds: red hook, dark facts, red CTA
+  $('bgRed').style.opacity = t<9 ? 1-lin(t,END_HOOK,END_HOOK+.35) : lin(t,CTA-.05,CTA+.35);
+  // hook: 40,000 counts up and is complete before the voice finishes saying it (1.30-2.22)
+  const hin=eo(lin(t,0,.4)), hout=lin(t,END_HOOK,END_HOOK+.35);
+  vis($('hook'),hin*(1-hout),(1-hin)*60-hout*80,1);
+  const c40=eo(lin(t,.5,1.4)); $('n40').textContent=(Math.round(40*c40)*1000).toLocaleString('en-US');
+  const wf=$('waf'); const wi=eb(lin(t,.25,.75)); wf.style.opacity=lin(t,.25,.45)*(1-hout); wf.style.transform=`translateY(${(1-wi)*200-hout*60}px)`;
+  // 18,800 counts while said (3.70-4.82); squares: high 3.8-5.2, very high at "very high" 5.65-6.5
+  const c188=eo(lin(t,3.7,4.6)); $('n188').textContent=(Math.round(188*c188)*100).toLocaleString('en-US');
+  $('n188').style.opacity=lin(t,3.6,3.75); $('n188').parentNode.querySelector('.bl').style.opacity=lin(t,5.1,5.3);
+  $('ph').style.display = t<3.6 ? 'block':'none'; $('n188').style.display = t<3.6 ? 'none':'block'; $('n188').parentNode.querySelector('.bl').parentNode.style.display = t<3.6 ? 'none':'block';
+  const nh=Math.round(26*lin(t,3.8,5.1)), nv=Math.round(21*lin(t,5.65,6.45));
+  SQ.forEach((e,i)=>{ e.style.background = i<nh ? '#ff6b61' : (i>=26&&i<26+nv ? '#9e0610' : '#e8e3da'); });
+  // title
+  const ti=eo(lin(t,6.85,7.25)), to=lin(t,8.95,9.25); vis($('ttl'),ti*(1-to),(1-ti)*80-to*60,.92+.08*ti);
+  $('ttlN').style.opacity=lin(t,7.75,7.9); $('ttlN').style.transform=`scale(${.6+.4*eb(lin(t,7.75,8.1))})`;
+  $('ttlS').style.opacity=lin(t,8.2,8.4);
+  // progress pills
+  const si=eo(lin(t,F[0]-.1,F[0]+.3)), so=lin(t,CTA-.35,CTA); $('steps').style.opacity=si*(1-so); $('steps').style.transform=`translateY(${(1-si)*-40}px)`;
+  for(let i=0;i<4;i++){const a=F[i], b=F[i+1]||CTA; $('p'+i).className='st'+(t>=a&&t<b?' on':(t>=b?' done':''));}
+  // scenes
+  const win=(el,a,b)=>{const i=eo(lin(t,a,a+.4)),o=lin(t,b-.3,b);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*90-o*50}px)`;};
+  win($('f1'),F[0],F[1]); win($('f2'),F[1],F[2]); win($('f3'),F[2],F[3]); win($('f4'),F[3],CTA);
+  // f1: "permit date" 10.0-10.56 -> pill ok; "not the listing's year" 10.65-11.67 -> strike; timeline 11.76; red segment reaches 2019 at "January 2019" (13.24-13.61)
+  pop($('pOk'),9.95); pop($('pNo'),10.65); $('pStrike').style.transform=`scaleX(${eo(lin(t,11.0,11.4))})`;
+  const tl=$('tl'); const tli=eo(lin(t,11.3,11.7)); tl.style.opacity=lin(t,11.3,11.45); tl.style.transform=`translateY(${(1-tli)*80}px) rotate(-1deg)`;
+  const rd=eo(lin(t,12.6,13.5)); $('rd').style.left='70.6%'; $('rd').style.right=(29.4*(1-rd))+'%'; $('rd').style.opacity=rd>0?1:0;
+  $('c19').style.opacity=lin(t,13.2,13.35); $('c19').style.transform=`translateX(-50%) scale(${.7+.3*eb(lin(t,13.2,13.55))})`;
+  $('mk19').style.transform=`scale(${.6+.4*eb(lin(t,13.2,13.55))})`;
+  $('tlNt').style.opacity=lin(t,13.9,14.15);
+  // f2: deed; stamp at "annotated" (17.78); lifts off at "no annotation" (18.98-19.9); pill at "doesn't mean safe" (19.9)
+  const st=lin(t,17.75,17.97), so2=lin(t,18.95,19.35);
+  $('risk').style.opacity= st>0 ? 1-so2 : 0; $('risk').style.transform=`rotate(-6deg) scale(${st>0?2-eo(st):0}) translateY(${-so2*60}px)`;
+  $('noAnn').style.opacity= t<17.75 ? .25 : lin(t,19.2,19.4);
+  $('noAnn').style.color = t>=19.2 ? '#141414' : '#8a857c';
+  $('rDec').style.background = t>=19.2 ? 'rgba(217,10,10,.08)' : 'transparent';
+  $('exTag').style.opacity=lin(t,17.75,17.95)*(1-lin(t,19.3,19.6));
+  pop($('notSafe'),19.9);
+  // f3: scan beam sweeps 21.7-24.0; FREE stamp at "free" (22.59); screening ✓ (24.44), official decision struck (25.19-25.6)
+  const bm=lin(t,21.7,24.0); $('beam').style.top=(-5+610*((bm*2)%1))+'px'; $('beam').style.opacity= (bm>0&&bm<1)?1:0;
+  const fr=lin(t,22.55,22.77); $('free').style.opacity=fr>0?1:0; $('free').style.transform=`translateX(-50%) rotate(-8deg) scale(${fr>0?2-eo(fr):0})`;
+  pop($('rOk'),24.4); pop($('rNo'),25.0); $('rStrike').style.transform=`scaleX(${eo(lin(t,25.55,25.95))})`;
+  // f4: cut column at "cut columns" (27.59); report at "hire an independent engineer" (28.5); ticks; deposit at "tie your deposit" (30.0)
+  const cut=lin(t,27.55,27.8); $('cut').style.opacity=cut>0?1:0; $('colX').style.background= t>=27.55 ? '#ff6b61' : 'rgba(255,255,255,.85)';
+  const cw=eb(lin(t,27.7,28.05)); $('cutW').style.opacity=lin(t,27.7,27.82); $('cutW').style.transform=`scale(${.5+.5*cw})`;
+  const rp=eo(lin(t,28.45,28.85)); $('rep').style.opacity=lin(t,28.45,28.6); $('rep').style.transform=`translateY(${(1-rp)*80}px) rotate(1deg)`;
+  $('b1').className='bx'+(t>=29.0?' on':''); $('b2').className='bx'+(t>=29.35?' on':''); $('b3').className='bx'+(t>=29.7?' on':'');
+  pop($('dep'),30.0);
+  // cta
+  const cti2=eo(lin(t,CTA+.05,CTA+.5)); vis($('cta'),cti2,(1-cti2)*80,1);
+  $('cta').querySelector('.em').style.transform=`scale(${1+.08*Math.sin(Math.max(0,t-33.2)*5)*lin(t,33.2,33.5)})`;
+  // source line
+  const sr=$('src');
+  if(t<END_HOOK+.35){sr.textContent=SRCH;sr.style.opacity=.8*lin(t,.3,.6)*(1-lin(t,END_HOOK,END_HOOK+.3));}
+  else if(t>=F[0]&&t<F[1]){sr.textContent=SRC1;sr.style.opacity=.65*lin(t,F[0],F[0]+.3)*(1-lin(t,F[1]-.3,F[1]));}
+  else if(t>=F[1]&&t<F[2]){sr.textContent=SRC2;sr.style.opacity=.65*lin(t,F[1],F[1]+.3)*(1-lin(t,F[2]-.3,F[2]));}
+  else if(t>=F[2]&&t<F[3]){sr.textContent=SRC3;sr.style.opacity=.65*lin(t,F[2],F[2]+.3)*(1-lin(t,F[3]-.3,F[3]));}
+  else if(t>=F[3]&&t<CTA){sr.textContent=SRC4;sr.style.opacity=.65*lin(t,F[3],F[3]+.3)*(1-lin(t,CTA-.3,CTA));}
+  else sr.style.opacity=0;
+  // captions
+  let gi=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi=i;break;}}
+  const cap=$('cap');
+  if(gi<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.fontSize = CAP.groups[gi].map(k=>CAP.words[k].t).join(' ').length>22 ? '54px' : '64px';
+  cap.style.top = (t>=CTA)? '1560px' : (t<END_HOOK+.1 ? '1500px' : (t<F[0] ? '1560px':'1630px'));
+}
+window.render=render; render(0);
+</script></body></html>

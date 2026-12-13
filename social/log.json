@@ -396,5 +396,24 @@
    "youtube": "6b1d0036eb81417f37f8b5d4",
    "buffer_asset": "6b1d00159cca016117125fd7"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "earthquake-checks-istanbul",
+  "pillar": "Sun smart buyer",
+  "format": "motion video (HyperFrames style)",
+  "topic": "Before you buy a flat in Istanbul, 4 earthquake checks: İBB checked about 40,000 buildings at residents' request (Jul 2020 – Jul 2026), 10,432 high risk + 8,368 very high risk = 18,800, most built before 1999 (İBB data via Karar, 11 Sep 2026; not a random sample); 1) building permit date, current Turkish Building Earthquake Regulation in force since 1 Jan 2019 (RG 18 Mar 2018 No. 30364 mükerrer, Art. 5; replaced the 6 Mar 2007 regulation, Art. 4); 2) fresh title deed extract, risky-building decisions under Law No. 6306 are noted in the declarations (beyanlar) section, no annotation ≠ safe, e-Devlet check is not a soundness test (AA via Milliyet Uzmanpara 13 Aug 2026; Milli Gazete 8 Oct 2026); 3) İBB rapid scan (Hızlı Tarama) is free and a pre-assessment, not a Law 6306 decision (Cumhuriyet 19/24 Feb 2023; Sözcü 24 Feb 2023; Türkiye Gazetesi 24 Apr 2025); 4) older block or cut columns: independent engineer, deposit conditional on the report (karot alone does not determine earthquake performance, Milli Gazete 8 Oct 2026).",
+  "hook": "Istanbul's municipality checked 40,000 buildings at residents' request; 18,800 came out high or very high risk",
+  "sources": [
+   "https://www.karar.com/guncel-haberler/korkutan-rapor-2071182",
+   "https://www.aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/turkiye-bina-deprem-yonetmeligi/",
+   "https://www.milligazete.com.tr/e-devlet-bina-saglamlik-testi-2026-evim-depreme-dayanikli-mi-riskli-yapi-sorgulama-nasil-yapilir-ucretsiz-test-var-mi",
+   "https://uzmanpara.milliyet.com.tr/uzmanpara/riskli-yapi-karari-nasil-veriliyor-iste-7-adimli-surec-7640598",
+   "https://www.cumhuriyet.com.tr/turkiye/ibb-bina-tespiti-projesi-nedir-nasil-basvuru-yapilir-ibb-bina-tespiti-ucretsiz-mi-hizli-tarama-nedir-2053228",
+   "https://www.sozcu.com.tr/ibb-bina-tespiti-basvurusu-nasil-yapilir-ucretli-mi-wp7601956"
+  ],
+  "page_url": "https://landistanbul.com/blog/earthquake-resistant-apartment-istanbul/",
+  "media": "media/earthquake-checks-istanbul-video.mp4",
+  "status": "rendered (35.3 s, voice Speko google-tts gemini-3.8-flash-lite-tts, word timings Speko transcribe); link check ok; scheduling pending"
  }
 ]
