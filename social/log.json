@@ -414,6 +414,17 @@
   ],
   "page_url": "https://landistanbul.com/blog/earthquake-resistant-apartment-istanbul/",
   "media": "media/earthquake-checks-istanbul-video.mp4",
-  "status": "rendered (35.3 s, voice Speko google-tts gemini-3.8-flash-lite-tts, word timings Speko transcribe); link check ok; scheduling pending"
+  "status": "scheduled (all three confirmed with get_post): Instagram + TikTok 12:00 Istanbul (09:00 UTC); YouTube 12:30, because the previous YouTube Short was sent 12 Dec 09:15:18 UTC and 12:15 today would be 18 s short of 24 h. 35.3 s motion video, voice: Speko google-tts (gemini-3.8-flash-lite-tts), word timings from Speko transcribe; deployed and confirmed on server (media/earthquake-checks-istanbul-video.mp4, 5,127,941 bytes, same as local); link check ok; no failed Buffer posts in the last 2 days. Recent-news check found no new rule in the last 14 days that beat the Sunday pillar (the 18 Nov 2026 residence-permit regulation was already covered 25 Nov). The Resmî Gazete page itself could not be fetched (robots unreachable); the regulation's dates rest on the regulation text hosted at aile.gov.tr. The İBB-scan 'free' status rests on 2023 reports (Cumhuriyet, Sözcü) and Türkiye Gazetesi, 24 Apr 2025.",
+  "scheduled_for": {
+   "instagram": "2026-12-13T12:00:00+03:00",
+   "tiktok": "2026-12-13T12:00:00+03:00",
+   "youtube": "2026-12-13T12:30:00+03:00"
+  },
+  "posts": {
+   "instagram": "6b1e51082efac0defc03de1b",
+   "tiktok": "6b1e51094e5641fbccac02c1",
+   "youtube": "6b1e510a576400542863c34c",
+   "buffer_asset": "6b1e50f1f11c6c145ecf2bb9"
+  }
  }
 ]
