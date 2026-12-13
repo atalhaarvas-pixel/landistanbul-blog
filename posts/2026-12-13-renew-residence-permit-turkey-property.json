@@ -1,0 +1,304 @@
+{
+  "group": "renew-residence-permit-turkey-property",
+  "segment": "citizenship",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "sources": [
+    {
+      "title": "Law No. 6458 on Foreigners and International Protection, consolidated text (Lexpera, last amended 16 May 2025): Art. 24 extensions (60-day window, stay until decision, new permit starts at old expiry), Art. 31(1)(b) property owners, 31(2) up to two years, 31(5) investor permits up to five years, 31(6) property type and value set by the Ministry (Law No. 7533), Art. 33(1)(c) more than 120 days abroad in the last year, Art. 42 long-term residence after eight years",
+      "url": "https://www.lexpera.com.tr/mevzuat/kanunlar/yabancilar-ve-uluslararasi-koruma-kanunu-6458"
+    },
+    {
+      "title": "Implementing Regulation of Law No. 6458 (Resmî Gazete 17 March 2016, Lexpera): Art. 21 extension window and free application document, Art. 22(13)–(14) health insurance for the requested period, Art. 28(3) property must be a residence used as one and family co-owners, Art. 29(1)(c) exceptions to the 120-day rule",
+      "url": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/yabancilar-ve-uluslararasi-koruma-kanununun-uygulanmasina-iliskin-yonetmelik"
+    },
+    {
+      "title": "Göç İdaresi e-ikamet: documents required for a short-term residence permit (property owners; for extensions an address registration document is enough; insurance must cover the requested period)",
+      "url": "https://e-ikamet.goc.gov.tr/Ikamet/BasvuruIstenenBelgeler/BasvuruFormuIstenenBelgeler?tur=0"
+    },
+    {
+      "title": "Göç İdaresi e-ikamet: explanations of the application documents (real-estate owners must show the home still belongs to them; extension files by registered mail or courier within five business days)",
+      "url": "https://e-ikamet.goc.gov.tr/Ikamet/IstenenBelgeler/BasvuruFormuBelgelerIliskinAciklamalar"
+    },
+    {
+      "title": "Batın Yılmaz Hukuk (9 September 2026, updated 12 December 2026): property-based residence permit 2026 — USD 200,000 at the acquisition date from 16 October 2023, USD 75,000/50,000 from 26 April 2022, renting out, family members, sale, long-term residence",
+      "url": "https://batinyilmaz.av.tr/tasinmaz-ikamet-izni/"
+    },
+    {
+      "title": "Mertcan Turan Hukuk (4 October 2026): short-term residence by property — USD 200,000 and the acquisition date in Göç İdaresi's document list; title continuation record for extensions; valuation report for inherited or gifted homes",
+      "url": "https://mertcanturan.av.tr/icerik/tapu-amacli-kisa-donem-ikamet-200000-usd/"
+    },
+    {
+      "title": "FFK Partner Hukuk (20 August 2026): residence permit extension — the 60-day rule, no extension after expiry, decision period",
+      "url": "https://www.ffkpartnerhukuk.com.tr/ikamet-izni-uzatma-basvurusu-en-erken-ne-zaman-yapilabilir-60-gun-kurali-2026-guncel-rehber/"
+    },
+    {
+      "title": "SettleIn Türkiye (13 July 2026): Turkish residence permit rules in 2026, confirmed vs reported — USD 200,000 from 16 October 2023, USD 75,000/50,000 for purchases from 26 April 2022",
+      "url": "https://www.settle-in-turkey.com/blog/turkish-residence-permit-changes-2026"
+    },
+    {
+      "title": "Cumhuriyet (30 October 2023): residence permit threshold for home buyers raised to USD 200,000 from 16 October 2023, judged on the title deed price",
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/yabanciya-konut-satisinda-bir-sinirlama-daha-2135461"
+    }
+  ],
+  "infographics": [
+    {
+      "name": "steps",
+      "type": "steps",
+      "title": {
+        "en": "Renewing a property-based residence permit",
+        "ar": "خطوات تجديد الإقامة العقارية",
+        "ru": "Шаги продления ВНЖ по недвижимости"
+      },
+      "items": {
+        "en": [
+          [
+            "Check your dates",
+            "60-day window and days abroad (max 120)"
+          ],
+          [
+            "Health insurance",
+            "Covers the whole period requested"
+          ],
+          [
+            "Address registration",
+            "Current yerleşim yeri belgesi"
+          ],
+          [
+            "Title record",
+            "Shows the home is still yours"
+          ],
+          [
+            "Apply on e-ikamet",
+            "Choose extension, pay the fees"
+          ],
+          [
+            "Send the file",
+            "Registered mail or courier, 5 business days"
+          ],
+          [
+            "Keep the receipt",
+            "Stay legally until the decision"
+          ]
+        ],
+        "ar": [
+          [
+            "راجع تواريخك",
+            "مهلة الـ60 يوماً وأيام السفر (120 حداً أقصى)"
+          ],
+          [
+            "التأمين الصحي",
+            "يغطي كامل المدة المطلوبة"
+          ],
+          [
+            "تسجيل العنوان",
+            "yerleşim yeri belgesi حديثة"
+          ],
+          [
+            "قيد الطابو",
+            "يثبت أن المسكن ما زال ملكك"
+          ],
+          [
+            "التقديم عبر e-ikamet",
+            "اختر التمديد وادفع الرسوم"
+          ],
+          [
+            "إرسال الملف",
+            "بريد مسجَّل أو شحن خلال 5 أيام عمل"
+          ],
+          [
+            "احتفظ بالإيصال",
+            "إقامة نظامية حتى صدور القرار"
+          ]
+        ],
+        "ru": [
+          [
+            "Проверьте даты",
+            "Окно 60 дней и дни за границей (не более 120)"
+          ],
+          [
+            "Медстраховка",
+            "Покрывает весь запрашиваемый срок"
+          ],
+          [
+            "Регистрация адреса",
+            "Свежая yerleşim yeri belgesi"
+          ],
+          [
+            "Выписка из тапу",
+            "Жильё всё ещё ваше"
+          ],
+          [
+            "Подача в e-ikamet",
+            "Выберите продление, оплатите сборы"
+          ],
+          [
+            "Отправка пакета",
+            "Заказным письмом или курьером за 5 раб. дней"
+          ],
+          [
+            "Сохраните квитанцию",
+            "Законное пребывание до решения"
+          ]
+        ]
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "slug": "renew-residence-permit-turkey-property",
+      "title": "Renewing a Turkish Residence Permit as a Property Owner (2026): Timing, the 120-Day Rule and the $200,000 Question",
+      "seo_title": "Renew a Turkish Residence Permit as a Property Owner (2026)",
+      "og_title": "Renewing a Turkish Residence Permit Through Property: 2026 Rules",
+      "description": "Renew a Turkish residence permit as a property owner: the 60-day window, the 120-days-abroad rule, the $200,000 test, documents, family and selling (2026).",
+      "excerpt": "A property-based residence permit in Turkey is renewed online in the last 60 days before it expires, but ownership alone does not carry it. Here is what Göç İdaresi checks again at renewal in 2026, why time abroad and renting out sink more renewals than the property value, and what to do before you sell.",
+      "image_alt": "Illustration of a lived-in Istanbul living room at dusk: a blue sofa with red, yellow and cream cushions, a floor lamp and a plant in front of a wide window looking out on mosques, towers and the Bosphorus bridge, for a guide to renewing a residence permit as a property owner",
+      "keywords": [
+        "renew residence permit Turkey property",
+        "Turkey residence permit renewal property owner",
+        "tapu residence permit renewal",
+        "120 day rule Turkey residence permit",
+        "e-ikamet extension application"
+      ],
+      "body_html": "<h2>Renewing a residence permit in Turkey as a property owner: the short answer (December 2026)</h2>\n<p>A residence permit based on owning a home in Turkey is a short-term permit under Article 31(1)(b) of Law No. 6458, and you <strong>renew it as a property owner</strong> online on Göç İdaresi's e-ikamet system, in the last 60 days before it expires and in every case before the expiry date. As of December 2026 the directorate checks again that you still own the home, that you live in it rather than letting it, that you spent no more than 120 days abroad in the past year, and that your health insurance and registered address cover the new period.</p>\n<p>The property value is the one test that does not move. According to Istanbul law firms reading Göç İdaresi's document list in 2026, the value is measured at the date you acquired the home, and an extension needs proof that the home is still in your name, not a new valuation report. If you are weighing a renewal against an upgrade to citizenship or a sale, our <a href=\"/turkish-citizenship-eligibility/\">residence and citizenship eligibility check</a> shows in two minutes which route fits your budget.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Checked at renewal</th><th>The rule</th><th>Where it comes from</th></tr></thead>\n<tbody>\n<tr><td>Timing</td><td>Apply in the last 60 days, before the permit expires</td><td>Law No. 6458, Art. 24(2)</td></tr>\n<tr><td>Ownership</td><td>The home is still registered in your name</td><td>e-ikamet document guide, real-estate owners</td></tr>\n<tr><td>Use</td><td>The property is a residence and is used as one</td><td>Implementing Regulation, Art. 28(3)</td></tr>\n<tr><td>Time abroad</td><td>No more than 120 days outside Turkey in total in the last year (health, education and official duty excepted)</td><td>Law No. 6458, Art. 33(1)(c); Regulation, Art. 29(1)(c)</td></tr>\n<tr><td>Health insurance</td><td>Valid for the whole period you request</td><td>Regulation, Art. 22(13)</td></tr>\n<tr><td>Address</td><td>A current address registration document (<em>yerleşim yeri belgesi</em>)</td><td>e-ikamet document list</td></tr>\n<tr><td>Value</td><td>Judged at the acquisition date: USD 200,000 for homes acquired from 16 October 2023</td><td>Göç İdaresi document list, as quoted by Istanbul law firms</td></tr>\n</tbody>\n</table></div>\n\n<h2>When to apply: the 60-day window and what happens while you wait</h2>\n<p>Turkey's Law on Foreigners and International Protection (No. 6458 of 2013) opens the renewal window 60 days before a residence permit expires and requires the application to reach the governorate before the expiry date (Article 24(2)). Applying early costs nothing: under Article 24(3), the renewed permit starts on the day the old one ends, not on the day you applied.</p>\n<p>When the online application is filed you receive an application document (<em>müracaat belgesi</em>). Article 24(2) of the law and Article 21(9) of the Implementing Regulation say this document lets you stay in Turkey until a decision is made, even after the old card has expired, and that the document itself carries no fee. Istanbul lawyers put the decision period at up to 90 days once the file is complete (FFK Partner Hukuk, August 2026).</p>\n<p>Missing the deadline is the expensive mistake. A permit that has already expired cannot be extended, according to the same firm's reading of Göç İdaresi guidance, so you would have to start a new application, and an overstay can bring fines and entry bans. Put a reminder in your calendar about 70 days before the expiry date, which leaves time to renew your health insurance first.</p>\n<!--CTA-->\n\n<h2>The 120-day rule: time abroad can end a property-based permit</h2>\n<p>Article 33(1)(c) of Law No. 6458, as in force in December 2026, says a short-term residence permit is not granted, is cancelled, or is not extended if the holder spent more than 120 days in total outside Turkey during the last year. The Implementing Regulation (Article 29(1)(c)) leaves out time abroad for compulsory public service, official duty, education or health reasons.</p>\n<p>This rule hits property owners harder than most permit holders, because many foreign owners use an Istanbul or coastal apartment for only part of the year. Owning a home is the reason for the permit, not an exemption from the rule: the 120 days are counted in the same way. The rule covers every short-term permit, including the new investor permit, so changing the permit type does not avoid it.</p>\n<p>Before you renew, count your days outside Turkey over the 12 months before the application from your passport stamps or travel records. If part of that time was for medical treatment or study, keep the hospital or school documents with your file.</p>\n<p>If you only spend a few weeks a year in Turkey, a residence permit may be the wrong tool. Check whether your passport lets you visit without a visa; your title deed stays valid whether or not you hold a permit.</p>\n\n<h2>Does the $200,000 rule apply when you renew?</h2>\n<p>For a home acquired on or after 16 October 2023, Göç İdaresi requires a value of at least USD 200,000, converted into lira, on the date you acquired it; the rule is applied through its e-ikamet document list rather than a published regulation (Batın Yılmaz Hukuk, updated 12 December 2026; Mertcan Turan Hukuk, 4 October 2026). Since Law No. 7533 of November 2024, the law itself leaves the type and value of a qualifying property to the Interior Ministry (Article 31(6)).</p>\n<p>Because the value is fixed at the acquisition date, the threshold in force when you bought is the one that counts, not today's market price and not the threshold on your renewal date. For an extension, the same firms list a current record showing the home is still yours (<em>tapu devam belgesi</em>); a fresh valuation report is mentioned only for homes received by inheritance or as a gift.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Home acquired</th><th>Minimum value at the acquisition date</th></tr></thead>\n<tbody>\n<tr><td>Before 26 April 2022</td><td>No published minimum</td></tr>\n<tr><td>26 April 2022 to 15 October 2023</td><td>USD 75,000 in metropolitan provinces such as Istanbul; USD 50,000 elsewhere</td></tr>\n<tr><td>From 16 October 2023</td><td>USD 200,000 in every province</td></tr>\n</tbody>\n</table></div>\n<p>The 2022–2023 figures and dates are those reported by Batın Yılmaz Hukuk and SettleIn Türkiye (July 2026); Cumhuriyet reported the October 2023 change at the time. We found no official text that says how a renewal treats an older purchase, so if you bought between 2022 and 2023, or have since added or removed a co-owner, ask the provincial migration directorate or a lawyer before you file.</p>\n\n<h2>Documents and steps for a property-based renewal</h2>\n<p>A property owner's renewal file is shorter than a first application. As of December 2026, Göç İdaresi's document list says that for extensions an address registration document is enough to prove your address, and that health insurance must cover the whole period you ask for; its document guide adds that real-estate owners must show the home still belongs to them.</p>\n<ol class=\"li-steps\">\n<li><strong>Check your dates.</strong> Note the expiry date, the start of the 60-day window and your days outside Turkey in the last 12 months.</li>\n<li><strong>Renew your health insurance.</strong> The policy must cover the period you request; for a permit of a year or more, a one-year private policy renewed each year, unless you are covered by Turkey's general health insurance (Regulation, Art. 22(13)–(14)).</li>\n<li><strong>Update your address registration.</strong> Make sure the population office has your current address and get a recent <em>yerleşim yeri belgesi</em>.</li>\n<li><strong>Get a current title record.</strong> A land registry or Web Tapu record showing the home is still in your name.</li>\n<li><strong>Apply on e-ikamet.</strong> Choose an extension, fill in the form and pay the permit and card fees the system shows; the permit fee depends on your nationality and the length requested.</li>\n<li><strong>Send or hand in the file.</strong> The e-ikamet guidance says extension files go by registered mail or courier within five business days of the online application; if your form gives an appointment instead, follow the form.</li>\n<li><strong>Keep the application document.</strong> Carry it with your passport until the new card arrives.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/renew-residence-permit-turkey-property-steps-en.jpg\" alt=\"Seven steps to renew a property-based residence permit in Turkey: check dates and days abroad, renew health insurance, update the address registration, get a current title record, apply on e-ikamet and pay fees, send the file within five business days, keep the application document\" loading=\"lazy\" width=\"1200\"></figure>\n<p>If your home is in one of the Istanbul neighbourhoods that were closed to new permits between 2022 and June 2026, renewals at an existing address were generally treated differently from first applications; our guide to <a href=\"/blog/closed-areas-residence-permit-istanbul/\">closed areas for residence permits in Istanbul</a> explains what is known.</p>\n\n<h2>Family members, renting out and selling: what can break a renewal</h2>\n<p>Three changes can end a property-based renewal: who is on the title deed, how the home is used and whether you still own it. The Implementing Regulation (Article 28(3)) requires the property to be a residence and to be used as one, and Article 33(1)(a)–(b) of Law No. 6458 ends a permit when its conditions lapse or it is used for another purpose.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Situation</th><th>Effect on the permit</th><th>What to do</th></tr></thead>\n<tbody>\n<tr><td>Spouse or child is a co-owner on the title deed</td><td>Can renew on the property in their own right (Regulation, Art. 28(3))</td><td>Each co-owner files their own renewal</td></tr>\n<tr><td>Spouse or child is not on the title deed</td><td>The home counts only as proof of financial means</td><td>Renew on another basis, usually a family residence permit linked to the owner</td></tr>\n<tr><td>The home is let to a tenant</td><td>Conflicts with \"used as a residence\"; risk of refusal or cancellation</td><td>Do not base a renewal on a let property; take advice before letting</td></tr>\n<tr><td>The home is sold</td><td>The basis of the permit ends (Law No. 6458, Art. 33(1)(a))</td><td>Apply for the right permit type before completion</td></tr>\n</tbody>\n</table></div>\n<p>Letting is where owners take the most risk. One Istanbul law firm describes a 2026 case in which a permit was cancelled and an entry-ban code added on an allegation that the owner had let the flat; the administrative court annulled both for lack of evidence (Batın Yılmaz Hukuk). The safer course is not to rely on a let home for your permit at all.</p>\n<p>If you plan to sell, settle your next status first, then set the completion date. Our guide to <a href=\"/blog/sell-property-in-turkey-as-a-foreigner/\">selling property in Turkey as a foreigner</a> covers the steps; start with a <a href=\"/free-property-valuation/\">free property valuation</a> and check what you would owe in the <a href=\"/tax-calculator/\">capital gains tax calculator</a>.</p>\n\n<h2>After several renewals: long-term residence, citizenship or the investor permit</h2>\n<p>Article 42 of Law No. 6458 lets a foreigner who has lived in Turkey for at least eight years without interruption on residence permits apply for a long-term (indefinite) residence permit, with the Interior Ministry's approval. Time on a property-based short-term permit is generally counted (Batın Yılmaz Hukuk), which makes on-time renewals and the 120-day rule matter even more.</p>\n<p>A property permit never turns into citizenship by itself. Citizenship by investment is a separate route that needs qualifying property worth at least USD 400,000 held for three years, or USD 500,000 in deposits or funds; our guide to <a href=\"/blog/turkish-citizenship-by-investment-2026/\">Turkish citizenship by investment</a> explains it step by step.</p>\n<p>Owners who want longer permits without buying more property can compare the investor residence permit created by Presidential Decision No. 11994 (18 November 2026): USD 150,000 in deposits, bonds, fund units or a private pension for a three-year permit, or USD 200,000 for five years. Law No. 6458 allows investor permits of up to five years at a time (Article 31(5)), against up to two years for other short-term permits (Article 31(2)). Our <a href=\"/blog/turkey-residence-permit-150000-investor-2026/\">comparison of the $150,000 investor permit and property residence</a> sets the routes side by side.</p>\n\n<h2>How Land Istanbul helps property owners with renewals</h2>\n<p>We are a licensed Istanbul estate agency, not a law firm. For foreign owners we prepare the property side of a renewal: a current title record, a check that the title, address and building number match, and, when an owner wants to move up to citizenship or a five-year permit, homes and figures checked against the official thresholds. Refusals, family cases and changes of permit type go to the lawyers we work with. We never promise a permit: the decision belongs to Göç İdaresi.</p>\n<p>Start with the <a href=\"/turkish-citizenship-eligibility/\">eligibility check</a> to see which route fits your budget and family. If renewing no longer fits your plans, ask for a <a href=\"/free-property-valuation/\">free valuation</a> before you set a price.</p>\n",
+      "faq": [
+        {
+          "q": "How early can I renew my residence permit in Turkey?",
+          "a": "From 60 days before your current permit expires, and in every case before the expiry date (Law No. 6458, Article 24(2)). Applying early loses nothing, because the renewed permit starts on the day the old one ends."
+        },
+        {
+          "q": "Do I need a $200,000 property to renew my Turkish residence permit?",
+          "a": "The value is judged at the date you acquired the home: at least USD 200,000 for homes acquired from 16 October 2023, USD 75,000 in Istanbul for 26 April 2022 to 15 October 2023, and no published minimum before that, according to Istanbul law firms reading Göç İdaresi's document list. For an extension they list a current title record, not a new valuation. Confirm with the directorate if you bought in 2022–2023."
+        },
+        {
+          "q": "Can I renew my property residence permit if I live abroad for most of the year?",
+          "a": "Usually not. Article 33(1)(c) of Law No. 6458 bars the renewal of a short-term permit when the holder spent more than 120 days in total outside Turkey in the last year. Time abroad for health, education or official duty is excluded under Regulation Article 29(1)(c)."
+        },
+        {
+          "q": "Can I rent out my apartment and keep my residence permit?",
+          "a": "Not safely. The Implementing Regulation requires a property-based permit to rest on a home used as a residence, and the law ends a permit used for another purpose. Letting the home you renew on risks refusal or cancellation; take legal advice before you let it."
+        },
+        {
+          "q": "What happens to my residence permit if I sell my property in Turkey?",
+          "a": "The basis of the permit ends when the home is no longer yours, and Article 33(1)(a) of Law No. 6458 allows the permit to be cancelled or not extended. Apply for another permit type, such as a family or investor permit, before the sale completes."
+        },
+        {
+          "q": "Can my spouse and children renew on my title deed?",
+          "a": "Only family members who co-own the home can renew on the property in their own right (Regulation Article 28(3)). For a spouse or child who is not on the title deed, the home counts only as proof of means, so they usually renew on a family residence permit."
+        },
+        {
+          "q": "What if my residence permit has already expired?",
+          "a": "An expired permit cannot be extended; you would need a new application or to leave Turkey, and an overstay can lead to fines and entry bans. Take legal advice at once if this has happened."
+        }
+      ]
+    },
+    "ar": {
+      "slug": "renew-residence-permit-turkey-property",
+      "title": "تجديد الإقامة العقارية في تركيا لمالكي العقارات (2026): المواعيد وقاعدة الـ120 يوماً وسؤال الـ200 ألف دولار",
+      "seo_title": "تجديد الإقامة العقارية في تركيا 2026: الشروط والمواعيد",
+      "og_title": "تجديد الإقامة العقارية في تركيا: قواعد 2026 لمالكي العقارات",
+      "description": "تجديد الإقامة العقارية في تركيا 2026: مهلة الـ60 يوماً، قاعدة الـ120 يوماً خارج تركيا، شرط 200 ألف دولار، الأوراق، أفراد العائلة، وماذا يحدث عند البيع.",
+      "excerpt": "تُجدَّد الإقامة العقارية في تركيا إلكترونياً خلال الستين يوماً الأخيرة قبل انتهائها، لكن امتلاك الشقة وحده لا يكفي. نشرح ما تعيد إدارة الهجرة فحصه عند التجديد في 2026، ولماذا يُسقط السفر الطويل وتأجير الشقة طلبات أكثر مما تُسقطها قيمة العقار، وما الذي ينبغي فعله قبل البيع.",
+      "image_alt": "رسم توضيحي لغرفة معيشة مسكونة في إسطنبول عند الغروب: أريكة زرقاء بوسائد حمراء وصفراء وكريمية، ومصباح أرضي ونبتة أمام نافذة واسعة تطل على المساجد والأبراج وجسر البوسفور، لدليل تجديد الإقامة العقارية في تركيا",
+      "keywords": [
+        "تجديد الإقامة العقارية في تركيا",
+        "تجديد إقامة الطابو",
+        "شروط تجديد الإقامة السياحية العقارية",
+        "قاعدة 120 يوم خارج تركيا الإقامة",
+        "تمديد الإقامة عبر e-ikamet"
+      ],
+      "body_html": "<h2>تجديد الإقامة العقارية في تركيا: الجواب المختصر (ديسمبر 2026)</h2>\n<p>الإقامة المبنية على تملّك مسكن في تركيا هي إقامة قصيرة الأمد وفق المادة 31(1)(b) من القانون رقم 6458، ويتم <strong>تجديد الإقامة العقارية في تركيا</strong> إلكترونياً عبر نظام e-ikamet التابع لرئاسة إدارة الهجرة (<em>Göç İdaresi</em>)، خلال الستين يوماً الأخيرة قبل انتهاء الإقامة، وفي كل الأحوال قبل تاريخ انتهائها. وحتى ديسمبر 2026 تعيد الإدارة عند التجديد التحقق من أنك ما زلت تملك المسكن، وأنك تسكنه ولا تؤجّره، وأنك لم تقضِ أكثر من 120 يوماً خارج تركيا خلال السنة الماضية، وأن التأمين الصحي والعنوان المسجَّل يغطيان المدة الجديدة.</p>\n<p>أما قيمة العقار فهي الشرط الوحيد الذي لا يتغيّر. فبحسب مكاتب محاماة في إسطنبول قرأت قائمة وثائق إدارة الهجرة في 2026، تُقاس القيمة بتاريخ تملّكك للمسكن، ويكفي في التجديد إثبات أن المسكن ما زال باسمك، من دون تقرير تقييم جديد. وإن كنت تقارن بين التجديد والانتقال إلى الجنسية أو بيع العقار، فإن <a href=\"/turkish-citizenship-eligibility/ar/\">فحص الأهلية للإقامة والجنسية</a> يبيّن لك خلال دقيقتين أي مسار يناسب ميزانيتك.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>ما يُفحص عند التجديد</th><th>القاعدة</th><th>المصدر</th></tr></thead>\n<tbody>\n<tr><td>التوقيت</td><td>التقديم خلال آخر 60 يوماً وقبل انتهاء الإقامة</td><td>القانون 6458، المادة 24(2)</td></tr>\n<tr><td>الملكية</td><td>المسكن ما زال مسجّلاً باسمك</td><td>دليل وثائق e-ikamet، بند مالكي العقارات</td></tr>\n<tr><td>الاستخدام</td><td>العقار مسكن ويُستخدم للسكن فعلاً</td><td>اللائحة التنفيذية، المادة 28(3)</td></tr>\n<tr><td>البقاء خارج تركيا</td><td>ألا يتجاوز مجموع الأيام خارج تركيا 120 يوماً في السنة الأخيرة (باستثناء العلاج والدراسة والمهام الرسمية)</td><td>القانون 6458، المادة 33(1)(c)؛ اللائحة، المادة 29(1)(c)</td></tr>\n<tr><td>التأمين الصحي</td><td>ساري المفعول طوال المدة المطلوبة</td><td>اللائحة، المادة 22(13)</td></tr>\n<tr><td>العنوان</td><td>وثيقة تسجيل عنوان حديثة (<em>yerleşim yeri belgesi</em>)</td><td>قائمة وثائق e-ikamet</td></tr>\n<tr><td>القيمة</td><td>تُقاس بتاريخ التملّك: 200 ألف دولار للمساكن المملوكة منذ 16 أكتوبر 2023</td><td>قائمة وثائق إدارة الهجرة كما تنقلها مكاتب محاماة في إسطنبول</td></tr>\n</tbody>\n</table></div>\n\n<h2>متى تقدّم طلب التجديد: مهلة الستين يوماً وما يحدث أثناء الانتظار</h2>\n<p>يفتح قانون الأجانب والحماية الدولية التركي (رقم 6458 لعام 2013) باب تجديد الإقامة قبل انتهائها بستين يوماً، ويشترط وصول الطلب إلى الولاية قبل تاريخ الانتهاء (المادة 24(2)). ولا تخسر شيئاً إن قدّمت مبكراً، إذ تنص المادة 24(3) على أن الإقامة المجدَّدة تبدأ من يوم انتهاء الإقامة السابقة، لا من يوم تقديم الطلب.</p>\n<p>بعد تقديم الطلب إلكترونياً تحصل على وثيقة طلب (<em>müracaat belgesi</em>). وبحسب المادة 24(2) من القانون والمادة 21(9) من اللائحة التنفيذية، تتيح لك هذه الوثيقة البقاء في تركيا حتى صدور القرار، حتى لو انتهت صلاحية بطاقتك القديمة، كما أنها لا تخضع لأي رسوم. ويقدّر محامون في إسطنبول مدة البتّ في الطلب بما يصل إلى 90 يوماً بعد اكتمال الملف (مكتب FFK Partner Hukuk، أغسطس 2026).</p>\n<p>تفويت الموعد هو الخطأ المكلف. فالإقامة التي انتهت لا يمكن تمديدها بحسب قراءة المكتب نفسه لتعليمات إدارة الهجرة، وستضطر إلى تقديم طلب جديد، وقد يؤدي تجاوز مدة البقاء إلى غرامات وقرارات منع دخول. ضع تذكيراً في تقويمك قبل تاريخ الانتهاء بنحو 70 يوماً، ليبقى لديك وقت لتجديد التأمين الصحي أولاً.</p>\n<!--CTA-->\n\n<h2>قاعدة الـ120 يوماً: السفر الطويل قد يُنهي الإقامة العقارية</h2>\n<p>تنص المادة 33(1)(c) من القانون رقم 6458، بصيغتها السارية في ديسمبر 2026، على أن الإقامة قصيرة الأمد لا تُمنح أو تُلغى أو لا تُجدَّد إذا قضى صاحبها أكثر من 120 يوماً في المجموع خارج تركيا خلال السنة الأخيرة. وتستثني اللائحة التنفيذية (المادة 29(1)(c)) الأيام التي تُقضى في الخارج بسبب الخدمة العامة الإلزامية أو مهمة رسمية أو الدراسة أو العلاج.</p>\n<p>هذه القاعدة تمسّ مالكي العقارات أكثر من غيرهم، لأن كثيراً من الملاك الأجانب يستخدمون شققهم في إسطنبول أو على الساحل جزءاً من السنة فقط. فامتلاك المسكن هو سبب منح الإقامة، وليس إعفاءً من هذه القاعدة، وتُحسب الأيام الـ120 بالطريقة نفسها. كما تشمل القاعدة جميع الإقامات قصيرة الأمد، ومنها إقامة المستثمر الجديدة، فتغيير نوع الإقامة لا يُعفيك منها.</p>\n<p>قبل التجديد، احسب أيام وجودك خارج تركيا خلال الأشهر الاثني عشر السابقة للطلب من أختام جواز السفر أو سجلات سفرك. وإن كان جزء من هذه المدة للعلاج أو الدراسة، فأرفق وثائق المستشفى أو المدرسة بملفك.</p>\n<p>وإن كنت لا تقضي في تركيا سوى أسابيع قليلة في السنة، فقد لا تكون الإقامة هي الخيار المناسب لك. تحقّق مما إذا كان جواز سفرك يسمح لك بالزيارة دون تأشيرة، علماً بأن سند الطابو يبقى صحيحاً سواء كانت لديك إقامة أم لا.</p>\n\n<h2>هل يُطبَّق شرط الـ200 ألف دولار عند التجديد؟</h2>\n<p>بالنسبة إلى المساكن المملوكة في 16 أكتوبر 2023 أو بعده، تشترط إدارة الهجرة ألا تقل قيمة المسكن بتاريخ تملّكه عن 200 ألف دولار أمريكي محسوبة بالليرة التركية، ويُطبَّق هذا الشرط من خلال قائمة وثائق e-ikamet لا من خلال لائحة منشورة (مكتب Batın Yılmaz Hukuk، تحديث 12 ديسمبر 2026؛ مكتب Mertcan Turan Hukuk، 4 أكتوبر 2026). ومنذ القانون رقم 7533 المؤرخ في نوفمبر 2024، أصبح القانون نفسه يترك تحديد نوع العقار المؤهِّل وقيمته لوزارة الداخلية (المادة 31(6)).</p>\n<p>ولأن القيمة تُحدَّد بتاريخ التملّك، فإن الحدّ الذي كان سارياً يوم الشراء هو المعتبَر، لا سعر السوق اليوم ولا الحدّ الساري يوم التجديد. وفي طلب التمديد تذكر هذه المكاتب وثيقة حديثة تثبت أن المسكن ما زال باسمك (<em>tapu devam belgesi</em>)، أما تقرير التقييم الجديد فلا يُذكر إلا للمساكن المكتسبة بالإرث أو الهبة.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>تاريخ تملّك المسكن</th><th>الحدّ الأدنى للقيمة بتاريخ التملّك</th></tr></thead>\n<tbody>\n<tr><td>قبل 26 أبريل 2022</td><td>لا يوجد حدّ أدنى منشور</td></tr>\n<tr><td>من 26 أبريل 2022 إلى 15 أكتوبر 2023</td><td>75 ألف دولار في الولايات الكبرى مثل إسطنبول، و50 ألف دولار في غيرها</td></tr>\n<tr><td>منذ 16 أكتوبر 2023</td><td>200 ألف دولار في جميع الولايات</td></tr>\n</tbody>\n</table></div>\n<p>أرقام وتواريخ 2022–2023 هي ما نقله مكتب Batın Yılmaz Hukuk وموقع SettleIn Türkiye (يوليو 2026)، وقد نشرت صحيفة Cumhuriyet خبر تغيير أكتوبر 2023 في حينه. ولم نجد نصاً رسمياً يوضح كيف يُعامَل الشراء القديم عند التجديد، لذا إن كنت قد اشتريت بين 2022 و2023، أو أضفت شريكاً في الملكية أو أخرجته منذ ذلك الحين، فاسأل مديرية الهجرة في الولاية أو محامياً قبل تقديم الطلب.</p>\n\n<h2>الأوراق والخطوات لتجديد الإقامة العقارية</h2>\n<p>ملف التجديد لمالك العقار أقصر من ملف الطلب الأول. فقائمة وثائق إدارة الهجرة، كما هي في ديسمبر 2026، تنص على أن وثيقة تسجيل العنوان تكفي لإثبات العنوان في طلبات التمديد، وأن التأمين الصحي يجب أن يغطي كامل المدة المطلوبة، ويضيف دليل الوثائق أن على مالك العقار إثبات أن المسكن ما زال ملكه.</p>\n<ol class=\"li-steps\">\n<li><strong>راجع تواريخك.</strong> سجّل تاريخ انتهاء الإقامة وبداية مهلة الستين يوماً وعدد أيامك خارج تركيا في آخر 12 شهراً.</li>\n<li><strong>جدّد التأمين الصحي.</strong> يجب أن تغطي الوثيقة المدة التي تطلبها؛ وللإقامة لمدة سنة أو أكثر تُطلب وثيقة خاصة لسنة واحدة تُجدَّد سنوياً، إلا إذا كنت مشمولاً بالتأمين الصحي العام في تركيا (اللائحة، المادة 22(13)–(14)).</li>\n<li><strong>حدّث تسجيل عنوانك.</strong> تأكد من أن دائرة النفوس مسجِّلة لعنوانك الحالي، واحصل على <em>yerleşim yeri belgesi</em> حديثة.</li>\n<li><strong>احصل على قيد طابو حديث.</strong> مستخرج من السجل العقاري أو من Web Tapu يُظهر أن المسكن ما زال باسمك.</li>\n<li><strong>قدّم الطلب عبر e-ikamet.</strong> اختر التمديد واملأ النموذج وادفع رسوم الإقامة والبطاقة التي يعرضها النظام؛ وتختلف رسوم الإقامة بحسب جنسيتك والمدة المطلوبة.</li>\n<li><strong>أرسل الملف أو سلّمه.</strong> تنص تعليمات e-ikamet على إرسال ملفات التمديد بالبريد المسجَّل أو شركة شحن خلال خمسة أيام عمل من تقديم الطلب إلكترونياً؛ وإن حدّد لك النموذج موعداً بدلاً من ذلك فالتزم بالنموذج.</li>\n<li><strong>احتفظ بوثيقة الطلب.</strong> احملها مع جواز سفرك حتى تصلك البطاقة الجديدة.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/renew-residence-permit-turkey-property-steps-ar.jpg\" alt=\"سبع خطوات لتجديد الإقامة العقارية في تركيا: مراجعة التواريخ وأيام السفر، تجديد التأمين الصحي، تحديث تسجيل العنوان، قيد طابو حديث، التقديم عبر e-ikamet ودفع الرسوم، إرسال الملف خلال خمسة أيام عمل، الاحتفاظ بوثيقة الطلب\" loading=\"lazy\" width=\"1200\"></figure>\n<p>وإن كان مسكنك في أحد أحياء إسطنبول التي أُغلقت أمام الإقامات الجديدة بين 2022 ويونيو 2026، فقد عوملت طلبات التجديد على العنوان القائم عموماً بشكل مختلف عن الطلبات الأولى؛ ويشرح دليلنا عن <a href=\"/blog/ar/closed-areas-residence-permit-istanbul/\">المناطق المغلقة أمام الإقامة في إسطنبول</a> ما هو معروف حتى الآن.</p>\n\n<h2>أفراد العائلة والتأجير والبيع: ما الذي قد يُسقط التجديد</h2>\n<p>ثلاثة تغييرات قد تُسقط تجديد الإقامة العقارية: من هو المسجَّل في سند الطابو، وكيف يُستخدم المسكن، وهل ما زلت تملكه. فاللائحة التنفيذية (المادة 28(3)) تشترط أن يكون العقار مسكناً وأن يُستخدم للسكن، والمادة 33(1)(a)–(b) من القانون رقم 6458 تُنهي الإقامة إذا زالت شروطها أو استُخدمت لغير غرضها.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>الحالة</th><th>الأثر على الإقامة</th><th>ما العمل</th></tr></thead>\n<tbody>\n<tr><td>الزوج أو الابن شريك في سند الطابو</td><td>يمكنه التجديد على العقار بصفته مالكاً (اللائحة، المادة 28(3))</td><td>يقدّم كل شريك طلب تجديده الخاص</td></tr>\n<tr><td>الزوج أو الابن غير مسجَّل في الطابو</td><td>يُعتدّ بالمسكن فقط لإثبات القدرة المالية</td><td>التجديد على أساس آخر، غالباً الإقامة العائلية المرتبطة بالمالك</td></tr>\n<tr><td>المسكن مؤجَّر لمستأجر</td><td>يتعارض مع شرط «الاستخدام للسكن»؛ وخطر الرفض أو الإلغاء</td><td>لا تبنِ التجديد على مسكن مؤجَّر، واستشر قبل التأجير</td></tr>\n<tr><td>بيع المسكن</td><td>يزول أساس الإقامة (القانون 6458، المادة 33(1)(a))</td><td>قدّم طلب نوع الإقامة المناسب قبل إتمام البيع</td></tr>\n</tbody>\n</table></div>\n<p>التأجير هو أكبر مخاطرة يقع فيها الملاك. إذ يصف مكتب محاماة في إسطنبول قضية في 2026 أُلغيت فيها إقامة مالك وأُضيف إلى سجله رمز منع دخول بدعوى أنه أجّر شقته، ثم ألغت المحكمة الإدارية القرارين لغياب الدليل (مكتب Batın Yılmaz Hukuk). والأسلم ألا تعتمد في إقامتك على مسكن مؤجَّر أصلاً.</p>\n<p>وإن كنت تنوي البيع، فحدّد وضع إقامتك التالي أولاً ثم اختر موعد إتمام البيع. يشرح دليلنا عن <a href=\"/blog/ar/sell-property-in-turkey-as-a-foreigner/\">بيع العقار في تركيا للأجانب</a> الخطوات كاملة؛ ابدأ بـ<a href=\"/free-property-valuation/ar/\">تقييم مجاني لعقارك</a>، واحسب ما قد يترتب عليك عبر <a href=\"/tax-calculator/ar/\">حاسبة ضريبة الأرباح الرأسمالية</a>.</p>\n\n<h2>بعد عدة تجديدات: الإقامة طويلة الأمد أو الجنسية أو إقامة المستثمر</h2>\n<p>تسمح المادة 42 من القانون رقم 6458 للأجنبي الذي أقام في تركيا ثماني سنوات على الأقل دون انقطاع بإقامات نظامية بأن يطلب إقامة طويلة الأمد (غير محددة المدة) بموافقة وزارة الداخلية. وتُحتسب المدة التي تقضيها بإقامة عقارية قصيرة الأمد عموماً (مكتب Batın Yılmaz Hukuk)، وهذا ما يجعل التجديد في موعده واحترام قاعدة الـ120 يوماً أكثر أهمية.</p>\n<p>الإقامة العقارية لا تتحول إلى جنسية من تلقاء نفسها. فالجنسية عن طريق الاستثمار مسار مستقل يتطلب عقاراً مؤهِّلاً لا تقل قيمته عن 400 ألف دولار مع الاحتفاظ به ثلاث سنوات، أو 500 ألف دولار ودائع أو صناديق؛ ويشرح دليلنا عن <a href=\"/blog/ar/turkish-citizenship-by-investment-2026/\">الجنسية التركية عن طريق الاستثمار</a> هذا المسار خطوة بخطوة.</p>\n<p>ويمكن للملاك الراغبين في إقامة أطول دون شراء عقار إضافي أن يدرسوا إقامة المستثمر التي أنشأها القرار الرئاسي رقم 11994 (18 نوفمبر 2026): 150 ألف دولار في ودائع أو سندات أو وحدات صناديق أو نظام تقاعد خاص لإقامة ثلاث سنوات، أو 200 ألف دولار لخمس سنوات. ويسمح القانون رقم 6458 بمنح إقامة المستثمر لمدة تصل إلى خمس سنوات في كل مرة (المادة 31(5))، مقابل سنتين كحد أقصى لسائر الإقامات قصيرة الأمد (المادة 31(2)). وتضع <a href=\"/blog/ar/turkey-residence-permit-150000-investor-2026/\">مقارنتنا بين إقامة المستثمر بـ150 ألف دولار والإقامة العقارية</a> المسارين جنباً إلى جنب.</p>\n\n<h2>كيف تساعد Land Istanbul مالكي العقارات في التجديد</h2>\n<p>نحن وكالة عقارية مرخّصة في إسطنبول، ولسنا مكتب محاماة. نجهّز للملاك الأجانب الجانب العقاري من التجديد: قيد طابو حديث، والتحقق من تطابق سند الطابو والعنوان ورقم المبنى، وحين يرغب المالك في الانتقال إلى الجنسية أو إلى إقامة الخمس سنوات، نعرض مساكن وأرقاماً مدقَّقة وفق الحدود الرسمية. أما حالات الرفض وملفات العائلة وتغيير نوع الإقامة فيتولاها المحامون الذين نعمل معهم. ولا نعد بأي إقامة: فالقرار لإدارة الهجرة.</p>\n<p>ابدأ بـ<a href=\"/turkish-citizenship-eligibility/ar/\">فحص الأهلية</a> لترى أي مسار يناسب ميزانيتك وعائلتك. وإن لم يعد التجديد مناسباً لخططك، فاطلب <a href=\"/free-property-valuation/ar/\">تقييماً مجانياً</a> قبل أن تحدد السعر.</p>\n",
+      "faq": [
+        {
+          "q": "متى يمكنني تجديد الإقامة العقارية في تركيا؟",
+          "a": "اعتباراً من 60 يوماً قبل انتهاء إقامتك الحالية، وفي كل الأحوال قبل تاريخ الانتهاء (القانون 6458، المادة 24(2)). ولا تخسر شيئاً بالتقديم المبكر، لأن الإقامة المجدَّدة تبدأ من يوم انتهاء الإقامة السابقة."
+        },
+        {
+          "q": "هل أحتاج إلى عقار بقيمة 200 ألف دولار لتجديد إقامتي؟",
+          "a": "تُقاس القيمة بتاريخ تملّكك للمسكن: 200 ألف دولار على الأقل للمساكن المملوكة منذ 16 أكتوبر 2023، و75 ألف دولار في إسطنبول بين 26 أبريل 2022 و15 أكتوبر 2023، ولا حدّ أدنى منشوراً قبل ذلك، بحسب مكاتب محاماة في إسطنبول تقرأ قائمة وثائق إدارة الهجرة. وفي التمديد تُطلب وثيقة طابو حديثة لا تقييم جديد. تأكد من المديرية إن كنت اشتريت في 2022–2023."
+        },
+        {
+          "q": "هل يمكنني تجديد الإقامة العقارية إذا كنت أعيش معظم السنة خارج تركيا؟",
+          "a": "غالباً لا. فالمادة 33(1)(c) من القانون 6458 تمنع تجديد الإقامة قصيرة الأمد إذا قضى صاحبها أكثر من 120 يوماً في المجموع خارج تركيا خلال السنة الأخيرة. ولا تُحتسب أيام العلاج أو الدراسة أو المهام الرسمية بحسب المادة 29(1)(c) من اللائحة."
+        },
+        {
+          "q": "هل يمكنني تأجير شقتي والاحتفاظ بالإقامة؟",
+          "a": "ليس بأمان. فاللائحة التنفيذية تشترط أن تقوم الإقامة العقارية على مسكن يُستخدم للسكن، والقانون يُنهي الإقامة المستخدمة لغير غرضها. وتأجير المسكن الذي تجدّد عليه إقامتك يعرّضك للرفض أو الإلغاء، فاستشر محامياً قبل التأجير."
+        },
+        {
+          "q": "ماذا يحدث لإقامتي إذا بعت عقاري في تركيا؟",
+          "a": "يزول أساس الإقامة حين لا يعود المسكن ملكك، وتسمح المادة 33(1)(a) من القانون 6458 بإلغاء الإقامة أو عدم تجديدها. قدّم طلب نوع إقامة آخر، مثل الإقامة العائلية أو إقامة المستثمر، قبل إتمام البيع."
+        },
+        {
+          "q": "هل يمكن لزوجتي وأولادي التجديد على سند الطابو الخاص بي؟",
+          "a": "فقط أفراد العائلة الشركاء في ملكية المسكن يمكنهم التجديد على العقار بصفتهم مالكين (المادة 28(3) من اللائحة). أما الزوج أو الابن غير المسجَّل في الطابو فيُعتدّ بالمسكن لإثبات قدرته المالية فقط، لذا يجدّد عادةً بإقامة عائلية."
+        },
+        {
+          "q": "ماذا لو انتهت إقامتي قبل أن أقدّم طلب التجديد؟",
+          "a": "لا يمكن تمديد إقامة منتهية؛ ستحتاج إلى طلب جديد أو إلى مغادرة تركيا، وقد يؤدي تجاوز مدة البقاء إلى غرامات وقرارات منع دخول. استشر محامياً فوراً إن حدث ذلك."
+        }
+      ]
+    },
+    "ru": {
+      "slug": "renew-residence-permit-turkey-property",
+      "title": "Продление ВНЖ в Турции по недвижимости (2026): сроки, правило 120 дней и вопрос о $200 000",
+      "seo_title": "Продление ВНЖ в Турции по недвижимости в 2026 году",
+      "og_title": "Продление ВНЖ в Турции по недвижимости: правила 2026 года",
+      "description": "Продление ВНЖ в Турции по недвижимости в 2026: окно 60 дней, правило 120 дней за границей, порог $200 000, документы, семья и что будет при продаже жилья.",
+      "excerpt": "ВНЖ по недвижимости в Турции продлевают онлайн в последние 60 дней перед окончанием срока, но одного права собственности для этого мало. Рассказываем, что миграционная служба проверяет заново при продлении в 2026 году, почему отказы чаще связаны с долгими отъездами и сдачей квартиры, чем со стоимостью жилья, и что сделать до продажи.",
+      "image_alt": "Иллюстрация жилой гостиной в Стамбуле на закате: синий диван с красной, жёлтой и кремовой подушками, торшер и растение перед широким окном с видом на мечети, башни и мост через Босфор — к гиду о продлении ВНЖ в Турции по недвижимости",
+      "keywords": [
+        "продление ВНЖ в Турции по недвижимости",
+        "продление ВНЖ по тапу",
+        "правило 120 дней ВНЖ Турция",
+        "продление икамета через e-ikamet",
+        "ВНЖ Турция 200000 долларов продление"
+      ],
+      "body_html": "<h2>Продление ВНЖ в Турции по недвижимости: короткий ответ (декабрь 2026)</h2>\n<p>ВНЖ на основании владения жильём в Турции — это краткосрочный вид на жительство по статье 31(1)(b) закона № 6458. <strong>Продление ВНЖ в Турции по недвижимости</strong> оформляют онлайн в системе e-ikamet миграционной службы (<em>Göç İdaresi</em>) в последние 60 дней перед окончанием срока и в любом случае до даты окончания. По состоянию на декабрь 2026 года при продлении заново проверяют, что жильё по-прежнему ваше, что вы в нём живёте, а не сдаёте его, что за последний год вы провели за пределами Турции не больше 120 дней и что медицинская страховка и зарегистрированный адрес покрывают новый срок.</p>\n<p>Стоимость жилья — единственное условие, которое не меняется. По данным стамбульских юридических фирм, разбиравших перечень документов миграционной службы в 2026 году, её оценивают на дату приобретения, а для продления нужен документ о том, что жильё всё ещё оформлено на вас, а не новый отчёт об оценке. Если вы выбираете между продлением, переходом к гражданству и продажей, наша <a href=\"/turkish-citizenship-eligibility/ru/\">проверка права на ВНЖ и гражданство</a> за две минуты покажет, какой путь подходит вашему бюджету.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Что проверяют при продлении</th><th>Правило</th><th>Источник</th></tr></thead>\n<tbody>\n<tr><td>Сроки</td><td>Подать заявление в последние 60 дней и до окончания ВНЖ</td><td>Закон № 6458, ст. 24(2)</td></tr>\n<tr><td>Собственность</td><td>Жильё по-прежнему зарегистрировано на вас</td><td>Пояснения к документам e-ikamet, раздел для владельцев недвижимости</td></tr>\n<tr><td>Использование</td><td>Объект — жильё и используется для проживания</td><td>Регламент к закону, ст. 28(3)</td></tr>\n<tr><td>Время за границей</td><td>Не более 120 дней вне Турции в сумме за последний год (кроме лечения, учёбы и служебных поездок)</td><td>Закон № 6458, ст. 33(1)(c); Регламент, ст. 29(1)(c)</td></tr>\n<tr><td>Медицинская страховка</td><td>Действует на весь запрашиваемый срок</td><td>Регламент, ст. 22(13)</td></tr>\n<tr><td>Адрес</td><td>Актуальная справка о регистрации по месту жительства (<em>yerleşim yeri belgesi</em>)</td><td>Перечень документов e-ikamet</td></tr>\n<tr><td>Стоимость</td><td>Оценивается на дату приобретения: $200 000 для жилья, приобретённого с 16 октября 2023 года</td><td>Перечень документов миграционной службы в изложении юристов Стамбула</td></tr>\n</tbody>\n</table></div>\n\n<h2>Когда подавать: окно 60 дней и что происходит во время ожидания</h2>\n<p>Турецкий закон об иностранцах и международной защите (№ 6458 от 2013 года) открывает окно для продления ВНЖ за 60 дней до окончания срока и требует, чтобы заявление поступило в губернаторство до даты окончания (статья 24(2)). Подавать заранее не в ущерб: по статье 24(3) продлённый ВНЖ начинает действовать со дня окончания прежнего, а не со дня подачи.</p>\n<p>После онлайн-подачи вы получаете документ о подаче заявления (<em>müracaat belgesi</em>). Согласно статье 24(2) закона и статье 21(9) регламента, он позволяет оставаться в Турции до вынесения решения, даже если срок старой карты истёк, и сам по себе не облагается сборами. Стамбульские юристы называют срок рассмотрения до 90 дней после подачи полного пакета (FFK Partner Hukuk, август 2026).</p>\n<p>Пропустить срок — самая дорогая ошибка. По прочтению той же фирмой указаний миграционной службы, истёкший ВНЖ продлить нельзя: придётся подавать новое заявление, а превышение срока пребывания грозит штрафами и запретом на въезд. Поставьте напоминание в календарь примерно за 70 дней до окончания срока, чтобы успеть сначала продлить страховку.</p>\n<!--CTA-->\n\n<h2>Правило 120 дней: долгие отъезды могут лишить ВНЖ по недвижимости</h2>\n<p>Статья 33(1)(c) закона № 6458 в редакции на декабрь 2026 года гласит, что краткосрочный ВНЖ не выдают, аннулируют или не продлевают, если за последний год владелец провёл за пределами Турции больше 120 дней в сумме. Регламент (статья 29(1)(c)) не засчитывает время за границей из-за обязательной государственной службы, служебного задания, учёбы или лечения.</p>\n<p>Владельцев недвижимости это правило затрагивает сильнее, чем других, ведь многие иностранцы пользуются квартирой в Стамбуле или на побережье лишь часть года. Владение жильём — основание для ВНЖ, а не освобождение от правила: 120 дней считают так же, как для всех. Правило касается любого краткосрочного ВНЖ, включая новый ВНЖ инвестора, так что смена типа разрешения его не обходит.</p>\n<p>Перед продлением посчитайте дни вне Турции за 12 месяцев до подачи по штампам в паспорте или своим записям о поездках. Если часть этого времени ушла на лечение или учёбу, приложите к делу документы из клиники или учебного заведения.</p>\n<p>Если вы бываете в Турции всего несколько недель в году, ВНЖ может оказаться не лучшим инструментом. Проверьте, можно ли въезжать по вашему паспорту без визы: ваше право собственности по тапу действует независимо от того, есть ли у вас ВНЖ.</p>\n\n<h2>Действует ли порог $200 000 при продлении?</h2>\n<p>Для жилья, приобретённого 16 октября 2023 года или позже, миграционная служба требует, чтобы его стоимость на дату приобретения была не меньше $200 000 в пересчёте на лиры; правило применяется через перечень документов e-ikamet, а не через опубликованный регламент (Batın Yılmaz Hukuk, обновлено 12 декабря 2026; Mertcan Turan Hukuk, 4 октября 2026). После принятия закона № 7533 в ноябре 2024 года сам закон оставляет определение вида и стоимости подходящей недвижимости министерству внутренних дел (статья 31(6)).</p>\n<p>Поскольку стоимость фиксируется на дату приобретения, значение имеет порог, действовавший в момент покупки, а не нынешняя рыночная цена и не порог на дату продления. Для продления те же фирмы указывают свежую выписку о том, что жильё всё ещё ваше (<em>tapu devam belgesi</em>); новый отчёт об оценке упоминается только для жилья, полученного по наследству или в дар.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Дата приобретения жилья</th><th>Минимальная стоимость на дату приобретения</th></tr></thead>\n<tbody>\n<tr><td>До 26 апреля 2022 года</td><td>Опубликованного минимума нет</td></tr>\n<tr><td>С 26 апреля 2022 по 15 октября 2023 года</td><td>$75 000 в мегаполисах, таких как Стамбул; $50 000 в остальных провинциях</td></tr>\n<tr><td>С 16 октября 2023 года</td><td>$200 000 во всех провинциях</td></tr>\n</tbody>\n</table></div>\n<p>Цифры и даты 2022–2023 годов приведены по данным Batın Yılmaz Hukuk и SettleIn Türkiye (июль 2026); об изменении в октябре 2023 года тогда же сообщала газета Cumhuriyet. Официального текста о том, как при продлении рассматривают более раннюю покупку, мы не нашли, поэтому если вы покупали в 2022–2023 годах или с тех пор добавили либо исключили совладельца, уточните в миграционном управлении провинции или у юриста до подачи.</p>\n\n<h2>Документы и шаги для продления ВНЖ по недвижимости</h2>\n<p>Пакет на продление у владельца жилья короче, чем при первой подаче. В перечне документов миграционной службы (на декабрь 2026 года) сказано, что для продления адрес достаточно подтвердить справкой о регистрации, а страховка должна покрывать весь запрашиваемый срок; в пояснениях к документам добавлено, что владелец недвижимости должен подтвердить, что жильё всё ещё принадлежит ему.</p>\n<ol class=\"li-steps\">\n<li><strong>Проверьте даты.</strong> Запишите дату окончания ВНЖ, начало 60-дневного окна и число дней вне Турции за последние 12 месяцев.</li>\n<li><strong>Продлите медицинскую страховку.</strong> Полис должен покрывать запрашиваемый срок; для ВНЖ на год и больше нужен частный полис на год с ежегодным продлением, если вы не охвачены общим медицинским страхованием Турции (Регламент, ст. 22(13)–(14)).</li>\n<li><strong>Обновите регистрацию адреса.</strong> Убедитесь, что в управлении народонаселения указан ваш нынешний адрес, и получите свежую <em>yerleşim yeri belgesi</em>.</li>\n<li><strong>Получите актуальную выписку из тапу.</strong> Выписка из земельного кадастра или Web Tapu о том, что жильё всё ещё оформлено на вас.</li>\n<li><strong>Подайте заявление в e-ikamet.</strong> Выберите продление, заполните форму и оплатите сбор за ВНЖ и стоимость карты, которые покажет система; сбор зависит от гражданства и запрашиваемого срока.</li>\n<li><strong>Отправьте или сдайте пакет.</strong> В пояснениях e-ikamet сказано, что пакет на продление отправляют заказным письмом или курьером в течение пяти рабочих дней после онлайн-подачи; если в форме указана запись на приём, следуйте форме.</li>\n<li><strong>Сохраните документ о подаче.</strong> Носите его вместе с паспортом, пока не придёт новая карта.</li>\n</ol>\n<figure><img src=\"/blog-images/auto/renew-residence-permit-turkey-property-steps-ru.jpg\" alt=\"Семь шагов для продления ВНЖ в Турции по недвижимости: проверить даты и дни за границей, продлить страховку, обновить регистрацию адреса, получить выписку из тапу, подать заявление в e-ikamet и оплатить сборы, отправить пакет за пять рабочих дней, сохранить документ о подаче\" loading=\"lazy\" width=\"1200\"></figure>\n<p>Если ваше жильё находится в одном из стамбульских махалле, закрытых для новых ВНЖ с 2022 по июнь 2026 года, продление по уже зарегистрированному адресу, как правило, рассматривали иначе, чем первичные заявления; в нашем гиде о <a href=\"/blog/ru/closed-areas-residence-permit-istanbul/\">закрытых районах для ВНЖ в Стамбуле</a> собрано всё, что известно.</p>\n\n<h2>Семья, сдача в аренду и продажа: что может сорвать продление</h2>\n<p>Сорвать продление ВНЖ по недвижимости могут три обстоятельства: кто указан в тапу, как используется жильё и принадлежит ли оно вам до сих пор. Регламент (статья 28(3)) требует, чтобы объект был жильём и использовался для проживания, а статья 33(1)(a)–(b) закона № 6458 прекращает ВНЖ, если основания отпали или разрешение используется не по назначению.</p>\n<div class=\"li-table-wrap\"><table>\n<thead><tr><th>Ситуация</th><th>Как влияет на ВНЖ</th><th>Что делать</th></tr></thead>\n<tbody>\n<tr><td>Супруг или ребёнок — совладелец по тапу</td><td>Может продлевать ВНЖ по недвижимости самостоятельно (Регламент, ст. 28(3))</td><td>Каждый совладелец подаёт своё заявление</td></tr>\n<tr><td>Супруг или ребёнок не указан в тапу</td><td>Жильё учитывается только как подтверждение средств</td><td>Продлевать на другом основании, обычно семейный ВНЖ, привязанный к владельцу</td></tr>\n<tr><td>Жильё сдано арендатору</td><td>Противоречит условию «используется для проживания»; риск отказа или аннулирования</td><td>Не продлевать ВНЖ по сдаваемому жилью; посоветоваться до сдачи</td></tr>\n<tr><td>Жильё продано</td><td>Основание для ВНЖ отпадает (закон № 6458, ст. 33(1)(a))</td><td>Подать на подходящий тип ВНЖ до завершения сделки</td></tr>\n</tbody>\n</table></div>\n<p>Сдача в аренду — главный риск для владельцев. Одна стамбульская юридическая фирма описывает дело 2026 года, в котором ВНЖ аннулировали и внесли код запрета на въезд по подозрению, что владелец сдавал квартиру; административный суд отменил оба решения за отсутствием доказательств (Batın Yılmaz Hukuk). Надёжнее вовсе не строить свой ВНЖ на сдаваемом жилье.</p>\n<p>Если вы собираетесь продавать, сначала определитесь со своим следующим статусом и только потом назначайте дату сделки. В гиде о <a href=\"/blog/ru/sell-property-in-turkey-as-a-foreigner/\">продаже недвижимости в Турции иностранцем</a> описаны все шаги; начните с <a href=\"/free-property-valuation/ru/\">бесплатной оценки недвижимости</a> и проверьте возможный налог в <a href=\"/tax-calculator/ru/\">калькуляторе налога на прирост капитала</a>.</p>\n\n<h2>После нескольких продлений: долгосрочный ВНЖ, гражданство или ВНЖ инвестора</h2>\n<p>Статья 42 закона № 6458 позволяет иностранцу, прожившему в Турции не меньше восьми лет без перерыва по видам на жительство, подать на долгосрочный (бессрочный) ВНЖ с одобрения министерства внутренних дел. Время на краткосрочном ВНЖ по недвижимости, как правило, засчитывается (Batın Yılmaz Hukuk), поэтому своевременные продления и правило 120 дней становятся ещё важнее.</p>\n<p>ВНЖ по недвижимости сам по себе никогда не превращается в гражданство. Гражданство за инвестиции — отдельный путь: нужна подходящая недвижимость стоимостью от $400 000 с владением в течение трёх лет или $500 000 на депозитах или в фондах; подробно он разобран в нашем гиде о <a href=\"/blog/ru/turkish-citizenship-by-investment-2026/\">гражданстве Турции за инвестиции</a>.</p>\n<p>Владельцам, которым нужен более длинный ВНЖ без покупки ещё одного объекта, стоит сравнить ВНЖ инвестора, введённый указом президента № 11994 (18 ноября 2026 года): $150 000 на депозитах, в облигациях, паях фондов или частной пенсионной программе — ВНЖ на три года, $200 000 — на пять лет. Закон № 6458 допускает выдачу ВНЖ инвестора на срок до пяти лет за раз (статья 31(5)), тогда как другие краткосрочные ВНЖ выдают максимум на два года (статья 31(2)). В нашем <a href=\"/blog/ru/turkey-residence-permit-150000-investor-2026/\">сравнении ВНЖ инвестора за $150 000 и ВНЖ по недвижимости</a> оба пути разобраны рядом.</p>\n\n<h2>Как Land Istanbul помогает владельцам с продлением ВНЖ</h2>\n<p>Мы лицензированное агентство недвижимости в Стамбуле, а не юридическая фирма. Для иностранных владельцев мы готовим «недвижимую» часть продления: актуальную выписку из тапу, проверку того, что тапу, адрес и номер дома совпадают, а если владелец хочет перейти к гражданству или пятилетнему ВНЖ — подбираем объекты и цифры, сверенные с официальными порогами. Отказы, семейные случаи и смену типа ВНЖ ведут юристы, с которыми мы работаем. Мы не обещаем ВНЖ: решение принимает миграционная служба.</p>\n<p>Начните с <a href=\"/turkish-citizenship-eligibility/ru/\">проверки права на ВНЖ и гражданство</a>, чтобы понять, какой путь подходит вашему бюджету и семье. Если продление больше не вписывается в ваши планы, закажите <a href=\"/free-property-valuation/ru/\">бесплатную оценку</a>, прежде чем назначать цену.</p>\n",
+      "faq": [
+        {
+          "q": "Когда можно продлить ВНЖ в Турции по недвижимости?",
+          "a": "Начиная за 60 дней до окончания текущего ВНЖ и в любом случае до даты окончания (закон № 6458, статья 24(2)). Ранняя подача ничего не отнимает: продлённый ВНЖ начинает действовать со дня окончания прежнего."
+        },
+        {
+          "q": "Нужна ли недвижимость за $200 000, чтобы продлить ВНЖ?",
+          "a": "Стоимость оценивают на дату приобретения: не меньше $200 000 для жилья, приобретённого с 16 октября 2023 года, $75 000 в Стамбуле для покупок с 26 апреля 2022 по 15 октября 2023 года и без опубликованного минимума до этого — так читают перечень документов миграционной службы стамбульские юристы. Для продления указывают свежую выписку из тапу, а не новую оценку. Если покупали в 2022–2023 годах, уточните в управлении."
+        },
+        {
+          "q": "Можно ли продлить ВНЖ по недвижимости, если большую часть года я живу за границей?",
+          "a": "Как правило, нет. Статья 33(1)(c) закона № 6458 не позволяет продлить краткосрочный ВНЖ, если владелец провёл вне Турции больше 120 дней в сумме за последний год. Время на лечение, учёбу или служебные поездки не засчитывается по статье 29(1)(c) регламента."
+        },
+        {
+          "q": "Можно ли сдавать квартиру и сохранить ВНЖ?",
+          "a": "Это рискованно. Регламент требует, чтобы ВНЖ по недвижимости опирался на жильё, используемое для проживания, а закон прекращает ВНЖ, используемый не по назначению. Сдача жилья, по которому вы продлеваете ВНЖ, грозит отказом или аннулированием; посоветуйтесь с юристом до сдачи."
+        },
+        {
+          "q": "Что будет с ВНЖ, если я продам недвижимость в Турции?",
+          "a": "Когда жильё перестаёт быть вашим, основание для ВНЖ отпадает, и статья 33(1)(a) закона № 6458 позволяет его аннулировать или не продлевать. Подайте на другой тип ВНЖ, например семейный или инвесторский, до завершения сделки."
+        },
+        {
+          "q": "Могут ли жена и дети продлевать ВНЖ по моему тапу?",
+          "a": "Самостоятельно продлевать ВНЖ по недвижимости могут только члены семьи, которые являются совладельцами жилья (статья 28(3) регламента). Для супруга или ребёнка, не указанных в тапу, жильё служит лишь подтверждением средств, поэтому они обычно продлевают семейный ВНЖ."
+        },
+        {
+          "q": "Что делать, если ВНЖ уже истёк?",
+          "a": "Истёкший ВНЖ продлить нельзя: понадобится новое заявление или выезд из Турции, а превышение срока пребывания грозит штрафами и запретом на въезд. Если это случилось, сразу обратитесь к юристу."
+        }
+      ]
+    }
+  },
+  "images": {
+    "en": "images/renew-residence-permit-turkey-property-hero.jpg",
+    "ar": "images/renew-residence-permit-turkey-property-hero.jpg",
+    "ru": "images/renew-residence-permit-turkey-property-hero.jpg"
+  },
+  "og_images": {
+    "en": "images/renew-residence-permit-turkey-property-og-en.jpg",
+    "ar": "images/renew-residence-permit-turkey-property-og-ar.jpg",
+    "ru": "images/renew-residence-permit-turkey-property-og-ru.jpg"
+  },
+  "cover": {
+    "style": "window",
+    "palette": "navy"
+  }
+}

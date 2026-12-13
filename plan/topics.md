@@ -22,7 +22,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   Published: residence $150k, citizenship revoked, valuation report (2026-12-05), off-plan for citizenship (2026-12-09),
   selling after the 3-year lock (2026-12-11, sell segment). Next: bank deposit vs property.
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
-  residence permit Istanbul (2026-12-01). Next: renewing a property-based permit.
+  residence permit Istanbul (2026-12-01), renewing a property-based permit (2026-12-13, linked from the money page, closed areas
+  and the Saudi guide). Next: Turkey 20-year foreign income exemption, Pakistani families residence first.
 - **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08), off-plan for citizenship (2026-12-09, linked from the pillar), earthquake-resistant apartments (2026-12-12, linked from the pillar, Başakşehir and urban transformation). Next: kat mülkiyeti vs kat irtifakı, best districts by budget, mortgage for foreigners (SERP checked 2026-12-09, see queue).
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30), Turkish tax number for foreigners (2026-12-08). Next:
   full cost of buying.
@@ -73,7 +74,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] citizenship — Bank deposit vs property: comparing Turkish citizenship routes — *Turkish citizenship bank deposit*
 - [ ] apartment — Sea-view apartments in Istanbul: Bosphorus vs Marmara vs Golden Horn — *sea view apartment Istanbul*
 - [ ] sell — ~~Documents you need to sell property in Turkey~~ — do not publish: same intent as the sell pillar (SERP 9 Dec 2026); the afternoon run improves the pillar's documents section instead
-- [ ] citizenship — Renewing a residence permit as a property owner in Istanbul — *renew residence permit Turkey property*
+- [x] citizenship — Renewing a residence permit as a property owner: 60-day window and stay until decision (Law 6458 Art. 24), 120 days abroad (Art. 33(1)(c), Reg. 29(1)(c) exceptions), used as a home (Reg. 28(3)), value at the acquisition date ($200k from 16 Oct 2023, $75k/$50k from 26 Apr 2022), documents (yerleşim yeri belgesi, current title record, insurance), family co-owners, letting and selling, long-term (8 years), citizenship and the investor permit — *renew residence permit Turkey property* (2026-12-13)
 - [x] land — (news) Land near Canal Istanbul: canal not under construction (Uraloğlu Mar 2026), Yenişehir reserve building area (Law 6306), dated timeline of plans and court rulings 2021–2026, the Art. 18 readjustment displayed 11 Nov 2026 (12/15 neighbourhoods, 45% DOP cap, shared parcels), foreigner rules + 2-year project rule, Sazlıdere water basin, company-takeover fraud case, 7 risks and 6 checks — *Canal Istanbul land* (2026-12-10)
 - [ ] apartment — New-build vs resale apartments in Istanbul: VAT, prices, risks — *new build vs resale Istanbul*
 - [ ] apartment — Mortgage in Turkey for foreigners: which banks lend, loan-to-value rules, documents, why most foreigners pay cash — *mortgage in Turkey for foreigners* (SERP 9 Dec 2026: guides (Wise, Expat Focus, Türkiye Today, propertyturkey, tekce) + bank pages (Yapı Kredi, Türkiye Finans); winnable with sourced BDDK rules and bank terms; quote no interest rate without a dated official or bank source)

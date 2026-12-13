@@ -751,3 +751,32 @@
   - Next runs: Monday 14 Dec technical check + GBP post for the week of 14 Dec; TÜİK November house sales (mid-Dec) →
     Esenyurt selling guide (oldest, never refreshed) + Iraqi/Saudi figures; inbound links for agricultural land and Canal
     Istanbul guides; late Dec / January: official 2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
+- 2026-12-13 (daily autopilot): new citizenship/residence spoke *Renewing a Turkish residence permit as a property owner*
+  (`/blog/renew-residence-permit-turkey-property/`, EN/AR/RU, segment citizenship; rotation: apartment yesterday, last
+  citizenship post 9 Dec). News check (citizenship by investment, Resmî Gazete Dec 2026, Göç İdaresi residence rules, yabancıya
+  konut satışı, TÜİK): nothing new since Decision 11994 (18 Nov); GPPS proposals to update the citizenship policy are proposals
+  only; KKTC (Northern Cyprus) foreigner-property news is not Türkiye; TÜİK November house sales not out yet. Intent check: "renew
+  residence permit Turkey property" / SERP = invest.gov.tr general page, generic guides (Global Citizen Solutions, tekce,
+  antalyahomes, summerhomes, istanbulhomes, Mondaq) / winnable yes / new URL (the $150k post only had a "Renewal" bullet for the
+  investor permit). Information gain: none of the top results states the three renewal tests that sink property permits with
+  the official text — 120 days abroad (Law 6458 Art. 33(1)(c), exceptions Reg. Art. 29(1)(c)), "used as a home" (Reg. Art.
+  28(3)) and the value judged at the acquisition date (USD 200k from 16 Oct 2023, $75k/$50k from 26 Apr 2022) — or the
+  extension timing from Art. 24 (60 days, stay until decision, new permit starts at old expiry). Rubric (EN): content 27, SEO 23,
+  E-E-A-T 13, technical 15, AI citation 14 = 92, zero P0. EN 1,968 words, 8 H2, 3 tables, 7 steps, 7 FAQ, 9 sources.
+  - Facts sourced today: Law 6458 consolidated (Lexpera, last amended 16 May 2025): Art. 24(1)–(3), 31(1)(b), 31(2) up to two
+    years, 31(5) (j)/(k) up to five years, 31(6) property type and value set by the Ministry (marker: Law 7533, 21/11/2024),
+    32(1), 33(1)(a)–(ç) incl. (c) >120 days abroad in the last year, 42(1) eight years; Implementing Regulation (Lexpera, last
+    amended 13 Aug 2022): Art. 21(5)/(9), 22(13)–(14) insurance, 28(1) "birer yıllık" (conflicts with Law 31(2); the post says
+    the length is decided file by file), 28(3) residence used as one + family co-owners, 29(1)(c) exceptions; e-ikamet tur=0
+    list (extension: yerleşim yeri belgesi enough; insurance covers requested period) and document explanations (item 17 owners
+    show the home still belongs to them; item 29 extension files by registered mail/courier within 5 business days). Law firms:
+    Batın Yılmaz (updated 12 Dec 2026), Mertcan Turan (4 Oct 2026: tapu devam belgesi at extension; valuation only for
+    inheritance/gift), FFK Partner (20 Aug 2026: no extension after expiry, decision ≤90 days), SettleIn Türkiye (13 Jul 2026).
+    Not used: hukukcularevi renewal page (fetch refused), e-ikamet item 13 "90 days legal stay" (conflicts with Law Art. 24(2)),
+    the undated Göç İdaresi brochure (travel on the application document; old fees), card fee ₺964 (no official page read),
+    SEDDK insurance minimums (single source), zarsanglobal "6 months of bank activity" (unsourced).
+  - Cover: make_cover picked passport/teal, but the passport scene was used on 4 posts (latest 8 Dec, same layout), so
+    window/navy instead (a lived-in living room: fits "used as a home"); validator ok.
+  - Links to the new post (EN/AR/RU, wording only, no `updated` bump): closed-areas guide (family/renewal paragraph), $150k
+    investor permit guide (property-route paragraph), Saudi guide (residence bullets: new bullet on the 120-day rule for
+    summer-only stays).
