@@ -780,3 +780,39 @@
   - Links to the new post (EN/AR/RU, wording only, no `updated` bump): closed-areas guide (family/renewal paragraph), $150k
     investor permit guide (property-route paragraph), Saudi guide (residence bullets: new bullet on the 120-day rule for
     summer-only stays).
+- 2026-12-13 (afternoon run, Sunday, commit 139ccad, deployed, status ok, errors [], `installed: /admin/includes/countries.php`,
+  75 pages from 25 files, IndexNow 32 URLs (HTTP 200); live `/buy-property-in-turkey/iraq/ar/` checked: 5 FAQ in schema, renewal
+  link and Law 6458 sources present): jobs 3 (country guides) + 2 + GBP draft.
+  - Intent check: country guides `/buy-property-in-turkey/<country>/` (8 EN + 5 AR; audit 3 Dec called them thin) / page type =
+    buyer-country landing pages, no competing post of ours except the Iraqi and Saudi blog guides (they are linked first on those
+    pages, different depth) / improve in place, no new URL. Information gain: Gulf and Iraqi owners often think a home means a
+    permit they can keep while living at home; none of our country pages said the 120-day rule ends that.
+  - Country guides (system/countries.php, EN/AR): visa rows re-checked on the MFA visa page (read 13 Dec; no update date shown):
+    Pakistan visa + one-month single-entry e-Visa with Schengen/US/UK/Ireland visa or permit; Iraq 15–50 visa, under 15/over 50
+    90/180; Saudi, UAE 90/180; Qatar "up to 90 days within six months, starting from the first entry date" and Kuwait "90 days
+    within last 180 days" now stated in the visa row and FAQ (pages said only "visa-free since 2016/2017"); Germany "up to 90 days"
+    (was "short stays"); MFA cited on Pakistan, Qatar, Kuwait, Germany. Pakistan dual nationality: Express Tribune 25 Apr 2025 and
+    Gulf News 26 Apr 2025 describe the Citizenship (Amendment) Bill 2024 approved by a National Assembly committee (22 countries,
+    final approval pending) with Türkiye only under discussion; page said "22 after the 2024 amendment" → now "22 in Pakistani press
+    reports of April 2025", no announced agreement found on 13 Dec 2026; DGIP list and MOFA Ankara page could not be fetched.
+    New FAQ on 12 of 13 pages (Saudi AR left alone: 9.4 note "do not touch yet"): visa-free countries "Do I need a residence permit
+    if I only come for holidays?", Pakistan/Iraq "Can I keep a Turkish residence permit if I live mostly in <country>?" — Law 6458
+    Art. 33(1)(c) "Son bir yıl içinde toplamda yüz yirmi günden fazla süreyle yurt dışında kalınması" (refused / cancelled / not
+    extended), Reg. Art. 29(1)(c) exceptions (zorunlu kamu hizmeti, görev, eğitim, sağlık), both read today on Lexpera (law last
+    amended 16 May 2025, regulation 13 Aug 2022); both added as sources. Renewal guide added to "Guides to read before you buy"
+    (EN/AR, all 13 pages). Kuwait fit text: permit renewable "while you keep it and live in it". `updated_label` left at November
+    2026 (dual-nationality rows of the other 7 countries not re-checked today).
+  - Internal links (EN/AR/RU, wording only, no `updated` bump; the three guides had 3 incoming each): agricultural land guide from
+    citizenship-2026 ("Choosing land without a building") and the inherited guide (partition paragraph: farmland cannot be divided
+    or split into new shares below the minimum parcel sizes, as the agri guide's table states); Canal Istanbul guide from the
+    Başakşehir guide (new paragraph after the price factors: parts of Başakşehir lie in Yenişehir, per the canal guide's 11 Nov
+    2026 readjustment item) and the agricultural land guide (zoning step); inherited guide from the Esenyurt selling guide (tax
+    step) and the Secure Payment guide (tax paragraph). Each now has 5 incoming post links per language.
+  - GBP post for the week of 14 Dec drafted in seo/gbp-posts.md (earthquake checks guide, 1,068 characters; İBB 18,800 of ~40,000
+    buildings inspected at residents' request, Karar 11 Sep 2026, labelled as not a citywide sample).
+  - Mock installer run outside the repo (fresh /home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy): ok,
+    errors [], 75 post pages / 107 pages; country pages 1 H1, FAQ schema = visible FAQ (Saudi AR still 4); edited posts 1 H1;
+    0 new missing internal links (only server-side assets and the 2 old admin posts that exist live).
+  - Next runs: Monday 14 Dec technical check (GBP post already drafted); TÜİK November house sales (mid-Dec) → Esenyurt selling
+    guide + sell pillar + Iraqi/Saudi figures; country guides: re-check the dual-nationality rows of the other 7 countries, then
+    move `updated_label` to December; late Dec / January: official 2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
