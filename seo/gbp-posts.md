@@ -27,3 +27,19 @@ fee rises from ₺200,000 to ₺255,660. The 4% rate itself is unchanged.
 Our guide explains how the fee is worked out, who pays it and what changes in 2027, in English, Arabic and Russian.
 Questions about a specific sale? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 14 Dec 2026 — earthquake checks before you buy a flat in Istanbul
+**Photo:** https://landistanbul.com/blog-images/auto/earthquake-resistant-apartment-istanbul-checks-en.jpg
+**Button:** Learn more → https://landistanbul.com/blog/earthquake-resistant-apartment-istanbul/
+
+Buying a flat in Istanbul? Check the building, not only the flat.
+No single document proves that an apartment is earthquake-resistant. Our guide combines five checks: the building
+permit date (the current earthquake code has applied since 1 January 2019), the building-inspection file, the title
+deed record (a "risky building" annotation under Law No. 6306), Istanbul Municipality's free rapid scan or an official
+risk assessment, and an engineer's report for older or altered buildings.
+Why it matters: between July 2020 and July 2026 the municipality rated 18,800 of about 40,000 buildings it inspected
+as high or very high risk; most were built before 1999 (İBB data reported by Karar, 11 September 2026). These were
+buildings checked at residents' request, not a citywide sample.
+The guide explains what each check proves and what it does not, in English, Arabic and Russian.
+Questions about a specific building? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

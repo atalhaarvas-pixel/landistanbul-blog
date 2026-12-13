@@ -59,6 +59,15 @@ function lc_t($lang) {
             ['/blog/turkey-residence-permit-150000-investor-2026/', 'The $150,000 investor residence permit compared with buying a home'],
             ['/blog/title-deed-fee-turkey/', 'Title deed fee in Turkey: the 4% tapu fee and who pays it'],
             ['/blog/turkey-secure-payment-system-property-sales/', "Turkey's Secure Payment System for property sales (from 1 December 2026)"],
+            ['/blog/renew-residence-permit-turkey-property/', 'Renewing a residence permit as a property owner: timing and the 120-day rule'],
+        ],
+        'stay_faq' => [
+            'free' => ['Do I need a residence permit if I only come to Turkey for holidays?', 'No. Visa-free visits of up to 90 days cover most holiday stays. A residence permit is for living in Turkey: under Article 33 of Law No. 6458, a short-term residence permit is refused, cancelled or not extended for anyone who spent more than 120 days in total outside Turkey in the last year, unless the time abroad was for compulsory public service, duty, education or health. An owner who lives mainly abroad can therefore lose the permit at renewal, while a holiday home needs no permit at all.'],
+            'visa' => ['Can I keep a Turkish residence permit if I live mostly in %s?', 'Only if you really spend most of the year in Turkey. Under Article 33 of Law No. 6458, a short-term residence permit is refused, cancelled or not extended for anyone who spent more than 120 days in total outside Turkey in the last year, unless the time abroad was for compulsory public service, duty, education or health (Implementing Regulation, Article 29). For a permit based on property, the home must also be used as your residence. If you will mainly visit, plan your trips on visas and keep the permit for the years you live here.'],
+        ],
+        'stay_sources' => [
+            ['Law No. 6458 on Foreigners and International Protection, consolidated text (Lexpera, last amended 16 May 2025): Art. 31(2) permits for up to two years at a time, Art. 33(1)(c) more than 120 days abroad in the last year (read 13 December 2026)', 'https://www.lexpera.com.tr/mevzuat/kanunlar/yabancilar-ve-uluslararasi-koruma-kanunu-6458'],
+            ['Implementing Regulation of Law No. 6458 (Lexpera, last amended 13 August 2022): Art. 29(1)(c) exceptions for compulsory public service, duty, education and health (read 13 December 2026)', 'https://www.lexpera.com.tr/mevzuat/yonetmelikler/yabancilar-ve-uluslararasi-koruma-kanununun-uygulanmasina-iliskin-yonetmelik'],
         ],
     ];
     $ar = [
@@ -107,6 +116,11 @@ function lc_t($lang) {
             ['/blog/ar/turkey-residence-permit-150000-investor-2026/', 'إقامة المستثمر بـ150 ألف دولار مقارنةً بشراء منزل'],
             ['/blog/ar/title-deed-fee-turkey/', 'رسوم الطابو في تركيا: نسبة 4% ومن يدفعها'],
             ['/blog/ar/turkey-secure-payment-system-property-sales/', 'نظام الدفع الآمن لبيع العقارات في تركيا (من 1 ديسمبر 2026)'],
+            ['/blog/ar/renew-residence-permit-turkey-property/', 'تجديد الإقامة العقارية في تركيا: المواعيد وقاعدة الـ120 يوماً'],
+        ],
+        'stay_faq' => [
+            'free' => ['هل أحتاج إلى إقامة إذا كنت أزور تركيا في العطلات فقط؟', 'لا. الزيارات دون تأشيرة لمدة تصل إلى 90 يوماً تغطي معظم إقامات العطلة. أما تصريح الإقامة فهو للعيش في تركيا: وفق المادة 33 من القانون رقم 6458 لا يُمنح تصريح الإقامة قصيرة الأمد، أو يُلغى، أو لا يُجدَّد، لمن بقي خارج تركيا أكثر من 120 يوماً في مجموعها خلال السنة الأخيرة، إلا إذا كان الغياب بسبب خدمة عامة إلزامية أو مهمة رسمية أو دراسة أو علاج. لذلك قد يفقد المالك الذي يعيش معظم العام في الخارج إقامته عند التجديد، بينما لا يحتاج بيت العطلة إلى إقامة أصلاً.'],
+            'visa' => ['هل يمكنني الاحتفاظ بالإقامة التركية إذا كنت أعيش معظم العام في %s؟', 'فقط إذا كنت تقضي معظم العام في تركيا فعلاً. وفق المادة 33 من القانون رقم 6458 لا يُمنح تصريح الإقامة قصيرة الأمد، أو يُلغى، أو لا يُجدَّد، لمن بقي خارج تركيا أكثر من 120 يوماً في مجموعها خلال السنة الأخيرة، إلا إذا كان الغياب بسبب خدمة عامة إلزامية أو مهمة رسمية أو دراسة أو علاج (المادة 29 من اللائحة التنفيذية). وفي الإقامة القائمة على العقار يجب أيضاً أن يكون المنزل مسكنك الفعلي. إذا كنت ستزور تركيا فقط، فخطط لرحلاتك بالتأشيرة واحتفظ بالإقامة للسنوات التي تعيش فيها هنا.'],
         ],
     ];
     return $lang === 'ar' ? $ar : $en;
@@ -115,12 +129,12 @@ function lc_t($lang) {
 function lc_countries() {
     return [
         'pakistan' => [
-            'code' => 'PK', 'langs' => ['en'],
+            'code' => 'PK', 'langs' => ['en'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Pakistan', 'from' => 'Pakistan', 'buyers' => 'Pakistan',
                 'visa' => 'A visa is required. A single-entry e-Visa for up to 30 days is available if you hold a valid US, UK, Ireland or Schengen visa or residence permit; otherwise apply for a sticker visa at a Turkish mission.',
                 'buy' => 'Yes. Pakistani citizens can buy homes, commercial units and land, within the limits that apply to all foreigners (no military or security zones, area caps per person and per district).',
-                'dual' => 'Pakistan allows dual nationality only with countries on its official list (22 after the 2024 amendment). Türkiye is not on it yet; Pakistan has said it is working on an arrangement. Check with the Directorate General of Immigration & Passports before applying for Turkish citizenship.',
+                'dual' => 'Pakistan allows dual nationality only with the countries on its official list (22 in Pakistani press reports of April 2025). Türkiye is not on it: the same reports said work on an arrangement with Türkiye had only begun, and we found no announced agreement when we checked on 13 December 2026. Check with the Directorate General of Immigration & Passports before applying for Turkish citizenship.',
                 'money' => 'Residents of Pakistan must follow State Bank of Pakistan foreign-exchange rules for sending money abroad, so speak to your bank first. Overseas Pakistanis usually pay from accounts abroad.',
                 'fit' => [
                     'For many Pakistani families the first question is not the property but the passport: until Türkiye is added to Pakistan\'s dual-nationality list, taking Turkish citizenship may mean giving up Pakistani nationality. We check this with you before anything else.',
@@ -134,15 +148,16 @@ function lc_countries() {
                     ['How do I enter Turkey to view properties?', 'With a Turkish visa. If you hold a valid US, UK, Ireland or Schengen visa or residence permit, you can apply online for a conditional e-Visa; otherwise apply at a Turkish mission.'],
                 ],
                 'sources' => [
-                    ['Gulf News: Pakistan expands dual nationality to 22 countries; work begun on Türkiye', 'https://gulfnews.com/world/asia/pakistan/new-citizenship-law-pakistan-expands-dual-nationality-to-22-additional-countries-1.500107051'],
-                    ['Express Tribune: New law lets Pakistanis hold dual nationality with 22 countries', 'https://tribune.com.pk/story/2542032/new-law-lets-pakistanis-hold-dual-nationality-with-22-countries'],
+                    ['Gulf News (26 April 2025): Pakistan expands dual nationality to 22 countries; work begun on Türkiye', 'https://gulfnews.com/world/asia/pakistan/new-citizenship-law-pakistan-expands-dual-nationality-to-22-additional-countries-1.500107051'],
+                    ['Express Tribune (25 April 2025): Citizenship (Amendment) Bill 2024 approved in committee; 22 countries, draft proposal on Türkiye under review', 'https://tribune.com.pk/story/2542032/new-law-lets-pakistanis-hold-dual-nationality-with-22-countries'],
                     ['DGIP Pakistan: Dual nationality', 'https://dgip.gov.pk/immigration/dual_nationality.php'],
+                    ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Pakistan: ordinary passports need a visa; one-month single-entry e-Visa with a valid Schengen, US, UK or Ireland visa or residence permit; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['My Turkey Adventure: Turkey visa for Pakistani citizens 2026', 'https://myturkeyadventure.com/s/turkey-visa-for-pakistan'],
                 ],
             ],
         ],
         'saudi-arabia' => [
-            'code' => 'SA', 'langs' => ['en', 'ar'],
+            'code' => 'SA', 'langs' => ['en', 'ar'], 'stay' => 'free', 'stay_skip' => ['ar'],
             'en' => [
                 'name' => 'Saudi Arabia', 'from' => 'Saudi Arabia', 'buyers' => 'Saudi Arabia',
                 'visa' => 'No visa needed: Saudi citizens with ordinary passports can stay up to 90 days in any 180-day period. Longer stays need a residence permit.',
@@ -186,7 +201,7 @@ function lc_countries() {
             ],
         ],
         'uae' => [
-            'code' => 'AE', 'langs' => ['en', 'ar'],
+            'code' => 'AE', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UAE', 'from' => 'the UAE', 'buyers' => 'the UAE', 'title_name' => 'the UAE',
                 'visa' => 'No visa needed for UAE citizens: up to 90 days in any 180-day period. If you live in the UAE on another passport, the visa rules of your own nationality apply.',
@@ -229,10 +244,10 @@ function lc_countries() {
             ],
         ],
         'qatar' => [
-            'code' => 'QA', 'langs' => ['en', 'ar'],
+            'code' => 'QA', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Qatar', 'from' => 'Qatar', 'buyers' => 'Qatar',
-                'visa' => 'No visa needed: Qatari citizens have had visa-free entry to Turkey since 2016.',
+                'visa' => 'No visa needed: Qatari citizens have had visa-free entry to Turkey since 2016, for up to 90 days within six months from the first entry. Longer stays need a residence permit.',
                 'buy' => 'Yes. Qatari citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Qatar does not allow dual nationality; acquiring another citizenship can lead to loss of Qatari nationality. Qatari buyers therefore buy for use, rent and long-term value.',
                 'money' => 'Transfers go bank to bank. Turkish banks ask for documents showing the source of the funds.',
@@ -242,18 +257,19 @@ function lc_countries() {
                     'Because citizenship is not on the table for Qatari nationals, we focus on what protects value: legal title, earthquake-safe buildings, location and resale demand.',
                 ],
                 'faq' => [
-                    ['Do Qatari citizens need a visa for Turkey?', 'No. Qatari citizens have been visa-exempt since 2016.'],
+                    ['Do Qatari citizens need a visa for Turkey?', 'No. Qatari citizens have been visa-exempt since 2016 and can stay up to 90 days within six months from the first entry.'],
                     ['Can I buy for Turkish citizenship as a Qatari?', 'Qatar does not allow dual nationality, so taking Turkish citizenship could cost you Qatari nationality. Qatari buyers use property for living, renting and investment instead.'],
                     ['Can my family stay longer than a holiday?', 'Yes, with a short-term residence permit. A residential property worth at least $200,000 that you use as your home is one basis for it.'],
                 ],
                 'sources' => [
+                    ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Qatar: ordinary passports visa-free up to 90 days within six months from the first entry; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['Shafaq News: Turkey visa waivers; Qatar (2016) and Kuwait (2017) already exempt', 'https://shafaq.com/en/World/Ignoring-Iraq-Turkey-issues-visa-waivers-to-six-states-including-US-KSA'],
                     ['Seven Seas Worldwide: Countries that ban dual citizenship', 'https://www.sevenseasworldwide.com/need-help/what-is-dual-citizenship/'],
                 ],
             ],
             'ar' => [
                 'name' => 'قطر', 'from' => 'قطر', 'buyers' => 'قطر',
-                'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون القطريون تركيا دون تأشيرة منذ 2016.',
+                'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون القطريون تركيا دون تأشيرة منذ 2016، لمدة تصل إلى 90 يوماً خلال ستة أشهر من تاريخ الدخول الأول. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين القطريين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'لا تسمح قطر بالجنسية المزدوجة، وقد يؤدي اكتساب جنسية أخرى إلى فقدان الجنسية القطرية. لذلك يشتري القطريون للاستخدام والتأجير والقيمة طويلة الأمد.',
                 'money' => 'التحويل يتم من بنك إلى بنك، وتطلب البنوك التركية مستندات تثبت مصدر الأموال.',
@@ -263,31 +279,32 @@ function lc_countries() {
                     'ولأن الجنسية ليست خياراً للمواطنين القطريين، نركز على ما يحمي القيمة: سند ملكية سليم، ومبانٍ آمنة زلزالياً، والموقع، والطلب عند إعادة البيع.',
                 ],
                 'faq' => [
-                    ['هل يحتاج المواطن القطري إلى تأشيرة لتركيا؟', 'لا. المواطنون القطريون معفون من التأشيرة منذ 2016.'],
+                    ['هل يحتاج المواطن القطري إلى تأشيرة لتركيا؟', 'لا. المواطنون القطريون معفون من التأشيرة منذ 2016، ويمكنهم البقاء حتى 90 يوماً خلال ستة أشهر من تاريخ الدخول الأول.'],
                     ['هل يمكنني الشراء للجنسية التركية بصفتي قطرياً؟', 'قطر لا تسمح بالجنسية المزدوجة، لذا قد يكلفك اكتساب الجنسية التركية جنسيتك القطرية. يستخدم المشترون القطريون العقار للسكن والتأجير والاستثمار.'],
                     ['هل يمكن لعائلتي البقاء أطول من عطلة؟', 'نعم، بتصريح إقامة قصيرة الأمد. والعقار السكني الذي لا تقل قيمته عن 200 ألف دولار وتستخدمه للسكن أحد أسسه.'],
                 ],
             ],
         ],
         'kuwait' => [
-            'code' => 'KW', 'langs' => ['en', 'ar'],
+            'code' => 'KW', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Kuwait', 'from' => 'Kuwait', 'buyers' => 'Kuwait',
-                'visa' => 'No visa needed: Kuwaiti citizens have had visa-free entry to Turkey since 2017.',
+                'visa' => 'No visa needed: Kuwaiti citizens have had visa-free entry to Turkey since 2017, for up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. Kuwaiti citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Kuwait bans dual nationality, and a decree-law of April 2026 made the rules stricter. Kuwaiti buyers should not plan on Turkish citizenship.',
                 'money' => 'Transfers go bank to bank. Turkish banks ask for documents showing the source of the funds.',
                 'fit' => [
                     'Kuwaiti families typically buy a home for holidays and family visits, or an apartment in Istanbul that is rented out for the rest of the year.',
-                    'For longer stays, a residential property worth $200,000 or more that you live in supports a short-term residence permit, renewable while you keep it.',
+                    'For longer stays, a residential property worth $200,000 or more that you live in supports a short-term residence permit, renewable while you keep it and live in it.',
                     'With citizenship ruled out by Kuwaiti law, the purchase has to make sense on its own: we check the title, the building and the rent the area really achieves.',
                 ],
                 'faq' => [
-                    ['Do Kuwaiti citizens need a visa for Turkey?', 'No. Kuwaiti citizens have been visa-exempt since 2017.'],
+                    ['Do Kuwaiti citizens need a visa for Turkey?', 'No. Kuwaiti citizens have been visa-exempt since 2017 and can stay up to 90 days in any 180-day period.'],
                     ['Can a Kuwaiti citizen take Turkish citizenship?', 'Kuwait bans dual nationality and tightened its rules in 2026, so Kuwaiti buyers should not plan on a Turkish passport.'],
                     ['Can I rent the apartment out while I am in Kuwait?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. Rental income is declared in Turkey. Ask us how owners abroad usually organise tenants and payments.'],
                 ],
                 'sources' => [
+                    ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Kuwait: ordinary passports visa-free up to 90 days within the last 180 days; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['Shafaq News: Qatar (2016) and Kuwait (2017) visa exemptions', 'https://shafaq.com/en/World/Ignoring-Iraq-Turkey-issues-visa-waivers-to-six-states-including-US-KSA'],
                     ['Wego: Kuwait\'s dual citizenship rule and the 2026 law change', 'https://blog.wego.com/kuwaits-dual-citizenship-rule-explained/'],
                     ['KPMG: Kuwait Decree-Law No. 52 of 2026 amending the citizenship law', 'https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-111.html'],
@@ -295,24 +312,24 @@ function lc_countries() {
             ],
             'ar' => [
                 'name' => 'الكويت', 'from' => 'الكويت', 'buyers' => 'الكويت',
-                'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون الكويتيون تركيا دون تأشيرة منذ 2017.',
+                'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون الكويتيون تركيا دون تأشيرة منذ 2017، لمدة تصل إلى 90 يوماً خلال كل 180 يوماً. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين الكويتيين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'الكويت تحظر الجنسية المزدوجة، وقد شدّد مرسوم بقانون صدر في أبريل 2026 القواعد. لا ينبغي للمشترين الكويتيين التخطيط للجنسية التركية.',
                 'money' => 'التحويل يتم من بنك إلى بنك، وتطلب البنوك التركية مستندات تثبت مصدر الأموال.',
                 'fit' => [
                     'تشتري العائلات الكويتية عادةً منزلاً للعطلات والزيارات العائلية، أو شقة في إسطنبول تُؤجَّر بقية العام.',
-                    'للإقامة الأطول، العقار السكني الذي تبلغ قيمته 200 ألف دولار أو أكثر وتسكنه يدعم إقامة قصيرة الأمد قابلة للتجديد ما دمت تملكه.',
+                    'للإقامة الأطول، العقار السكني الذي تبلغ قيمته 200 ألف دولار أو أكثر وتسكنه يدعم إقامة قصيرة الأمد قابلة للتجديد ما دمت تملكه وتسكنه.',
                     'ومع استبعاد الجنسية بموجب القانون الكويتي، يجب أن يكون الشراء مجدياً بحد ذاته: نتحقق من الطابو والمبنى والإيجار الذي تحققه المنطقة فعلاً.',
                 ],
                 'faq' => [
-                    ['هل يحتاج المواطن الكويتي إلى تأشيرة لتركيا؟', 'لا. المواطنون الكويتيون معفون من التأشيرة منذ 2017.'],
+                    ['هل يحتاج المواطن الكويتي إلى تأشيرة لتركيا؟', 'لا. المواطنون الكويتيون معفون من التأشيرة منذ 2017، ويمكنهم البقاء حتى 90 يوماً خلال كل 180 يوماً.'],
                     ['هل يمكن للمواطن الكويتي اكتساب الجنسية التركية؟', 'الكويت تحظر الجنسية المزدوجة وشدّدت قواعدها في 2026، لذا لا ينبغي للمشترين الكويتيين التخطيط لجواز تركي.'],
                     ['هل يمكنني تأجير الشقة وأنا في الكويت؟', 'نعم. الإيجار طويل الأمد مسموح، والإيجار السياحي قصير الأمد يحتاج إلى ترخيص، ويُصرَّح بدخل الإيجار في تركيا. اسألنا كيف ينظّم الملّاك في الخارج عادةً المستأجرين والمدفوعات.'],
                 ],
             ],
         ],
         'iraq' => [
-            'code' => 'IQ', 'langs' => ['en', 'ar'],
+            'code' => 'IQ', 'langs' => ['en', 'ar'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Iraq', 'from' => 'Iraq', 'buyers' => 'Iraq',
                 'visa' => 'It depends on age. With an ordinary passport, Iraqis under 15 and over 50 need no visa for up to 90 days in any 180-day period (since 1 September 2024). Ages 15 to 50 need a visa: a one-month, single-entry e-Visa if you hold a valid Schengen, US, UK or Irish visa or residence permit, otherwise a visa from a Turkish embassy or consulate.',
@@ -357,10 +374,10 @@ function lc_countries() {
             ],
         ],
         'germany' => [
-            'code' => 'DE', 'langs' => ['en'],
+            'code' => 'DE', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'Germany', 'from' => 'Germany', 'buyers' => 'Germany',
-                'visa' => 'German citizens can visit Turkey without a visa for short stays. Longer stays need a residence permit.',
+                'visa' => 'German citizens can visit Turkey without a visa for up to 90 days. Longer stays need a residence permit.',
                 'buy' => 'Yes. German citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Since 27 June 2024 Germans can acquire another nationality without losing German citizenship, so Turkish citizenship by investment no longer forces a choice.',
                 'money' => 'SEPA and international transfers go bank to bank. Turkish banks ask for documents showing the source of the funds.',
@@ -375,13 +392,14 @@ function lc_countries() {
                     ['Can I rent the apartment out when I am in Germany?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. Rental income is declared in Turkey, and your German tax adviser will tell you how it is treated in Germany.'],
                 ],
                 'sources' => [
+                    ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Germany: ordinary passports visa-free up to 90 days; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['German Federal Foreign Office: Germany\'s nationality law, significant changes (27 June 2024)', 'https://www.auswaertiges-amt.de/en/-/2664574'],
                     ['Federal Ministry of the Interior: New law on nationality takes effect', 'https://bmi.bund.de/SharedDocs/kurzmeldungen/EN/2024/06/mod-staatsangehoerigkeitsrecht.html'],
                 ],
             ],
         ],
         'united-kingdom' => [
-            'code' => 'GB', 'langs' => ['en'],
+            'code' => 'GB', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UK', 'from' => 'the UK', 'buyers' => 'the UK', 'title_name' => 'the UK',
                 'visa' => 'British citizens can visit Turkey without a visa for up to 90 days in any 180-day period. Longer stays need a residence permit.',
@@ -470,6 +488,11 @@ function build_country_page_html($slug, $lang) {
     $desc = sprintf($t['desc'], $from, $t['updated_label']);
     $faq = lc_field($c, $lang, 'faq');
     $sources = $c['en']['sources'] ?? [];
+    if (!empty($c['stay']) && !in_array($lang, $c['stay_skip'] ?? [], true)) {
+        $sf = $t['stay_faq'][$c['stay']];
+        $faq[] = [sprintf($sf[0], $from), $sf[1]];
+        $sources = array_merge($sources, lc_t('en')['stay_sources']);
+    }
     $wa = 'https://wa.me/' . WHATSAPP_NUMBER . '?text=' . rawurlencode(sprintf($t['wa_text'], $from));
 
     $faqSchema = [];
