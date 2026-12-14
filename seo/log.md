@@ -845,3 +845,49 @@
     magnifier, checklist, key); differs from the previous post (window/navy); validator ok.
   - Links to the new post (EN/AR/RU, wording only, no `updated` bump): land pillar (two-year rule bullet), emsal guide (foreigner
     rules aside), Canal Istanbul guide (two-year paragraph).
+- 2026-12-14 (afternoon run, Monday, commit a846929, deployed, status ok, errors [], `installed: /admin/includes/generator.php`
+  + `countries.php`, 78 pages from 26 files, IndexNow 14 URLs (HTTP 200); live sitemap checked: the 3 rewritten admin posts now
+  show lastmod 2026-12-03): jobs 6 (technical check) + 1 (refresh) + 2 (links). GBP post for the week of 14 Dec already drafted.
+  - Technical check on a fresh mock outside the repo (/home/claude/mock, stub homepage + sitemap, IndexNow disabled in the copy):
+    claude-seo cloned this time (/home/claude/ext/claude-seo, commit ab9fe9f) and `page_checks.py` run on all 110 pages:
+    0 Critical, 0 High. Medium: Saudi country page description 164 chars (template) → fixed; titles 61–62 chars on AR/RU
+    citizenship-2026, RU valuation, AR property-tax calculator (1–2 chars over a display heuristic, left: AR proptax title
+    changes anyway with the January 2027 rates; citizenship-2026 changed 12 Dec, not touched); homepage title 65 chars (owner's
+    title, left); /blog/ 6 legacy card images without width/height (stub-only for the 3 root images, which exist live; the 2
+    Unsplash cards sit in a fixed box, no real height known → left). Local script: 110 pages = 110 sitemap URLs, no dupes,
+    hreflang reciprocal with x-default, JSON-LD parses (no HowTo/AggregateRating), 1 H1 each, canonical self, first image not
+    lazy, 0 missing internal targets except server-side assets and the 2 old admin posts (exist live); largest image 117 KB.
+    Live robots.txt allows all + sitemap line; live .htaccess keeps the www → apex 301 and the 2 slug redirects.
+  - Fixed in templates: sitemap lastmod of admin-panel posts used the original date (Sep 2026) although the 3 rewritten posts
+    carry `updated` 2026-12-03 and their pages say dateModified 3 Dec → `update_sitemap()` now uses `updated` when set
+    (tested in a second mock with a stub admin post); country description template "residence and citizenship options and"
+    → "residence, citizenship and" (all 8 EN country pages now 145–153 chars).
+  - Intent check: "sell apartment in Esenyurt" / SERP not re-run (same URL, refresh of our own seller page; no competing page of ours) /
+    refresh `/blog/sell-apartment-in-esenyurt-beylikduzu/` (oldest never-refreshed post).
+  - Esenyurt selling guide refresh (EN/AR/RU, `updated` → 2026-12-14: real changes): Endeksa/Emlakjet figures October →
+    November 2026 (Esenyurt ₺37,124/m², +38.4%, avg listing ₺3,972,268, Battalgazi ₺25,768 to Esenkent ₺56,068; Beylikdüzü
+    ₺51,938/m², +30.5%, avg ₺7,011,630, Yakuplu ₺41,722 to Marmara ₺68,651, OSB ₺19,765 left out as industrial); Q3 2026
+    district sales (Mynet 21 Oct 2026 from Türkiye Gazetesi: Esenyurt 7,668 first, Beylikdüzü 2,473 fifth, Istanbul 65,232;
+    7,668/65,232 = 11.8%) replace the Q1 line; residence paragraph aligned with the closed-areas guide: 15 Jan 2021 closure
+    exempted short-term permits based on property in Esenyurt (Posta 26 Jan 2021, quoting the migration authority:
+    "taşınmazın Esenyurt ilçesinde olması koşuluyla"), June 2026 reopening reports name Fatih and Esenyurt as exceptions
+    (Türkiye Today 6 Jun 2026), Turk.Estate (updated 11 Nov 2026) calls Esenyurt unconfirmed; summary table + FAQ updated.
+    New H2 + FAQ "Selling an apartment with a tenant in it": TBK 310 (buyer becomes landlord), 351/1 (written notice reaching
+    the tenant within 1 month of acquisition, suit no earlier than 6 months), 351/2 (suit within 1 month of the lease end),
+    347 (>10 years, 3 months' notice before the extension year ends), tahliye taahhüdü usable by the new owner (start within
+    1 month of the promised date), need genuine and continuing, compulsory mediation, 355 three-year re-letting bar
+    (Kulaçoğlu updated 1 Nov 2026, Öner updated 12 Oct 2026 quoting Art. 351); Milliyet 26 Sep 2025 Ataşehir case (suit
+    before 6 months dismissed as premature). 7 sources added; descriptions mention tenants (EN 159, AR 144, RU 151 chars).
+    Not used: Öner's "notice must give 6 months" (single source), TBK 353 extension and co-owner notice points (disputed),
+    TÜİK November 2026 sales (not out yet on 14 Dec; search showed only November 2025), steelradar/emlakkulisi district
+    pages (fetch failed).
+  - Internal links (EN/AR/RU): Esenyurt guide → earthquake building-check guide (after the documents list) and selling-after-
+    citizenship guide (three-year annotation paragraph). Closed-areas guide (wording only, no `updated` bump): the sellers
+    paragraph listed Esenyurt among districts closed "from 2022"; now names the October 2022 districts and says Esenyurt's
+    status is disputed, with the 2021 property-owner exception (consistent with its own timeline section).
+  - Mock re-run after the edits: ok, edited pages 1 H1, no heading skips, 0 page_checks findings; FAQ schema 8 = visible 8;
+    sitemap lastmod 2026-12-14 for the Esenyurt guide.
+  - Next runs: TÜİK November 2026 house sales (expected mid-Dec) → Esenyurt guide national/foreign lines + sell pillar +
+    Iraqi/Saudi figures; country guides: dual-nationality rows of the other 7 countries, then `updated_label` December;
+    late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold, title years on the tool pages
+    (AR proptax title is 62 chars: shorten when "2026" changes).
