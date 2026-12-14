@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+.sc{position:absolute;left:0;right:0;opacity:0}
+.kick{font:800 34px 'Inter';letter-spacing:.16em;text-transform:uppercase;color:#ff6b61;text-align:center}
+.ttl{font:900 64px 'Inter Display','Inter';text-align:center;line-height:1.08;margin-top:14px}
+/* hook */
+#hook{top:350px;text-align:center}
+#hook .k{font:900 66px 'Inter Display','Inter';letter-spacing:.03em;text-transform:uppercase;line-height:1.08}
+#hook h1{font-family:'Anton';font-weight:400;font-size:290px;line-height:1;margin-top:20px;letter-spacing:-.01em}
+#hook .s{font:800 50px 'Inter';opacity:.95;margin-top:6px}
+#boom{position:absolute;left:50%;top:1060px;width:640px;margin-left:-320px;height:230px;background:#fff;color:#111;border-radius:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#boom b{font-family:'Anton';font-weight:400;font-size:150px;line-height:1;letter-spacing:.01em;position:relative}
+#boom b::after{content:"";position:absolute;left:-16px;right:-16px;top:50%;height:18px;margin-top:-9px;background:#d90a0a;transform-origin:left;transform:scaleX(var(--strike,0))}
+#nq{position:absolute;left:50%;top:1330px;margin-left:-250px;width:500px;text-align:center;font:900 64px 'Inter Display','Inter';text-transform:uppercase;letter-spacing:.04em;background:#141414;color:#fff;padding:18px 0;border-radius:18px}
+/* S1 region bars */
+#s1{top:300px}
+#rows{margin:70px 80px 0}
+.row{display:flex;align-items:center;height:150px;border-bottom:2px solid rgba(255,255,255,.08)}
+.row .nm{flex:0 0 250px;font:800 50px 'Inter'}
+.row .tr{flex:1;position:relative;height:84px}
+.row .br{position:absolute;left:0;top:0;bottom:0;border-radius:12px;background:#4a4a55;width:0}
+.row.ist .br{background:linear-gradient(90deg,#b8070f,#ff3b30)}
+.row .vl{position:absolute;top:50%;margin-top:-34px;font:900 58px 'Inter Display','Inter';white-space:nowrap}
+#no1{position:absolute;left:50%;top:1010px;white-space:nowrap;background:#fff;color:#c50000;font:900 36px 'Inter Display','Inter';padding:12px 22px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em;opacity:0;transform-origin:50% 50%}
+#s1 .note{margin:40px 80px 0;font:700 34px 'Inter';color:rgba(255,255,255,.7)}
+/* S2 prices vs inflation */
+#s2{top:300px}
+#vb{position:absolute;left:150px;right:150px;top:330px;height:800px}
+.vbar{position:absolute;bottom:0;width:300px;border-radius:20px 20px 8px 8px;height:0}
+#vp{left:0;background:#4a4a55}
+#vi{right:0;background:linear-gradient(180deg,#ff3b30,#b8070f)}
+.vbar .vl{position:absolute;top:-92px;left:-60px;right:-60px;text-align:center;font:900 76px 'Inter Display','Inter'}
+.vlab{position:absolute;bottom:-118px;width:400px;text-align:center;font:800 38px 'Inter';line-height:1.15}
+#lp{left:-50px}#li{right:-50px}
+#gapL{position:absolute;left:0;right:0;height:0;border-top:6px dashed rgba(255,255,255,.75);opacity:0}
+#fell{position:absolute;left:50%;top:-175px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#c50000;font:900 46px 'Inter Display','Inter';padding:16px 30px;border-radius:18px;text-transform:uppercase;letter-spacing:.03em;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+/* S3 nationwide */
+#s3{top:300px}
+.card{width:880px;margin:0 auto;border-radius:30px;padding:40px 50px;display:flex;justify-content:space-between;align-items:center}
+#cN{margin-top:70px;background:#fbfaf7;color:#141414}
+#cR{background:linear-gradient(135deg,#ff3b30,#b8070f);color:#fff}
+.card .l{font:800 40px 'Inter';line-height:1.2}
+.card .l small{display:block;font:700 30px 'Inter';opacity:.7;margin-top:8px}
+.card .n{font-family:'Anton';font-size:170px;line-height:1}
+#arr{text-align:center;font:900 120px 'Inter';line-height:1;margin:26px 0;color:#ff6b61}
+/* S4 rents */
+#s4{top:300px;text-align:center}
+#s4 .big{font-family:'Anton';font-size:300px;line-height:1;margin-top:30px}
+#s4 .sub{font:800 44px 'Inter';opacity:.9}
+#cmp{margin:80px 90px 0}
+#cmp .row{height:140px}
+#cmp .row .nm{flex:0 0 300px;text-align:left}
+/* S5 policy rate */
+#s5{top:470px}
+#doc{width:860px;margin:0 auto;background:#fbfaf7;color:#141414;border-radius:24px;padding:44px 52px 50px;box-shadow:0 40px 100px rgba(0,0,0,.5);position:relative}
+#doc .hd{border-bottom:4px dashed #cfcac0;padding-bottom:22px}
+#doc .hd b{display:block;font:900 40px 'Inter Display','Inter';letter-spacing:.02em}
+#doc .hd span{display:block;font:700 28px 'Inter';color:#8a857c;margin-top:8px}
+#doc .lb{font:800 34px 'Inter';text-transform:uppercase;letter-spacing:.12em;color:#8a857c;margin-top:40px}
+#doc .rate{font-family:'Anton';font-size:250px;line-height:1;margin-top:6px}
+#doc .ft{font:700 32px 'Inter';color:#555;margin-top:10px}
+#held{position:absolute;right:30px;top:300px;width:240px;height:240px;border:11px solid #d90a0a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#d90a0a;font-family:'Anton';font-size:84px;line-height:1;text-transform:uppercase;opacity:0}
+#held small{font:900 26px 'Inter';letter-spacing:.14em;margin-top:6px}
+/* S6 takeaway */
+#s6{top:420px}
+#chk{width:880px;margin:60px auto 0;background:#fbfaf7;color:#141414;border-radius:26px;padding:40px 50px;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+#chk .hd{font:900 46px 'Inter Display','Inter';border-bottom:4px dashed #cfcac0;padding-bottom:20px;margin-bottom:10px}
+.ck{display:flex;align-items:center;gap:30px;padding:30px 0;font:800 54px 'Inter';border-bottom:2px solid #ebe7df;position:relative}
+.ck:last-child{border-bottom:0}
+.ck .bx{flex:0 0 76px;height:76px;border-radius:16px;border:6px solid #cfcac0;display:flex;align-items:center;justify-content:center;font:900 48px 'Inter';color:#fff}
+.ck .bx.on{background:#1d8a3a;border-color:#1d8a3a}
+.ck .bx.x{background:#d90a0a;border-color:#d90a0a}
+#k3 .t{position:relative}
+#k3 .t::after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:8px;background:#d90a0a;transform-origin:left;transform:scaleX(var(--strike,0))}
+/* cta */
+#cta{top:520px;text-align:center;padding:0 70px}
+#cta .k{font:900 56px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+#cta h2{font-family:'Anton';font-weight:400;font-size:180px;line-height:1;text-transform:uppercase;margin-top:40px}
+#cta .em{display:inline-block;margin-top:60px;font-size:130px;line-height:1}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center;line-height:1.3}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Market data · Oct 2026</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Istanbul home prices</div><h1 id="hN">+24.8%</h1><div class="s">in one year · in lira</div></div>
+<div id="boom"><b>A boom?</b></div>
+<div id="nq">Not quite</div>
+
+<div id="s1" class="sc"><div class="kick">Central Bank house price index</div><div class="ttl">Annual change,<br>October 2026</div>
+  <div id="rows">
+    <div class="row ist"><div class="nm">Istanbul</div><div class="tr"><div class="br" id="r0"></div><div class="vl" id="v0">+24.8%</div></div></div>
+    <div class="row"><div class="nm">Ankara</div><div class="tr"><div class="br" id="r1"></div><div class="vl" id="v1">+22.7%</div></div></div>
+    <div class="row"><div class="nm">Türkiye</div><div class="tr"><div class="br" id="r2"></div><div class="vl" id="v2">+21.1%</div></div></div>
+    <div class="row"><div class="nm">İzmir</div><div class="tr"><div class="br" id="r3"></div><div class="vl" id="v3">+17.9%</div></div></div>
+  </div>
+  <div id="no1">Highest of any region</div>
+  <div class="note">Nominal change, in Turkish lira</div>
+</div>
+
+<div id="s2" class="sc"><div class="kick">Istanbul · year to October 2026</div><div class="ttl">Prices vs inflation</div>
+  <div id="vb">
+    <div id="gapL"></div>
+    <div class="vbar" id="vp"><div class="vl" id="vpv">+24.8%</div></div>
+    <div class="vbar" id="vi"><div class="vl" id="viv">+29.77%</div></div>
+    <div class="vlab" id="lp">Home prices<br>Istanbul</div>
+    <div class="vlab" id="li">Inflation (CPI)<br>Türkiye</div>
+    <div id="fell">Real terms: prices fell ↓</div>
+  </div>
+</div>
+
+<div id="s3" class="sc"><div class="kick">Türkiye · year to October 2026</div><div class="ttl">Nationwide house prices</div>
+  <div class="card" id="cN"><div class="l">In lira<small>nominal</small></div><div class="n" id="nN">+21.1%</div></div>
+  <div id="arr">↓</div>
+  <div class="card" id="cR"><div class="l">After inflation<small>real terms</small></div><div class="n" id="nR">−6.6%</div></div>
+</div>
+
+<div id="s4" class="sc"><div class="kick">Rents ran faster</div><div class="ttl">New-tenant rents, Istanbul</div>
+  <div class="big" id="rN">+31%</div><div class="sub">in one year, to October 2026</div>
+  <div id="cmp">
+    <div class="row ist"><div class="nm">Rents</div><div class="tr"><div class="br" id="c0"></div><div class="vl" id="cv0">+31%</div></div></div>
+    <div class="row"><div class="nm">Home prices</div><div class="tr"><div class="br" id="c1"></div><div class="vl" id="cv1">+24.8%</div></div></div>
+  </div>
+</div>
+
+<div id="s5" class="sc">
+  <div id="doc"><div class="hd"><b>CENTRAL BANK OF TÜRKİYE</b><span>Monetary Policy Committee · 10 December 2026</span></div>
+    <div class="lb">Policy rate</div><div class="rate">36%</div>
+    <div class="ft">Next decision: 21 January 2027</div>
+    <div id="held">Held<small>unchanged</small></div>
+  </div>
+</div>
+
+<div id="s6" class="sc"><div class="kick">Takeaway</div><div class="ttl">Judge a price against…</div>
+  <div id="chk"><div class="hd">Before you offer</div>
+    <div class="ck" id="k1"><div class="bx" id="b1">✓</div><div class="t">Inflation</div></div>
+    <div class="ck" id="k2"><div class="bx" id="b2">✓</div><div class="t">Rents</div></div>
+    <div class="ck" id="k3"><div class="bx" id="b3">✕</div><div class="t">The lira number alone</div></div>
+  </div>
+</div>
+
+<div id="cta" class="abs"><div class="k">Want the numbers for<br>a home you're considering?</div><h2>Message us<br>for details</h2><div class="em">📩</div></div>
+
+<div id="cap"></div>
+<div id="src"></div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+function pop(el,t0,t){const x=lin(t,t0,t0+.3);el.style.opacity=lin(t,t0,t0+.12);el.style.transform=`scale(${.6+.4*eb(x)})`;}
+// scene boundaries from word timings (cap.json)
+const F=[4.85,8.7,14.5,19.15,23.35,27.05,31.75]; // s1,s2,s3,s4,s5,s6,cta
+const SRCH='Source: Central Bank of the Republic of Türkiye (TCMB), House Price Index, October 2026 (published 17 Nov 2026)';
+const SRC=['Source: TCMB House Price Index (KFE), October 2026, published 17 Nov 2026',
+ 'Sources: TCMB House Price Index, Oct 2026 · TÜİK consumer prices, Oct 2026 (published 3 Nov 2026)',
+ 'Source: TCMB House Price Index, October 2026 · real = adjusted for CPI inflation',
+ 'Source: TCMB New Tenant Rent Index, October 2026 (published 17 Nov 2026)',
+ 'Source: TCMB Monetary Policy Committee decision, 10 Dec 2026',
+ 'General information, not investment advice.'];
+function scene(el,a,b,t){const i=eo(lin(t,a,a+.4)),o=lin(t,b-.3,b);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*70-o*70}px)`;}
+function bar(id,vid,val,t0,t,k){const g=eo(lin(t,t0,t0+.9));$(id).style.width=(val*k*g)+'px';const v=$(vid);v.style.left=(val*k*g+22)+'px';v.style.opacity=lin(t,t0+.2,t0+.5);}
+function render(t){
+  const END=F[0], CTA=F[6];
+  $('bgRed').style.opacity = t<CTA ? 1-lin(t,END-.3,END) : lin(t,CTA,CTA+.4);
+  // hook: counter done by 1.25 s (thumbnail at 1.5 s shows the final number)
+  const h=$('hook'); const hin=eo(lin(t,0,.45)), hout=lin(t,END-.35,END);
+  vis(h,hin*(1-hout),(1-hin)*60-hout*80,1);
+  $('hN').textContent='+'+(24.8*eo(lin(t,.15,1.25))).toFixed(1)+'%';
+  const bm=$('boom'); const bi=eb(lin(t,3.35,3.75));
+  bm.style.opacity=lin(t,3.35,3.5)*(1-hout);
+  bm.style.transform=`translateY(${(1-bi)*240-hout*120}px) rotate(${(1-bi)*-8-3}deg)`;
+  bm.querySelector('b').style.setProperty('--strike',eo(lin(t,4.05,4.35)));
+  const nq=$('nq'); const ni=lin(t,4.1,4.4); nq.style.opacity=ni*(1-hout); nq.style.transform=`scale(${.6+.4*eb(ni)}) rotate(2deg)`;
+  // s1 regions: bars grow on "index for October" (5.83); badge on "biggest" (6.94)
+  scene($('s1'),F[0],F[1],t);
+  [[24.8,5.6],[22.7,5.75],[21.1,5.9],[17.9,6.05]].forEach((r,i)=>bar('r'+i,'v'+i,r[0],r[1],t,17));
+  const n1=$('no1'); const nx=lin(t,6.9,7.2); n1.style.opacity=lin(t,6.9,7.0)*(1-lin(t,F[1]-.3,F[1])); n1.style.transform=`translateX(-50%) scale(${.6+.4*eb(nx)})`;
+  // s2 prices vs inflation: prices bar at 8.9, inflation bar grows on "inflation" (9.26) to "30%" (10.65); "fell" at 12.13
+  scene($('s2'),F[1],F[2],t);
+  const K=24; const gp=eo(lin(t,F[1]+.2,F[1]+1.0)), gi=eo(lin(t,9.3,10.65));
+  $('vp').style.height=(24.8*K*gp)+'px'; $('vpv').style.opacity=lin(t,F[1]+.6,F[1]+.9);
+  $('vi').style.height=(29.77*K*gi)+'px'; $('viv').textContent='+'+(29.77*gi).toFixed(2)+'%'; $('viv').style.opacity=lin(t,9.3,9.5);
+  const gl=$('gapL'); gl.style.bottom=(24.8*K)+'px'; gl.style.opacity=lin(t,12.1,12.35);
+  const fe=$('fell'); const fx=lin(t,12.15,12.45); fe.style.opacity=lin(t,12.15,12.25); fe.style.transform=`translateX(-50%) scale(${.6+.4*eb(fx)})`;
+  // s3 nationwide: +21.1 on "up 21.1" (15.37); real card on "down" (17.04)
+  scene($('s3'),F[2],F[3],t);
+  const c1=eo(lin(t,15.2,15.6)); $('cN').style.opacity=c1; $('cN').style.transform=`translateX(${(1-c1)*-80}px)`;
+  $('nN').textContent='+'+(21.1*eo(lin(t,15.3,16.3))).toFixed(1)+'%';
+  $('arr').style.opacity=lin(t,16.8,17.0);
+  const c2=eb(lin(t,17.0,17.4)); $('cR').style.opacity=lin(t,17.0,17.15); $('cR').style.transform=`scale(${.7+.3*c2})`;
+  $('nR').textContent='−'+(6.6*eo(lin(t,17.1,18.0))).toFixed(1)+'%';
+  // s4 rents: counter to 31 by "31%" (22.13); comparison bars
+  scene($('s4'),F[3],F[4],t);
+  $('rN').textContent='+'+Math.round(31*eo(lin(t,20.6,22.1)))+'%';
+  bar('c0','cv0',31,20.7,t,13); bar('c1','cv1',24.8,20.9,t,13);
+  // s5 policy rate: HELD stamp on "held" (24.91)
+  scene($('s5'),F[4],F[5],t);
+  const hs=lin(t,24.85,25.07); const he=$('held'); he.style.opacity=hs>0?.95:0; he.style.transform=`rotate(-14deg) scale(${hs>0?2.2-1.2*eo(hs):0})`;
+  // s6 takeaway: ticks on "inflation" (28.7) and "rents" (29.44); cross on "not the lira number alone" (29.9)
+  scene($('s6'),F[5],F[6],t);
+  [['k1',28.6],['k2',29.35],['k3',29.85]].forEach(([id,a])=>{const e=$(id);const x=eo(lin(t,a,a+.3));e.style.opacity=.25+.75*lin(t,a,a+.15);e.style.transform=`translateX(${(1-x)*-30}px)`;});
+  $('b1').className='bx'+(t>=28.7?' on':''); $('b2').className='bx'+(t>=29.44?' on':''); $('b3').className='bx'+(t>=29.9?' x':'');
+  $('b1').style.color=t>=28.7?'#fff':'transparent'; $('b2').style.color=t>=29.44?'#fff':'transparent'; $('b3').style.color=t>=29.9?'#fff':'transparent';
+  $('k3').querySelector('.t').style.setProperty('--strike',eo(lin(t,30.3,30.9)));
+  // cta
+  const ci=eo(lin(t,CTA+.05,CTA+.5)); vis($('cta'),ci,(1-ci)*80,1);
+  $('cta').querySelector('.em').style.transform=`scale(${1+.08*Math.sin(Math.max(0,t-33.4)*5)*lin(t,33.4,33.7)})`;
+  // source line
+  const sr=$('src');
+  if(t<END){sr.textContent=SRCH;sr.style.opacity=.8*lin(t,.3,.6)*(1-lin(t,END-.3,END));}
+  else if(t<CTA){let i=0;while(i<5&&t>=F[i+1])i++;sr.textContent=SRC[i];sr.style.opacity=.65*lin(t,F[i],F[i]+.3)*(1-lin(t,F[i+1]-.3,F[i+1]));}
+  else sr.style.opacity=0;
+  // captions
+  let gi2=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi2=i;break;}}
+  const cap=$('cap');
+  if(gi2<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi2].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.fontSize = CAP.groups[gi2].map(k=>CAP.words[k].t).join(' ').length>22 ? '54px' : '64px';
+  cap.style.top = (t>=CTA)? '1560px' : (t<END ? '1560px' : '1640px');
+}
+window.render=render; render(0);
+</script></body></html>

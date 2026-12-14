@@ -426,5 +426,25 @@
    "youtube": "6b1e510a576400542863c34c",
    "buffer_asset": "6b1e50f1f11c6c145ecf2bb9"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "istanbul-prices-vs-inflation",
+  "pillar": "Mon market data",
+  "format": "motion video (HyperFrames style)",
+  "topic": "Istanbul home prices vs inflation: TCMB House Price Index (KFE) October 2026, published 17 Nov 2026: Istanbul +24.8% y/y (highest regional rise; +1.1% m/m), Ankara +22.7%, İzmir +17.9%, Türkiye +21.1% nominal / −6.6% real (+0.7% m/m, index 240.9); TÜİK CPI October 2026 +29.77% y/y (published 3 Nov 2026), so Istanbul fell in real terms (comparison of the two sourced figures, no computed real rate shown); TCMB New Tenant Rent Index October 2026: Istanbul +31% y/y, Türkiye +24.5% nominal / −4.1% real; TCMB MPC 10 Dec 2026 held the one-week repo rate at 36% (overnight lending 39%, borrowing 34.5%; next decision 21 Jan 2027). Takeaway: judge a price against inflation and rents, not the lira number alone.",
+  "hook": "Istanbul home prices +24.8% in a year. After inflation, they fell.",
+  "sources": [
+   "https://tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/statistics/real%2Bsector%2Bstatistics/residential%2Bproperty%2Bprice%2Bindex",
+   "https://www.yenicaggazetesi.com/tcmb-ekim-2026-verilerini-acikladi-konut-fiyatlari-yuzde-211-yeni-kiraci-kiralari-yuzde-245-artti-1091531h.htm",
+   "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983",
+   "https://www.foreks.com/haber/detay/6afbfd0c4b18523914463a8d/PICNEWS/tr/konut-fiyatlarina-enflasyon-darbesi-reel-kayip-yuzde-6-6-17-11-26/",
+   "https://gazeteoksijen.com/ekonomi/ekimde-enflasyon-yillik-yuzde-29-77-aylik-yuzde-2-58-oldu-294751",
+   "https://www.capital.com.tr/haberler/tum-haberler/merkez-bankasinin-aralik-2026-faiz-karari-belli-oldu",
+   "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"
+  ],
+  "page_url": "https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/",
+  "media": "media/istanbul-prices-vs-inflation-video.mp4",
+  "status": "rendered; deploy and Buffer scheduling pending"
  }
 ]
