@@ -854,7 +854,9 @@ function update_sitemap(array $dynamicPosts) {
         $entries .= "  <url>\n    <loc>" . htmlspecialchars(li_post_url($p['id'])) . "</loc>\n    <lastmod>" . htmlspecialchars($lastmod) . "</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n";
     }
     foreach ($dynamicPosts as $p) {
-        $lastmod = date('Y-m-d', strtotime($p['date']) ?: time());
+        // Admin-panel posts rewritten later (data/legacy-posts.json) carry `updated`: same date as the page's dateModified.
+        $ts = !empty($p['updated']) ? strtotime($p['updated']) : false;
+        $lastmod = date('Y-m-d', $ts ?: (strtotime($p['date']) ?: time()));
         $entries .= "  <url>\n    <loc>" . SITE_URL . "/blog/" . htmlspecialchars($p['id']) . "/</loc>\n    <lastmod>" . $lastmod . "</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n";
     }
 

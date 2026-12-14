@@ -22,7 +22,7 @@ function lc_t($lang) {
         'hub_other_h' => 'Your country is not listed?',
         'hub_other_p' => 'We work with buyers from many countries. Send us your nationality and plans, and we will check the rules for you.',
         'title' => 'Buying Property in Turkey From %s: 2026 Guide',
-        'desc' => 'Visa, property rights, dual citizenship, residence and citizenship options and money transfers for %s buyers of property in Turkey, updated %s.',
+        'desc' => 'Visa, property rights, dual citizenship, residence, citizenship and money transfers for %s buyers of property in Turkey, updated %s.',
         'tag' => 'Guide for buyers from %s',
         'h1' => 'Buying property in Turkey from %s',
         'glance' => 'At a glance for buyers from %s',
