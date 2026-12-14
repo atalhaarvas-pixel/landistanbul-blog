@@ -816,3 +816,32 @@
   - Next runs: Monday 14 Dec technical check (GBP post already drafted); TÜİK November house sales (mid-Dec) → Esenyurt selling
     guide + sell pillar + Iraqi/Saudi figures; country guides: re-check the dual-nationality rows of the other 7 countries, then
     move `updated_label` to December; late Dec / January: official 2027 exemption and brackets, 2027 TKGM fee, DKV threshold.
+- 2026-12-14 (daily autopilot, Monday): new land spoke *How to Build a House in Turkey as a Foreigner (2026): Permits, Costs and
+  the Two-Year Rule* (`/blog/build-a-house-in-turkey-as-a-foreigner/`, EN/AR/RU, segment land; rotation: apartment 12 Dec,
+  citizenship 13 Dec). News check (yabancılara arsa satışı Aralık 2026, Resmî Gazete imar/arsa/tapu Aralık 2026, foreigners buying
+  land, TÜİK November sales): no new foreigner land rule; items found were old (citizenship plot rule 12 Dec 2023, regulation
+  technical fix 13 Dec 2025), a 2025 plan to cap foreign holdings (no bill), 2B equivalent-land communiqué (May 2026, domestic);
+  draft ministry regulation for 5-yearly inspection of buildings completed after June 2021 (Oksijen 24 Nov 2026) is a draft only,
+  not used; TÜİK November sales not out yet. Intent check: "build a house in Turkey as a foreigner" / SERP = generic guides
+  (realestateallturkey Jun 2026 no figures, Skyline 2024 with 2021-era prices, Terra 2023 unit costs, deal-tr AR/RU in USD, a law
+  firm boilerplate page, expat.com forum) / winnable yes / new URL (land pillar only had the two-year bullet). Information gain:
+  none of the top results gives the 2026 official unit costs (RG 33157) by house class, ties the foreigner two-year project rule to
+  the permit's own clocks (Art. 29 start 2 / finish 5, renewal max twice, iskan 30-day deemed approval), or says what a self-build
+  does for residence and citizenship (12 Dec 2023 amendment). Titles considered: 10 (incl. "Can a foreigner build a house in
+  Turkey?", "Building a villa in Istanbul as a foreigner"); picked the one with the full phrase. Rubric (EN): content 27, SEO 23,
+  E-E-A-T 14, technical 15, AI citation 14 = 93, zero P0. EN 2,174 words, 8 H2 (+2 H3), 2 tables, 8 steps, 7 FAQ, 9 sources.
+  - Facts sourced today: alomaliye RG 33157 (3 Feb 2026, valid 1 Jan 2026; classes II-C 15,100, III-A 19,800, III-B 21,050,
+    III-C 23,400, IV-B 33,900 TL/m², excl. VAT, incl. 15% overhead + 10% profit, excl. land/landscaping/off-site infrastructure,
+    purpose: architect/engineer fees); Planlı Alanlar İmar Yönetmeliği consolidated 1 Jul 2026 (Art. 5(6) TAKS 40% as amended
+    RG 1/7/2026-33297, 6(2)(a)(1) width = side setbacks + 6 m, 8(5) ayrık default, 23(1) 5/3/3 m, 54(3) renewal 5 yrs max twice,
+    55(4) 2/5 working days, 57 projects + chamber registration, 57(12) inspection firm review); Zoning Law Art. 29/30 statute text
+    (Muhasebenews from mevzuat); Art. 22 30 days / 15-day deficiency notice (Kulaçoğlu, updated 1 Nov 2026; hukukcularevi agrees);
+    iskan consequences (hukukcularevi, updated 11 Dec 2026); invest.gov.tr (two-year rule, no residence permit needed); Konya
+    Investment Office guide (municipality / agriculture directorate, tasfiye); Mynet + Bloomberg HT 12 Dec 2023 (citizenship plot
+    wording, in force on publication); NTV/AA 13 Jun 2025 (≤500 m² outside electronic assignment, 1.75–3.50% rate, 15-year
+    sanction; RG 12 Jun 2025 No. 32924 per Alo Maliye). Not used: contractor-exemption rule for owner-builders (regulation text not
+    read), yapı denetim fee base (not confirmed), TKGM foreigner guide and Resmî Gazete pages (fetch refused).
+  - Cover: make_cover picked chart/terracotta (a chart does not fit a building guide), so floorplan/sand instead (house plan,
+    magnifier, checklist, key); differs from the previous post (window/navy); validator ok.
+  - Links to the new post (EN/AR/RU, wording only, no `updated` bump): land pillar (two-year rule bullet), emsal guide (foreigner
+    rules aside), Canal Istanbul guide (two-year paragraph).

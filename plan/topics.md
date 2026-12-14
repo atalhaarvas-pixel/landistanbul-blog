@@ -34,7 +34,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   section instead. Country pieces (*sell from Iraq / Germany*) must stay country-specific (that country's POA/apostille route, home-country
   tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06),
-  Canal Istanbul land (2026-12-10, covers the Yenişehir neighbourhoods of Arnavutköy/Başakşehir). Next: Silivri–Çatalca, Gulf investors buying land.
+  Canal Istanbul land (2026-12-10, covers the Yenişehir neighbourhoods of Arnavutköy/Başakşehir), building a house as a foreigner
+  (2026-12-14, linked from the land pillar, emsal and Canal guides). Next: Silivri–Çatalca, Gulf investors buying land.
   The Arnavutköy topic is narrowed to the airport corridor outside Yenişehir (SERP 10 Dec 2026 for *Arnavutköy land for sale* = listings
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
@@ -79,6 +80,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - [ ] apartment — New-build vs resale apartments in Istanbul: VAT, prices, risks — *new build vs resale Istanbul*
 - [ ] apartment — Mortgage in Turkey for foreigners: which banks lend, loan-to-value rules, documents, why most foreigners pay cash — *mortgage in Turkey for foreigners* (SERP 9 Dec 2026: guides (Wise, Expat Focus, Türkiye Today, propertyturkey, tekce) + bank pages (Yapı Kredi, Türkiye Finans); winnable with sourced BDDK rules and bank terms; quote no interest rate without a dated official or bank source)
 - [ ] sell — Selling to a foreign buyer vs a local buyer: what changes for the seller — *sell property to foreigner Turkey*
+- [x] land — Building a house in Turkey as a foreigner: two-year project rule (Tapu Kanunu Art. 35; municipality or agriculture directorate; liquidation), plot defaults (setbacks 5/3/3 m Art. 23, TAKS 40% Art. 5(6), width Art. 6(2)), permit path (imar documents in 2 working days Art. 55(4), chamber-registered designers Art. 57, inspection firm, ≤500 m² owner-chosen firm and 1.75–3.50% since June 2025, Zoning Law Art. 22 30 days), permit clocks (Art. 29: start 2 yrs, finish 5; renewal 5 yrs max twice Reg. Art. 54(3)), iskan 30 days deemed (Art. 30), 2026 official unit costs (RG 33157: III-B ₺21,050, III-C ₺23,400, IV-B ₺33,900 per m²), residence/citizenship (12 Dec 2023 amendment: plots only with a building) — *build a house in Turkey as a foreigner* (2026-12-14)
 
 ## Location guides
 
