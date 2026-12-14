@@ -1,0 +1,83 @@
+  <!-- HERO (3D, LI-HERO3D) -->
+  <section class="li3d" id="home" aria-label="Land Istanbul highlights">
+    <canvas aria-hidden="true"></canvas>
+    <div class="li3d-shade"></div>
+    <div class="li3d-labels" aria-hidden="true"></div>
+
+    <div class="li3d-content">
+      <div class="li3d-slide active" data-slide="0">
+        <div class="li3d-eyebrow">Apartments</div>
+        <h2 class="li3d-title">Homes across<br><span>Istanbul</span></h2>
+        <p class="li3d-sub">From the European side to the Asian shore – modern apartments in the city's best-connected districts.</p>
+        <div class="li3d-price"><small>From</small><b data-to="50000">$50,000</b><em>USD</em></div>
+        <ul class="li3d-chips"><li>Ready to move</li><li>Off-plan</li><li>Sea view</li></ul>
+        <a class="li3d-cta" href="#contact" data-inquiry="Residential Property">Ask for properties →</a>
+      </div>
+      <div class="li3d-slide" data-slide="1">
+        <div class="li3d-eyebrow">Citizenship by investment</div>
+        <h2 class="li3d-title">Turkish<br><span>Citizenship</span></h2>
+        <p class="li3d-sub">Buy qualifying real estate and apply for a Turkish passport for your whole family.</p>
+        <div class="li3d-price"><small>From</small><b data-to="400000">$400,000</b><em>USD</em></div>
+        <ul class="li3d-chips"><li>Spouse &amp; children included</li><li>3-year hold</li><li>No residency required</li></ul>
+        <a class="li3d-cta" href="/turkish-citizenship-eligibility/">Check eligibility →</a>
+      </div>
+      <div class="li3d-slide" data-slide="2">
+        <div class="li3d-eyebrow">Land investment</div>
+        <h2 class="li3d-title">Own a piece<br>of <span>Istanbul</span></h2>
+        <p class="li3d-sub">Zoned plots on the growth corridors of the city, verified title deeds and long-term upside.</p>
+        <div class="li3d-price"><small>From</small><b data-to="30000">$30,000</b><em>USD</em></div>
+        <ul class="li3d-chips"><li>Zoned plots</li><li>Title deed checked</li><li>Long-term growth</li></ul>
+        <a class="li3d-cta" href="/blog/buy-land-in-istanbul/">Explore land →</a>
+      </div>
+    </div>
+
+    <div class="li3d-hint" aria-hidden="true">⟷ Drag to explore</div>
+
+    <div class="li3d-nav">
+      <div class="li3d-progress">
+        <button type="button" data-go="0"><span class="bar"><i></i></span><em>Apartments</em></button>
+        <button type="button" data-go="1"><span class="bar"><i></i></span><em>Citizenship</em></button>
+        <button type="button" data-go="2"><span class="bar"><i></i></span><em>Land</em></button>
+      </div>
+      <div class="li3d-arrows">
+        <button type="button" data-step="-1" aria-label="Previous">←</button>
+        <button type="button" data-step="1" aria-label="Next">→</button>
+      </div>
+    </div>
+    <div class="li3d-veil"></div>
+  </section>
+
+  <!-- INQUIRY CARD (opens from "Contact Us") -->
+  <div class="li-inq" id="li-inq" role="dialog" aria-modal="true" aria-labelledby="li-inq-t" aria-hidden="true">
+    <div class="li-inq-bg" data-inq-close></div>
+    <div class="li-inq-card">
+      <button class="li-inq-x" type="button" data-inq-close aria-label="Close">×</button>
+      <h2 id="li-inq-t">Inquiry Form</h2>
+      <p>Let us find your perfect investment in Istanbul.</p>
+      <form id="hero-form">
+        <div class="form-group"><label for="inq-name">Full Name</label><input id="inq-name" type="text" name="name" placeholder="John Doe" autocomplete="name" required></div>
+        <div class="form-group"><label for="inq-email">Email Address</label><input id="inq-email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required></div>
+        <div class="form-group"><label for="inq-phone">Phone / WhatsApp</label><input id="inq-phone" type="tel" name="phone" placeholder="+1 234 567 8900" autocomplete="tel"></div>
+        <div class="li-inq-row">
+          <div class="form-group"><label for="inq-budget">Budget (USD)</label>
+            <select id="inq-budget" name="budget">
+              <option value="">Select</option>
+              <option>Under $200,000</option>
+              <option>$200,000 – $500,000</option>
+              <option>$500,000 – $1,000,000</option>
+              <option>$1,000,000 – $2,500,000</option>
+              <option>Above $2,500,000</option>
+            </select></div>
+          <div class="form-group"><label for="inq-interest">Interest</label>
+            <select id="inq-interest" name="interest">
+              <option>Residential Property</option>
+              <option>Land Investment</option>
+              <option>Citizenship Program</option>
+              <option>Consultancy</option>
+            </select></div>
+        </div>
+        <div class="form-group"><label for="inq-msg">Message</label><textarea id="inq-msg" name="message" placeholder="How can we help you?"></textarea></div>
+        <button id="hero-submit" type="submit" class="submit-btn">Submit Inquiry →</button>
+      </form>
+    </div>
+  </div>

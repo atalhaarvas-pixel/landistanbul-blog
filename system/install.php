@@ -282,6 +282,28 @@ try {
         if ($before !== '') {
             $html = preg_replace_callback('~(?:<!-- [^>]*-->\s*)?<section id="contact">~', function ($m) use ($before) { return $before . "\n\n  " . $m[0]; }, $html, 1);
         }
+        // 3D hero (owner design, 14 Dec 2026): replaces the photo slider + inline Inquiry Form. The form moves into a
+        // compact card (#li-inq) that "Contact Us" opens; same form id/fields, so mail.php and the page script still work.
+        $h3 = @file_get_contents($repo . '/system/home-hero-3d.html');
+        if ($h3 && strpos($h3, '<!-- INQUIRY CARD') !== false) {
+            list($heroPart, $cardPart) = explode('  <!-- INQUIRY CARD', $h3, 2);
+            $cardPart = '  <!-- INQUIRY CARD' . rtrim($cardPart) . "\n  <!-- /INQUIRY CARD -->\n";
+            $heroDone = false;
+            $html = preg_replace_callback('~  <!-- HERO(?: \(3D, LI-HERO3D\))? -->\s*<section [^>]*id="home".*?(?=\s*<!-- TICKER -->)~s', function () use ($heroPart, &$heroDone) { $heroDone = true; return rtrim($heroPart); }, $html, 1);
+            if ($heroDone) {
+                $html = preg_replace('~  <!-- INQUIRY CARD.*?<!-- /INQUIRY CARD -->\n~s', '', $html);
+                $html = preg_replace_callback('~<!-- ═══ MAIN PAGE ═══ -->~u', function ($m) use ($cardPart) { return $cardPart . "\n" . $m[0]; }, $html, 1);
+                $v3c = substr(md5_file($repo . '/system/hero-3d.css'), 0, 10);
+                $v3j = substr(md5_file($repo . '/system/hero-3d.js'), 0, 10);
+                $html = preg_replace('~<link rel="stylesheet" href="/hero-3d\.css\?v=[A-Za-z0-9]+">\n?~', '', $html);
+                $html = preg_replace('~<script src="https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/r128/three\.min\.js"[^>]*></script>\n?~', '', $html);
+                $html = preg_replace('~<script src="/hero-3d\.js\?v=[A-Za-z0-9]+" defer></script>\n?~', '', $html);
+                $html = preg_replace('~(<link rel="stylesheet" href="/site-boost\.css)~', '<link rel="stylesheet" href="/hero-3d.css?v=' . $v3c . '">' . "\n" . '$1', $html, 1);
+                $html = preg_replace('~(<script src="/site-boost\.js)~', '<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>' . "\n" . '<script src="/hero-3d.js?v=' . $v3j . '" defer></script>' . "\n" . '$1', $html, 1);
+                // The old slider script would throw every 12 s without slides.
+                $html = str_replace('  setInterval(() => goSlide((currentSlide + 1) % slides.length), 12000);', '  if (slides.length) setInterval(() => goSlide((currentSlide + 1) % slides.length), 12000);', $html);
+            }
+        }
         foreach (['css', 'js'] as $ext) {
             $v = substr(md5_file($repo . '/system/site-boost.' . $ext), 0, 10);
             $html = preg_replace('~/site-boost\.' . $ext . '\?v=[A-Za-z0-9]+~', '/site-boost.' . $ext . '?v=' . $v, $html);
@@ -370,6 +392,8 @@ try {
         $repo . '/system/blog-lead.js' => $site . '/blog-lead.js',
         $repo . '/system/site-boost.css' => $site . '/site-boost.css',
         $repo . '/system/site-boost.js' => $site . '/site-boost.js',
+        $repo . '/system/hero-3d.css' => $site . '/hero-3d.css',
+        $repo . '/system/hero-3d.js' => $site . '/hero-3d.js',
     ];
     foreach ($systemFiles as $from => $to) {
         if (li_copy_if_changed($from, $to)) li_log('installed: ' . str_replace($site, '', $to));
