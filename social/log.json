@@ -445,6 +445,17 @@
   ],
   "page_url": "https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/",
   "media": "media/istanbul-prices-vs-inflation-video.mp4",
-  "status": "rendered; deploy and Buffer scheduling pending"
+  "status": "scheduled (all three confirmed with get_post): Instagram + TikTok 12:00 Istanbul (09:00 UTC); YouTube 12:45, because the previous YouTube Short was sent 13 Dec 09:30:08 UTC and 12:30 today would be 8 s short of 24 h. 35.8 s motion video, voice: Speko google-tts (gemini-3.8-flash-lite-tts), word timings from Speko transcribe; deployed and confirmed on server (media/istanbul-prices-vs-inflation-video.mp4, 4,949,727 bytes, same as local); link check ok; no failed Buffer posts in the last 2 days. Topic: Monday market data; latest TCMB house price index is October 2026 (published 17 Nov; November data not out yet), combined with the 10 Dec 2026 rate decision (recent news). Figures rest on news reports of the TCMB release (Yeniçağ, CNBC-e, Foreks, all 17 Nov 2026, agreeing); the TCMB PDF itself could not be opened. Istanbul's real change is not stated by the sources; the video only compares the two sourced figures (24.8% vs 29.77% CPI). Mortgage-rate news found in search was from Dec 2025, so it was not used.",
+  "scheduled_for": {
+   "instagram": "2026-12-14T12:00:00+03:00",
+   "tiktok": "2026-12-14T12:00:00+03:00",
+   "youtube": "2026-12-14T12:45:00+03:00"
+  },
+  "posts": {
+   "instagram": "6b1fa343bee0e9daae2f109d",
+   "tiktok": "6b1fa3435764005428ca80e4",
+   "youtube": "6b1fa344409ff95798bddf0d",
+   "buffer_asset": "6b1fa32d2fc1563b904b5cc0"
+  }
  }
 ]
