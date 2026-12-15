@@ -27,26 +27,28 @@ if (file_exists(__DIR__ . '/about.php')) require_once __DIR__ . '/about.php';
  * The original blog posts that live inside index.html's own JS (not managed by this panel).
  */
 function legacy_posts() {
+    // The three homepage PNGs weigh 0.6-2.5 MB each; the installer writes a 1200 px WebP copy next to them (15 Dec 2026).
+    $img = function ($png) { $w = preg_replace('~\.png$~', '.webp', $png); return (defined('SITE_ROOT') && is_file(SITE_ROOT . $w)) ? $w : $png; };
     return [
         [
             'id' => 'things-to-do-in-istanbul',
             'title' => "Things to Do in Istanbul: A Local's Honest Guide",
             'excerpt' => 'Born and raised in Istanbul, I share the historic landmarks, restaurants, and neighborhoods I actually send my friends to — from Sultanahmet to the Bosphorus.',
-            'image' => '/istanbul-aerial-view.png',
+            'image' => $img('/istanbul-aerial-view.png'),
             'date' => 'May 5, 2026',
         ],
         [
             'id' => 'selling-property-turkey',
             'title' => 'Key Considerations Before Selling Your Property in Turkey',
             'excerpt' => 'The top 5 legal and financial factors every seller should know before starting a property transaction in Turkey.',
-            'image' => '/tax_turkey.png',
+            'image' => $img('/tax_turkey.png'),
             'date' => 'April 28, 2026',
         ],
         [
             'id' => 'dubai-vs-istanbul-roi',
             'title' => 'Dubai vs. Istanbul: Which City Offers the Best Real Estate ROI?',
             'excerpt' => 'A detailed comparison of market dynamics, capital appreciation, and lifestyle value for long-term property investors.',
-            'image' => '/dubai-vs-istanbul-real-estate.png',
+            'image' => $img('/dubai-vs-istanbul-real-estate.png'),
             'date' => 'April 20, 2026',
         ],
     ];

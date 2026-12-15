@@ -146,6 +146,30 @@ function li_indexnow($site, $priv) {
     }
 }
 
+/** 1200 px WebP copies of the large homepage PNGs (originals stay; the homepage and legacy cards point to the copies). */
+function li_home_webp($site) {
+    if (!function_exists('imagewebp') || !function_exists('imagecreatefrompng')) return 0;
+    $n = 0;
+    foreach (['istanbul-aerial-view', 'tax_turkey', 'dubai-vs-istanbul-real-estate', 'istanbul-sultanahmet-historic', 'istanbul-bosphorus-illustration'] as $nm) {
+        $png = $site . '/' . $nm . '.png'; $webp = $site . '/' . $nm . '.webp';
+        if (!is_file($png) || (is_file($webp) && filemtime($webp) >= filemtime($png))) continue;
+        $info = @getimagesize($png);
+        if (!$info || $info[2] !== IMAGETYPE_PNG || $info[0] * $info[1] > 40000000) continue;
+        $src = @imagecreatefrompng($png);
+        if (!$src) continue;
+        list($w, $h) = $info;
+        $nw = min(1200, $w); $nh = (int)round($h * $nw / $w);
+        $dst = imagecreatetruecolor($nw, $nh);
+        imagecopyresampled($dst, $src, 0, 0, 0, 0, $nw, $nh, $w, $h);
+        $tmp = $webp . '.tmp-' . getmypid() . '.webp';
+        $ok = @imagewebp($dst, $tmp, 80);
+        imagedestroy($src); imagedestroy($dst);
+        if ($ok && filesize($tmp) > 0) { rename($tmp, $webp); $n++; li_log('webp: ' . $nm . ' ' . round(filesize($png) / 1024) . 'KB → ' . round(filesize($webp) / 1024) . 'KB'); }
+        else @unlink($tmp);
+    }
+    return $n;
+}
+
 /** Shrink oversized images in /blog-images (not the generated /auto ones). */
 function li_optimize_images($site, $priv, $maxPerRun = 12) {
     if (!function_exists('imagecreatefromjpeg') || !function_exists('getimagesize')) return 0;
@@ -217,6 +241,10 @@ try {
         if ($n) li_log("tax calculator pages updated: $n");
     }
     if (file_exists($site . '/fx-rates.json')) @unlink($site . '/fx-rates.json');
+
+    // Homepage PNGs (0.3-2.5 MB each, PageSpeed "improve image delivery" 4.4 MB): 1200 px WebP copies, originals kept.
+    // Made before the homepage patches so the page can point to them in the same run.
+    li_home_webp($site);
 
     // 3) Homepage patches (idempotent).
     $indexFile = $site . '/index.html';
@@ -293,17 +321,48 @@ try {
             if ($heroDone) {
                 $html = preg_replace('~  <!-- INQUIRY CARD.*?<!-- /INQUIRY CARD -->\n~s', '', $html);
                 $html = preg_replace_callback('~<!-- ═══ MAIN PAGE ═══ -->~u', function ($m) use ($cardPart) { return $cardPart . "\n" . $m[0]; }, $html, 1);
+                // Re-inserting the card left one more empty line above it on every run: keep at most one.
+                $html = preg_replace('~(?:\n[ \t]*){3,}(  <!-- INQUIRY CARD)~', "\n\n$1", $html);
                 $v3c = substr(md5_file($repo . '/system/hero-3d.css'), 0, 10);
                 $v3j = substr(md5_file($repo . '/system/hero-3d.js'), 0, 10);
                 $html = preg_replace('~<link rel="stylesheet" href="/hero-3d\.css\?v=[A-Za-z0-9]+">\n?~', '', $html);
                 $html = preg_replace('~<script src="https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/r128/three\.min\.js"[^>]*></script>\n?~', '', $html);
                 $html = preg_replace('~<script src="/hero-3d\.js\?v=[A-Za-z0-9]+" defer></script>\n?~', '', $html);
                 $html = preg_replace('~(<link rel="stylesheet" href="/site-boost\.css)~', '<link rel="stylesheet" href="/hero-3d.css?v=' . $v3c . '">' . "\n" . '$1', $html, 1);
-                $html = preg_replace('~(<script src="/site-boost\.js)~', '<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>' . "\n" . '<script src="/hero-3d.js?v=' . $v3j . '" defer></script>' . "\n" . '$1', $html, 1);
+                // three.js is no longer a page script: hero-3d.js loads it after the first interaction or ~3.5 s after load
+                // (PageSpeed mobile 15 Dec 2026: TBT 2.75 s, Speed Index 17 s came from parsing three.js + building the scene).
+                $html = preg_replace('~(<script src="/site-boost\.js)~', '<script src="/hero-3d.js?v=' . $v3j . '" defer></script>' . "\n" . '$1', $html, 1);
                 // The old slider script would throw every 12 s without slides.
                 $html = str_replace('  setInterval(() => goSlide((currentSlide + 1) % slides.length), 12000);', '  if (slides.length) setInterval(() => goSlide((currentSlide + 1) % slides.length), 12000);', $html);
             }
         }
+        // Speed (PageSpeed 15 Dec 2026): Google Fonts CSS no longer blocks the first paint (preload + swap); the Inter
+        // stylesheet is dropped (only the language bar names Inter, with system-ui fallback).
+        $html = preg_replace('~\s*<link href="https://fonts\.googleapis\.com/css2\?family=Inter:[^"]*" rel="stylesheet">~', '', $html);
+        $fontHref = 'https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700;900&display=swap';
+        $html = str_replace('<link href="' . $fontHref . '" rel="stylesheet">',
+            '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n  " .
+            '<link rel="preload" as="style" href="' . $fontHref . '" onload="this.onload=null;this.rel=\'stylesheet\'">' . "\n  " .
+            '<noscript><link rel="stylesheet" href="' . $fontHref . '"></noscript>', $html);
+        // Light WebP copies of the homepage PNGs (made below), lazy-loaded: they sit below the fold or in the hidden article view.
+        foreach (['istanbul-aerial-view', 'tax_turkey', 'dubai-vs-istanbul-real-estate', 'istanbul-sultanahmet-historic', 'istanbul-bosphorus-illustration'] as $nm) {
+            if (!is_file($site . '/' . $nm . '.webp')) continue;
+            $html = str_replace(["src=\"$nm.png\"", "src=\"/$nm.png\"", "image: '$nm.png'", "image: '/$nm.png'"],
+                                ["src=\"$nm.webp\"", "src=\"/$nm.webp\"", "image: '$nm.webp'", "image: '/$nm.webp'"], $html);
+        }
+        $html = preg_replace_callback('~<img (src="[a-z_-]+\.webp"[^>]*?)(\s*/?)>~', function ($m) {
+            if (strpos($m[1], 'loading=') !== false) return $m[0];
+            return '<img ' . $m[1] . ' loading="lazy" decoding="async"' . $m[2] . '>';
+        }, $html);
+        // Accessibility: the contact form's fields only had placeholders (Lighthouse: <select> without a label).
+        $html = preg_replace_callback('~<form id="contact-form">.*?</form>~s', function ($m) {
+            $f = $m[0];
+            $names = ['name' => 'First name', 'lastname' => 'Last name', 'email' => 'Email address', 'phone' => 'Phone number', 'budget' => 'Budget range (USD)', 'message' => 'Your message'];
+            return preg_replace_callback('~<(?:input|select|textarea)\b[^>]*>~', function ($t) use ($names) {
+                if (strpos($t[0], 'aria-label=') !== false || !preg_match('~ name="([a-z]+)"~', $t[0], $nm) || !isset($names[$nm[1]])) return $t[0];
+                return str_replace($nm[0], $nm[0] . ' aria-label="' . $names[$nm[1]] . '"', $t[0]);
+            }, $f);
+        }, $html, 1);
         foreach (['css', 'js'] as $ext) {
             $v = substr(md5_file($repo . '/system/site-boost.' . $ext), 0, 10);
             $html = preg_replace('~/site-boost\.' . $ext . '\?v=[A-Za-z0-9]+~', '/site-boost.' . $ext . '?v=' . $v, $html);
@@ -415,6 +474,13 @@ try {
     $new = preg_replace('~# BEGIN LI-CANONICAL-HOST.*?# END LI-CANONICAL-HOST\n?~s', '', $cur);
     $new = $rule . ($new !== '' ? "\n" . ltrim($new) : '');
     if ($new !== $cur) { li_write_atomic($ht, $new); li_log('.htaccess: www -> apex 301'); }
+
+    // 3d) Browser caching for static files (PageSpeed "use efficient cache lifetimes"). HTML is not cached.
+    $cache = "# BEGIN LI-CACHE\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType image/webp \"access plus 30 days\"\nExpiresByType image/png \"access plus 30 days\"\nExpiresByType image/jpeg \"access plus 30 days\"\nExpiresByType image/svg+xml \"access plus 30 days\"\nExpiresByType image/x-icon \"access plus 30 days\"\nExpiresByType image/vnd.microsoft.icon \"access plus 30 days\"\nExpiresByType font/woff2 \"access plus 1 year\"\nExpiresByType text/css \"access plus 7 days\"\nExpiresByType application/javascript \"access plus 7 days\"\nExpiresByType text/javascript \"access plus 7 days\"\n</IfModule>\n# END LI-CACHE\n";
+    $cur = is_file($ht) ? file_get_contents($ht) : '';
+    $new = preg_replace('~# BEGIN LI-CACHE.*?# END LI-CACHE\n?~s', '', $cur);
+    $new = rtrim($new) . "\n\n" . $cache;
+    if ($new !== $cur) { li_write_atomic($ht, $new); li_log('.htaccess: cache lifetimes for static files'); }
 
     // 4) System files.
     $systemFiles = [

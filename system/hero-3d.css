@@ -114,3 +114,12 @@ body.li-inq-on .lb-slide{display:none}
   body.li-inq-on{overflow:hidden}
   body.li-inq-on .li-wa-fab,body.li-inq-on .lb-fab{display:none}
 }
+
+/* Light first paint (15 Dec 2026): slides on a CSS night-city background; the 3D canvas fades in once three.js is ready. */
+.li3d.pre{background:radial-gradient(ellipse at 72% 46%,rgba(255,26,26,.16),rgba(6,9,15,0) 42%),
+  radial-gradient(ellipse at 60% 70%,rgba(255,190,120,.07),rgba(6,9,15,0) 50%),
+  repeating-linear-gradient(0deg,rgba(16,36,58,.55) 0 1px,transparent 1px 46px),
+  repeating-linear-gradient(90deg,rgba(16,36,58,.55) 0 1px,transparent 1px 46px),#06090f}
+.li3d.pre canvas,.li3d.pre .li3d-hint{opacity:0}
+.li3d canvas{transition:opacity .9s ease}
+.li3d.ready canvas{opacity:1}

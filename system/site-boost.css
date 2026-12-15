@@ -99,7 +99,7 @@ footer a.logo .li-logo-by { color: #fff; }
 .social-links a { display: inline-flex; align-items: center; }
 #li-process { background: #f6f5f2; color: #171717; padding: 90px 6%; }
 #li-process .lp-in { max-width: 1200px; margin: 0 auto; }
-#li-process .lp-kick { color: #e70000; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
+#li-process .lp-kick { color: #c50000; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
 #li-process h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 10px 0 34px; text-transform: uppercase; line-height: 1.05; }
 .lp-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 18px; counter-reset: lp; margin-bottom: 70px; }
 .lp-step { background: #fff; padding: 26px 22px; border-top: 4px solid #e70000; counter-increment: lp; }
@@ -116,7 +116,7 @@ footer a.logo .li-logo-by { color: #fff; }
 .lp-faq a, .lp-cta a { color: #e70000; }
 .lp-cta { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; }
 .lp-cta a { display: inline-block; padding: 14px 24px; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
-.lp-cta .lp-wa { background: #25d366; color: #fff; }
+.lp-cta .lp-wa { background: #137a3e; color: #fff; }
 .lp-cta .lp-val { background: #171717; color: #fff; }
 @media (max-width: 900px) { .lp-steps { grid-template-columns: 1fr 1fr; } .lp-faq { grid-template-columns: 1fr; } #li-process { padding: 64px 6%; } }
 @media (max-width: 520px) { .lp-steps { grid-template-columns: 1fr; } }
@@ -125,7 +125,7 @@ footer a.logo .li-logo-by { color: #fff; }
 #li-reviews { background: #fff; color: #171717; padding: 90px 0 70px; }
 #li-reviews .lr-in { max-width: 1200px; margin: 0 auto; }
 .lr-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 0 6%; margin-bottom: 30px; flex-wrap: wrap; }
-#li-reviews .lp-kick { color: #e70000; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
+#li-reviews .lp-kick { color: #c50000; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
 #li-reviews h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 10px 0 0; text-transform: uppercase; line-height: 1.05; }
 .lr-score { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #171717; background: #f6f5f2; padding: 14px 22px; border-radius: 14px; }
 .lr-score b { font-size: 2rem; font-weight: 900; }
@@ -138,7 +138,7 @@ footer a.logo .li-logo-by { color: #fff; }
 .lr-card blockquote:before { content: open-quote; } .lr-card blockquote:after { content: close-quote; }
 .lr-card figcaption { font-size: .85rem; color: #666; }
 .lr-card figcaption b { color: #171717; }
-.lr-note { padding: 6px 6% 0; font-size: .8rem; color: #777; }
+.lr-note { padding: 6px 6% 0; font-size: .8rem; color: #666; }
 .lr-note a { color: #e70000; }
 @media (max-width: 600px) { .lr-track { grid-auto-columns: 84%; } #li-reviews { padding: 64px 0 50px; } }
 .li-stars { font-style: normal; color: #fbbc04; letter-spacing: 1px; }
@@ -214,3 +214,7 @@ html.li-3d .services-grid.fade-up { opacity: 1; transform: none; }
 /* Homepage service cards: crawlable link to the matching guide (installer patch). */
 .li-svc-link { display: inline-block; margin-top: 12px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; color: #e70000; text-decoration: underline; position: relative; z-index: 1; }
 .li-svc-link:hover { color: #c50000; }
+
+/* Contrast (Lighthouse 15 Dec 2026): the homepage footer used #555 on #0a0a0a (2.6:1). */
+#main-page > footer p, #main-page > footer .social-links a { color: #a3a3a3; }
+#main-page > footer .social-links a:hover, #main-page > footer p a:hover { color: #fff; }

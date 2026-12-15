@@ -1,6 +1,9 @@
 /* Land Istanbul — 3D hero (owner design, 14 Dec 2026, three.js r128) + compact inquiry card.
    Mobile: fewer buildings, capped pixel ratio, no antialias on small screens, labels kept clear of the text,
-   swipe to change scene, rendering paused when the hero is off screen or the tab is hidden. */
+   swipe to change scene, rendering paused when the hero is off screen or the tab is hidden.
+   Speed (15 Dec 2026, PageSpeed mobile TBT 2.75 s / Speed Index 17 s): the page first shows the slides on a light CSS
+   background (no three.js). three.js loads only after the visitor interacts or ~3.5 s after the page has loaded, the
+   scenes are built in separate small tasks, and the canvas fades in. Phones render at most ~30 frames a second. */
 (function () {
 'use strict';
 
@@ -57,6 +60,8 @@ var progBtns = root.querySelectorAll('.li3d-progress button');
 var veil = root.querySelector('.li3d-veil');
 var MOBILE = window.matchMedia('(max-width: 819px)').matches || window.matchMedia('(pointer: coarse)').matches;
 var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var SAVE_DATA = !!(navigator.connection && navigator.connection.saveData);
+var THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
 
 var CONFIG = {
   duration: REDUCED ? 12000 : 8000,
@@ -83,30 +88,71 @@ function countUp(el) {
   if (REDUCED) { el.textContent = '$' + to.toLocaleString('en-US'); return; }
   (function step(now) { var p = easeOut(clamp((now - t0) / 1300, 0, 1)); el.textContent = '$' + Math.round(to * p).toLocaleString('en-US'); if (p < 1) requestAnimationFrame(step); })(t0);
 }
+function later(fn) { (window.requestIdleCallback || function (f) { return setTimeout(f, 1); })(fn, { timeout: 300 }); }
 
-/* Fallback without WebGL / three.js: same slides, simple rotation, no canvas. */
-function fallback() {
-  root.classList.add('nogl');
-  var cur = 0, D = CONFIG.duration, t0 = performance.now(), timer = null;
+/* Buttons and arrows talk to whichever mode is active: the light slide rotator first, the 3D scene once it is ready. */
+var mode = null;
+progBtns.forEach(function (b) { b.addEventListener('click', function () { if (mode) mode.go(+b.getAttribute('data-go')); }); });
+root.querySelectorAll('[data-step]').forEach(function (b) { b.addEventListener('click', function () { if (mode) mode.step(+b.getAttribute('data-step')); }); });
+
+/* Light mode (also the fallback without WebGL): slides rotate on a timer, the progress bar is a CSS transition. */
+function rotator() {
+  var cur = 0, timer = null, D = CONFIG.duration, stopped = false;
+  function bars() {
+    progBtns.forEach(function (b, k) {
+      var i = b.querySelector('i'); b.classList.toggle('on', k === cur);
+      i.style.transition = 'none'; i.style.width = k < cur ? '100%' : '0';
+      if (k === cur) { void i.offsetWidth; i.style.transition = 'width ' + D + 'ms linear'; i.style.width = '100%'; }
+    });
+  }
   function show(i) {
+    if (stopped) return;
     cur = (i + 3) % 3;
     slidesEl.forEach(function (s, k) { s.classList.toggle('active', k === cur); });
-    progBtns.forEach(function (b, k) { b.classList.toggle('on', k === cur); b.querySelector('i').style.width = k < cur ? '100%' : '0'; });
+    bars();
     var b = slidesEl[cur].querySelector('[data-to]'); if (b) countUp(b);
-    t0 = performance.now();
+    clearTimeout(timer); timer = setTimeout(function () { show(cur + 1); }, D);
   }
-  progBtns.forEach(function (b) { b.addEventListener('click', function () { show(+b.getAttribute('data-go')); }); });
-  root.querySelectorAll('[data-step]').forEach(function (b) { b.addEventListener('click', function () { show(cur + (+b.getAttribute('data-step'))); }); });
-  (function tick(now) { requestAnimationFrame(tick); if (document.hidden) return; var p = (now - t0) / D; progBtns[cur].querySelector('i').style.width = clamp(p, 0, 1) * 100 + '%'; if (p >= 1) show(cur + 1); })(t0);
-  show(0);
+  return {
+    go: function (i) { if (i !== cur) show(i); }, step: function (d) { show(cur + d); },
+    start: function () { show(0); },
+    stop: function () { stopped = true; clearTimeout(timer); progBtns.forEach(function (b) { b.querySelector('i').style.transition = 'none'; }); return cur; }
+  };
 }
-if (!window.THREE) { fallback(); return; }
+mode = rotator();
+root.classList.add('pre');
+mode.start();
 
+/* Start the 3D scene later: on the first interaction, or about 3.5 s after the page has loaded. */
+var started = false;
+var TRIGGERS = ['pointerdown', 'keydown', 'wheel', 'touchstart']; // not 'scroll': page scripts scroll on load
+function start3D() {
+  if (started) return; started = true;
+  TRIGGERS.forEach(function (ev) { window.removeEventListener(ev, start3D, true); });
+  root.removeEventListener('pointerenter', start3D);
+  if (window.THREE) { later(init3D); return; }
+  var sc = document.createElement('script');
+  sc.src = THREE_URL; sc.async = true; sc.crossOrigin = 'anonymous'; sc.referrerPolicy = 'no-referrer';
+  sc.onload = function () { later(init3D); };
+  sc.onerror = function () { root.classList.remove('pre'); root.classList.add('nogl'); };
+  document.head.appendChild(sc);
+}
+if (!REDUCED && !SAVE_DATA) {
+  TRIGGERS.forEach(function (ev) { window.addEventListener(ev, start3D, { capture: true, passive: true }); });
+  root.addEventListener('pointerenter', start3D);
+  var arm = function () { setTimeout(function () { if (!document.hidden) later(start3D); else document.addEventListener('visibilitychange', function v() { document.removeEventListener('visibilitychange', v); later(start3D); }); }, 3500); };
+  if (document.readyState === 'complete') arm(); else window.addEventListener('load', arm);
+} else {
+  root.classList.remove('pre'); root.classList.add('nogl');
+}
+
+function init3D() {
+if (!window.THREE) return;
 var canvas = root.querySelector('canvas');
 var labelsEl = root.querySelector('.li3d-labels');
 var renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: !MOBILE, powerPreference: 'high-performance' }); }
-catch (e) { fallback(); return; }
+catch (e) { root.classList.remove('pre'); root.classList.add('nogl'); return; }
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, MOBILE ? 1.5 : 2));
 
 var scene = new THREE.Scene();
@@ -143,6 +189,13 @@ function addLabel(slide, pos, html, delay) { var el = document.createElement('di
 
 /* ---------- Scene 1: Istanbul map ---------- */
 var MAP = new THREE.Group(); scene.add(MAP);
+var CIT = new THREE.Group(); CIT.position.set(200, 0, 0); scene.add(CIT);
+var LAND = new THREE.Group(); LAND.position.set(400, 0, 0); scene.add(LAND);
+var built = [false, false, false];
+var pinObjs = [], plots = [];
+var passport, ring1, ring2, dust, flagGeo, flagBase;
+function buildMap() {
+built[0] = true;
 var EURO = [[-24,-3],[-16,-2.6],[-12,-3.2],[-8,-2.7],[-4,-3.3],[-1.6,-3.4],[-0.9,-3.0],[-0.8,-2.3],[-2.5,-1.4],[-4.2,-0.4],[-4.4,0],
   [-2.4,-0.9],[-0.6,-1.7],[-0.4,-1],[0.3,0.8],[1.1,2],[0.7,3.6],[0.6,5],[1.4,6.6],[2.1,8],[2.3,10],[2.6,12.5],[-6,13.5],[-14,13],[-24,13.5]];
 var ASIA = [[0.1,-4.2],[-0.1,-3.3],[0.4,-1.2],[1.1,0.6],[1.9,2],[1.5,3.6],[1.4,5],[2.2,6.6],[2.9,8],[3.1,10],[3.4,12.5],[8,13.2],[16,12.8],
@@ -188,7 +241,7 @@ var bridgeMat = new THREE.MeshBasicMaterial({ color: 0xfff1d0 });
   var len = b[1] - b[0], m = new THREE.Mesh(new THREE.BoxGeometry(len, .05, .12), bridgeMat); m.position.set((b[0] + b[1]) / 2, .75, -b[2]); MAP.add(m);
   [b[0] + .25, b[1] - .25].forEach(function (tx) { var t = new THREE.Mesh(new THREE.BoxGeometry(.06, 1.1, .06), bridgeMat); t.position.set(tx, .6, -b[2]); MAP.add(t); });
 });
-var pinObjs = [], pinMat = new THREE.MeshBasicMaterial({ color: 0xff1a1a });
+var pinMat = new THREE.MeshBasicMaterial({ color: 0xff1a1a });
 CONFIG.pins.forEach(function (p, i) {
   var g = new THREE.Group(); g.position.set(p.x, LAND_H, -p.y);
   var beam = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, 3, 8), pinMat); beam.position.y = 1.5; g.add(beam);
@@ -199,8 +252,11 @@ CONFIG.pins.forEach(function (p, i) {
   addLabel(0, new THREE.Vector3(p.x, LAND_H + 3.45, -p.y), '<span class="n">' + p.name + '</span><span class="p"><small>from</small>' + p.price + '</span>', .6);
 });
 
+}
+
 /* ---------- Scene 2: citizenship (passport + flag) ---------- */
-var CIT = new THREE.Group(); CIT.position.set(200, 0, 0); scene.add(CIT);
+function buildCit() {
+built[1] = true;
 var passCanvas = document.createElement('canvas'); passCanvas.width = 512; passCanvas.height = 720;
 function drawPassport() { var g = passCanvas.getContext('2d');
   var gr = g.createLinearGradient(0, 0, 512, 720); gr.addColorStop(0, '#86121f'); gr.addColorStop(1, '#4b0710'); g.fillStyle = gr; g.fillRect(0, 0, 512, 720);
@@ -219,27 +275,29 @@ var passTex = new THREE.CanvasTexture(passCanvas);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawPassport(); passTex.needsUpdate = true; });
 var cover = new THREE.MeshStandardMaterial({ color: 0x5c0b15, roughness: .55, metalness: .15 });
 var pages = new THREE.MeshStandardMaterial({ color: 0xf0e8d6, roughness: .9 });
-var passport = new THREE.Mesh(new THREE.BoxGeometry(3.4, 4.8, .32),
+passport = new THREE.Mesh(new THREE.BoxGeometry(3.4, 4.8, .32),
   [pages, cover, pages, pages, new THREE.MeshStandardMaterial({ map: passTex, roughness: .5, metalness: .2 }), cover]);
 passport.position.set(0, 3.6, 0); CIT.add(passport);
 var flagCanvas = document.createElement('canvas'); flagCanvas.width = 600; flagCanvas.height = 400;
 (function () { var g = flagCanvas.getContext('2d'); g.fillStyle = '#E30A17'; g.fillRect(0, 0, 600, 400); crescentStar(g, 200, 200, 100, '#ffffff'); })();
-var flagGeo = new THREE.PlaneGeometry(10, 6.67, MOBILE ? 24 : 48, MOBILE ? 12 : 24); var flagBase = flagGeo.attributes.position.array.slice();
+flagGeo = new THREE.PlaneGeometry(10, 6.67, MOBILE ? 24 : 48, MOBILE ? 12 : 24); flagBase = flagGeo.attributes.position.array.slice();
 var flag = new THREE.Mesh(flagGeo, new THREE.MeshStandardMaterial({ map: new THREE.CanvasTexture(flagCanvas), side: THREE.DoubleSide, roughness: .8 }));
 flag.position.set(3.5, 4.4, -7); CIT.add(flag);
 var goldMat = new THREE.MeshBasicMaterial({ color: 0xe7c46c, transparent: true, opacity: .8 });
-var ring1 = new THREE.Mesh(new THREE.TorusGeometry(3.7, .022, 8, 160), goldMat); ring1.position.copy(passport.position); CIT.add(ring1);
-var ring2 = new THREE.Mesh(new THREE.TorusGeometry(4.4, .014, 8, 160), goldMat); ring2.position.copy(passport.position); CIT.add(ring2);
-var dust = (function () { var p = [], c = []; for (var i = 0; i < 700; i++) { var r = 4 + rnd() * 7, a = rnd() * Math.PI * 2, b = (rnd() - .5) * Math.PI;
+ring1 = new THREE.Mesh(new THREE.TorusGeometry(3.7, .022, 8, 160), goldMat); ring1.position.copy(passport.position); CIT.add(ring1);
+ring2 = new THREE.Mesh(new THREE.TorusGeometry(4.4, .014, 8, 160), goldMat); ring2.position.copy(passport.position); CIT.add(ring2);
+dust = (function () { var p = [], c = []; for (var i = 0; i < 700; i++) { var r = 4 + rnd() * 7, a = rnd() * Math.PI * 2, b = (rnd() - .5) * Math.PI;
   p.push(Math.cos(a) * Math.cos(b) * r, 3.6 + Math.sin(b) * r * .7, Math.sin(a) * Math.cos(b) * r); var k = .6 + rnd() * .4; c.push(k, k * .78, k * .42); }
   var g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3));
   var pts = new THREE.Points(g, pointsMat(.14)); CIT.add(pts); return pts; })();
 var goldLight = new THREE.PointLight(0xffd27a, 1.6, 26); goldLight.position.set(3, 7, 7); CIT.add(goldLight);
 var redLight = new THREE.PointLight(0xff2030, 1.2, 22); redLight.position.set(-5, 2, 4); CIT.add(redLight);
 
+}
+
 /* ---------- Scene 3: land ---------- */
-var LAND = new THREE.Group(); LAND.position.set(400, 0, 0); scene.add(LAND);
-function smooth(a, b, x) { var t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); }
+function buildLand() {
+built[2] = true;
 function H(x, z) { var d = Math.hypot(x, z); var h = 1.5 * Math.sin(x * .18 + 1) * Math.cos(z * .16) + .55 * Math.sin(x * .45 + z * .3) + .25 * Math.cos(z * .7 - x * .2);
   return h * (.3 + .7 * smooth(7, 17, d)); }
 (function () {
@@ -259,7 +317,7 @@ function H(x, z) { var d = Math.hypot(x, z); var h = 1.5 * Math.sin(x * .18 + 1)
     var s = .7 + rnd() * .9; d.position.set(tx, H(tx, tz), tz); d.scale.set(s, s * (1 + rnd() * .6), s); d.updateMatrix(); trees.setMatrixAt(n++, d.matrix); }
   LAND.add(trees);
 })();
-var plots = [], S = 3.2, GAP = 3.7, hiIdx = {};
+var S = 3.2, GAP = 3.7, hiIdx = {};
 CONFIG.plots.forEach(function (p) { hiIdx[p.i] = p; });
 for (var pi = 0; pi < 20; pi++) {
   var cx = (pi % 5 - 2) * GAP, cz = (Math.floor(pi / 5) - 1.5) * GAP, hiP = hiIdx[pi];
@@ -279,6 +337,11 @@ for (var pi = 0; pi < 20; pi++) {
     addLabel(2, new THREE.Vector3(400 + cx, H(cx, cz) + 4.6, cz), '<span class="n">' + hiP.name + '</span><span class="p"><small>from</small>' + hiP.price + '</span><span class="i">' + hiP.info + '</span>', 1.6); }
   plots.push({ line: line, fill: fill, beam: beam, hi: !!hiP, total: op.length, delay: .35 + pi * .06 });
 }
+
+}
+var BUILD = [buildMap, buildCit, buildLand];
+function smooth(a, b, x) { var t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); }
+function ensure(i) { if (!built[i]) BUILD[i](); }
 
 /* ---------- Camera & flow ---------- */
 var GROUPS = [MAP, CIT, LAND], D = CONFIG.duration / 1000;
@@ -300,7 +363,7 @@ function setActive(i) {
 function go(i) {
   if (switching) return; i = (i + 3) % 3; switching = true; veil.classList.add('on');
   slidesEl[cur].classList.remove('active');
-  setTimeout(function () { cur = i; slideT = 0; snap = true; yawT = yaw = 0; plots.forEach(function (p) { p.line.geometry.setDrawRange(0, 0); });
+  setTimeout(function () { ensure(i); cur = i; slideT = 0; snap = true; yawT = yaw = 0; plots.forEach(function (p) { p.line.geometry.setDrawRange(0, 0); });
     setActive(cur); veil.classList.remove('on'); switching = false; }, 460);
 }
 function resize() {
@@ -355,11 +418,12 @@ function update(dt) {
   progBtns.forEach(function (b, k) { b.querySelector('i').style.width = (k < cur ? 100 : k > cur ? 0 : clamp(t / D, 0, 1) * 100) + '%'; });
 }
 
-var last = performance.now();
+var last = performance.now(), MIN_DT = MOBILE ? 1 / 32 : 0;
 function frame(now) {
   requestAnimationFrame(frame);
+  if (!running || document.hidden) { last = now; return; }
+  if ((now - last) / 1000 < MIN_DT) return;
   var dt = Math.min((now - last) / 1000, .05); last = now;
-  if (!running || document.hidden) return;
   time += dt;
   if (!switching && !drag) { slideT += dt; if (slideT >= D) go(cur + 1); }
   update(dt); renderer.render(scene, camera);
@@ -380,12 +444,25 @@ function endDrag(e) { if (!drag) return; var dx = e.clientX - drag.x, dy = e.cli
   drag = null; root.classList.remove('dragging'); }
 root.addEventListener('pointerup', endDrag); root.addEventListener('pointercancel', function () { drag = null; root.classList.remove('dragging'); });
 root.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') mouse.x = mouse.y = 0; });
-progBtns.forEach(function (b) { b.addEventListener('click', function () { var i = +b.getAttribute('data-go'); if (i !== cur) go(i); }); });
-root.querySelectorAll('[data-step]').forEach(function (b) { b.addEventListener('click', function () { go(cur + (+b.getAttribute('data-step'))); }); });
 if (window.IntersectionObserver) new IntersectionObserver(function (en) { running = en[0].isIntersecting; }).observe(root);
 document.addEventListener('visibilitychange', function () { last = performance.now(); });
 canvas.addEventListener('webglcontextlost', function (e) { e.preventDefault(); running = false; });
 
-setActive(0);
-requestAnimationFrame(frame);
+/* Hand over from the light rotator: keep the slide the visitor is on, build its scene first, the others in idle time. */
+later(function () {
+  ensure(0);
+  later(function () {
+    var from = mode.stop();
+    ensure(from);
+    cur = from; slideT = 0; snap = true;
+    GROUPS.forEach(function (g, k) { g.visible = k === cur; });
+    progBtns.forEach(function (b, k) { b.classList.toggle('on', k === cur); });
+    mode = { go: function (i) { if (i !== cur) go(i); }, step: function (d) { go(cur + d); } };
+    resize(); update(0); renderer.render(scene, camera);
+    root.classList.add('ready'); root.classList.remove('pre');
+    last = performance.now(); requestAnimationFrame(frame);
+    [1, 2].forEach(function (k) { later(function () { ensure(k); }); });
+  });
+});
+}
 })();
