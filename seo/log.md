@@ -891,3 +891,33 @@
     Iraqi/Saudi figures; country guides: dual-nationality rows of the other 7 countries, then `updated_label` December;
     late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold, title years on the tool pages
     (AR proptax title is 62 chars: shorten when "2026" changes).
+- 2026-12-15 (owner's live requests in the 14 Dec session + his "Sorun Tespit Raporu" PDF of 14 Dec; commit e3bca73, deployed,
+  status ok, errors [], homepage patched, 3 tax-calculator pages rewritten, IndexNow 113 URLs (HTTP 200); live homepage checked:
+  WebSite schema with @id/alternateName, ticker with one real copy, 2024 cards gone):
+  - Brand query "landistanbul" (one word): a US web search for it shows generic "land in Istanbul" results (istanbulhomes,
+    antalyahomes, travel guides): the one-word form is read as "land istanbul". GSC 11 Dec: "landistanbul" pos 3.9.
+    Fix: homepage WebSite schema `@id #website`, `alternateName` ["LandIstanbul", "landistanbul.com", "Land Istanbul by Math
+    Investment"], `inLanguage` en/ar/ru (Google site-name markup); agency alternateName array (homepage + About); the domain
+    written out in every footer ("Land Istanbul (landistanbul.com) by Math Investment") and the About intro. Owner to do:
+    landistanbul.com in Instagram/TikTok/YouTube bios and the GBP website field; request indexing of the homepage once.
+  - Languages by country (owner chose the browser-language bar over new country pages): site-boost.js shows a fixed, closable
+    bar when the browser's first language is ar/ru/en (kk/ky/be → ru) and differs from the page; link = the page's hreflang
+    alternate (homepage: Arabic hub / Russian blog). No redirect (Googlebot and all visitors reach every version), skipped for
+    bots/headless, closing remembered in localStorage (try/catch), GA4 event `language_switch`. Tested in a mock with
+    Playwright: ar-IQ on an EN post → Arabic bar to /blog/ar/…; en-GB on RU → English; kk-KZ on EN → Russian; same-language → none.
+  - Breadcrumbs: new `li_crumbs_ld()` / `li_crumbs_html()` in generator.php; one list feeds the visible trail and the
+    BreadcrumbList. Added to the blog indexes (EN/AR/RU, + CollectionPage) and the country hubs (EN/AR), which had none;
+    visible trail on posts (replaces "← All articles"), tools, country pages (replaces "← All country guides"), About. Country
+    crumb = page H1 (was "the UAE"); calculator root crumb "Land Istanbul" (was "Home"/"الرئيسية"/"Главная"). Mock: 109 of
+    110 pages carry a BreadcrumbList (homepage none, correct), visible names = JSON-LD names on all; CSS resets the global
+    `nav` rule of blog-style.css and the RTL `nav { direction: ltr }` rule for the trail (screenshots EN desktop, AR mobile).
+  - Report items checked: hreflang reciprocal + x-default, canonicals self, AR pages dir=rtl, robots.txt open, sitemap = 110
+    pages, www → apex 301 in .htaccess, JSON-LD parses (all already fine). Fixed: ticker repeated "Land Istanbul / Premium Real
+    Estate / Strategic Investments" 4× in the text → one copy, repeats drawn from data-t by CSS (aria-hidden, same animation);
+    3 cards dated 2024 (Trends 2024, citizenship guide June 2024, land ROI July 2024) removed from the homepage grid and the
+    /blog/ index (original homepage in _private/backups); "See Land Opportunities" jumped to the form on the same page →
+    "Request Land Options" (AR/RU too); /tax-calculator/ EN title/H1/og "Turkey Property Capital Gains Tax Calculator 2026"
+    → "Turkey Capital Gains Tax Calculator for Property Sales 2026" (its 505 "property tax calculator turkey" impressions
+    with 0 clicks were the wrong intent; that query belongs to /turkey-property-tax-calculator/). Left for the owner: named
+    author/reviewer (needs a real person who agrees), proof for "50+ projects / 1,200 flats" (project names), a listings
+    catalogue (needs real listings), GBP/backlink/CWV data. page_checks after the change: 0 Critical/High, same Mediums.

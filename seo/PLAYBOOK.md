@@ -181,7 +181,9 @@ Each afternoon SEO run picks the page with the best mix of high impressions and 
    - no internal link points to a 404;
    - `www.` still 301-redirects;
    - images carry width/height;
-   - the LCP image is not lazy-loaded.
+   - the LCP image is not lazy-loaded;
+   - every page except the homepage has a BreadcrumbList whose names equal its visible `li-crumbs` trail (build both from
+     `li_crumbs_ld()` / `li_crumbs_html()` in any new template), and the homepage WebSite schema keeps its `alternateName`.
 
 ## 7. Off-site and local work (prepared by us, done by the owner)
 
