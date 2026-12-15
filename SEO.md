@@ -1,6 +1,6 @@
 # Afternoon SEO routine — make landistanbul.com rank (no new articles)
 
-Since 28 Nov 2026 the afternoon run does NOT publish a new article (the morning run publishes one a day).
+Since 28 Nov 2026 the afternoon run does NOT publish a new article (the morning run publishes one article on Monday, Wednesday and Friday since 15 Dec 2026, owner decision: a young domain indexes a few strong pages faster than many).
 A young domain that publishes 6 new pages a day risks being crawled slowly or treated as mass-produced content.
 The afternoon run makes existing pages stronger instead. Owner's goal: foreign buyers/sellers find us on Google
 (EN/AR/RU) and contact us. Quality, accuracy and usefulness beat volume.
