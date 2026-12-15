@@ -475,8 +475,17 @@
   ],
   "page_url": "https://landistanbul.com/blog/renew-residence-permit-turkey-property/",
   "media": "media/residence-permit-renewal-rules-video.mp4",
-  "status": "rendered; scheduling pending",
-  "scheduled_for": {},
-  "posts": {}
+  "status": "scheduled (all three confirmed with get_post): Instagram + TikTok 12:00 Istanbul (09:00 UTC); YouTube 13:00, because the previous YouTube Short was sent 14 Dec 09:45:10 UTC and 12:45 today would be 10 s short of 24 h. 32.8 s motion video, voice: Speko google-tts (gemini-3.8-flash-lite-tts), word timings from Speko transcribe; deployed and confirmed on server (media/residence-permit-renewal-rules-video.mp4, 4,629,325 bytes, same as local); link check ok; no failed Buffer posts in the last 2 days. Recent-news check (Resmî Gazete, citizenship, residence) found no new rule in the last 14 days that beat the Tuesday pillar. Art. 24 and 31 rest on the verbatim Law 6458 text (METU copy, includes 2024 Law 7533 changes). The 120-day rule rests on the Implementing Regulation Art. 29(1)(c) as read by the fetch tool's summary of the Lexpera consolidated text (last change 13 Aug 2022) and Hukukçular Evi (updated 19 Nov 2026), not a verbatim quote; the Resmî Gazete/mevzuat.gov.tr text could not be opened. Finding for the SEO task: the law text shows Art. 33(1)(c) of Law 6458 as repealed (28 Jul 2016, Law 6735) with Art. 33(2) delegating abroad-stay cancellation to the regulation, but the blog post renew-residence-permit-turkey-property cites 'Law No. 6458, Art. 33(1)(c)' for the 120-day rule; not edited here (blog posts are another task's).",
+  "scheduled_for": {
+   "instagram": "2026-12-15T12:00:00+03:00",
+   "tiktok": "2026-12-15T12:00:00+03:00",
+   "youtube": "2026-12-15T13:00:00+03:00"
+  },
+  "posts": {
+   "instagram": "6b20f51422004fc1aaa3b62d",
+   "tiktok": "6b20f51522004fc1aaa3b635",
+   "youtube": "6b20f51522004fc1aaa3b636",
+   "buffer_asset": "6b20f500992efe7c430074dd"
+  }
  }
 ]
