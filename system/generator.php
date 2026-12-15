@@ -49,27 +49,6 @@ function legacy_posts() {
             'image' => '/dubai-vs-istanbul-real-estate.png',
             'date' => 'April 20, 2026',
         ],
-        [
-            'id' => 'market-trends-2024',
-            'title' => 'Istanbul Real Estate Trends 2024',
-            'excerpt' => 'Discover the emerging neighborhoods and investment hotspots in Istanbul for the upcoming year.',
-            'image' => 'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&q=80&w=800',
-            'date' => 'May 15, 2024',
-        ],
-        [
-            'id' => 'citizenship-guide',
-            'title' => 'A Comprehensive Guide to Turkish Citizenship',
-            'excerpt' => 'Everything you need to know about the investment requirements and application process.',
-            'image' => '/istanbul-aerial-view.png',
-            'date' => 'June 2, 2024',
-        ],
-        [
-            'id' => 'land-development-tips',
-            'title' => 'Maximizing ROI in Land Development',
-            'excerpt' => 'Strategic advice for developers looking to enter the Istanbul market.',
-            'image' => 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
-            'date' => 'July 10, 2024',
-        ],
     ];
 }
 
@@ -111,7 +90,7 @@ function li_t($lang) {
                     'sell' => ['Thinking of Selling Your Property in Turkey?', 'Get a free market valuation and a clear plan for a fast, tax-efficient sale.', 'Get a Free Valuation'],
                     'citizenship' => ['Plan Your Turkish Citizenship Application', 'Tell us your budget and timeline. We will shortlist eligible properties and guide you through every step.', 'Get a Free Consultation'],
                     'apartment' => ['Find the Right Apartment in Istanbul', 'Tell us what you are looking for and receive a curated shortlist within 24 hours.', 'Get My Shortlist'],
-                    'land' => ['Looking for Land in Istanbul?', 'Receive zoning-checked land opportunities that match your budget and goals.', 'See Land Opportunities'],
+                    'land' => ['Looking for Land in Istanbul?', 'Receive zoning-checked land opportunities that match your budget and goals.', 'Request Land Options'],
                     'general' => ['Ready to Invest?', 'Contact our team of experts to discuss your investment goals.', 'Get in Touch'],
                 ],
                 'months' => null,
@@ -144,7 +123,7 @@ function li_t($lang) {
                     'sell' => ['هل تفكر في بيع عقارك في تركيا؟', 'احصل على تقييم مجاني لسعر السوق وخطة واضحة لبيع سريع وبأقل تكلفة ضريبية.', 'احصل على تقييم مجاني'],
                     'citizenship' => ['خطّط لطلب الجنسية التركية', 'أخبرنا بميزانيتك وجدولك الزمني، وسنرشّح لك العقارات المؤهلة ونرافقك في كل خطوة.', 'احصل على استشارة مجانية'],
                     'apartment' => ['اعثر على الشقة المناسبة في إسطنبول', 'أخبرنا بما تبحث عنه واحصل على قائمة مختارة خلال 24 ساعة.', 'أرسلوا لي الخيارات'],
-                    'land' => ['تبحث عن أرض في إسطنبول؟', 'احصل على فرص أراضٍ تم التحقق من وضعها التنظيمي وتناسب ميزانيتك وأهدافك.', 'اعرض فرص الأراضي'],
+                    'land' => ['تبحث عن أرض في إسطنبول؟', 'احصل على فرص أراضٍ تم التحقق من وضعها التنظيمي وتناسب ميزانيتك وأهدافك.', 'اطلب عروض الأراضي'],
                     'general' => ['هل أنت مستعد للاستثمار؟', 'تواصل مع فريق خبرائنا لمناقشة أهدافك الاستثمارية.', 'تواصل معنا'],
                 ],
                 'months' => ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'],
@@ -177,7 +156,7 @@ function li_t($lang) {
                     'sell' => ['Планируете продать недвижимость в Турции?', 'Получите бесплатную оценку рыночной стоимости и понятный план быстрой продажи с оптимальными налогами.', 'Получить бесплатную оценку'],
                     'citizenship' => ['Спланируйте получение гражданства Турции', 'Расскажите о бюджете и сроках: мы подберём подходящие объекты и сопроводим вас на каждом этапе.', 'Получить консультацию'],
                     'apartment' => ['Подберём квартиру в Стамбуле', 'Опишите, что вы ищете, и получите подборку вариантов в течение 24 часов.', 'Получить подборку'],
-                    'land' => ['Ищете землю в Стамбуле?', 'Получите варианты участков с проверенным зонированием под ваш бюджет и цели.', 'Смотреть участки'],
+                    'land' => ['Ищете землю в Стамбуле?', 'Получите варианты участков с проверенным зонированием под ваш бюджет и цели.', 'Запросить подборку участков'],
                     'general' => ['Готовы инвестировать?', 'Свяжитесь с нашими экспертами, чтобы обсудить ваши инвестиционные цели.', 'Связаться с нами'],
                 ],
                 'months' => ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
@@ -207,6 +186,35 @@ function li_post_url($id) {
 
 function li_index_url($lang) {
     return SITE_URL . '/blog/' . ($lang === 'en' ? '' : $lang . '/');
+}
+
+/**
+ * Breadcrumb trail. One list of [name, url] pairs (last = current page) drives both the visible trail and the
+ * BreadcrumbList JSON-LD, so Search Console sees exactly the path a visitor sees.
+ */
+function li_crumbs_ld(array $items) {
+    $list = [];
+    foreach (array_values($items) as $i => $it) {
+        $u = (string)$it[1];
+        if ($u !== '' && $u[0] === '/') $u = SITE_URL . $u;
+        $list[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $it[0], 'item' => $u];
+    }
+    return ['@type' => 'BreadcrumbList', 'itemListElement' => $list];
+}
+
+function li_crumbs_html(array $items, $lang = 'en') {
+    $h = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
+    $label = ['en' => 'Breadcrumb', 'ar' => 'مسار التنقل', 'ru' => 'Навигационная цепочка'][$lang] ?? 'Breadcrumb';
+    $items = array_values($items);
+    $o = '<nav class="li-crumbs" aria-label="' . $h($label) . '"><ol>';
+    foreach ($items as $i => $it) {
+        $u = (string)$it[1];
+        if (strpos($u, SITE_URL) === 0) $u = substr($u, strlen(SITE_URL)) ?: '/';
+        $o .= $i === count($items) - 1
+            ? '<li aria-current="page"><span>' . $h($it[0]) . '</span></li>'
+            : '<li><a href="' . $h($u) . '">' . $h($it[0]) . '</a></li>';
+    }
+    return $o . '</ol></nav>';
 }
 
 /** width/height attributes for a local image (prevents layout shift, CLS). Empty string when unknown. */
@@ -305,7 +313,7 @@ function li_logo_html() {
 
 /** Footer line with the company and office address. */
 function li_footer_line() {
-    return '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
+    return '<p class="li-foot-line">© 2026 Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
 }
 
 /** Asset URL with a content hash, so browsers and caches fetch the new file after every change. */
@@ -568,14 +576,7 @@ function build_post_page_html(array $post) {
         'mainEntityOfPage' => $url,
         'author' => ['@type' => 'Organization', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/about-us/'],
         'publisher' => ['@type' => 'Organization', 'name' => 'Land Istanbul', 'logo' => ['@type' => 'ImageObject', 'url' => SITE_URL . '/logo.png']],
-    ], [
-        '@type' => 'BreadcrumbList',
-        'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Market Blog', 'item' => SITE_URL . '/blog/'],
-            ['@type' => 'ListItem', 'position' => 3, 'name' => $post['title'], 'item' => $url],
-        ],
-    ]];
+    ], li_crumbs_ld($crumbs = [['Land Istanbul', '/'], ['Market Blog', '/blog/'], [$post['title'], $url]])];
     if (!empty($post['faq'])) {
         $qa = [];
         foreach ($post['faq'] as $f) $qa[] = ['@type' => 'Question', 'name' => $f['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]];
@@ -591,7 +592,7 @@ function build_post_page_html(array $post) {
         'published' => date('c', $pubTs), 'modified' => date('c', $updTs),
     ]);
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
-    $html .= '<div class="crumb-bar"><a href="/blog/">← All Articles</a></div>';
+    $html .= '<div class="crumb-bar">' . li_crumbs_html($crumbs, 'en') . '</div>';
     $html .= '<div class="blog-hero">';
     $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '"' . li_img_dims($post['image']) . ' fetchpriority="high">';
     $html .= '<div class="blog-hero-overlay"></div>';
@@ -652,14 +653,8 @@ function build_auto_post_page_html(array $post) {
         'author' => ['@type' => 'Organization', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/about-us/'],
         'publisher' => ['@type' => 'Organization', 'name' => 'Land Istanbul', 'logo' => ['@type' => 'ImageObject', 'url' => SITE_URL . '/logo.png']],
     ];
-    $graph[] = [
-        '@type' => 'BreadcrumbList',
-        'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $t['blog_title'], 'item' => li_index_url($lang)],
-            ['@type' => 'ListItem', 'position' => 3, 'name' => $post['title'], 'item' => $url],
-        ],
-    ];
+    $crumbs = [['Land Istanbul', '/'], [$t['blog_title'], li_index_url($lang)], [$post['title'], $url]];
+    $graph[] = li_crumbs_ld($crumbs);
     if (!empty($post['faq'])) {
         $qa = [];
         foreach ($post['faq'] as $f) {
@@ -688,7 +683,7 @@ function build_auto_post_page_html(array $post) {
         'modified' => date('c', strtotime($updated . ' 09:00:00')),
     ]);
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
-    $html .= '<div class="crumb-bar"><a href="/blog/' . ($lang === 'en' ? '' : $lang . '/') . '">' . htmlspecialchars($t['all_articles']) . '</a>' . lang_switch_html($alternates, $lang) . '</div>';
+    $html .= '<div class="crumb-bar">' . li_crumbs_html($crumbs, $lang) . lang_switch_html($alternates, $lang) . '</div>';
     $html .= '<div class="blog-hero">';
     $html .= '<img src="' . htmlspecialchars($post['image']) . '" alt="' . htmlspecialchars($post['imageAlt'] ?? $post['title']) . '"' . li_img_dims($post['image']) . ' fetchpriority="high">';
     $html .= '<div class="blog-hero-overlay"></div>';
@@ -795,7 +790,13 @@ function build_blog_index(array $dynamicPosts) {
         $html = page_head(($t['blog_seo_title'] ?? ($t['blog_title'] . ' — Land Istanbul')), $t['blog_desc'], li_index_url($lang), SITE_URL . '/og-image.png', [
             'lang' => $lang, 'alternates' => $alternates, 'type' => 'website',
         ]);
-        $html .= '<div class="blog-index-header"><span class="section-tag">' . htmlspecialchars($t['blog_tag']) . '</span><h1>' . htmlspecialchars($t['blog_title']) . '</h1>' . lang_switch_html($alternates, $lang) . '</div>';
+        $crumbs = [['Land Istanbul', '/'], [$t['blog_title'], li_index_url($lang)]];
+        $html .= '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => [
+            ['@type' => 'CollectionPage', '@id' => li_index_url($lang) . '#page', 'url' => li_index_url($lang), 'name' => $t['blog_title'], 'description' => $t['blog_desc'],
+             'inLanguage' => $lang, 'isPartOf' => ['@id' => SITE_URL . '/#website'], 'publisher' => ['@id' => SITE_URL . '/#agency']],
+            li_crumbs_ld($crumbs),
+        ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
+        $html .= '<div class="blog-index-header">' . li_crumbs_html($crumbs, $lang) . '<span class="section-tag">' . htmlspecialchars($t['blog_tag']) . '</span><h1>' . htmlspecialchars($t['blog_title']) . '</h1>' . lang_switch_html($alternates, $lang) . '</div>';
         $html .= '<div class="blog-list-grid">' . $cardsHtml . '</div>';
         $html .= page_footer();
 

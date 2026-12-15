@@ -194,3 +194,19 @@ html.li-3d .services-grid.fade-up { opacity: 1; transform: none; }
   html.li-3d .li-rv:not(.li-in), .fade-up:not(.visible) { opacity: 1 !important; transform: none !important; }
   .li-flow > * { transform: none !important; opacity: 1 !important; }
 }
+
+/* Language suggestion bar (site-boost.js): fixed, so it never shifts the layout (CLS). */
+.li-langbar { position: fixed; top: 0; left: 0; right: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+  padding: 9px 48px 9px 16px; background: #171717; color: #fff; font: 600 14px/1.35 Inter, 'Cairo', system-ui, sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  transform: translateY(-110%); transition: transform .3s ease; }
+.li-langbar.on { transform: translateY(0); }
+.li-langbar[dir="rtl"] { padding: 9px 16px 9px 48px; }
+.li-langbar a { color: #171717; background: #e8c06a; border-radius: 999px; padding: 6px 14px; text-decoration: none; font-weight: 700; white-space: nowrap; }
+.li-langbar a:hover { background: #fff; }
+.li-langbar button { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); width: 30px; height: 30px; border: 0; border-radius: 50%;
+  background: rgba(255,255,255,.12); color: #fff; font-size: 20px; line-height: 30px; cursor: pointer; }
+.li-langbar[dir="rtl"] button { right: auto; left: 12px; }
+@media (prefers-reduced-motion: reduce) { .li-langbar { transition: none; } }
+
+/* Homepage ticker: repeated phrases are drawn from data-t (one copy in the page text, same animation). */
+.ticker-inner .li-tk::before { content: attr(data-t) "\00a0"; }

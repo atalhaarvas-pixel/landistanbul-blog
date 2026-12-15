@@ -502,10 +502,7 @@ function build_country_page_html($slug, $lang) {
          'areaServed' => ['@type' => 'Country', 'name' => $c['en']['name'] === 'the UAE' ? 'United Arab Emirates' : ($c['en']['name'] === 'the UK' ? 'United Kingdom' : $c['en']['name'])],
          'provider' => ['@type' => 'RealEstateAgent', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/', 'telephone' => '+905468916349', 'email' => 'info@landistanbul.com', 'parentOrganization' => ['@type' => 'Organization', 'name' => 'Math Investment', 'alternateName' => 'Mat Yatırım', 'taxID' => '0850564655'], 'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Kavaklı, Olimpiyat Cd. No:58', 'addressLocality' => 'Beylikdüzü', 'addressRegion' => 'İstanbul', 'postalCode' => '34520', 'addressCountry' => 'TR']]],
         ['@type' => 'FAQPage', 'mainEntity' => $faqSchema],
-        ['@type' => 'BreadcrumbList', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $t['crumb'], 'item' => lc_url('', $lang === 'ar' ? 'ar' : 'en')],
-            ['@type' => 'ListItem', 'position' => 3, 'name' => $name, 'item' => $url]]],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], [$t['crumb'], lc_url('', $lang === 'ar' ? 'ar' : 'en')], [sprintf($t['h1'], $from), $url]]),
     ]];
 
     $o = page_head($title . ' | Land Istanbul', $desc, $url, SITE_URL . '/og-image.png', ['lang' => $lang, 'alternates' => count($alternates) > 1 ? $alternates : [], 'type' => 'website']);
@@ -519,7 +516,7 @@ function build_country_page_html($slug, $lang) {
         }
         $o .= '</div>';
     }
-    $o .= '<a class="lc-back" href="' . $h(str_replace(SITE_URL, '', lc_url('', $lang === 'ar' ? 'ar' : 'en'))) . '">← ' . $h($t['all']) . '</a>';
+    $o .= li_crumbs_html($crumbs, $lang);
     $o .= '<span class="lv-tag">' . lc_badge($c['code']) . ' ' . $h(sprintf($t['tag'], $from)) . '</span>';
     $o .= '<h1>' . $h(sprintf($t['h1'], $from)) . '</h1>';
     $o .= '<p class="lv-lead">' . $h(sprintf($t['lead'], $from, $t['updated_label'])) . '</p>';
@@ -579,10 +576,11 @@ function build_country_hub_html($lang) {
     $schema = ['@context' => 'https://schema.org', '@graph' => [
         ['@type' => 'CollectionPage', 'name' => $t['hub_title'], 'url' => $url, 'inLanguage' => $lang, 'description' => $t['hub_desc']],
         ['@type' => 'ItemList', 'itemListElement' => $items],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], [$t['crumb'], $url]]),
     ]];
     $o = page_head($t['hub_title'] . ' | Land Istanbul', $t['hub_desc'], $url, SITE_URL . '/og-image.png', ['lang' => $lang, 'alternates' => ['en' => lc_url('', 'en'), 'ar' => lc_url('', 'ar')], 'type' => 'website']);
     $o .= '<script type="application/ld+json">' . json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
-    $o .= '<main class="lv lc"><section class="lv-hero lc-hub-hero"><div class="lv-wrap"><div class="li-lang-switch">';
+    $o .= '<main class="lv lc"><section class="lv-hero lc-hub-hero"><div class="lv-wrap">' . li_crumbs_html($crumbs, $lang) . '<div class="li-lang-switch">';
     foreach (['en', 'ar'] as $l) {
         $nm = li_t($l)['lang_name'];
         $o .= $l === $lang ? '<span class="is-current">' . $h($nm) . '</span>' : '<a href="' . $h(str_replace(SITE_URL, '', lc_url('', $l))) . '" hreflang="' . $l . '">' . $h($nm) . '</a>';

@@ -441,3 +441,20 @@
 /* Real width/height attributes on images: keep them responsive */
 .blog-body img, .la img { max-width: 100%; height: auto; }
 .la p { line-height: 1.7; margin-bottom: 14px; }
+
+/* Breadcrumb trail (same list as the BreadcrumbList JSON-LD). */
+.li-crumbs { font-size: .8rem; line-height: 1.4; margin: 0 0 12px; min-width: 0; max-width: 100%; }
+/* blog-style.css styles every <nav> as the fixed top bar: reset it for the breadcrumb trail. */
+nav.li-crumbs { position: static; top: auto; width: auto; z-index: auto; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; padding: 0; display: block; }
+.li-crumbs ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; margin: 0; padding: 0; }
+.li-crumbs li { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.li-crumbs li + li::before { content: '›'; margin: 0 8px; opacity: .55; }
+[dir="rtl"] .li-crumbs li + li::before { content: '‹'; }
+.li-crumbs a { color: inherit; text-decoration: none; opacity: .8; }
+.li-crumbs a:hover { opacity: 1; text-decoration: underline; }
+.li-crumbs li[aria-current] span { opacity: .65; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 46ch; display: inline-block; vertical-align: bottom; }
+.crumb-bar .li-crumbs { margin: 0; flex: 1 1 320px; }
+@media (max-width: 600px) { .li-crumbs li[aria-current] span { max-width: 22ch; } }
+.crumb-bar .li-crumbs li[aria-current] span { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777; opacity: .75; }
+.blog-index-header .li-crumbs ol { justify-content: center; }
+[dir="rtl"] nav.li-crumbs { direction: rtl; }

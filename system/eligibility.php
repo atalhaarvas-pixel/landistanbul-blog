@@ -320,9 +320,7 @@ function build_eligibility_page_html($lang) {
          'applicationCategory' => 'UtilitiesApplication', 'operatingSystem' => 'All', 'isAccessibleForFree' => true,
          'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],
          'publisher' => ['@type' => 'RealEstateAgent', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/']],
-        ['@type' => 'BreadcrumbList', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $t['crumb'], 'item' => $url]]],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], [$t['crumb'], $url]]),
         ['@type' => 'FAQPage', 'mainEntity' => $faq],
     ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
 
@@ -331,7 +329,7 @@ function build_eligibility_page_html($lang) {
     ]);
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
     $html .= '<main class="le"><section class="le-hero"><div class="lv-wrap">';
-    $html .= '<div class="li-lang-switch">';
+    $html .= li_crumbs_html($crumbs, $lang) . '<div class="li-lang-switch">';
     foreach ($alternates as $l => $u) {
         $name = li_t($l)['lang_name'];
         $html .= $l === $lang ? '<span class="is-current">' . htmlspecialchars($name) . '</span>' : '<a href="' . htmlspecialchars(str_replace(SITE_URL, '', $u)) . '" hreflang="' . $l . '">' . htmlspecialchars($name) . '</a>';

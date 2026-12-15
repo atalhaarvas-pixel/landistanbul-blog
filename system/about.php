@@ -18,8 +18,8 @@ function build_about_page_html() {
 
     $graph = [
         ['@type' => 'AboutPage', '@id' => $url . '#page', 'url' => $url, 'name' => $title, 'description' => $desc,
-         'inLanguage' => 'en', 'about' => ['@id' => SITE_URL . '/#agency'], 'isPartOf' => ['@type' => 'WebSite', 'url' => SITE_URL . '/', 'name' => 'Land Istanbul']],
-        ['@type' => 'RealEstateAgent', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'alternateName' => 'Land Istanbul by Math Investment',
+         'inLanguage' => 'en', 'about' => ['@id' => SITE_URL . '/#agency'], 'isPartOf' => ['@type' => 'WebSite', '@id' => SITE_URL . '/#website', 'url' => SITE_URL . '/', 'name' => 'Land Istanbul', 'alternateName' => ['LandIstanbul', 'landistanbul.com']]],
+        ['@type' => 'RealEstateAgent', '@id' => SITE_URL . '/#agency', 'name' => 'Land Istanbul', 'alternateName' => ['Land Istanbul by Math Investment', 'LandIstanbul', 'landistanbul.com'],
          'url' => SITE_URL . '/', 'logo' => SITE_URL . '/logo.png', 'image' => SITE_URL . '/og-image.png',
          'telephone' => '+905468916349', 'email' => 'info@landistanbul.com', 'foundingDate' => '2001',
          'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Kavaklı, Olimpiyat Cd. No:58', 'addressLocality' => 'Beylikdüzü', 'addressRegion' => 'İstanbul', 'postalCode' => '34520', 'addressCountry' => 'TR'],
@@ -30,9 +30,7 @@ function build_about_page_html() {
              'recognizedBy' => ['@type' => 'GovernmentOrganization', 'name' => 'Republic of Türkiye Ministry of Trade', 'url' => 'https://ticaret.gov.tr/']],
          'parentOrganization' => ['@type' => 'Organization', 'name' => 'Math Investment', 'alternateName' => 'Mat Yatırım', 'taxID' => LI_TAX_ID],
          'sameAs' => ['https://www.instagram.com/mathinvestment/', 'https://www.tiktok.com/@land.istanbul', 'https://www.youtube.com/channel/UCVakVBqWVqEAEUuf-Dw5VUg']],
-        ['@type' => 'BreadcrumbList', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => 'About us', 'item' => $url]]],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], ['About us', $url]]),
     ];
     $schema = json_encode(['@context' => 'https://schema.org', '@graph' => $graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
@@ -40,8 +38,8 @@ function build_about_page_html() {
     $o = page_head($title, $desc, $url, SITE_URL . '/og-image.png', ['lang' => 'en', 'type' => 'website']);
     $o .= '<script type="application/ld+json">' . $schema . '</script>';
     $o .= '<main class="la-wrap"><article class="blog-content-wrap la">';
-    $o .= '<span class="section-tag">About us</span><h1>About Land Istanbul</h1>';
-    $o .= '<p class="blog-excerpt">Land Istanbul is the real estate brand of Math Investment (Mat Yatırım), a licensed real estate broker with an office in Beylikdüzü, on the European side of Istanbul. We help foreign buyers and sellers with apartments, land, Turkish citizenship and residence permits by property investment, and free property valuations.</p>';
+    $o .= li_crumbs_html($crumbs, 'en') . '<span class="section-tag">About us</span><h1>About Land Istanbul</h1>';
+    $o .= '<p class="blog-excerpt">Land Istanbul (landistanbul.com) is the real estate brand of Math Investment (Mat Yatırım), a licensed real estate broker with an office in Beylikdüzü, on the European side of Istanbul. We help foreign buyers and sellers with apartments, land, Turkish citizenship and residence permits by property investment, and free property valuations.</p>';
 
     $o .= '<h2>Our history</h2>';
     $o .= '<p>We entered real estate consultancy in Istanbul in 2001. Since 2005 we have consulted on more than 50 construction projects, and in 2013 we led the construction and marketing of a 1,200-flat housing project. Today we work with foreign and Turkish investors on construction, marketing and consultancy, with an office in Beylikdüzü.</p>';

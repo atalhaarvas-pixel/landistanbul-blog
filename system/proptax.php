@@ -178,9 +178,7 @@ function build_proptax_page_html($lang) {
          'applicationCategory' => 'FinanceApplication', 'operatingSystem' => 'All', 'isAccessibleForFree' => true,
          'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'TRY'],
          'publisher' => ['@type' => 'RealEstateAgent', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/']],
-        ['@type' => 'BreadcrumbList', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $t['crumb'], 'item' => $url]]],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], [$t['crumb'], $url]]),
         ['@type' => 'FAQPage', 'mainEntity' => $faq],
     ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
 
@@ -188,7 +186,7 @@ function build_proptax_page_html($lang) {
         'lang' => $lang, 'alternates' => $alternates, 'type' => 'website',
     ]);
     $o .= '<script type="application/ld+json">' . $schema . '</script>';
-    $o .= '<main class="le pt" id="pt" data-lang="' . $lang . '"><section class="le-hero"><div class="lv-wrap"><div class="li-lang-switch">';
+    $o .= '<main class="le pt" id="pt" data-lang="' . $lang . '"><section class="le-hero"><div class="lv-wrap">' . li_crumbs_html($crumbs, $lang) . '<div class="li-lang-switch">';
     foreach ($alternates as $l => $u) {
         $name = li_t($l)['lang_name'];
         $o .= $l === $lang ? '<span class="is-current">' . $h($name) . '</span>' : '<a href="' . $h(str_replace(SITE_URL, '', $u)) . '" hreflang="' . $l . '">' . $h($name) . '</a>';

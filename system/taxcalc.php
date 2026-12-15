@@ -6,7 +6,7 @@
 
 function tc_logo() { return '<span class="li-logo-main">LAND ISTANBUL</span><span class="li-logo-by">by Math Investment</span>'; }
 function tc_footer_line() {
-    return '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a></p>';
+    return '<p class="li-foot-line">© 2026 Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a></p>';
 }
 function tc_trust($lang) {
     $all = [
@@ -33,14 +33,14 @@ function tc_loc($base, $lang) { return $base . ($lang === 'en' ? '' : $lang . '/
 function tc_t($lang) {
     $en = [
         'locale' => 'en_US', 'date_locale' => 'en-GB', 'num_locale' => 'en-US', 'lang_name' => 'English',
-        'title' => 'Turkey Property Capital Gains Tax Calculator 2026',
+        'title' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
         'desc' => 'Free 2026 calculator: capital gains tax when you sell property in Turkey. 5-year rule, PPI indexing, ₺150,000 exemption and 15–40% rates, in Turkish lira.',
-        'og_title' => 'Turkey Property Capital Gains Tax Calculator 2026',
+        'og_title' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
         'og_desc' => 'Selling property in Turkey? See in 30 seconds whether you owe capital gains tax, how much, and when your sale becomes tax-free.',
-        'app' => 'Turkey Property Capital Gains Tax Calculator',
+        'app' => 'Turkey Capital Gains Tax Calculator for Property Sales',
         'nav' => ['Home', 'Services', 'Free Valuation', 'Tax Calculator', 'Blog', 'Contact Us'],
-        'crumb_home' => 'Home', 'crumb' => 'Tax Calculator',
-        'h1' => 'Turkey Property Capital Gains Tax Calculator 2026',
+        'crumb_home' => 'Land Istanbul', 'crumb' => 'Tax Calculator',
+        'h1' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
         'lead' => 'Selling an apartment, villa or land in Turkey? See in 30 seconds whether you owe tax, how much, and the date your sale becomes tax-free. Enter the prices in Turkish lira, as written on your title deed and sale contract.',
         'badges' => ['Official GİB method', 'PPI data to <b id="ppi-latest"></b>', '2026 exemption <b>₺150,000</b>', 'All figures in Turkish lira'],
         'your_sale' => 'Your sale', 'example' => 'Example figures: replace them with yours', 'yours' => 'Your figures',
@@ -127,7 +127,7 @@ function tc_t($lang) {
         'og_desc' => 'تبيع عقاراً في تركيا؟ اعرف خلال 30 ثانية هل عليك ضريبة، وكم تبلغ، ومتى يصبح البيع معفى منها.',
         'app' => 'حاسبة ضريبة أرباح بيع العقار في تركيا',
         'nav' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'حاسبة الضريبة', 'المدونة', 'تواصل معنا'],
-        'crumb_home' => 'الرئيسية', 'crumb' => 'حاسبة الضريبة',
+        'crumb_home' => 'Land Istanbul', 'crumb' => 'حاسبة الضريبة',
         'h1' => 'حاسبة ضريبة أرباح بيع العقار في تركيا 2026',
         'lead' => 'تبيع شقة أو فيلا أو أرضاً في تركيا؟ اعرف خلال 30 ثانية هل عليك ضريبة، وكم تبلغ، والتاريخ الذي يصبح فيه البيع معفى منها. أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع.',
         'badges' => ['الطريقة الرسمية لإدارة الإيرادات (GİB)', 'بيانات المؤشر حتى <b id="ppi-latest"></b>', 'إعفاء 2026: <b dir="ltr">₺150,000</b>', 'كل المبالغ بالليرة التركية'],
@@ -215,7 +215,7 @@ function tc_t($lang) {
         'og_desc' => 'Продаёте недвижимость в Турции? За 30 секунд узнайте, нужно ли платить налог, сколько и с какой даты продажа освобождается от налога.',
         'app' => 'Калькулятор налога с продажи недвижимости в Турции',
         'nav' => ['Главная', 'Услуги', 'Бесплатная оценка', 'Налоговый калькулятор', 'Блог', 'Связаться'],
-        'crumb_home' => 'Главная', 'crumb' => 'Налоговый калькулятор',
+        'crumb_home' => 'Land Istanbul', 'crumb' => 'Налоговый калькулятор',
         'h1' => 'Калькулятор налога с продажи недвижимости в Турции 2026',
         'lead' => 'Продаёте квартиру, виллу или землю в Турции? За 30 секунд узнайте, нужно ли платить налог, сколько и с какой даты продажа освобождается от налога. Вводите цены в турецких лирах, как они указаны в тапу и договоре купли-продажи.',
         'badges' => ['Официальный метод GİB', 'Индекс Yİ-ÜFE: <b id="ppi-latest"></b>', 'Льгота 2026: <b>₺150 000</b>', 'Все суммы в турецких лирах'],

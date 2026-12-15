@@ -282,9 +282,7 @@ function build_valuation_page_html($lang) {
          'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],
          'provider' => ['@type' => 'RealEstateAgent', 'name' => 'Land Istanbul', 'url' => SITE_URL . '/', 'logo' => SITE_URL . '/logo.png']],
         ['@type' => 'FAQPage', 'mainEntity' => $faq],
-        ['@type' => 'BreadcrumbList', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Land Istanbul', 'item' => SITE_URL . '/'],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $t['crumb'], 'item' => $url]]],
+        li_crumbs_ld($crumbs = [['Land Istanbul', '/'], [$t['crumb'], $url]]),
     ]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
     $f = $t['f']; $o = $t['o']; $eo = $en['o'];
@@ -336,7 +334,7 @@ function build_valuation_page_html($lang) {
     $html .= '<script type="application/ld+json">' . $schema . '</script>';
     $html .= '<main class="lv">';
     $html .= '<section class="lv-hero"><div class="lv-wrap lv-hero-grid">';
-    $html .= '<div class="lv-intro"><div class="li-lang-switch">';
+    $html .= '<div class="lv-intro">' . li_crumbs_html($crumbs, $lang) . '<div class="li-lang-switch">';
     foreach ($alternates as $l => $u) {
         $name = li_t($l)['lang_name'];
         $html .= $l === $lang ? '<span class="is-current">' . htmlspecialchars($name) . '</span>' : '<a href="' . htmlspecialchars(str_replace(SITE_URL, '', $u)) . '" hreflang="' . $l . '">' . htmlspecialchars($name) . '</a>';

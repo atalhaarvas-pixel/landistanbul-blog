@@ -216,3 +216,57 @@
     paint();
   });
 })();
+
+/* Language suggestion bar (owner request, 15 Dec 2026). A visitor whose browser's first language is Arabic, Russian or
+   English (or Kazakh, Kyrgyz, Belarusian: Russian offered) and who opens a page in another language sees a slim bar
+   linking to the same page in their language (from the page's hreflang links; on the homepage, to the Arabic hub or the
+   Russian blog). Never an automatic redirect: search engines and visitors can always reach every version. Closing the
+   bar is remembered in this browser only. */
+(function () {
+  try {
+    if (/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent || '')) return;
+    var page = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    var want = String(prefs[0] || '').slice(0, 2).toLowerCase();
+    if ({ kk: 1, ky: 1, be: 1 }[want]) want = 'ru';
+    if (['en', 'ar', 'ru'].indexOf(want) < 0 || want === page) return;
+    var key = 'li-langbar-' + want;
+    try { if (window.localStorage && localStorage.getItem(key)) return; } catch (e) {}
+    var href = '', site = false;
+    var links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+    for (var i = 0; i < links.length; i++) {
+      if ((links[i].getAttribute('hreflang') || '').toLowerCase() === want) href = links[i].getAttribute('href');
+    }
+    if (!href && (location.pathname === '/' || location.pathname === '/index.html')) {
+      href = { ar: '/buy-property-in-turkey/ar/', ru: '/blog/ru/' }[want] || '';
+      site = true;
+    }
+    if (!href) return;
+    var T = {
+      ar: [['هذه الصفحة متوفرة باللغة العربية', 'اقرأها بالعربية'], ['موقعنا متوفر باللغة العربية', 'الأدلة بالعربية'], 'إغلاق'],
+      ru: [['Эта страница есть на русском языке', 'Читать на русском'], ['Наш сайт есть на русском языке', 'Статьи на русском'], 'Закрыть'],
+      en: [['This page is available in English', 'Read it in English'], ['Our site is available in English', 'Read in English'], 'Close']
+    }[want];
+    var txt = T[site ? 1 : 0];
+    var bar = document.createElement('div');
+    bar.className = 'li-langbar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('lang', want);
+    bar.setAttribute('dir', want === 'ar' ? 'rtl' : 'ltr');
+    bar.setAttribute('aria-label', txt[0]);
+    bar.innerHTML = '<span></span><a></a><button type="button">×</button>';
+    bar.children[0].textContent = txt[0];
+    bar.children[1].textContent = txt[1];
+    bar.children[1].setAttribute('href', href);
+    bar.children[1].setAttribute('hreflang', want);
+    bar.children[2].setAttribute('aria-label', T[2]);
+    function remember() { try { localStorage.setItem(key, '1'); } catch (e) {} }
+    bar.children[1].addEventListener('click', function () {
+      remember();
+      if (typeof window.gtag === 'function') window.gtag('event', 'language_switch', { from_lang: page, to_lang: want });
+    });
+    bar.children[2].addEventListener('click', function () { remember(); bar.classList.remove('on'); setTimeout(function () { bar.remove(); }, 300); });
+    document.body.appendChild(bar);
+    setTimeout(function () { bar.classList.add('on'); }, 600);
+  } catch (e) {}
+})();

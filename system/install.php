@@ -242,7 +242,7 @@ try {
             $html = preg_replace('~(<a class="logo"[^>]*>)\s*LAND ISTANBUL\s*(</a>)~', '$1<span class="li-logo-main">LAND ISTANBUL</span><span class="li-logo-by">by Math Investment</span>$2', $html);
         }
         $html = preg_replace('~<span>Office</span>\s*<p>Istanbul, Turkey</p>~', '<span>Office</span> <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58<br>34520 Beylikdüzü / İstanbul</a>', $html);
-        $footLine = '<p class="li-foot-line">© 2026 Land Istanbul by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
+        $footLine = '<p class="li-foot-line">© 2026 Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
         $html = str_replace('<p>© 2026 LAND ISTANBUL. ALL RIGHTS RESERVED.</p>', $footLine, $html);
         $html = preg_replace('~<p class="li-foot-line">.*?</p>~s', $footLine, $html);
         $html = str_replace('"parentOrganization": { "@type": "Organization", "name": "Math Investment" },', '"parentOrganization": { "@type": "Organization", "name": "Math Investment", "alternateName": "Mat Yatırım", "taxID": "0850564655" }, "taxID": "0850564655",', $html);
@@ -331,6 +331,27 @@ try {
         if (strpos($html, 'li-about-more') === false) {
             $html = preg_replace('~(enable them to turn their savings into profitable investments\.</p>)~', '$1' . "\n        " . '<p class="li-about-more"><a href="/about-us/">Our licence, how to verify it and how we work →</a></p>', $html, 1);
         }
+        // Brand query "landistanbul" (one word, owner 15 Dec 2026): Google reads it as "land istanbul" (land in Istanbul).
+        // Tell it the one-word form and the domain are this site's names: WebSite + agency alternateName (Google site names).
+        $html = preg_replace('~"@type":\s*"WebSite",\s*"name":\s*"Land Istanbul",~', '"@type": "WebSite", "@id": "https://landistanbul.com/#website",' . "\n    " . '"name": "Land Istanbul",' . "\n    " . '"alternateName": ["LandIstanbul", "landistanbul.com", "Land Istanbul by Math Investment"],' . "\n    " . '"inLanguage": ["en", "ar", "ru"],', $html, 1);
+        $html = str_replace('"alternateName": "Land Istanbul by Math Investment",', '"alternateName": ["Land Istanbul by Math Investment", "LandIstanbul", "landistanbul.com"],', $html);
+        // Ticker repeated "Land Istanbul / Premium Real Estate / Strategic Investments" four times in the page text (report
+        // 14 Dec 2026). Keep one real copy; the repeats are drawn by CSS from data-t (same animation, aria-hidden).
+        if (strpos($html, 'class="li-tk"') === false && preg_match('~(<div class="ticker">\s*<div class="ticker-inner">)(.*?)(</div>\s*</div>)~s', $html, $tm)) {
+            preg_match_all('~<span>\s*([^<]+?)\s*<span class="ticker-dot"></span>\s*</span>~', $tm[2], $tw);
+            if (count($tw[1]) >= 6) {
+                $seenW = [];
+                $inner = '';
+                foreach ($tw[1] as $w) {
+                    if (empty($seenW[$w])) { $seenW[$w] = true; $inner .= "\n      <span>" . $w . ' <span class="ticker-dot"></span></span>'; }
+                    else $inner .= "\n      " . '<span class="li-tk" data-t="' . htmlspecialchars($w, ENT_QUOTES) . '" aria-hidden="true"><span class="ticker-dot"></span></span>';
+                }
+                $html = str_replace($tm[0], $tm[1] . $inner . "\n    " . $tm[3], $html);
+            }
+        }
+        // Three blog cards dated 2024 (2024 market trends, pre-2026 citizenship rules, generic land ROI) made the homepage look
+        // out of date next to the 2026 guides (report 14 Dec 2026). Cards removed; the original file stays in _private/backups.
+        $html = preg_replace('~\s*<article class="blog-card" onclick="openBlog\(\'(?:market-trends-2024|citizenship-guide|land-development-tips)\'\)">.*?</article>~s', '', $html);
         if ($html !== $orig) { li_write_atomic($indexFile, $html); li_log('homepage patched'); }
     }
 
