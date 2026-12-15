@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0d10;font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgDark{background:radial-gradient(90% 60% at 80% 10%,rgba(217,10,10,.35) 0%,rgba(13,13,16,0) 60%),radial-gradient(80% 50% at 10% 100%,rgba(217,10,10,.18) 0%,rgba(13,13,16,0) 60%),#0d0d10}
+#bgRed{background:radial-gradient(120% 90% at 85% 0%,#ff3b30 0%,#d90a0a 38%,#8e0710 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#logo{position:absolute;right:64px;top:70px;height:70px}
+#tag{position:absolute;left:64px;top:84px;font:800 26px 'Inter';letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border:3px solid rgba(255,255,255,.85);border-radius:999px}
+.abs{position:absolute;left:0;right:0}
+.sc{position:absolute;left:0;right:0;opacity:0}
+.kick{font:800 34px 'Inter';letter-spacing:.16em;text-transform:uppercase;color:#ff6b61;text-align:center}
+.ttl{font:900 72px 'Inter Display','Inter';text-align:center;line-height:1.08;margin-top:14px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:92px;height:92px;border-radius:50%;background:#d90a0a;font:900 56px 'Inter Display','Inter';margin-right:22px;vertical-align:middle;position:relative;top:-6px}
+/* hook */
+#hook{top:250px;text-align:center}
+#hook .k{font:900 54px 'Inter Display','Inter';letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
+#hook h1{font-family:'Anton';font-weight:400;font-size:250px;line-height:.98;margin-top:22px;letter-spacing:-.005em;text-transform:uppercase}
+#hook .s{font:900 64px 'Inter Display','Inter';margin-top:16px;text-transform:uppercase;letter-spacing:.02em}
+#card{position:absolute;left:50%;top:820px;width:760px;margin-left:-380px;height:470px;background:linear-gradient(135deg,#fbfaf7,#e9e4da);color:#141414;border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,.4);padding:34px 40px;overflow:hidden}
+#card .hd{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid #d90a0a;padding-bottom:16px}
+#card .hd b{font:900 34px 'Inter Display','Inter';letter-spacing:.04em}
+#card .hd span{font:800 22px 'Inter';letter-spacing:.14em;color:#fff;background:#141414;padding:6px 12px;border-radius:8px}
+#card .bd{display:flex;gap:34px;margin-top:28px}
+#card .ph{flex:0 0 170px;height:210px;border-radius:16px;background:#d6d0c4;position:relative;overflow:hidden}
+#card .ph::before{content:"";position:absolute;left:50%;top:38px;width:78px;height:78px;margin-left:-39px;border-radius:50%;background:#b3ab9c}
+#card .ph::after{content:"";position:absolute;left:50%;bottom:-40px;width:150px;height:120px;margin-left:-75px;border-radius:50%;background:#b3ab9c}
+#card .fl{flex:1}
+#card .ln{height:22px;border-radius:8px;background:#d6d0c4;margin:10px 0 22px}
+#card .lb{font:800 22px 'Inter';letter-spacing:.14em;color:#8a857c;text-transform:uppercase}
+#card .dt{font:900 50px 'Inter Display','Inter';margin-top:4px}
+#stampE{position:absolute;left:300px;top:170px;border:10px solid #d90a0a;color:#d90a0a;border-radius:18px;padding:6px 26px;font-family:'Anton';font-size:110px;line-height:1.05;text-transform:uppercase;opacity:0;background:rgba(251,250,247,.6)}
+#nope{position:absolute;left:50%;top:1240px;white-space:nowrap;background:#141414;color:#fff;font:900 46px 'Inter Display','Inter';padding:18px 34px;border-radius:18px;text-transform:uppercase;letter-spacing:.03em;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+/* timelines */
+.tl{position:absolute;left:90px;right:90px;height:120px}
+.trk{position:absolute;left:0;right:0;top:40px;height:40px;border-radius:20px;background:rgba(255,255,255,.12);overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;width:0}
+.lab{position:absolute;font:800 34px 'Inter';white-space:nowrap}
+.vline{position:absolute;top:-30px;width:8px;margin-left:-4px;height:180px;background:#fff;border-radius:4px;opacity:0}
+/* S1 */
+#s1{top:290px}
+#t1{top:560px}
+#w1{background:linear-gradient(90deg,#1d8a3a,#34c759)}
+#late{background:repeating-linear-gradient(135deg,#d90a0a 0 22px,#8e0710 22px 44px)}
+#d60{position:absolute;top:250px;left:0;right:0;text-align:center}
+#d60 .n{font-family:'Anton';font-size:230px;line-height:1;color:#34c759}
+#d60 .u{font:800 46px 'Inter';margin-top:4px}
+#tooLate{position:absolute;top:-110px;white-space:nowrap;background:#fff;color:#c50000;font:900 38px 'Inter Display','Inter';padding:12px 24px;border-radius:14px;text-transform:uppercase;opacity:0}
+/* S2 */
+#s2{top:290px}
+.pbar{position:absolute;height:110px;border-radius:18px;display:flex;align-items:center;padding:0 30px;font:900 40px 'Inter Display','Inter';white-space:nowrap;overflow:hidden;width:0}
+#oldP{left:90px;top:520px;background:#4a4a55}
+#newP{left:540px;top:690px;background:linear-gradient(90deg,#b8070f,#ff3b30)}
+#endL{position:absolute;left:540px;top:470px;width:8px;margin-left:-4px;height:380px;background:#fff;border-radius:4px;opacity:0}
+#endLab{position:absolute;left:540px;top:880px;transform:translateX(-50%);font:800 34px 'Inter';white-space:nowrap;opacity:0;text-align:center;line-height:1.25}
+#pin{position:absolute;left:300px;top:395px;transform:translateX(-50%);background:#34c759;color:#0d0d10;font:900 32px 'Inter Display','Inter';padding:10px 22px;border-radius:14px;white-space:nowrap;opacity:0}
+#pin::after{content:"";position:absolute;left:50%;bottom:-16px;margin-left:-14px;border:14px solid transparent;border-bottom:0;border-top-color:#34c759}
+#zero{position:absolute;left:0;right:0;top:1030px;text-align:center;opacity:0}
+#zero b{font-family:'Anton';font-weight:400;font-size:150px;line-height:1;color:#fff}
+#zero span{display:block;font:800 40px 'Inter';opacity:.85;margin-top:8px}
+/* S3 */
+#s3{top:290px}
+#doc{position:absolute;left:50%;top:370px;width:780px;margin-left:-390px;background:#fbfaf7;color:#141414;border-radius:24px;padding:40px 48px 46px;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+#doc .hd{border-bottom:4px dashed #cfcac0;padding-bottom:20px}
+#doc .hd b{display:block;font:900 42px 'Inter Display','Inter'}
+#doc .hd span{display:block;font:700 28px 'Inter';color:#8a857c;margin-top:8px}
+#doc .ln{height:22px;border-radius:8px;background:#e3ded4;margin-top:26px}
+#doc .row{display:flex;justify-content:space-between;margin-top:30px;font:800 32px 'Inter'}
+#doc .row i{font-style:normal;color:#1d8a3a}
+#stay{position:absolute;right:50px;bottom:34px;width:290px;height:290px;border:12px solid #1d8a3a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1d8a3a;font-family:'Anton';font-size:70px;line-height:1.02;text-transform:uppercase;text-align:center;opacity:0;background:rgba(251,250,247,.75)}
+#stay small{font:900 22px 'Inter';letter-spacing:.12em;margin-top:8px}
+#mini{position:absolute;left:120px;top:1030px;width:420px;height:250px;background:linear-gradient(135deg,#fbfaf7,#e9e4da);border-radius:20px;color:#141414;padding:24px 28px;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+#mini b{font:900 26px 'Inter Display','Inter';letter-spacing:.04em}
+#mini .ln{height:18px;border-radius:7px;background:#d6d0c4;margin-top:20px}
+#mini .ex{position:absolute;left:60px;top:90px;border:7px solid #d90a0a;color:#d90a0a;border-radius:12px;padding:2px 16px;font-family:'Anton';font-size:64px;line-height:1.05;transform:rotate(-10deg);background:rgba(251,250,247,.6)}
+#ok{position:absolute;left:600px;top:1090px;font:900 46px 'Inter Display','Inter';line-height:1.15;opacity:0}
+#ok i{font-style:normal;color:#34c759}
+/* S4 */
+#s4{top:290px}
+#ring{position:absolute;left:50%;top:420px;width:560px;height:560px;margin-left:-280px}
+#ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+#rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#rc .n{font-family:'Anton';font-size:200px;line-height:1}
+#rc .u{font:800 38px 'Inter';margin-top:2px;text-align:center;line-height:1.2}
+#warn{position:absolute;left:50%;top:1010px;white-space:nowrap;background:#fff;color:#c50000;font:900 42px 'Inter Display','Inter';padding:16px 30px;border-radius:18px;text-transform:uppercase;letter-spacing:.02em;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#exc{position:absolute;left:0;right:0;top:1130px;text-align:center;opacity:0}
+#exc .h{font:800 32px 'Inter';letter-spacing:.14em;text-transform:uppercase;color:#ff6b61}
+#exc .chips{display:flex;justify-content:center;gap:20px;margin-top:20px}
+.chip{background:rgba(52,199,89,.16);border:4px solid #34c759;border-radius:999px;padding:12px 26px;font:900 38px 'Inter Display','Inter';white-space:nowrap;opacity:0}
+/* S5 */
+#s5{top:290px}
+#phone{position:absolute;left:50%;top:430px;width:640px;height:820px;margin-left:-320px;border-radius:70px;background:#1b1b22;border:10px solid #2e2e38;box-shadow:0 40px 100px rgba(0,0,0,.5);overflow:hidden}
+#phone .clk{text-align:center;font:300 150px 'Inter Display','Inter';margin-top:80px;opacity:.9}
+#phone .dy{text-align:center;font:700 34px 'Inter';opacity:.6}
+#note{position:absolute;left:30px;right:30px;top:420px;background:rgba(255,255,255,.94);color:#141414;border-radius:30px;padding:26px 30px;display:flex;gap:24px;align-items:center;opacity:0}
+#note .ic{flex:0 0 90px;height:90px;border-radius:22px;background:#d90a0a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 20px 'Inter';letter-spacing:.06em}
+#note .ic b{font:900 40px 'Inter Display','Inter';line-height:1}
+#note .tx b{display:block;font:900 32px 'Inter Display','Inter'}
+#note .tx span{display:block;font:700 28px 'Inter';color:#555;margin-top:6px;line-height:1.25}
+#exm{position:absolute;left:50%;top:1270px;transform:translateX(-50%);font:800 26px 'Inter';letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+/* cta */
+#cta{top:500px;text-align:center;padding:0 70px}
+#cta .k{font:900 56px 'Inter Display','Inter';letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+#cta h2{font-family:'Anton';font-weight:400;font-size:180px;line-height:1;text-transform:uppercase;margin-top:40px}
+#cta .em{display:inline-block;margin-top:60px;font-size:130px;line-height:1}
+/* captions */
+#cap{position:absolute;left:60px;right:60px;top:1610px;text-align:center;font:900 64px 'Inter Display','Inter';line-height:1.18;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 9px;padding:2px 10px;border-radius:12px}
+#cap span.on{background:#fff;color:#c50000;text-shadow:none}
+#src{position:absolute;left:64px;right:64px;bottom:44px;font:600 22px 'Inter';opacity:.6;text-align:center;line-height:1.3}
+</style></head>
+<body><div id="stage">
+<div class="bg" id="bgDark"></div><div class="bg" id="bgRed"></div><div class="grid"></div>
+<div id="tag">Rules · Dec 2026</div>
+<img id="logo" src="../assets/math-logo-white.png">
+
+<div id="hook" class="abs"><div class="k">Turkish residence permit</div><h1>1 day late</h1><div class="s">= no extension</div></div>
+<div id="card"><div class="hd"><b>RESIDENCE PERMIT</b><span>EXAMPLE</span></div>
+  <div class="bd"><div class="ph"></div><div class="fl"><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div><div class="lb">Valid until</div><div class="dt">15 Feb 2027</div></div></div>
+  <div id="stampE">Expired</div>
+</div>
+<div id="nope">✕ Can no longer be extended</div>
+
+<div id="s1" class="sc"><div class="kick">4 renewal rules</div><div class="ttl"><span class="num">1</span>When to apply</div>
+  <div class="tl" id="t1">
+    <div class="trk"><div class="seg" id="v1" style="left:0;background:#4a4a55"></div><div class="seg" id="w1" style="left:46%"></div><div class="seg" id="late" style="left:74%"></div></div>
+    <div class="vline" id="xl" style="left:74%"></div>
+    <div class="lab" id="lv" style="left:0;top:110px;opacity:.75">Permit valid</div>
+    <div class="lab" id="lw" style="left:46%;top:110px;color:#34c759">Window</div>
+    <div class="lab" id="lx" style="left:74%;top:160px;transform:translateX(-50%)">Expiry date</div>
+    <div id="tooLate" style="left:74%">✕ Too late</div>
+    <div id="d60"><div class="n" id="n60">60</div><div class="u">days before expiry: the window opens</div></div>
+  </div>
+</div>
+
+<div id="s2" class="sc"><div class="kick">Rule 2</div><div class="ttl"><span class="num">2</span>Early costs nothing</div>
+  <div id="pin">Applied early</div>
+  <div class="pbar" id="oldP">Old permit</div>
+  <div id="endL"></div>
+  <div class="pbar" id="newP">New permit →</div>
+  <div id="endLab">Starts the day<br>the old one ends</div>
+  <div id="zero"><b>0 days lost</b><span>by applying early</span></div>
+</div>
+
+<div id="s3" class="sc"><div class="kick">Rule 3</div><div class="ttl"><span class="num">3</span>While you wait</div>
+  <div id="doc"><div class="hd"><b>Application document</b><span>Müracaat belgesi · given on applying · no fee</span></div>
+    <div class="ln" style="width:85%"></div><div class="ln" style="width:65%"></div>
+    <div class="row"><span>Lets you stay until</span><i>the decision</i></div><div style="height:280px"></div>
+    <div id="stay">Stay<br>until<br>decision<small>legal stay</small></div>
+  </div>
+  <div id="mini"><b>RESIDENCE PERMIT</b><div class="ln" style="width:70%"></div><div class="ln" style="width:50%"></div><div class="ex">Expired</div></div>
+  <div id="ok">Card expired?<br><i>Still covered ✓</i></div>
+</div>
+
+<div id="s4" class="sc"><div class="kick">Rule 4 · short-term permits</div><div class="ttl"><span class="num">4</span>Days abroad</div>
+  <div id="ring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="18"/><circle id="arc" cx="100" cy="100" r="86" fill="none" stroke="#ff3b30" stroke-width="18" stroke-linecap="round" stroke-dasharray="0 999"/></svg>
+    <div id="rc"><div class="n" id="n120">0</div><div class="u">days abroad<br>in the last year</div></div></div>
+  <div id="warn">⚠ More than 120 = permit at risk</div>
+  <div id="exc"><div class="h">Not counted</div><div class="chips"><div class="chip" id="e1">Health ✓</div><div class="chip" id="e2">Education ✓</div><div class="chip" id="e3">Official duty ✓</div></div></div>
+</div>
+
+<div id="s5" class="sc"><div class="kick">Tip</div><div class="ttl">Set a reminder</div>
+  <div id="phone"><div class="clk">09:41</div><div class="dy">Reminder</div>
+    <div id="note"><div class="ic"><b>10</b>WEEKS</div><div class="tx"><b>Residence permit</b><span>Expires in 10 weeks. Renew health insurance now: the window opens in 10 days.</span></div></div>
+  </div>
+  <div id="exm">Example reminder</div>
+</div>
+
+<div id="cta" class="abs"><div class="k">Renewing on a<br>property permit?</div><h2>Message us<br>for details</h2><div class="em">📩</div></div>
+
+<div id="cap"></div>
+<div id="src"></div>
+</div>
+<script>
+const CAP = __CAP__;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lin = (t,a,b)=>clamp((t-a)/(b-a));
+const eo = x=>1-Math.pow(1-x,3);
+const eb = x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function vis(el,o,ty=0,sc=1){el.style.opacity=o;el.style.transform=`translateY(${ty}px) scale(${sc})`;}
+// scene boundaries from word timings (cap.json): "Four renewal rules" 4.72, "Two" 10.37, "Three" 14.63, "Four" 19.44, "Tip" 26.39, "Renewing" 29.07
+const F=[4.6,10.2,14.45,19.25,26.2,28.9]; // s1,s2,s3,s4,s5,cta
+const SRCH='Source: Law No. 6458 on Foreigners and International Protection, Art. 24(2): extensions must be applied for before the permit expires';
+const SRC=['Source: Law No. 6458, Art. 24(2): apply from 60 days before expiry, and in every case before it',
+ 'Source: Law No. 6458, Art. 24(3): an extended permit starts from the end date of the previous permit',
+ 'Source: Law No. 6458, Art. 24(2): a fee-free document lets you stay in Türkiye until the decision',
+ 'Source: Implementing Regulation of Law No. 6458 (RG 17 Mar 2016), Art. 29(1)(c)',
+ 'Example reminder · General information, not legal advice'];
+function scene(el,a,b,t){const i=eo(lin(t,a,a+.4)),o=lin(t,b-.3,b);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*70-o*70}px)`;}
+function popAt(el,t0,t,base=''){const x=lin(t,t0,t0+.3);el.style.opacity=lin(t,t0,t0+.12);el.style.transform=`${base} scale(${.6+.4*eb(x)})`;}
+function render(t){
+  const END=F[0], CTA=F[5];
+  $('bgRed').style.opacity = t<CTA ? 1-lin(t,END-.3,END) : lin(t,CTA,CTA+.4);
+  // hook: headline in by 0.45 s, card in by 1.2 s (thumbnail at 1.5 s), EXPIRED stamp on "late" (2.78), pill on "extended" (3.89)
+  const hout=lin(t,END-.35,END);
+  const hin=eo(lin(t,0,.45)); vis($('hook'),hin*(1-hout),(1-hin)*60-hout*80,1);
+  const ci=eo(lin(t,.4,1.1)); const cd=$('card'); cd.style.opacity=ci*(1-hout); cd.style.transform=`translateY(${(1-ci)*260-hout*120}px) rotate(${(1-ci)*-6-2}deg)`;
+  const se=lin(t,2.75,2.97); const st=$('stampE'); st.style.opacity=se>0?.95:0; st.style.transform=`rotate(-12deg) scale(${se>0?2.2-1.2*eo(se):0})`;
+  const np=$('nope'); const nx=lin(t,3.85,4.15); np.style.opacity=lin(t,3.85,3.97)*(1-hout); np.style.transform=`translateX(-50%) scale(${.6+.4*eb(nx)})`;
+  // s1 timeline: valid segment draws, window segment on "60" (7.22), expiry line on "expiry" (8.15), too-late zone on "always before it" (9.17)
+  scene($('s1'),F[0],F[1],t);
+  $('v1').style.width=(46*eo(lin(t,4.9,5.6)))+'%';
+  $('w1').style.width=(28*eo(lin(t,7.1,7.6)))+'%';
+  $('late').style.width=(26*eo(lin(t,9.15,9.6)))+'%';
+  $('lv').style.opacity=.75*lin(t,5.2,5.5); $('lw').style.opacity=lin(t,7.3,7.5);
+  $('xl').style.opacity=lin(t,8.1,8.25); $('lx').style.opacity=lin(t,8.1,8.3);
+  popAt($('tooLate'),9.2,t,'translateX(-50%)');
+  const dn=$('d60'); dn.style.opacity=lin(t,6.9,7.1); $('n60').textContent=Math.round(60*eo(lin(t,6.95,7.5)));
+  // s2: pin on "early" (11.30); old bar grows, new bar starts at the line on "starts" (13.06); "0 days lost" on "ends" (14.17)
+  scene($('s2'),F[1],F[2],t);
+  $('oldP').style.width=(450*eo(lin(t,10.5,11.2)))+'px'; $('oldP').style.opacity=lin(t,10.5,10.6);
+  popAt($('pin'),11.25,t,'translateX(-50%)');
+  $('endL').style.opacity=lin(t,12.4,12.6); $('endLab').style.opacity=lin(t,13.0,13.3);
+  $('newP').style.width=(450*eo(lin(t,13.0,13.8)))+'px'; $('newP').style.opacity=lin(t,13.0,13.1);
+  const z=$('zero'); const zx=lin(t,13.9,14.2); z.style.opacity=lin(t,13.9,14.0); z.style.transform=`scale(${.7+.3*eb(zx)})`;
+  // s3: document in, STAY stamp on "stay" (16.48), mini card EXPIRED on "expires" (18.52) with "still covered"
+  scene($('s3'),F[2],F[3],t);
+  const di=eo(lin(t,F[2]+.1,F[2]+.6)); $('doc').style.transform=`translateY(${(1-di)*120}px) rotate(${(1-di)*4}deg)`;
+  const ss=lin(t,16.45,16.67); const sy=$('stay'); sy.style.opacity=ss>0?.95:0; sy.style.transform=`rotate(-14deg) scale(${ss>0?2.0-1.0*eo(ss):0})`;
+  const mi=eo(lin(t,17.7,18.2)); $('mini').style.opacity=mi; $('mini').style.transform=`translateX(${(1-mi)*-120}px) rotate(-4deg)`;
+  const ok=eo(lin(t,18.5,18.8)); $('ok').style.opacity=ok; $('ok').style.transform=`translateX(${(1-ok)*60}px)`;
+  // s4: counter to 120 by end of "120" (20.93), ring 120/365; warning on "can cost you" (22.41); exceptions on "health" (24.81), "study" (25.19), "count" (25.74)
+  scene($('s4'),F[3],F[4],t);
+  const g=eo(lin(t,19.6,20.85)); $('n120').textContent=Math.round(120*g);
+  const C=2*Math.PI*86; $('arc').setAttribute('stroke-dasharray',`${C*120/365*g} 999`);
+  popAt($('warn'),22.4,t,'translateX(-50%)');
+  $('exc').style.opacity=lin(t,24.6,24.8);
+  [['e1',24.8],['e2',25.18],['e3',25.7]].forEach(([id,a])=>popAt($(id),a,t));
+  // s5: notification slides in on "reminder" (27.13), shows 10 weeks on "10" (27.5)
+  scene($('s5'),F[4],F[5],t);
+  const ni=eo(lin(t,26.9,27.4)); const nt=$('note'); nt.style.opacity=ni; nt.style.transform=`translateY(${(1-ni)*-160}px)`;
+  // cta
+  const cti=eo(lin(t,CTA+.05,CTA+.5)); vis($('cta'),cti,(1-cti)*80,1);
+  $('cta').querySelector('.em').style.transform=`scale(${1+.08*Math.sin(Math.max(0,t-31.0)*5)*lin(t,31.0,31.3)})`;
+  // source line
+  const sr=$('src');
+  if(t<END){sr.textContent=SRCH;sr.style.opacity=.8*lin(t,.3,.6)*(1-lin(t,END-.3,END));}
+  else if(t<CTA){let i=0;while(i<4&&t>=F[i+1])i++;sr.textContent=SRC[i];sr.style.opacity=.65*lin(t,F[i],F[i]+.3)*(1-lin(t,F[i+1]-.3,F[i+1]));}
+  else sr.style.opacity=0;
+  // captions
+  let gi2=-1; for(let i=0;i<CAP.groups.length;i++){const g0=CAP.words[CAP.groups[i][0]];const nxt=CAP.groups[i+1];const end=nxt?CAP.words[nxt[0]].s:99; if(t>=g0.s-0.05&&t<end){gi2=i;break;}}
+  const cap=$('cap');
+  if(gi2<0){cap.innerHTML='';return;}
+  cap.innerHTML=CAP.groups[gi2].map(k=>{const w=CAP.words[k];return `<span class="${t>=w.s&&t<w.e+0.08?'on':''}">${w.t}</span>`}).join(' ');
+  cap.style.fontSize = CAP.groups[gi2].map(k=>CAP.words[k].t).join(' ').length>22 ? '54px' : '64px';
+  cap.style.top = (t>=CTA)? '1560px' : (t<END ? '1560px' : '1640px');
+}
+window.render=render; render(0);
+</script></body></html>

@@ -457,5 +457,26 @@
    "youtube": "6b1fa344409ff95798bddf0d",
    "buffer_asset": "6b1fa32d2fc1563b904b5cc0"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "residence-permit-renewal-rules",
+  "pillar": "Tue rules",
+  "format": "motion video (HyperFrames style)",
+  "topic": "Renewing a Turkish residence permit (property owners): extension applications from 60 days before expiry and in every case before it (Law No. 6458 Art. 24(2)); extended permit starts from the previous permit's end date (Art. 24(3)); fee-free application document lets the applicant stay until the decision even after expiry (Art. 24(2)); short-term permits: more than 120 days abroad in total in the last year is a ground to refuse, cancel or not extend, time abroad for compulsory public service, official duty, education or health not counted (Implementing Regulation, RG 17 Mar 2016, Art. 29(1)(c); Law Art. 33(1)(c) repealed 28 Jul 2016 by Law 6735, Art. 33(2) leaves abroad-stay cancellation to the regulation); property permits up to two years each time (Art. 31(2)); expired permit cannot be extended (FFK Partner Hukuk, 20 Aug 2026). Tip (advice, not a rule): reminder 10 weeks before expiry.",
+  "hook": "Apply one day late and your Turkish residence permit can no longer be extended",
+  "sources": [
+   "https://bap.metu.edu.tr/tr/system/files/1.5.6458.pdf",
+   "https://www.lexpera.com.tr/mevzuat/yonetmelikler/yabancilar-ve-uluslararasi-koruma-kanununun-uygulanmasina-iliskin-yonetmelik",
+   "https://hukukcularevi.com/ikamet-izni-basvurusu-ve-reddi/",
+   "https://www.ffkpartnerhukuk.com.tr/ikamet-izni-uzatma-basvurusu-en-erken-ne-zaman-yapilabilir-60-gun-kurali-2026-guncel-rehber/",
+   "https://kulacoglu.av.tr/kisa-donem-ikamet-izni/",
+   "https://e-ikamet.goc.gov.tr/Ikamet/BasvuruIstenenBelgeler/BasvuruFormuIstenenBelgeler?tur=0"
+  ],
+  "page_url": "https://landistanbul.com/blog/renew-residence-permit-turkey-property/",
+  "media": "media/residence-permit-renewal-rules-video.mp4",
+  "status": "rendered; scheduling pending",
+  "scheduled_for": {},
+  "posts": {}
  }
 ]
