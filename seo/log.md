@@ -931,3 +931,50 @@
   patch, idempotent, stopPropagation keeps the pop-up); below-the-fold Unsplash About image now loading="lazy". Left: AR
   descriptions of 103–119 chars (Arabic script is narrower, no truncation risk); blog hubs are list pages (300–500 words);
   homepage copy claims ("our legal team", "before they hit the open market") are the owner's: flagged, not changed.
+- 2026-12-15 (afternoon run, Tuesday, commit cb5c9a7, deployed, status ok, errors [], `installed: /admin/includes/countries.php`,
+  78 pages from 26 files, IndexNow 24 URLs (HTTP 200); live agricultural guide checked: ruling row, new H3 and dateModified
+  2026-12-15; live Saudi AR country page still says نوفمبر 2026): jobs 1 (refresh) + 2 (links) + 3 (country guides).
+  GBP post for the week of 14 Dec already drafted.
+  - Intent check: "can foreigners buy agricultural land in Turkey" / SERP = guides (Wise UK 31 Mar 2026, istanbullawyerfirm updated
+    24 Oct 2026, antalyahomes updated 27 Nov 2026, expat.com forum, invest.gov.tr, Wikipedia) / winnable yes / refresh
+    `/blog/buy-agricultural-land-in-turkey/` (oldest never-refreshed post, 28 Nov), no new URL. Information gain: none of the three
+    guides read mentions any 2026 farmland change (Law 7584, April regulation, bağ evi 2 ha) or the 1 Dec 2026 court ruling.
+  - Agricultural land guide (EN/AR/RU, `updated` → 2026-12-15: real change): Constitutional Court E.2025/254, K.2026/178, decided
+    unanimously 28 Jul 2026, published RG 1 Dec 2026 No. 33447, in force on publication (Dünya, Hukuki Haber, Memurlar, Yeniçağ,
+    Hukukçular Evi, all 1 Dec 2026): annulled only "elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi" in Law 5403 Art. 8/B(3)
+    (paragraph added by Law 7255, 2020); ifraz, hisselendirme, pay temliki, elbirliği devri, paylı mülkiyet olarak intikal, taksim
+    and vasıf değişikliği still need ministry permission. Added: summary-table row, 4th row in "What changed in 2026" (H2 now
+    "four rules"), H3 "The December court ruling: inherited fields", paragraph that buying any share needs ministry permission
+    (8/B(3)), sell-section sentence (registry if all heirs agree, civil court of peace if not; share transfer still needs
+    permission), new FAQ "Can heirs split an inherited field in Turkey into shares?" (7 FAQ = 7 in schema), two FAQ answers
+    extended, table headers/intro/excerpt November → December 2026. Minimum sizes 2/0.5/0.3 ha re-confirmed in the transfer
+    regulation (RG 8 Dec 2021 No. 31683 Art. 6(4), FAOLEX copy); Art. 8 fourth paragraph (inherited non-divisible land: shares
+    "üçüncü şahıslara satılamaz, devredilemez veya rehnedilemez") per Hukukçular Evi (updated 1 Dec 2026). 4 sources added.
+    Not used: Türkiye Gazetesi 21 Jun 2026 "mevcut yapıları kapsamıyor" (headline only, law text not read; utility ban already
+    worded as "may be opened"); 8/B one-year transfer rule (context not confirmed); Lexpera, TKGM 5403 circular No. 17 and the RG PDF
+    (fetch refused or empty).
+  - Inherited property guide (EN/AR/RU, `updated` → 2026-12-15): one sentence on the ruling in the partition paragraph + Dünya source.
+  - Internal links (EN/AR/RU): agricultural guide → build-a-house guide (zoning paragraph: "If what you really want is a family
+    home"); build-a-house guide now has 5 incoming post links per language. RU 150k guide has no Iraqi/Saudi sentence (EN/AR do):
+    left, audience fit.
+  - Country guides (system/countries.php): dual-nationality rows of the 7 countries not checked on 13 Dec re-checked on primary
+    texts; `updated_label` → December 2026 / ديسمبر 2026. UAE: Federal Law 17/1972 Art. 15 (national who willingly naturalises
+    abroad loses nationality, MoJ elaws) + u.ae (updated 29 Oct 2026: 2021 rule lets nominated investors/specialists keep their
+    original nationality); old text "allowed only in limited cases" was misleading → rewritten EN/AR. Qatar: Law 38/2005 Art. 18
+    (no other nationality save by Emiri decision) and Art. 11(5) (removal on acquiring another), Refworld/Al Meezan text.
+    Kuwait: "bans dual nationality" → nationality can be lost on voluntary acquisition (Gulf News 13 Apr 2026) + Decree-Law
+    No. 52 of 2026 in force 13 Apr 2026 (KPMG 23 Apr 2026: naturalised citizens renounce within 3 months); later Decree-Law 79/2026
+    (Kuwait Times 23 Aug 2026) has nothing on dual nationality. Saudi EN: Art. 11 prior government permission (Saudipedia
+    27 Feb 2023; Arab News 29 Oct 2014 spokesman, Arts. 11/13; sources disagree on which authority, so none named). Iraq:
+    Constitution Art. 18 Fourth "senior, security or sovereign position" (was "senior state posts"), EN/AR. Germany: Foreign
+    Office FAQ 27 Jun 2024 (no loss, retention permit abolished). UK: GOV.UK dual citizenship (updated 24 Sep 2026). Weak sources
+    replaced: The New Arab, The National, Seven Seas, Wego, Naharnet. Saudi AR page held unchanged (9.4 watch from 11 Dec):
+    template now takes a per-language `updated_label` and `sources`; Saudi AR keeps نوفمبر 2026 and its old source list (mock
+    diff: Saudi AR HTML identical before/after).
+  - Mock outside the repo (fresh /home/claude/mock + HEAD build in /home/claude/mock2, stub homepage + sitemap, IndexNow disabled
+    in the copies): ok, errors []; changed pages = the 6 post pages, 3 blog indexes, 13 country pages + 2 hubs, sitemap (lastmod
+    2026-12-15 for the 6 posts); claude-seo page_checks (commit dd517e7) on 20 changed pages: 0 findings; 1 H1, no heading
+    skips, FAQ schema = visible FAQ; no missing internal targets except server-side assets.
+  - Next runs: TÜİK November 2026 house sales (not out on 15 Dec) → Esenyurt guide + sell pillar + Iraqi/Saudi figures; Saudi AR
+    country page: end the watch around 8 Jan 2027, then align its dual row/sources/label with EN; late Dec / January: 2027
+    exemption and brackets, 2027 TKGM fee, DKV threshold, tool-page titles.
