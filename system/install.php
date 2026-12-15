@@ -352,6 +352,22 @@ try {
         // Three blog cards dated 2024 (2024 market trends, pre-2026 citizenship rules, generic land ROI) made the homepage look
         // out of date next to the 2026 guides (report 14 Dec 2026). Cards removed; the original file stays in _private/backups.
         $html = preg_replace('~\s*<article class="blog-card" onclick="openBlog\(\'(?:market-trends-2024|citizenship-guide|land-development-tips)\'\)">.*?</article>~s', '', $html);
+        // Service cards only opened JS pop-ups (no crawlable links from the homepage to the matching guides; full-site audit
+        // 15 Dec 2026). One real link per card; stopPropagation keeps the pop-up for clicks elsewhere on the card.
+        if (strpos($html, 'li-svc-link') === false) {
+            $svcLinks = [
+                'citizenship' => ['/blog/turkish-citizenship-by-investment-2026/', 'Citizenship by investment guide 2026'],
+                'land' => ['/blog/buy-land-in-istanbul/', 'How to buy land in Istanbul'],
+                'consultancy' => ['/buy-property-in-turkey/', 'Buyer guides by country'],
+                'legal' => ['/blog/turkey-secure-payment-system-property-sales/', 'Secure payment and title deed transfer'],
+                'residential' => ['/blog/buy-apartment-in-istanbul-as-a-foreigner/', 'Buying an apartment in Istanbul'],
+                'propmanage' => ['/free-property-valuation/', 'Free property valuation'],
+            ];
+            foreach ($svcLinks as $k => $lnk) {
+                $html = preg_replace('~(onclick="openModal\(\'' . $k . '\'\)">.*?<div class="learn-more">[^<]*</div>)~s', '$1' . "\n        " . '<a class="li-svc-link" href="' . $lnk[0] . '" onclick="event.stopPropagation()">' . $lnk[1] . ' →</a>', $html, 1);
+            }
+        }
+        $html = str_replace('alt="Istanbul Architecture" referrerpolicy="no-referrer">', 'alt="Istanbul Architecture" referrerpolicy="no-referrer" loading="lazy" decoding="async">', $html);
         if ($html !== $orig) { li_write_atomic($indexFile, $html); li_log('homepage patched'); }
     }
 

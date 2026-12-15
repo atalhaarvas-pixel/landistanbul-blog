@@ -210,3 +210,7 @@ html.li-3d .services-grid.fade-up { opacity: 1; transform: none; }
 
 /* Homepage ticker: repeated phrases are drawn from data-t (one copy in the page text, same animation). */
 .ticker-inner .li-tk::before { content: attr(data-t) "\00a0"; }
+
+/* Homepage service cards: crawlable link to the matching guide (installer patch). */
+.li-svc-link { display: inline-block; margin-top: 12px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; color: #e70000; text-decoration: underline; position: relative; z-index: 1; }
+.li-svc-link:hover { color: #c50000; }

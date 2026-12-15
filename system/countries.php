@@ -555,6 +555,16 @@ function build_country_page_html($slug, $lang) {
         $o .= '</ul></div>';
     }
     $o .= '<p class="lc-disc">' . $h($t['disclaimer']) . '</p></div></section>';
+    // Links to the other country guides in this language (Germany and UK pages had a single incoming link: the hub).
+    $others = '';
+    foreach ($all as $os => $oc) {
+        if ($os === $slug || ($lang === 'ar' && !in_array('ar', $oc['langs'], true))) continue;
+        $others .= '<a class="lc-card" href="' . $h(str_replace(SITE_URL, '', lc_url($os, $lang))) . '">' . lc_badge($oc['code']) . '<b>' . $h(sprintf($t['h1'], lc_field($oc, $lang, 'from'))) . '</b></a>';
+    }
+    if ($others !== '') {
+        $oh = ['en' => 'Guides for buyers from other countries', 'ar' => 'أدلة للمشترين من دول أخرى'][$lang] ?? 'Guides for buyers from other countries';
+        $o .= '<section class="lv-band"><div class="lv-wrap"><h2>' . $h($oh) . '</h2><div class="lc-grid">' . $others . '</div></div></section>';
+    }
     $o .= '<section class="lv-cta"><h2>' . $h($t['form_h']) . '</h2><p>' . $h($t['form_p']) . '</p><a class="lv-cta-btn" href="#get-offer">' . $h(li_t($lang)['f_submit']) . '</a></section>';
     $o .= '</main>' . page_footer();
     return $o;
