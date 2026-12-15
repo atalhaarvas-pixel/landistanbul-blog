@@ -978,3 +978,23 @@
   - Next runs: TÜİK November 2026 house sales (not out on 15 Dec) → Esenyurt guide + sell pillar + Iraqi/Saudi figures; Saudi AR
     country page: end the watch around 8 Jan 2027, then align its dual row/sources/label with EN; late Dec / January: 2027
     exemption and brackets, 2027 TKGM fee, DKV threshold, tool-page titles.
+- 2026-12-15 (owner sent PageSpeed screenshots, 20:59: homepage mobile TBT 2,750 ms, Speed Index 17.4 s, FCP/LCP 1.7 s,
+  CLS 0.001; desktop performance 60; accessibility 90/92: <select> without label, contrast; "improve image delivery" 4,445 KiB,
+  cache lifetimes 458 KiB, render-blocking 690 ms; field data "Veri yok" = no CrUX data yet). Commits c5d7ca2 + 4fb0992,
+  deployed, status ok, errors [], IndexNow 113 URLs (HTTP 200); live homepage checked: no three.js tag, WebP images, font
+  preload, contact-form aria-labels.
+  - Cause: three.js (deferred page script) + the whole 3D scene (2,600 buildings, land mesh, passport texture) built and
+    rendered from the first second, and a continuously animating canvas (Speed Index never settles).
+  - Fix (system/hero-3d.js, hero-3d.css, install.php, generator.php, site-boost.css, blog-extra.css): slides first on a CSS
+    background; three.js loads on the first tap/key/wheel or ~3.5 s after load (not on scroll: page scripts scroll on load), the
+    three scenes are built in separate idle tasks, canvas fades in, phones ≤ ~30 fps, reduced-motion/save-data stay 2D; Google
+    Fonts CSS preloaded, Inter stylesheet dropped; 1200 px WebP copies of the 5 homepage images (2,481→237, 572→89, 937→141,
+    457→246, 310→171 KB; 4 of the 5 ".png" files were not PNG inside, so GD detects the format) used + lazy; legacy blog cards
+    use them; contact-form aria-labels; .htaccess LI-CACHE (images 30 d, CSS/JS 7 d, woff2 1 y); contrast fixes (kicker
+    #c50000, WhatsApp button #137a3e, review note #666, homepage footer #a3a3a3); blank line no longer added above the
+    inquiry card each run.
+  - Local Lighthouse on a copy of the live homepage (three.js served locally, swiftshader GL, fonts/GA/Unsplash blocked):
+    mobile 61 → 96 (TBT 7.6 s → 0.1 s, SI 7.0 s → 1.8 s), desktop 58 → 100, accessibility 87 → 100. Playwright: 3D starts
+    after 3.5 s and on an early tap, all three scenes render on 390 px and 1366 px, no console errors.
+  - Owner to do: re-run PageSpeed (mobile + desktop) and send the screenshots; Core Web Vitals field data will appear only once
+    Chrome has enough real visits.
