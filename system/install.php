@@ -148,14 +148,15 @@ function li_indexnow($site, $priv) {
 
 /** 1200 px WebP copies of the large homepage PNGs (originals stay; the homepage and legacy cards point to the copies). */
 function li_home_webp($site) {
-    if (!function_exists('imagewebp') || !function_exists('imagecreatefrompng')) return 0;
+    if (!function_exists('imagewebp') || !function_exists('imagecreatefromstring')) return 0;
     $n = 0;
     foreach (['istanbul-aerial-view', 'tax_turkey', 'dubai-vs-istanbul-real-estate', 'istanbul-sultanahmet-historic', 'istanbul-bosphorus-illustration'] as $nm) {
         $png = $site . '/' . $nm . '.png'; $webp = $site . '/' . $nm . '.webp';
         if (!is_file($png) || (is_file($webp) && filemtime($webp) >= filemtime($png))) continue;
         $info = @getimagesize($png);
-        if (!$info || $info[2] !== IMAGETYPE_PNG || $info[0] * $info[1] > 40000000) continue;
-        $src = @imagecreatefrompng($png);
+        if (!$info || $info[0] * $info[1] > 40000000) continue;
+        // Some of these ".png" files are really JPEG or WebP inside: let GD detect the format.
+        $src = @imagecreatefromstring(file_get_contents($png));
         if (!$src) continue;
         list($w, $h) = $info;
         $nw = min(1200, $w); $nh = (int)round($h * $nw / $w);
