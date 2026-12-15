@@ -921,3 +921,13 @@
     with 0 clicks were the wrong intent; that query belongs to /turkey-property-tax-calculator/). Left for the owner: named
     author/reviewer (needs a real person who agrees), proof for "50+ projects / 1,200 flats" (project names), a listings
     catalogue (needs real listings), GBP/backlink/CWV data. page_checks after the change: 0 Critical/High, same Mediums.
+- 2026-12-15 (owner: "full crawl, fix errors"; commit 00ae50d, deployed, status ok, errors [], homepage patched, IndexNow
+  113 URLs): full mock crawl of 110 pages + live homepage read through the connector. Clean: 0 Critical/High in claude-seo
+  page_checks, no duplicate titles or descriptions, no missing alt texts, no broken internal links (only server-side assets
+  and the 2 old admin posts, which exist live), hreflang/canonical/sitemap/schema all valid, content_quality 87–9x for every
+  post (no filler/AI-pattern flags). Fixed: Germany and UK country pages had 1 incoming link (the hub), the Gulf pages 2 →
+  every country page now ends with "Guides for buyers from other countries" (EN/AR, same-language pages only; 6–8 incoming
+  each); homepage service cards only opened JS pop-ups → one crawlable link per card to the matching guide/tool (installer
+  patch, idempotent, stopPropagation keeps the pop-up); below-the-fold Unsplash About image now loading="lazy". Left: AR
+  descriptions of 103–119 chars (Arabic script is narrower, no truncation risk); blog hubs are list pages (300–500 words);
+  homepage copy claims ("our legal team", "before they hit the open market") are the owner's: flagged, not changed.
