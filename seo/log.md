@@ -1027,3 +1027,32 @@
   - Links to the new post (EN/AR/RU): sell pillar (POA section; revocation sentence now names Web Tapu, any land registry office and
     the central record since Dec 2025 → pillar `updated` 2026-12-16), inherited guide ("From abroad" bullet), after-citizenship
     guide (POA paragraph, pillar link kept). Wording only on the last two, no `updated` bump.
+- 2026-12-16 (afternoon run, Wednesday, commit 2e6643b, deployed, status ok, errors [], 81 pages from 27 files, IndexNow 9 URLs
+  (HTTP 200); live apartment pillar checked: POA link present): jobs 4 (topic scores) + 2 (links) + 1 (re-check, no `updated` bump).
+  GBP post for the week of 14 Dec already drafted.
+  - News checks: TÜİK November 2026 house sales not out (Indigo Dergisi 14 Dec 2026: release on 17 Dec; the "141,100 / 1,943
+    foreigners" articles are November 2025). Secure Payment System: nothing new after 2 Dec (Alomaliye, Finansopia, Sözcü 1 Dec:
+    optional first phase, 3 pool banks, 10 buyer banks; Ajans Türk 1 Dec "mandatory" quotes YAPİDER, not the ministry) → guide
+    unchanged. Investor permit (Decision 11994): application procedure still unpublished (Chambers/G&K 4 Dec 2026; Mizan 3 Dec only
+    republishes the decision; Müşavirler Kulübü 16 Dec describes an unsourced procedure under another ministry: not used).
+  - Job 4: plan/topics.md "Next picks" table, every open topic scored with PLAYBOOK 9.2 (lead ×0.4, fit ×0.3, search ×0.2, effort
+    ×0.1). SERP checks today: "sell mortgaged property in Turkey" = no dedicated guide (Wise, law-firm enforcement notes, Chambers,
+    TKGM guide) → top sell pick 7.9; "buy apartment in Beylikdüzü as a foreigner" = listings only, "living in Beylikdüzü" = area
+    guides → Beylikdüzü area guide 7.5 for the guide phrase only; "selling property in Turkey from Germany" = no Germany-specific
+    guide → 7.4; "buy land in Silivri" = listings only → Silivri/Çatalca 7.1 only for a guide phrase; "kat irtifakı vs kat
+    mülkiyeti" = guides → 7.0; Pakistani citizenship = crowded CBI-agency guides → 6.9; "Turkey 20 year tax exemption" = tax-firm
+    alerts + IMI/Mondaq (Law No. 7582, one sentence in our citizenship pillar) → 6.7; "Turkish citizenship bank deposit" =
+    propertyturkey in 6 languages + Mondaq → 6.3. Rotation note: Fri 18 Dec = apartment.
+  - Job 2 (EN/AR/RU, links only, no `updated` bump): Secure Payment guide "Selling through a power of attorney" bullet → POA guide;
+    apartment pillar sign/pay/register step → POA guide ("which power of attorney forms the Turkish land registry accepts"; the POA
+    guide already links back); apartment pillar residence bullet → renewal guide. POA guide now has 5 incoming post links per
+    language.
+  - Job 1 ($150k investor permit, EN/AR/RU): check date of the pending procedure 30 Nov → 16 Dec 2026 in the table, the checklist
+    and two FAQ answers; Chambers 4 Dec 2026 source added. Facts and advice unchanged, so `updated` stays 2026-11-30 (live
+    dateModified 2026-11-30). Not changed: the 120-day rule in the renewal guide (IMI Daily / PropertyTurkey say "abolished in
+    2016"; our guide cites the consolidated Law 6458 Art. 33(1)(c), last amended 16 May 2025, which we read on 13 Dec).
+  - Mock outside the repo (/home/claude/mock, IndexNow disabled in the copy): ok, errors [], 81 pages; edited pages 1 H1, all
+    internal blog links resolve.
+  - Next runs: TÜİK November 2026 sales (17 Dec) → Esenyurt guide + sell pillar + Iraqi/Saudi figures + after-citizenship buyer
+    pool line; GBP post for the week of 21 Dec; late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold,
+    tool-page titles; Saudi AR country page watch ends ~8 Jan 2027.
