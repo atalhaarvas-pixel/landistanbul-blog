@@ -14,7 +14,7 @@ function build_about_page_html() {
     $h = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
     $url = la_url();
     $title = 'About Land Istanbul: Licensed Real Estate Broker';
-    $desc = 'Who we are: Land Istanbul by Math Investment, licensed real estate broker (licence 3408945) in Beylikdüzü, Istanbul. How we work and how we write our guides.';
+    $desc = 'Land Istanbul by Math Investment: licensed real estate broker (licence 3408945) in Beylikdüzü, Istanbul, since 2001. How we work and write our guides.';
 
     $graph = [
         ['@type' => 'AboutPage', '@id' => $url . '#page', 'url' => $url, 'name' => $title, 'description' => $desc,

@@ -67,6 +67,13 @@ Each run also drafts this week's Google Business Profile post text into `seo/gbp
   Estate" on 30 Nov (title changed 28 Nov; homepage meta description/og/twitter tags aligned on 30 Nov).
 - If the owner drops new Search Console exports or screenshots, the main session records the new facts here.
 
+## Open task from the 16 Dec 2026 title audit (owner's SEO rules, PLAYBOOK section 4 "Metadata")
+- All 112 built pages + the homepage now pass: titles ≤ 60 characters and ≤ ~580 px, no missing or duplicate titles or
+  descriptions, every country page has its own description. Left: the Russian descriptions are 140–160 characters but
+  ~1,000–1,130 px, so Google may cut the last words on desktop. Shorten them to 125–145 characters (≤ 985 px, check with
+  `tools/check_titles.py`) a few per run, pages with impressions first, keeping each one specific. Not before ~8 Jan 2027:
+  the Saudi AR country page (watch) and the title deed fee guide (watch from 11 Dec).
+
 ## Each run: do 2–4 of these jobs (rotate; log what you did in `seo/log.md`)
 
 1. **Refresh one article** (oldest first, or one that is out of date): re-check every number and rule against

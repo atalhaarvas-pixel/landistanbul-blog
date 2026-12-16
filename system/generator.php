@@ -336,10 +336,23 @@ function li_nav($lang) {
     return [['/#home', $l[0]], ['/#services', $l[1]], ['/free-property-valuation/' . $sfx, $l[2]], ['/tax-calculator/' . $sfx, $l[3]], ['/blog/' . $sfx, $l[4]], ['/#contact', $l[5]]];
 }
 
+/** Estimated width in px of a text in Google results at 20 px Arial (system/serp-widths.json; descriptions: x 0.7). */
+function li_serp_px($s) {
+    static $map = null;
+    if ($map === null) {
+        $j = @json_decode((string) @file_get_contents(__DIR__ . '/serp-widths.json'), true);
+        $map = is_array($j) ? $j : ['default' => 11.0, 'w' => []];
+    }
+    $w = 0.0;
+    foreach (preg_split('//u', (string) $s, -1, PREG_SPLIT_NO_EMPTY) as $ch) $w += $map['w'][$ch] ?? $map['default'];
+    return (int) round($w);
+}
+
 function page_head($title, $description, $canonical, $ogImage, array $opts = []) {
     $lang = $opts['lang'] ?? 'en';
-    // Titles over ~60 characters get cut in Google results: drop the brand suffix first (Google shows the site name anyway).
-    if (mb_strlen($title) > 60) $title = preg_replace('/\s+[|—-]\s+Land Istanbul$/u', '', $title);
+    // Titles over ~60 characters or ~580 px (Cyrillic is wider than Latin) get cut in Google results: drop the brand
+    // suffix first (Google shows the site name anyway).
+    if (mb_strlen($title) > 60 || li_serp_px($title) > 580) $title = preg_replace('/\s+[|—-]\s+(?:Land Istanbul|لاند إسطنبول)$/u', '', $title);
     $GLOBALS['LI_PAGE_LANG'] = $lang;
     $t = li_t($lang);
     $alternates = $opts['alternates'] ?? [];

@@ -72,7 +72,7 @@ function lc_t($lang) {
     ];
     $ar = [
         'hub_title' => 'شراء عقار في تركيا من الخارج: أدلة حسب الدولة 2026',
-        'hub_desc' => 'التأشيرة وحق التملك والجنسية المزدوجة وتحويل الأموال للمشترين من السعودية والإمارات وقطر والكويت والعراق.',
+        'hub_desc' => 'أدلة شراء عقار في تركيا من الخارج حسب الدولة: التأشيرة وحق التملك والجنسية المزدوجة والإقامة وتحويل الأموال للمشترين من السعودية والإمارات وقطر والكويت والعراق.',
         'hub_tag' => 'المشترون الدوليون',
         'hub_h1' => 'شراء عقار في تركيا من بلدك',
         'hub_lead' => 'القواعد الأهم تعتمد على جواز سفرك: هل تحتاج إلى تأشيرة، وهل يسمح بلدك بجنسية ثانية، وكيف تحوّل الأموال. اختر بلدك لتقرأ دليلاً كُتب لك.',
@@ -132,6 +132,7 @@ function lc_countries() {
             'code' => 'PK', 'langs' => ['en'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Pakistan', 'from' => 'Pakistan', 'buyers' => 'Pakistan',
+                'meta' => 'Buying property in Turkey from Pakistan in 2026: visa and e-Visa rules, property rights, the dual-nationality question, residence first and money transfers.',
                 'visa' => 'A visa is required. A single-entry e-Visa for up to 30 days is available if you hold a valid US, UK, Ireland or Schengen visa or residence permit; otherwise apply for a sticker visa at a Turkish mission.',
                 'buy' => 'Yes. Pakistani citizens can buy homes, commercial units and land, within the limits that apply to all foreigners (no military or security zones, area caps per person and per district).',
                 'dual' => 'Pakistan allows dual nationality only with the countries on its official list (22 in Pakistani press reports of April 2025). Türkiye is not on it: the same reports said work on an arrangement with Türkiye had only begun, and we found no announced agreement when we checked on 13 December 2026. Check with the Directorate General of Immigration & Passports before applying for Turkish citizenship.',
@@ -160,6 +161,7 @@ function lc_countries() {
             'code' => 'SA', 'langs' => ['en', 'ar'], 'stay' => 'free', 'stay_skip' => ['ar'],
             'en' => [
                 'name' => 'Saudi Arabia', 'from' => 'Saudi Arabia', 'buyers' => 'Saudi Arabia',
+                'meta' => 'Buying property in Turkey from Saudi Arabia in 2026: 90 visa-free days, property rights, Saudi nationality rules, residence with a $200,000 home, transfers.',
                 'visa' => 'No visa needed: Saudi citizens with ordinary passports can stay up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. Saudi citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Under Article 11 of the Saudi Nationality Law, a Saudi may not take a foreign nationality without prior government permission, and one acquired without it can lead to loss of Saudi nationality. Most Saudi buyers therefore do not apply for Turkish citizenship; check with the Saudi authorities first.',
@@ -212,6 +214,7 @@ function lc_countries() {
             'code' => 'AE', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UAE', 'from' => 'the UAE', 'buyers' => 'the UAE', 'title_name' => 'the UAE',
+                'meta' => 'Buying property in Turkey from the UAE in 2026: 90 visa-free days, property rights, what UAE law says on a second nationality, residence and money transfers.',
                 'visa' => 'No visa needed for UAE citizens: up to 90 days in any 180-day period. If you live in the UAE on another passport, the visa rules of your own nationality apply.',
                 'buy' => 'Yes. UAE citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Under Article 15 of Federal Law No. 17 of 1972, an Emirati who willingly takes a foreign nationality can lose UAE nationality; the 2021 rule that lets some naturalised citizens keep their original nationality covers foreigners nominated for Emirati citizenship (investors, specialists and other talents). Confirm with the UAE authorities before applying for another citizenship. UAE residents of other nationalities follow their own country\'s rules.',
@@ -235,6 +238,7 @@ function lc_countries() {
             ],
             'ar' => [
                 'name' => 'الإمارات', 'from' => 'الإمارات', 'buyers' => 'الإمارات',
+                'meta' => 'شراء عقار في تركيا من الإمارات 2026: 90 يوماً دون تأشيرة، وحق التملك، وموقف القانون الإماراتي من الجنسية الثانية، وخيارات الإقامة، وتحويل الأموال.',
                 'visa' => 'لا حاجة إلى تأشيرة لمواطني الإمارات: حتى 90 يوماً خلال كل 180 يوماً. إذا كنت تقيم في الإمارات بجواز آخر فتسري عليك قواعد جنسيتك.',
                 'buy' => 'نعم. يمكن لمواطني الإمارات شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'بموجب المادة 15 من القانون الاتحادي رقم 17 لسنة 1972، قد يفقد المواطن الإماراتي جنسيته إذا تجنّس مختاراً بجنسية دولة أجنبية؛ أما قاعدة 2021 التي تسمح لبعض المتجنسين بالاحتفاظ بجنسيتهم الأصلية فتخص الأجانب المرشحين للجنسية الإماراتية من المستثمرين والمختصين وأصحاب المواهب. تأكد من السلطات الإماراتية قبل التقدم لجنسية أخرى. أما المقيمون من جنسيات أخرى فتسري عليهم قواعد بلدانهم.',
@@ -256,6 +260,7 @@ function lc_countries() {
             'code' => 'QA', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Qatar', 'from' => 'Qatar', 'buyers' => 'Qatar',
+                'meta' => 'Buying property in Turkey from Qatar in 2026: visa-free stays, property rights, Qatar\'s dual-nationality ban, residence options and bank transfers explained.',
                 'visa' => 'No visa needed: Qatari citizens have had visa-free entry to Turkey since 2016, for up to 90 days within six months from the first entry. Longer stays need a residence permit.',
                 'buy' => 'Yes. Qatari citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Qatar does not allow dual nationality: Article 18 of Law No. 38 of 2005 bars holding another nationality except by an Emiri decision, and under Article 11 a Qatari who acquires another nationality can lose Qatari nationality. Qatari buyers therefore buy for use, rent and long-term value.',
@@ -278,6 +283,7 @@ function lc_countries() {
             ],
             'ar' => [
                 'name' => 'قطر', 'from' => 'قطر', 'buyers' => 'قطر',
+                'meta' => 'شراء عقار في تركيا من قطر 2026: الدخول دون تأشيرة، وحق التملك، وحظر الجنسية المزدوجة في القانون القطري، وخيارات الإقامة، وتحويل الأموال عبر البنوك.',
                 'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون القطريون تركيا دون تأشيرة منذ 2016، لمدة تصل إلى 90 يوماً خلال ستة أشهر من تاريخ الدخول الأول. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين القطريين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'لا تسمح قطر بالجنسية المزدوجة: فالمادة 18 من القانون رقم 38 لسنة 2005 تحظر الجمع بين الجنسية القطرية وجنسية أخرى إلا بقرار أميري، وبموجب المادة 11 قد يفقد القطري جنسيته إذا اكتسب جنسية دولة أخرى. لذلك يشتري القطريون للاستخدام والتأجير والقيمة طويلة الأمد.',
@@ -298,6 +304,7 @@ function lc_countries() {
             'code' => 'KW', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Kuwait', 'from' => 'Kuwait', 'buyers' => 'Kuwait',
+                'meta' => 'Buying property in Turkey from Kuwait in 2026: 90 visa-free days, property rights, Kuwait\'s 2026 nationality decree, residence options and money transfers.',
                 'visa' => 'No visa needed: Kuwaiti citizens have had visa-free entry to Turkey since 2017, for up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. Kuwaiti citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Kuwait\'s nationality law allows Kuwaiti nationality to be lost when a citizen voluntarily takes a foreign one, and Decree-Law No. 52 of 2026 (in force 13 April 2026) tightened the rules, including a three-month deadline for naturalised citizens to give up any other nationality. Kuwaiti buyers should not plan on Turkish citizenship.',
@@ -321,6 +328,7 @@ function lc_countries() {
             ],
             'ar' => [
                 'name' => 'الكويت', 'from' => 'الكويت', 'buyers' => 'الكويت',
+                'meta' => 'شراء عقار في تركيا من الكويت 2026: 90 يوماً دون تأشيرة، وحق التملك، ومرسوم الجنسية الكويتي لعام 2026، وخيارات الإقامة، وتحويل الأموال عبر البنوك.',
                 'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون الكويتيون تركيا دون تأشيرة منذ 2017، لمدة تصل إلى 90 يوماً خلال كل 180 يوماً. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين الكويتيين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'يجيز قانون الجنسية الكويتي سحب الجنسية ممن يكتسب جنسية أجنبية باختياره، وقد شدّد المرسوم بقانون رقم 52 لسنة 2026 (النافذ منذ 13 أبريل 2026) القواعد، ومنها مهلة ثلاثة أشهر للمتجنسين للتخلي عن أي جنسية أخرى. لا ينبغي للمشترين الكويتيين التخطيط للجنسية التركية.',
@@ -341,6 +349,7 @@ function lc_countries() {
             'code' => 'IQ', 'langs' => ['en', 'ar'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Iraq', 'from' => 'Iraq', 'buyers' => 'Iraq',
+                'meta' => 'Buying property in Turkey from Iraq in 2026: visa rules by age, keeping Iraqi nationality, residence or citizenship by investment and paying with a DAB.',
                 'visa' => 'It depends on age. With an ordinary passport, Iraqis under 15 and over 50 need no visa for up to 90 days in any 180-day period (since 1 September 2024). Ages 15 to 50 need a visa: a one-month, single-entry e-Visa if you hold a valid Schengen, US, UK or Irish visa or residence permit, otherwise a visa from a Turkish embassy or consulate.',
                 'buy' => 'Yes. Iraqi citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Iraq recognises dual nationality (Constitution, Article 18), although anyone who takes a senior, security or sovereign position must give up any other acquired citizenship. Turkish citizenship by investment is therefore a realistic option for most Iraqi families.',
@@ -365,6 +374,7 @@ function lc_countries() {
             ],
             'ar' => [
                 'name' => 'العراق', 'from' => 'العراق', 'buyers' => 'العراق',
+                'meta' => 'شراء عقار في تركيا من العراق 2026: التأشيرة حسب العمر، والاحتفاظ بالجنسية العراقية، والإقامة أو الجنسية التركية بالاستثمار، والدفع عبر البنك بشهادة DAB.',
                 'visa' => 'يعتمد ذلك على العمر. حاملو الجوازات العادية من العراقيين دون 15 عاماً وفوق 50 عاماً لا يحتاجون إلى تأشيرة لإقامة حتى 90 يوماً خلال كل 180 يوماً (منذ 1 سبتمبر 2024). أما من تتراوح أعمارهم بين 15 و50 عاماً فيحتاجون إلى تأشيرة: تأشيرة إلكترونية لدخول واحد مدتها شهر إذا كنت تحمل تأشيرة أو إقامة سارية من دول شنغن أو الولايات المتحدة أو بريطانيا أو أيرلندا، وإلا فتأشيرة من سفارة أو قنصلية تركية.',
                 'buy' => 'نعم. يمكن للمواطنين العراقيين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'يعترف العراق بالجنسية المزدوجة (الدستور، المادة 18)، باستثناء من يتولى منصباً رفيعاً أو أمنياً أو سيادياً، إذ عليه التخلي عن أي جنسية أخرى مكتسبة. لذا فالجنسية التركية عبر الاستثمار خيار واقعي لمعظم العائلات العراقية.',
@@ -386,6 +396,7 @@ function lc_countries() {
             'code' => 'DE', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'Germany', 'from' => 'Germany', 'buyers' => 'Germany',
+                'meta' => 'Buying property in Turkey from Germany in 2026: visa-free visits, property rights, dual citizenship since the 2024 reform, residence, citizenship, transfers.',
                 'visa' => 'German citizens can visit Turkey without a visa for up to 90 days. Longer stays need a residence permit.',
                 'buy' => 'Yes. German citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Since 27 June 2024 Germans who acquire another nationality no longer lose German citizenship and no longer need permission to keep it, so Turkish citizenship by investment no longer forces a choice.',
@@ -412,6 +423,7 @@ function lc_countries() {
             'code' => 'GB', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UK', 'from' => 'the UK', 'buyers' => 'the UK', 'title_name' => 'the UK',
+                'meta' => 'Buying property in Turkey from the UK in 2026: 90 visa-free days, property rights, keeping your British passport with Turkish citizenship, residence, transfers.',
                 'visa' => 'British citizens can visit Turkey without a visa for up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. British citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'The UK allows dual nationality, so British buyers can take Turkish citizenship through investment and keep their British passport.',
@@ -498,7 +510,8 @@ function build_country_page_html($slug, $lang) {
     $title = sprintf($t['title'], $lang === 'en' ? ucfirst($from) : $from);
     // A page may keep its own check date (e.g. a page held unchanged while its search results are watched).
     $upd = $c[$lang]['updated_label'] ?? $t['updated_label'];
-    $desc = sprintf($t['desc'], $from, $upd);
+    // Each page has its own description ('meta'); the template is only a fallback, so no two pages share one.
+    $desc = $c[$lang]['meta'] ?? sprintf($t['desc'], $from, $upd);
     $faq = lc_field($c, $lang, 'faq');
     $sources = $c[$lang]['sources'] ?? $c['en']['sources'] ?? [];
     if (!empty($c['stay']) && !in_array($lang, $c['stay_skip'] ?? [], true)) {

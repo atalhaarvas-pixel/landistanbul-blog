@@ -16,6 +16,12 @@ ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["en", "ar", "ru"]
 SEGMENTS = {"sell", "citizenship", "apartment", "land", "general"}
 VOID = {"img", "br", "hr", "input", "meta", "link", "source", "wbr"}
+_SERP = json.loads((ROOT / "system" / "serp-widths.json").read_text(encoding="utf-8"))
+
+
+def serp_px(text, scale=1.0):
+    """Estimated width in Google results: 20 px Arial for titles; descriptions are 14 px (scale 0.7)."""
+    return round(sum(_SERP["w"].get(ch, _SERP["default"]) for ch in text) * scale)
 
 
 class TagChecker(HTMLParser):
@@ -89,10 +95,19 @@ def check(path, all_slugs, covers=None):
         for k in ("title", "seo_title", "description", "excerpt", "body_html", "image_alt"):
             if not t.get(k):
                 errs.append(f"{p} missing {k}")
-        if len(t.get("seo_title", "")) > 70:
-            warns.append(f"{p} seo_title is {len(t['seo_title'])} chars (aim <= 60)")
-        dl = len(t.get("description", ""))
-        if not 110 <= dl <= 170:
+        # Owner's rules (16 Dec 2026): title 50-60 chars and not cut by width; description 140-160 chars (Arabic script
+        # is narrower: judged by width instead); every title and description unique (checked in main()).
+        st = t.get("seo_title", "")
+        if len(st) > 60:
+            errs.append(f"{p} seo_title is {len(st)} chars (max 60)")
+        if serp_px(st) > 580:
+            errs.append(f"{p} seo_title is ~{serp_px(st)} px wide (max 580, Google cuts at ~600)")
+        desc = t.get("description", "")
+        dl, dpx = len(desc), serp_px(desc, 0.7)
+        if lang == "ar":
+            if not 760 <= dpx <= 985:
+                warns.append(f"{p} description is ~{dpx} px (aim 760-985 px for Arabic)")
+        elif not 140 <= dl <= 160:
             warns.append(f"{p} description is {dl} chars (aim 140-160)")
         body = t.get("body_html", "")
         if body.count("<h2") < 4:
@@ -133,6 +148,20 @@ def main():
             for lang, t in d.get("translations", {}).items():
                 all_slugs[(lang, t.get("slug"))] = f.name
     bad = False
+    # Every seo_title and description must be unique across all posts and languages (owner's rules, 16 Dec 2026).
+    seen = {}
+    for f in sorted((ROOT / "posts").glob("*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for lang, t in d.get("translations", {}).items():
+            for k in ("seo_title", "description"):
+                v = (t.get(k) or "").strip().lower()
+                if v and (k, v) in seen and seen[(k, v)] != f.name:
+                    print(f"  ERROR {f.name} [{lang}] {k} duplicates {seen[(k, v)]}")
+                    bad = True
+                seen.setdefault((k, v), f.name)
     for f in files:
         errs, warns = check(f, all_slugs, covers)
         print(f"{f.name}: {len(errs)} error(s), {len(warns)} warning(s)")

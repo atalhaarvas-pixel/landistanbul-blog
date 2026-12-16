@@ -120,8 +120,17 @@ This "answer-first" structure is what Google's AI answers and other AI assistant
 **Internal links.** 3–10 contextual links with descriptive anchors: hub, siblings, matching tool. Then add a link back from 1–2 older related posts.
 
 **Metadata.**
-- `seo_title` ≤ 60 characters, primary phrase near the start, unique.
-- `description` 120–160 characters, specific to the page, does not just restate the title. No stock CTA appended to every description.
+Owner's rules (16 Dec 2026), enforced by `tools/validate.py` (posts) and `tools/check_titles.py` (whole built site):
+- `seo_title` about 50–60 characters, never over 60, and never wider than ~580 px in Google's 20 px Arial (Google cuts at
+  ~600 px; Cyrillic is wider than Latin, so Russian titles often need fewer characters). Widths come from
+  `system/serp-widths.json`; the generator drops the " | Land Istanbul" suffix when a title would be too wide.
+- Primary phrase placed naturally, near the start. Unique: no two pages share a title or a description.
+- `description` 140–160 characters (Arabic: judged by width, 760–985 px at 14 px), specific to the page, does not just
+  restate the title. No stock CTA appended to every description. Russian: 140–160 characters is ~1,000–1,130 px, so
+  aim for 125–145 characters to stay inside ~985 px.
+- Google may rewrite titles and descriptions. The description is not a ranking factor, but it affects click-through.
+- Templated pages (country guides, tools) get their own description per page (`'meta'` in `lc_countries()`), never a
+  sentence with only the country name swapped.
 
 **Dates.**
 - `published` never changes.
@@ -177,6 +186,8 @@ Each afternoon SEO run picks the page with the best mix of high impressions and 
 3. Run `python3 /home/claude/ext/claude-seo/scripts/page_checks.py --file <page>/index.html --base-url https://landistanbul.com/<page>/` on every page and fix every Critical and High finding.
 4. Fix Medium findings in templates (`system/*.php`), never by hand in the generated HTML.
 5. Also check:
+   - `python3 tools/check_titles.py /home/claude/mock/public_html`: 0 errors (title length/width, missing or duplicate
+     titles and descriptions); the live homepage title is set in `system/install.php`, check it there;
    - the sitemap lists every live URL, and only those;
    - no internal link points to a 404;
    - `www.` still 301-redirects;
