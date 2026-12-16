@@ -46,18 +46,22 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 The owner asked on 16 Dec 2026 for these two articles next, in this order. Both are outside Istanbul. The
 "How Land Istanbul helps" section must say only what is true: our office is in Beylikdüzü, Istanbul. Name no office,
 listings or partners in Bursa or Yalova unless the owner confirms them in seo/log.md or here.
+Owner (third message, 16 Dec 2026): praise Bursa (and Yalova) without running down Istanbul. We are an Istanbul
+agency. Give no Istanbul rank or score, write no "better than Istanbul" / "escape Istanbul's traffic or pollution"
+lines, use no comparison headline. Where Istanbul appears, it is the neighbour you can reach easily, or the
+choice for buyers who want the big city: two good options, each with its own strengths.
 
 - [ ] **Fri 18 Dec 2026, segment apartment:** Buying a home in Bursa as a foreigner (2026). Owner's angle
   (second message, 16 Dec 2026): Bursa as a place to LIVE. It came first among Turkish cities for quality of life,
   its housing stock is growing and modernising, and it is a green city between Mount Uludağ and the Mudanya coast.
   Homes first; land only as a short section that links our land guides. Do NOT build the article around how many
   foreigners bought in Bursa: one dated TÜİK line at most, or none.
-  - Quality of life, exact wording: Bursa ranked first of the five Turkish cities in Numbeo's 2026 Quality of Life
-    ranking (world 116th; Antalya 154th, Ankara 205th, İstanbul 242nd), with the best health care (77.5) and
-    safety (70.6) scores and the lowest cost-of-living index (40.4) of the five (Ekonomi Gazetesi and Karar/İHA,
-    2 Dec 2026). Numbeo is built from user contributions, so say so; it covers only five Turkish cities, so
-    never write "the most livable city in Turkey" without that context. Open Numbeo's own page on the day if it
-    loads, and use its figures and date if they differ.
+  - Quality of life, exact wording: Bursa ranked first among the Turkish cities in Numbeo's 2026 Quality of Life
+    ranking (116th in the world), with health care 77.5, safety 70.6 and a cost-of-living index of 40.4
+    (Ekonomi Gazetesi and Karar/İHA, 2 Dec 2026). Do not list the other Turkish cities' ranks. Numbeo is built
+    from user contributions, so say so; it covers only five Turkish cities, so never write "the most livable city
+    in Turkey" without that context. Open Numbeo's own page on the day if it loads, and use its figures and date
+    if they differ.
   - "Growing housing stock": source it on the day (TÜİK building permits and occupancy permits for Bursa, Bursa
     Metropolitan Municipality or Ministry urban-transformation figures, big projects with official sources). Name
     no project as a recommendation and invent no prices.
