@@ -998,3 +998,32 @@
     after 3.5 s and on an early tap, all three scenes render on 390 px and 1366 px, no console errors.
   - Owner to do: re-run PageSpeed (mobile + desktop) and send the screenshots; Core Web Vitals field data will appear only once
     Chrome has enough real visits.
+- 2026-12-16 (daily autopilot, Wednesday): new sell spoke *Power of Attorney for Property in Turkey (2026): How to Sell From
+  Abroad Safely* (`/blog/power-of-attorney-turkey-property/`, EN/AR/RU, segment sell; rotation: citizenship 13 Dec, land 14 Dec,
+  no post 15 Dec). News check (TÜİK yabancılara konut satışı Kasım 2026, tapu harcı/değerli konut 2027, Resmî Gazete satış/ipotek
+  Aralık 2026, foreigners property rule December 2026): nothing new to publish — 2027 revaluation 27.83% and full-rate emlak vergisi
+  değeri (Law 7566, Dünya/Hisse.net 27 Nov 2026) already in the ledger and posts; TÜİK November 2026 sales not found yet (results
+  were Oct 2026 and Nov 2025); Türkiye Today 24 Sep 2026 "new rules" are proposals without dates; Daily Sabah hit was 2021.
+  Intent check: "power of attorney to sell property in Turkey" / SERP = agency and law-firm guides (propertyturkey 2021, tekce
+  updated 14 Dec 2026, istanbullawyerfirm Aug 2026, avukatmertcelik Jul 2026, antalyahomes, ffkpartner May 2026, hukukcularevi
+  4 Dec 2026) + consulate templates / winnable yes / new URL (sell pillar has one short POA section). Information gain: none of the
+  top results covers TKGM circular 2025/6 (online revocation, Türkiye Azil Sistemi), the Secure Payment seller steps for a sale by
+  attorney, the seller's 15-day tax return, or the 2010/7 rules that a sale power includes receiving the price and that a POA is
+  used even 10+ years later. Titles considered: 10; picked the one with the full phrase. Rubric (EN): content 27, SEO 23, E-E-A-T 14,
+  technical 14, AI citation 13 = 91, zero P0. EN 2,265 words incl. tables, 8 H2, 3 tables, 6 steps, 7 FAQ, 12 sources.
+  - Facts sourced today: TKGM 2015/5 (1767, 11 Aug 2015, Lexpera): three forms, photo, identity documents (own state's passport/ID
+    or Blue Card after 12 Apr 2013; not travel document/residence card/licence), notarised Turkish translation, apostille not
+    verifiable (Hague Art. 5), 2010/7 Art. 2 repealed; TKGM letter 2 May 2016 (photo attested by seal or embossed stamp; Noterlik
+    Yönetmeliği 93(a)); TKGM 2010/7 (21 Apr 2010, amended 17 Apr 2024): photo glued + sealed, no staple/plastic seal, sale power
+    includes registration and receiving the price unless excluded, "adıma kayıtlı" = only property owned on the POA date,
+    third-party mortgage express, POA used even 10+ years later; TKGM 2025/6 (5 Dec 2025, Hukuki Haber full text 10 Dec 2025):
+    revocation on Web Tapu (all earlier POAs, land registry only), any office, notary/consulate; no fax/e-mail/post; "not without
+    me" is not revocation; consulate sheets: New York 2025 ($40.94 first page, $14.20 extra, foreigners with sworn translator,
+    property/lawyer POAs only), Chicago (QR copy at any Turkish notary), London (£30–40/page average, new-type TC card for property
+    POAs, foreigners with passport + sworn translator); Ministry of Trade Secure Payment guide (Web Tapu start, pool bank, IBANs,
+    ₺600 per reference split between sellers, refund by 10:00 next working day; silent on attorneys).
+    Not used: TKGM 2015/5 supplementary guide PDF (31 Mar 2022, not read), Web Tapu foreigner portal 2021 (valuation pilot only).
+  - Cover: route/terracotta (property card, flight path, suitcase); differs from floorplan/sand of 14 Dec; validator ok.
+  - Links to the new post (EN/AR/RU): sell pillar (POA section; revocation sentence now names Web Tapu, any land registry office and
+    the central record since Dec 2025 → pillar `updated` 2026-12-16), inherited guide ("From abroad" bullet), after-citizenship
+    guide (POA paragraph, pillar link kept). Wording only on the last two, no `updated` bump.
