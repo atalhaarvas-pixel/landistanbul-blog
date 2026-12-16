@@ -41,6 +41,35 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
+## Next picks (scored with PLAYBOOK 9.2 on 16 Dec 2026; take the top open topic of the segment the rotation needs)
+
+Score = lead impact ×0.4 + fit ×0.3 + search potential ×0.2 + effort ×0.1 (each 1–10). SERP notes in the last column.
+Rotation after 16 Dec (sell): Fri 18 Dec → apartment (no apartment post since 12 Dec), then citizenship, land, sell.
+A real news item still beats the queue (TÜİK November 2026 house sales are due on 17 Dec 2026, per Indigo Dergisi 14 Dec:
+those figures go into the existing pages first, see seo/log.md).
+
+| Segment | Topic (primary phrase) | Lead | Fit | Search | Effort | Score | SERP note (16 Dec 2026) |
+|---|---|---|---|---|---|---|---|
+| sell | Selling a property with a mortgage or lien in Turkey (*sell mortgaged property Turkey*) | 9 | 8 | 6 | 7 | **7.9** | No dedicated guide in the top 10: Wise general selling guide, law-firm mortgage-enforcement notes (Gürülkan, Mondaq), Chambers PDFs, mortgage-for-foreigners pages, TKGM procedures guide. Gap: payoff letter, lien release (ipotek fekki) and sale on the same day, Secure Payment rule for the financed part |
+| apartment | Beylikdüzü area guide for foreign buyers (*living in Beylikdüzü*; NOT *buy apartment in Beylikdüzü*) | 8 | 9 | 5 | 6 | **7.5** | "buy apartment in Beylikdüzü as a foreigner" = listings only (rightmove, zoopla, realting, homesoverseas, propertyturkey listings): skip that phrase. "living in Beylikdüzü" = area guides (propertyturkey blog, istanbulhomes, istanbulproperty, skylineholding 2025, emlakplatform). Our office is in Beylikdüzü: local, sourced facts (metrobus, closed-address status, building age, İBB risk data), no invented prices; link the Esenyurt/Beylikdüzü selling guide |
+| sell | Selling property in Turkey from Germany (*sell property in Turkey from Germany*) | 8 | 8 | 6 | 6 | **7.4** | No Germany-specific guide in the top 10 (Wise, advocateabroad, propertyturkey taxes, German-property pages). Needs German-side facts from primary texts (§ 23 EStG, the 2011 Germany–Turkey tax treaty) plus consulates in Germany for the POA; link the POA guide, non-resident tax guide and `/buy-property-in-turkey/germany/` |
+| land | Silivri and Çatalca land on Istanbul's western edge | 8 | 9 | 3 | 6 | **7.1** | "buy land in Silivri Istanbul" = listings only (propertyturkey, tolerance-homes); "can foreigners buy land in Silivri Çatalca" = generic land guides. Write only for a guide-type phrase (zoning/protected basins/what to check) and link the land pillar, emsal and build-a-house guides |
+| apartment | Turkish title deeds: kat mülkiyeti vs kat irtifakı (*kat irtifakı vs kat mülkiyeti*) | 6 | 8 | 7 | 8 | **7.0** | Guides: restproperty, deal-tr, istanbulhomes (floor easement), istanbullawyerfirm, propertyturkey condominium law. Beatable with Law 634 and TKGM sources; links off-plan, valuation, apartment pillar |
+| citizenship | Turkish citizenship for Pakistani families: the dual-nationality question | 7 | 8 | 5 | 7 | **6.9** | Crowded by CBI agencies (Global Citizen Solutions, Immigrant Invest, deal-tr, mbany, antalyahomes, besthouseturkey "2026 rules"). Win only with the Pakistan Citizenship Act text and dated official sources; link `/buy-property-in-turkey/pakistan/` |
+| citizenship | Turkey's 20-year foreign income tax exemption for new residents (*Turkey 20 year tax exemption*) | 6 | 7 | 7 | 8 | **6.7** | Law No. 7582 (cited in the citizenship pillar via EY). SERP = tax-firm alerts (EY 8 Jun 2026, KPMG flash alert 2026-149, Deloitte), IMI Daily, Mondaq, Global Citizen Solutions. Gap: what it means for a family that moves on a property residence permit; read the Resmî Gazete text first |
+| sell | Blue Card (Mavi Kart) holders: buying and selling like a citizen | 7 | 7 | 5 | 7 | 6.6 | not checked today |
+| apartment | British buyers: the 90/180 rule, residence permits and UK tax | 6 | 7 | 6 | 7 | 6.4 | not checked today |
+| sell | Selling to a foreign buyer vs a local buyer | 7 | 7 | 4 | 7 | 6.4 | not checked today |
+| citizenship | Bank deposit vs property for Turkish citizenship | 6 | 7 | 5 | 8 | 6.3 | propertyturkey ranks one article in 6 languages; Mondaq, restproperty 2026, Global Citizen Solutions. Hard to beat; narrow angle only |
+| land | Gulf investors buying land in Turkey | 7 | 7 | 4 | 6 | 6.3 | not checked today |
+| sell | Selling property in Turkey from Iraq | 7 | 7 | 4 | 5 | 6.2 | Must stay Iraq-specific (Turkish consulates in Baghdad/Erbil, Iraqi transfer rules): the POA guide of 16 Dec now covers the Turkish side |
+| apartment | Monthly foreign home sales in Turkey (TÜİK), one URL updated each month (PLAYBOOK 9.9) | 5 | 7 | 6 | 9 | 6.2 | link-earning data page; start once the November 2026 release is out |
+| apartment | New-build vs resale; best districts by budget; Esenyurt for buyers; Kuwaiti / Qatari buyers | 6 | 7 | 4–5 | 4–6 | 5.7–6.1 | not checked today |
+| citizenship | Germans after the 2024 reform; Pakistani residence first | 6 | 7 | 4–5 | 7 | 6.0–6.2 | not checked today |
+| land | Arnavutköy airport corridor | 7 | 7 | 3 | 5 | 6.0 | listings only (10 Dec) |
+| apartment | Full cost of buying; mortgage for foreigners; rental yield | 5–6 | 5–6 | 6–7 | 3–8 | 5.7–5.9 | full cost competes with `/turkey-property-tax-calculator/` and the title deed fee guide (rule 5); rental yield needs a dated official data source, no invented yields |
+| other | Benefits of citizenship, UAE residents, Dutch buyers, sea-view, Göktürk, Sapanca, Antalya/Alanya/Bursa/Trabzon, Kadıköy vs Beşiktaş, Ataşehir, Kağıthane | 5–6 | 3–6 | 4–5 | 4–6 | 4.2–5.4 | low priority: outside Istanbul or crowded SERPs |
+
 ## Queue
 
 - [x] citizenship — Turkish Citizenship by Investment in 2026: the $400,000 property route — *turkish citizenship by investment 2026* (2026-11-24)
