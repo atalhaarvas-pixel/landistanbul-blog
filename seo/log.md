@@ -1056,3 +1056,32 @@
   - Next runs: TÜİK November 2026 sales (17 Dec) → Esenyurt guide + sell pillar + Iraqi/Saudi figures + after-citizenship buyer
     pool line; GBP post for the week of 21 Dec; late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold,
     tool-page titles; Saudi AR country page watch ends ~8 Jan 2027.
+- 2026-12-16 (owner's live requests after the afternoon run; commits 95dec27, 3f1a9fa, d3fe225 (plan), 07e318b + 59d18b9
+  (site), deployed, status ok, errors [], IndexNow 21 URLs (HTTP 200); live homepage and titles read back through the connector):
+  - Plan: owner asked for a Bursa article (Fri 18 Dec) and a Yalova article (Mon 21 Dec); then refined Bursa to homes and
+    quality of life (Numbeo 2026: Bursa first among the Turkish cities listed, Ekonomi Gazetesi / Karar 2 Dec 2026; user-
+    contributed data, say so) with Uludağ and Mudanya, land only as a short section; and asked not to run down Istanbul in
+    either article. All in plan/topics.md "Owner requests"; AUTOPILOT section 2 now puts owner requests before news.
+  - Homepage hero (system/home-hero-3d.html): apartments "From $65,000", "Sea view" chip removed; land "From $60,000";
+    "Explore land" opens the Inquiry Form with interest "Land Investment" and keeps its crawlable link to the land guide.
+    The 3D scene labels (Esenyurt from $50,000, plots $30,000/$42,000/$58,000, "Sea view" on Plot A-04) left as they are:
+    owner's choice.
+  - Owner's SEO rules for titles and descriptions (PLAYBOOK section 4 "Metadata"): audit of all 112 built pages + the live
+    homepage and the 3 legacy posts. Before: 0 missing or duplicate titles/descriptions, 0 English titles too long; 13
+    Russian titles over ~580 px (Cyrillic is wider), 2 Arabic titles over 60 characters, homepage title 65 characters,
+    8 country guides sharing one templated description ("for Pakistan buyers", "for the UK buyers"), short Arabic hub,
+    country and eligibility descriptions (647–736 px). Fixed: 10 Russian + 2 Arabic titles shortened (posts and tool
+    pages), 3 Russian titles drop the brand suffix automatically; homepage title "Istanbul Real Estate Agency for
+    Foreigners | Land Istanbul" (58); every country page has its own description (`'meta'`, Saudi AR kept on its watch);
+    Arabic hub/country/eligibility descriptions lengthened; emsal, canal and About descriptions trimmed to fit.
+    After: tools/check_titles.py on the mock = 0 errors. Keyword check: every post's primary phrase (or its natural
+    variant) is in its title; tool and country titles lead with their query.
+  - Tooling: system/serp-widths.json (Arial metrics via Liberation Sans; Arabic from DejaVu, scaled 0.729 to joined text)
+    used by the generator (drops " | Land Istanbul" when a title would be too wide), tools/validate.py (errors: title over
+    60 characters or ~580 px, duplicate title or description; warnings: description outside 140–160 characters, Arabic
+    outside 760–985 px) and the new tools/check_titles.py (whole built site, part of the Monday check). First deploy
+    measured every character at the default width because the generator runs from admin/includes: the table is now
+    copied there too (59d18b9) and brand suffixes came back where they fit.
+  - Left (SEO.md task): Russian descriptions are 140–160 characters but ~1,000–1,130 px, so desktop results may cut the
+    last words; shorten a few per run to 125–145 characters. Title deed fee guide and Saudi AR country page stay on
+    their watch until ~8 Jan 2027.
