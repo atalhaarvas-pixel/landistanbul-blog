@@ -20,6 +20,10 @@ otherwise fix it or publish nothing today.
 
 ## 2. Pick today's topic
 
+- Owner requests come first: if `plan/topics.md` has an open item under "Owner requests", write the first one (on
+  the date it names, or on the next run if that date has passed), before the news check, the rotation and the queue.
+  Fresh news on the same day goes into that article where it fits, or into the existing pages (afternoon run).
+  Mark the item `[x]` with the date when it is published.
 - Rotate segments (`sell`, `citizenship`, `apartment`, `land`): never the same segment as the previous post;
   keep them balanced over the week.
 - Check the news first (WebSearch, a few queries such as: Türkiye yabancı gayrimenkul yeni düzenleme, tapu harcı,

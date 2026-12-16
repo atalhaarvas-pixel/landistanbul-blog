@@ -41,12 +41,44 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
+## Owner requests (come before news, rotation and the scored picks; AUTOPILOT section 2)
+
+The owner asked on 16 Dec 2026 for these two articles next, in this order. Both are outside Istanbul. The
+"How Land Istanbul helps" section must say only what is true: our office is in Beylikdüzü, Istanbul. Name no office,
+listings or partners in Bursa or Yalova unless the owner confirms them in seo/log.md or here.
+
+- [ ] **Fri 18 Dec 2026, segment apartment (with a full land section):** Buying an apartment or land in Bursa as a
+  foreigner (2026). Primary phrase *buy property in Bursa as a foreigner*; also cover *buy land in Bursa*.
+  SERP 16 Dec 2026: guide-type and beatable. General Turkey guides (Global Property Guide, Wise, expat.com), a
+  series of short Bursa blog posts on an investment blog, a "why Bursa attracts buyers" agency post, a CBI-site
+  Bursa page and listing pages. No result covers land in Bursa specifically, and none gives dated official figures.
+  Check and source on the day: TÜİK foreign sales for Bursa (November 2026 release due 17 Dec); which Bursa
+  neighbourhoods are closed to residence applications (Göç İdaresi); the residence-by-property value rule as it
+  applies in Bursa; the foreigner area limits for land (Law 2644 Art. 35: 10% of a district, 30 ha per person) and
+  military or security zones; zoning (imar) and agricultural land rules for plots (link our emsal, agricultural
+  land and build-a-house guides); earthquake checks (AFAD hazard map); districts only with sourced facts (e.g.
+  Nilüfer, Osmangazi, Mudanya, Gemlik). No invented prices. Link the apartment pillar, title deed fee guide,
+  eligibility check and `/turkey-property-tax-calculator/`. Replaces the queue item "Buying property in Bursa as a
+  foreigner" below.
+- [ ] **Mon 21 Dec 2026, segment land (with an apartment and villa section):** Buying property and land in Yalova
+  as a foreigner. SERP 16 Dec 2026 for *buy property in Yalova as a foreigner* = mostly listings (rightmove,
+  tranio, tekce, propertyturkey, zoopla) plus two tekce blog posts; *Yalova land for sale* = listings only. So pick
+  a guide-type primary phrase on the day (for example around *living in Yalova*, *Yalova property for foreigners*
+  or what to check before buying a plot) and run the SERP check again. Check and source: TÜİK foreign sales for
+  Yalova; closed neighbourhoods for residence applications; whether Yalova (not a metropolitan municipality) has any
+  different residence-by-property rule; area limits and security zones; zoning, villa plots and the Termal,
+  Çınarcık, Armutlu, Çiftlikköy districts only with sourced facts; earthquake risk (1999 Marmara earthquake, AFAD
+  map); getting to Istanbul (ferry and road, official operators). Link the Bursa article, the land pillar, emsal,
+  agricultural land and build-a-house guides.
+
 ## Next picks (scored with PLAYBOOK 9.2 on 16 Dec 2026; take the top open topic of the segment the rotation needs)
 
 Score = lead impact ×0.4 + fit ×0.3 + search potential ×0.2 + effort ×0.1 (each 1–10). SERP notes in the last column.
-Rotation after 16 Dec (sell): Fri 18 Dec → apartment (no apartment post since 12 Dec), then citizenship, land, sell.
-A real news item still beats the queue (TÜİK November 2026 house sales are due on 17 Dec 2026, per Indigo Dergisi 14 Dec:
-those figures go into the existing pages first, see seo/log.md).
+Rotation: the owner requests above take Fri 18 Dec (apartment) and Mon 21 Dec (land); after them use this table
+(citizenship or sell next).
+A real news item still beats this table, but not the owner requests (TÜİK November 2026 house sales are due on
+17 Dec 2026, per Indigo Dergisi 14 Dec: the Bursa and Yalova figures go into those articles, the national and
+Istanbul figures into the existing pages, see seo/log.md).
 
 | Segment | Topic (primary phrase) | Lead | Fit | Search | Effort | Score | SERP note (16 Dec 2026) |
 |---|---|---|---|---|---|---|---|
@@ -127,7 +159,7 @@ vary inside the area. No invented prices: quote only sourced figures.
 - [ ] apartment — Kağıthane and Şişli: buying near Istanbul's business districts — *Kağıthane apartments*
 - [ ] apartment — Buying property in Antalya as a foreigner: districts, rules and residence checks — *buy property in Antalya as a foreigner*
 - [ ] apartment — Alanya for foreign buyers: Mahmutlar, Kestel, Avsallar and residence-permit checks — *buy property in Alanya*
-- [ ] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa*
+- [ ] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa* (moved to "Owner requests" on 16 Dec 2026 as apartment + land in Bursa; mark `[x]` there and here when published)
 - [ ] apartment — Buying property in Trabzon as a foreigner: rules, areas and pitfalls — *buy property in Trabzon*
 - [x] sell — Selling an apartment in Esenyurt or Beylikdüzü: pricing in a crowded resale market — *sell apartment in Esenyurt* (2026-11-26)
 - [ ] sell — Selling a holiday home in Antalya or Alanya from abroad — *sell property in Alanya*
@@ -153,6 +185,6 @@ If research shows a rule on a country guide has changed, update `lc_countries()`
 - [ ] sell — Selling property in Turkey from Germany: Turkish tax, German tax and the transfer — *sell property in Turkey from Germany*
 - [ ] citizenship — Pakistani families: residence permit first, citizenship later — *Turkey residence permit for Pakistani citizens*
 - [ ] land — Gulf investors buying land in Turkey: zoning, area limits and permissions — *Gulf investors buying land in Turkey*
-- [ ] apartment — Saudi and Gulf buyers in Trabzon and Bursa: rules, areas and pitfalls — *Saudis buying property in Trabzon*
+- [ ] apartment — Saudi and Gulf buyers in Trabzon: rules, areas and pitfalls — *Saudis buying property in Trabzon* (Bursa left out on 16 Dec 2026: the owner-requested Bursa article covers it; link it instead)
 - [ ] sell — Blue Card (Mavi Kart) holders in Europe: buying and selling in Turkey like a citizen — *Blue Card holders property Turkey*
 - [ ] citizenship — Dutch buyers in Turkey: dual-nationality limits, residence and tax — *Dutch buying property in Turkey*
