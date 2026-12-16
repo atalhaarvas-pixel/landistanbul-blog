@@ -340,7 +340,9 @@ function li_nav($lang) {
 function li_serp_px($s) {
     static $map = null;
     if ($map === null) {
-        $j = @json_decode((string) @file_get_contents(__DIR__ . '/serp-widths.json'), true);
+        // Next to this file (admin/includes, copied by the installer) or in the repo copy (autoblog/system).
+        $f = is_file(__DIR__ . '/serp-widths.json') ? __DIR__ . '/serp-widths.json' : dirname(__DIR__, 2) . '/autoblog/system/serp-widths.json';
+        $j = @json_decode((string) @file_get_contents($f), true);
         $map = is_array($j) ? $j : ['default' => 11.0, 'w' => []];
     }
     $w = 0.0;

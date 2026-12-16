@@ -491,6 +491,7 @@ try {
         $repo . '/system/countries.php' => $site . '/admin/includes/countries.php',
         $repo . '/system/proptax.php' => $site . '/admin/includes/proptax.php',
         $repo . '/system/about.php' => $site . '/admin/includes/about.php',
+        $repo . '/system/serp-widths.json' => $site . '/admin/includes/serp-widths.json',
         $repo . '/system/mail.php' => $site . '/mail.php',
         $repo . '/system/blog-extra.css' => $site . '/blog-extra.css',
         $repo . '/system/blog-lead.js' => $site . '/blog-lead.js',
