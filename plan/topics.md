@@ -47,19 +47,32 @@ The owner asked on 16 Dec 2026 for these two articles next, in this order. Both 
 "How Land Istanbul helps" section must say only what is true: our office is in Beylikdüzü, Istanbul. Name no office,
 listings or partners in Bursa or Yalova unless the owner confirms them in seo/log.md or here.
 
-- [ ] **Fri 18 Dec 2026, segment apartment (with a full land section):** Buying an apartment or land in Bursa as a
-  foreigner (2026). Primary phrase *buy property in Bursa as a foreigner*; also cover *buy land in Bursa*.
-  SERP 16 Dec 2026: guide-type and beatable. General Turkey guides (Global Property Guide, Wise, expat.com), a
-  series of short Bursa blog posts on an investment blog, a "why Bursa attracts buyers" agency post, a CBI-site
-  Bursa page and listing pages. No result covers land in Bursa specifically, and none gives dated official figures.
-  Check and source on the day: TÜİK foreign sales for Bursa (November 2026 release due 17 Dec); which Bursa
-  neighbourhoods are closed to residence applications (Göç İdaresi); the residence-by-property value rule as it
-  applies in Bursa; the foreigner area limits for land (Law 2644 Art. 35: 10% of a district, 30 ha per person) and
-  military or security zones; zoning (imar) and agricultural land rules for plots (link our emsal, agricultural
-  land and build-a-house guides); earthquake checks (AFAD hazard map); districts only with sourced facts (e.g.
-  Nilüfer, Osmangazi, Mudanya, Gemlik). No invented prices. Link the apartment pillar, title deed fee guide,
-  eligibility check and `/turkey-property-tax-calculator/`. Replaces the queue item "Buying property in Bursa as a
-  foreigner" below.
+- [ ] **Fri 18 Dec 2026, segment apartment:** Buying a home in Bursa as a foreigner (2026). Owner's angle
+  (second message, 16 Dec 2026): Bursa as a place to LIVE. It came first among Turkish cities for quality of life,
+  its housing stock is growing and modernising, and it is a green city between Mount Uludağ and the Mudanya coast.
+  Homes first; land only as a short section that links our land guides. Do NOT build the article around how many
+  foreigners bought in Bursa: one dated TÜİK line at most, or none.
+  - Quality of life, exact wording: Bursa ranked first of the five Turkish cities in Numbeo's 2026 Quality of Life
+    ranking (world 116th; Antalya 154th, Ankara 205th, İstanbul 242nd), with the best health care (77.5) and
+    safety (70.6) scores and the lowest cost-of-living index (40.4) of the five (Ekonomi Gazetesi and Karar/İHA,
+    2 Dec 2026). Numbeo is built from user contributions, so say so; it covers only five Turkish cities, so
+    never write "the most livable city in Turkey" without that context. Open Numbeo's own page on the day if it
+    loads, and use its figures and date if they differ.
+  - "Growing housing stock": source it on the day (TÜİK building permits and occupancy permits for Bursa, Bursa
+    Metropolitan Municipality or Ministry urban-transformation figures, big projects with official sources). Name
+    no project as a recommendation and invent no prices.
+  - Green and coastal living: Uludağ (national park, ski area), Mudanya (seaside, sea links to Istanbul, operator
+    and timetable from the official site), Nilüfer and Osmangazi; districts only with sourced facts.
+  - Buyer rules, sourced: which Bursa neighbourhoods are closed to residence applications (Göç İdaresi); the
+    residence-by-property value rule; citizenship at $400,000; earthquake checks (AFAD hazard map, our earthquake
+    guide); getting to Istanbul (official road and sea operators; rail only with an official opening date).
+  - Primary phrase: *buy property in Bursa as a foreigner* (SERP 16 Dec 2026: guide-type and beatable: general
+    Turkey guides from Global Property Guide, Wise and expat.com, short Bursa posts on an investment blog, a "why
+    Bursa attracts buyers" agency post, a CBI-site Bursa page, listing pages; none gives dated official figures).
+    Also check *living in Bursa* on the day and use it as the secondary phrase if the SERP shows guides.
+  - Links: apartment pillar, earthquake guide, title deed fee guide, residence $150k and renewal guides,
+    eligibility check, `/turkey-property-tax-calculator/`; land section → land pillar, emsal, build-a-house.
+  Replaces the queue item "Buying property in Bursa as a foreigner" below.
 - [ ] **Mon 21 Dec 2026, segment land (with an apartment and villa section):** Buying property and land in Yalova
   as a foreigner. SERP 16 Dec 2026 for *buy property in Yalova as a foreigner* = mostly listings (rightmove,
   tranio, tekce, propertyturkey, zoopla) plus two tekce blog posts; *Yalova land for sale* = listings only. So pick
@@ -159,7 +172,7 @@ vary inside the area. No invented prices: quote only sourced figures.
 - [ ] apartment — Kağıthane and Şişli: buying near Istanbul's business districts — *Kağıthane apartments*
 - [ ] apartment — Buying property in Antalya as a foreigner: districts, rules and residence checks — *buy property in Antalya as a foreigner*
 - [ ] apartment — Alanya for foreign buyers: Mahmutlar, Kestel, Avsallar and residence-permit checks — *buy property in Alanya*
-- [ ] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa* (moved to "Owner requests" on 16 Dec 2026 as apartment + land in Bursa; mark `[x]` there and here when published)
+- [ ] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa* (moved to "Owner requests" on 16 Dec 2026: homes in Bursa, quality-of-life angle; mark `[x]` there and here when published)
 - [ ] apartment — Buying property in Trabzon as a foreigner: rules, areas and pitfalls — *buy property in Trabzon*
 - [x] sell — Selling an apartment in Esenyurt or Beylikdüzü: pricing in a crowded resale market — *sell apartment in Esenyurt* (2026-11-26)
 - [ ] sell — Selling a holiday home in Antalya or Alanya from abroad — *sell property in Alanya*
