@@ -1085,3 +1085,39 @@
   - Left (SEO.md task): Russian descriptions are 140–160 characters but ~1,000–1,130 px, so desktop results may cut the
     last words; shorten a few per run to 125–145 characters. Title deed fee guide and Saudi AR country page stay on
     their watch until ~8 Jan 2027.
+- 2026-12-17 (afternoon run, Thursday, commit 96e70ac, deployed, status ok, errors [], 81 pages from 27 files; the status log
+  holds only the posts/regenerate lines (looks like a second, no-op installer run), so the IndexNow count is not shown; legacy
+  v2 confirmed in `_private/legacy-overrides.json` and `blog-data.json`; live Esenyurt guide read back with the November
+  figures): jobs 1 (refresh: TÜİK November 2026 data, released today) + metadata (Russian descriptions, SEO.md open task).
+  - Facts (TÜİK Konut ve İş Yeri Satış İstatistikleri, Kasım 2026, 17 Dec 2026): 130,167 homes (−11.4%), first-hand 48,716
+    (−0.9%), second-hand 81,451 (−16.7%), mortgaged 23,454 (~18%); foreigners 2,000 (−2.2%, 1.5%), Jan–Nov 19,567 (−3.5%, vs
+    20,275); Istanbul 887 (44.4%), Antalya 627, Mersin 119; Russia 394, Iran 165, Ukraine 135, Iraq 124, China 120, Germany 106.
+    Read: Forbes Türkiye 17 Dec 2026 (totals), Haberler.com 17 Dec 2026 (provinces, nationalities, Jan–Nov), cross-checked with
+    Alanya Postası 17 Dec (first/second-hand, foreigners, Jan–Nov) and Yeni Alanya 17 Dec (Istanbul 887, Antalya 627, Mersin 119,
+    the six nationalities). Note: the year-on-year rates imply revised 2025 bases (Nov 2025 was first published as 141,100 /
+    1,943 foreigners, CNN Türk/Hisse.net 16 Dec 2025); we quote TÜİK's rates as published, not our own. Aksam Haberleri and
+    Çağdaş Kocaeli did not load; the TÜİK bulletin itself was not found in search.
+  - Updated (EN/AR/RU): Esenyurt selling guide (market paragraph, Jan–Nov foreigners, mortgage share ~18%, FAQ 1; `updated`
+    2026-12-17), Iraqi guide (Iraq 124 in November, 4th; Jan–Nov ≈ 1,250 by adding monthly figures; `updated` 2026-12-17),
+    Saudi guide (Jan–Nov 19,567, November leaders), Başakşehir guide (Istanbul 887, 44.4%), apartment pillar (2,000 / 887), sell
+    pillar (130,167 / 2,000, 1.5%), after-citizenship guide (inline source now Forbes Türkiye). Figure swaps only on the last five,
+    so no `updated` bump there. October sources replaced where the October figure left the text (Iraqi guide keeps Hisse.net for
+    October's 159).
+  - Legacy posts (data/legacy-posts.py, v2; live text was still v1, read through the connector before the bump): trends post
+    (table now Jan–Nov, November, October as the year's highest month, November share and Istanbul; context and "who is
+    buying" paragraphs and 3 FAQ answers; excerpt/description "to November"; `updated` 2026-12-17; NTV and Alo Maliye sources
+    out, Forbes Türkiye and Haberler.com in) and Makkah post (numbers paragraph, Haberler.com source; date unchanged).
+  - seo/facts.md: new row "TÜİK house sales, latest month" with a pattern that finds all 20 page versions + the legacy file.
+  - Russian descriptions (≤ 985 px): citizenship 2026 (1,107 → 958 px), closed areas (1,105 → 977), emsal (1,096 → 970),
+    revoked (1,076 → 982), each 138–140 characters and still naming the page's specifics. validate.py and check_titles.py now
+    judge Russian descriptions at 125–145 characters and ≤ 985 px (PLAYBOOK 4), so their warnings list the backlog: 23 post
+    descriptions + 4 tool pages (valuation, tax calculator, property-tax calculator, eligibility; tax-calculator RU is in the
+    "top-5, do not touch yet" group).
+  - Mock outside the repo (/home/claude/mock, stub homepage + sitemap + v1 blog-data.json, IndexNow disabled in the copy): ok,
+    errors [], legacy v2 applied; check_titles 116 pages, exit 0; claude-seo page_checks (commit f599db7) on 17 edited pages:
+    0 findings except the two legacy pages (image dimensions = stub images only; url-too-long = the owner's original URL).
+  - Lead sheet: checked (count only here; no lead data in this repo).
+  - Next runs: GBP post for the week of 21 Dec (Monday technical check); more Russian descriptions (secure payment, Iraqi,
+    Saudi, Başakşehir…, skip title deed fee and tax-calculator RU); TÜİK December 2026 data mid-January (use the facts.md
+    pattern; trends post → v3); late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold, tool-page
+    titles; Saudi AR country page watch ends ~8 Jan 2027.
