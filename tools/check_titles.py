@@ -6,7 +6,8 @@ Title and meta-description check for every page of a built site (owner's rules, 
 
 Checks every index.html outside autoblog/ and admin/:
 - <title> present, 50-60 characters as a guide, at most 60 characters and ~580 px wide (Google cuts at ~600 px);
-- meta description present, 140-160 characters (Arabic is judged by width: 760-985 px at 14 px);
+- meta description present, 140-160 characters (Arabic is judged by width: 760-985 px at 14 px; Russian 125-145
+  characters and at most ~985 px, because Cyrillic is wider);
 - no two pages share a title or a description.
 Widths come from system/serp-widths.json (Arial metrics), the same table the generator and validate.py use.
 Exit code 1 if a title is too long or anything is missing or duplicated.
@@ -65,6 +66,9 @@ def main():
             if lang == "ar":
                 if not 760 <= dpx <= 985:
                     notes.append(f"{url}: Arabic description ~{dpx} px (aim 760-985)")
+            elif lang == "ru":
+                if not 125 <= len(desc) <= 145 or dpx > 985:
+                    notes.append(f"{url}: Russian description {len(desc)} chars, ~{dpx} px (aim 125-145, max ~985)")
             elif not 140 <= len(desc) <= 160:
                 notes.append(f"{url}: description {len(desc)} chars (aim 140-160)")
             elif dpx > 985:

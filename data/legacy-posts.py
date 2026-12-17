@@ -17,7 +17,7 @@ def html(s):
 MK = "makkah-agreement-2026-turkiye-emerges-as-a-stronger-regional-power"
 makkah = {
     "id": MK,
-    "version": 1,
+    "version": 2,
     "title": "Makkah Agreement 2026: What It Means for Gulf and Pakistani Property Buyers in Istanbul",
     "seo_title": "Makkah Agreement 2026 and Istanbul Property for Gulf Buyers",
     "excerpt": "The Makkah Joint Defence Agreement signed by Türkiye, Saudi Arabia and Pakistan on 7 August 2026 is a defence pact: it does not change who can buy property in Türkiye or on what terms. What changed for Saudi, Gulf and Pakistani buyers in 2026 are the residence, payment and neighbourhood rules explained below.",
@@ -38,7 +38,7 @@ makkah = {
 <p>Alongside the defence pact, Saudi investment in Türkiye has concrete projects behind it. In February 2026 the two governments signed an energy agreement under which Saudi firm ACWA Power will build two solar plants in Sivas and Karaman with a combined 2,000 MW in the first phase, an investment of about $2 billion, within a framework of up to 5,000 MW of solar and wind capacity (<a href="https://www.invest.gov.tr/en/news/news-from-turkey/pages/turkiye-and-saudi-arabias-acwa-sign-agreement-for-major-renewable-energy-investment.aspx" target="_blank" rel="noopener">Invest in Türkiye, 20 Feb 2026</a>; <a href="https://enerji.gov.tr/news-detail?id=31750" target="_blank" rel="noopener">Ministry of Energy</a>).</p>
 <p>For a property buyer, these ties are background, not a reason to buy. A home is judged on its title deed, location, building quality and price, which is what the rest of this guide covers.</p>
 <h2>Gulf and Pakistani buyers in the market: the numbers</h2>
-<p>Foreign demand for Turkish homes was steady but not rising in 2026. According to TÜİK, 17,567 homes were sold to foreigners in January–October 2026, 3.6% fewer than a year earlier; October was the strongest month of the year with 2,259 sales, and the top buyers that month were citizens of Russia (477), Iran (193) and Iraq (159) (<a href="https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231" target="_blank" rel="noopener">NTV, TÜİK data, 17 Nov 2026</a>). Istanbul was the first city for foreign buyers in October, with 898 homes (<a href="https://www.24saatgazetesi.com/yabancilar-turkiyede-en-cok-hangi-sehirlerden-konut-aldi" target="_blank" rel="noopener">24 Saat, TÜİK data</a>).</p>
+<p>Foreign demand for Turkish homes was steady but not rising in 2026. According to TÜİK, 19,567 homes were sold to foreigners in January–November 2026, 3.5% fewer than a year earlier. October was the strongest month of the year with 2,259 sales (<a href="https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231" target="_blank" rel="noopener">NTV, TÜİK data, 17 Nov 2026</a>); in November 2,000 homes were sold to foreigners, and the top buyers were citizens of Russia (394), Iran (165), Ukraine (135) and Iraq (124). Istanbul was the first city for foreign buyers in November, with 887 homes (<a href="https://www.haberler.com/ekonomi/yabancilara-konut-satisi-11-ayda-yuzde-3-5-20533932-haberi/" target="_blank" rel="noopener">Haberler.com, TÜİK data, 17 Dec 2026</a>).</p>
 <p>Buyers from the Gulf are a large share of this market: a valuation firm's analysis reported by Hürriyet Daily News found that about one-third of foreign property sales in Türkiye go to Gulf buyers (<a href="https://www.hurriyetdailynews.com/one-third-of-foreign-property-sales-in-turkiye-go-to-gulf-buyers-224697" target="_blank" rel="noopener">Hürriyet Daily News</a>). Our <a href="/blog/saudis-buying-property-in-istanbul/">guide for Saudis buying a home in Istanbul</a> covers that market in detail.</p>
 <!--CTA-->
 <h2>What Saudi and Pakistani buyers need to know before buying</h2>
@@ -83,6 +83,7 @@ makkah = {
         {"title": "Saudi Gazette (31 Aug 2026): Saudi Arabia to host the secretariat of the Makkah Joint Defense Agreement", "url": "https://saudigazette.com.sa/article/664199/saudi-arabia/saudi-arabia-to-host-makkah-joint-defense-agreement-secretariat"},
         {"title": "Invest in Türkiye (20 Feb 2026): Türkiye and Saudi Arabia's ACWA sign renewable energy agreement", "url": "https://www.invest.gov.tr/en/news/news-from-turkey/pages/turkiye-and-saudi-arabias-acwa-sign-agreement-for-major-renewable-energy-investment.aspx"},
         {"title": "NTV (17 Nov 2026): TÜİK house sales, October 2026", "url": "https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231"},
+        {"title": "Haberler.com (17 Dec 2026): TÜİK sales to foreigners, November 2026 — 19,567 in January–November; Istanbul 887; Russia 394, Iran 165, Ukraine 135, Iraq 124", "url": "https://www.haberler.com/ekonomi/yabancilara-konut-satisi-11-ayda-yuzde-3-5-20533932-haberi/"},
         {"title": "Hürriyet Daily News: One-third of foreign property sales in Türkiye go to Gulf buyers", "url": "https://www.hurriyetdailynews.com/one-third-of-foreign-property-sales-in-turkiye-go-to-gulf-buyers-224697"},
     ],
 }
@@ -92,17 +93,17 @@ TR = "istanbul-real-estate-investment-trends-2026-what-foreign-buyers-need-to-kn
 TP = "/blog-images/istanbul-real-estate-investment-trends-2026-what-foreign-buyers-need-to-know"
 trends = {
     "id": TR,
-    "version": 1,
+    "version": 2,
     "title": "Istanbul Real Estate Investment Trends 2026: What Foreign Buyers Need to Know",
     "seo_title": "Istanbul Real Estate Trends 2026 for Foreign Buyers",
-    "excerpt": "Foreign buyers bought slightly fewer homes in Türkiye in 2026 but spent more per purchase, and Istanbul stayed the first city for foreign demand. Here are the official figures to October 2026 and the rule changes that matter more than any trend.",
-    "description": "Official 2026 data: foreign home sales in Türkiye fell 3.6% to October while spending rose. Istanbul trends, new residence rules and 2027 tax changes.",
-    "updated": UPDATED,
+    "excerpt": "Foreign buyers bought slightly fewer homes in Türkiye in 2026 but spent more per purchase, and Istanbul stayed the first city for foreign demand. Here are the official figures to November 2026 and the rule changes that matter more than any trend.",
+    "description": "Official 2026 data: foreign home sales in Türkiye fell 3.5% to November while spending rose. Istanbul trends, new residence rules and 2027 tax changes.",
+    "updated": "2026-12-17",
     "segment": "apartment",
     "blocks": [
         html("""
 <h2>The short answer: fewer purchases, larger budgets</h2>
-<p>In 2026 foreigners bought slightly fewer homes in Türkiye than a year earlier, but spent more money in total. TÜİK counted 17,567 home sales to foreigners in January–October 2026, down 3.6% (<a href="https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231" target="_blank" rel="noopener">NTV, TÜİK data</a>), while the Central Bank recorded $983 million of property purchases by non-residents in January–May 2026, against $726 million a year earlier (<a href="https://www.haberturk.com/yabancilar-daha-az-konut-aldi-daha-cok-harcadi-3898088-ekonomi" target="_blank" rel="noopener">Habertürk, TCMB data</a>). In other words, the average foreign purchase got bigger.</p>
+<p>In 2026 foreigners bought slightly fewer homes in Türkiye than a year earlier, but spent more money in total. TÜİK counted 19,567 home sales to foreigners in January–November 2026, down 3.5% (<a href="https://www.forbes.com.tr/ekonomi/konut-satislari-kasimda-yuzde-11-4-azaldi-is-yeri-satislari-yuzde-9-8-artti" target="_blank" rel="noopener">Forbes Türkiye, TÜİK data</a>), while the Central Bank recorded $983 million of property purchases by non-residents in January–May 2026, against $726 million a year earlier (<a href="https://www.haberturk.com/yabancilar-daha-az-konut-aldi-daha-cok-harcadi-3898088-ekonomi" target="_blank" rel="noopener">Habertürk, TCMB data</a>). In other words, the average foreign purchase got bigger.</p>
 """),
         img(TP + "-56586117.jpeg", ""),
         html("""
@@ -110,16 +111,17 @@ trends = {
 <div class="li-table-wrap"><table>
 <thead><tr><th scope="col">Indicator</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
 <tbody>
-<tr><td>Homes sold to foreigners, Jan–Oct 2026</td><td>17,567 (−3.6% year on year)</td><td>TÜİK via NTV</td></tr>
+<tr><td>Homes sold to foreigners, Jan–Nov 2026</td><td>19,567 (−3.5% year on year)</td><td>TÜİK via Forbes Türkiye</td></tr>
+<tr><td>Homes sold to foreigners, November 2026</td><td>2,000 (−2.2%)</td><td>TÜİK via Forbes Türkiye</td></tr>
 <tr><td>Homes sold to foreigners, October 2026</td><td>2,259 (+0.9%), the highest month of 2026</td><td>TÜİK via Dünya</td></tr>
-<tr><td>Foreigners' share of all home sales, October 2026</td><td>1.7%</td><td>TÜİK via Dünya</td></tr>
-<tr><td>Homes sold to foreigners in Istanbul, October 2026</td><td>898, first among all cities</td><td>TÜİK via 24 Saat</td></tr>
+<tr><td>Foreigners' share of all home sales, November 2026</td><td>1.5%</td><td>TÜİK via Forbes Türkiye</td></tr>
+<tr><td>Homes sold to foreigners in Istanbul, November 2026</td><td>887 (44.4%), first among all cities</td><td>TÜİK via Haberler.com</td></tr>
 <tr><td>Non-residents' property purchases, Jan–May 2026</td><td>$983 million (vs $726 million)</td><td>TCMB via Habertürk</td></tr>
 <tr><td>Non-residents' net property purchases, September 2026</td><td>$290 million</td><td>TCMB balance of payments</td></tr>
 </tbody></table></div>
-<p>Two facts put these numbers in context. First, foreign buyers are a small part of the market: all home sales in Türkiye fell 23.3% year on year in October 2026 to 131,072, so the foreign share rose even though foreign sales barely grew (<a href="https://www.dunya.com/ekonomi/yabanciya-konut-satisinda-yilin-rekoru-en-cok-hangi-ulke-vatandaslari-aldi-haberi-848563" target="_blank" rel="noopener">Dünya, TÜİK data</a>; <a href="https://www.alomaliye.com/?p=194390" target="_blank" rel="noopener">Alo Maliye, TÜİK table</a>). Second, 2025 had been weak: 21,534 homes were sold to foreigners that year, the lowest in nine years (<a href="https://www.cnnturk.com/ekonomi/yabanciya-konut-satisinda-son-9-yilin-dususu-2025-rakamlari-aciklandi-2387891" target="_blank" rel="noopener">CNN Türk, TÜİK data</a>). The September figure comes from the Central Bank's <a href="https://www.tcmb.gov.tr/wps/wcm/connect/549c1316-4b5b-444a-b368-357963e576a6/%C3%96demelerDengesi_Eyl%C3%BCl2026.pdf?MOD=AJPERES" target="_blank" rel="noopener">balance of payments report for September 2026</a>.</p>
+<p>Two facts put these numbers in context. First, foreign buyers are a small part of the market: all home sales in Türkiye fell 11.4% year on year in November 2026 to 130,167, while sales to foreigners fell 2.2% to 2,000, only 1.5% of the total (<a href="https://www.forbes.com.tr/ekonomi/konut-satislari-kasimda-yuzde-11-4-azaldi-is-yeri-satislari-yuzde-9-8-artti" target="_blank" rel="noopener">Forbes Türkiye, TÜİK data</a>). October's 2,259 foreign sales were the highest monthly figure of the year (<a href="https://www.dunya.com/ekonomi/yabanciya-konut-satisinda-yilin-rekoru-en-cok-hangi-ulke-vatandaslari-aldi-haberi-848563" target="_blank" rel="noopener">Dünya, TÜİK data</a>). Second, 2025 had been weak: 21,534 homes were sold to foreigners that year, the lowest in nine years (<a href="https://www.cnnturk.com/ekonomi/yabanciya-konut-satisinda-son-9-yilin-dususu-2025-rakamlari-aciklandi-2387891" target="_blank" rel="noopener">CNN Türk, TÜİK data</a>). The September figure comes from the Central Bank's <a href="https://www.tcmb.gov.tr/wps/wcm/connect/549c1316-4b5b-444a-b368-357963e576a6/%C3%96demelerDengesi_Eyl%C3%BCl2026.pdf?MOD=AJPERES" target="_blank" rel="noopener">balance of payments report for September 2026</a>.</p>
 <h2>Who is buying</h2>
-<p>Russian citizens remained the largest group: they bought 3,153 homes in the first ten months of 2026, up 6.9%, and about one in five homes sold to foreigners in October (<a href="https://www.24saatgazetesi.com/yabancilar-turkiyede-en-cok-hangi-sehirlerden-konut-aldi" target="_blank" rel="noopener">24 Saat, TÜİK data</a>). In October they were followed by citizens of Iran (193), Iraq (159), Ukraine (152) and Germany (123) (<a href="https://www.dunya.com/ekonomi/yabanciya-konut-satisinda-yilin-rekoru-en-cok-hangi-ulke-vatandaslari-aldi-haberi-848563" target="_blank" rel="noopener">Dünya</a>). Our guides for buyers from <a href="/blog/iraqis-buying-property-in-turkey-2026/">Iraq</a> and <a href="/blog/saudis-buying-property-in-istanbul/">Saudi Arabia</a> and the <a href="/buy-property-in-turkey/">country guides</a> cover the rules for each nationality.</p>
+<p>Russian citizens remained the largest group: they bought 3,153 homes in the first ten months of 2026, up 6.9% (<a href="https://www.24saatgazetesi.com/yabancilar-turkiyede-en-cok-hangi-sehirlerden-konut-aldi" target="_blank" rel="noopener">24 Saat, TÜİK data</a>), and 394 of the 2,000 homes sold to foreigners in November, about one in five. In November they were followed by citizens of Iran (165), Ukraine (135), Iraq (124), China (120) and Germany (106) (<a href="https://www.haberler.com/ekonomi/yabancilara-konut-satisi-11-ayda-yuzde-3-5-20533932-haberi/" target="_blank" rel="noopener">Haberler.com, TÜİK data</a>). Our guides for buyers from <a href="/blog/iraqis-buying-property-in-turkey-2026/">Iraq</a> and <a href="/blog/saudis-buying-property-in-istanbul/">Saudi Arabia</a> and the <a href="/buy-property-in-turkey/">country guides</a> cover the rules for each nationality.</p>
 <!--CTA-->
 """),
         img(TP + "-18251108.jpeg", ""),
@@ -148,18 +150,18 @@ trends = {
 """),
     ],
     "faq": [
-        {"q": "How many homes did foreigners buy in Türkiye in 2026?", "a": "17,567 in January–October 2026 according to TÜİK, 3.6% fewer than in the same period of 2025."},
-        {"q": "Which city do foreigners buy most in?", "a": "Istanbul. In October 2026, 898 homes were sold to foreigners in Istanbul, more than in any other city."},
-        {"q": "Which nationalities buy the most property in Türkiye?", "a": "Russian citizens, with 3,153 homes in the first ten months of 2026. In October they were followed by citizens of Iran, Iraq, Ukraine and Germany."},
+        {"q": "How many homes did foreigners buy in Türkiye in 2026?", "a": "19,567 in January–November 2026 according to TÜİK, 3.5% fewer than in the same period of 2025."},
+        {"q": "Which city do foreigners buy most in?", "a": "Istanbul. In November 2026, 887 of the 2,000 homes sold to foreigners in Türkiye were in Istanbul (44.4%), more than in any other city."},
+        {"q": "Which nationalities buy the most property in Türkiye?", "a": "Russian citizens, with 3,153 homes in the first ten months of 2026 and 394 in November. In November they were followed by citizens of Iran, Ukraine, Iraq, China and Germany."},
         {"q": "Can foreigners still get Turkish citizenship by buying property?", "a": "Yes, with property worth at least $400,000 kept for three years. Judge the property on its own merits too, not only as a route to citizenship."},
     ],
     "sources": [
-        {"title": "NTV (17 Nov 2026): TÜİK house sales October 2026 — 17,567 homes to foreigners in January–October, −3.6%", "url": "https://www.ntv.com.tr/ntvpara/konut-satislarinda-dusus-suruyor-1751231"},
+        {"title": "Forbes Türkiye (17 Dec 2026): TÜİK house sales November 2026 — 130,167 homes (−11.4%), 2,000 to foreigners (−2.2%, 1.5%), 19,567 to foreigners in January–November (−3.5%)", "url": "https://www.forbes.com.tr/ekonomi/konut-satislari-kasimda-yuzde-11-4-azaldi-is-yeri-satislari-yuzde-9-8-artti"},
+        {"title": "Haberler.com (17 Dec 2026): TÜİK sales to foreigners, November 2026, by province and nationality (Istanbul 887; Russia 394, Iran 165, Ukraine 135, Iraq 124, China 120, Germany 106)", "url": "https://www.haberler.com/ekonomi/yabancilara-konut-satisi-11-ayda-yuzde-3-5-20533932-haberi/"},
         {"title": "Dünya: home sales to foreigners in October 2026 (2,259, +0.9%, share 1.7%, top nationalities)", "url": "https://www.dunya.com/ekonomi/yabanciya-konut-satisinda-yilin-rekoru-en-cok-hangi-ulke-vatandaslari-aldi-haberi-848563"},
         {"title": "24 Saat (TÜİK data, updated 25 Nov 2026): foreign purchases by nationality and city", "url": "https://www.24saatgazetesi.com/yabancilar-turkiyede-en-cok-hangi-sehirlerden-konut-aldi"},
         {"title": "Habertürk: foreigners bought fewer homes but spent more — TCMB, $983 million in January–May 2026", "url": "https://www.haberturk.com/yabancilar-daha-az-konut-aldi-daha-cok-harcadi-3898088-ekonomi"},
         {"title": "TCMB: Balance of Payments Developments, September 2026", "url": "https://www.tcmb.gov.tr/wps/wcm/connect/549c1316-4b5b-444a-b368-357963e576a6/%C3%96demelerDengesi_Eyl%C3%BCl2026.pdf?MOD=AJPERES"},
-        {"title": "Alo Maliye: TÜİK housing sales table, October 2026", "url": "https://www.alomaliye.com/?p=194390"},
         {"title": "CNN Türk (22 Jan 2026): home sales to foreigners in 2025 the lowest in nine years", "url": "https://www.cnnturk.com/ekonomi/yabanciya-konut-satisinda-son-9-yilin-dususu-2025-rakamlari-aciklandi-2387891"},
         {"title": "İstiklal / AA (24 Nov 2026): 2027 revaluation rate 27.83%", "url": "https://www.istiklal.com.tr/ekonomi/2027-yeniden-degerleme-orani-belli-oldu-1111512h"},
         {"title": "PwC Türkiye (8 Dec 2025): Law No. 7566 — property tax values rise by the full revaluation rate", "url": "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/vergi-bultenleri/2025/7566-sayili-kanunun-vergi-duzenlemeleri.pdf"},

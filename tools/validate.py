@@ -107,6 +107,10 @@ def check(path, all_slugs, covers=None):
         if lang == "ar":
             if not 760 <= dpx <= 985:
                 warns.append(f"{p} description is ~{dpx} px (aim 760-985 px for Arabic)")
+        elif lang == "ru":
+            # Cyrillic is wider: 140-160 characters is ~1,000-1,130 px, so Russian aims at 125-145 (PLAYBOOK 4).
+            if not 125 <= dl <= 145 or dpx > 985:
+                warns.append(f"{p} description is {dl} chars, ~{dpx} px (aim 125-145 chars, max ~985 px for Russian)")
         elif not 140 <= dl <= 160:
             warns.append(f"{p} description is {dl} chars (aim 140-160)")
         body = t.get("body_html", "")
