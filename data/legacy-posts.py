@@ -93,7 +93,7 @@ TR = "istanbul-real-estate-investment-trends-2026-what-foreign-buyers-need-to-kn
 TP = "/blog-images/istanbul-real-estate-investment-trends-2026-what-foreign-buyers-need-to-know"
 trends = {
     "id": TR,
-    "version": 2,
+    "version": 3,
     "title": "Istanbul Real Estate Investment Trends 2026: What Foreign Buyers Need to Know",
     "seo_title": "Istanbul Real Estate Trends 2026 for Foreign Buyers",
     "excerpt": "Foreign buyers bought slightly fewer homes in Türkiye in 2026 but spent more per purchase, and Istanbul stayed the first city for foreign demand. Here are the official figures to November 2026 and the rule changes that matter more than any trend.",
@@ -138,7 +138,7 @@ trends = {
 <h2>What this means if you are buying in Istanbul</h2>
 <ul>
 <li><strong>Judge the building, not the headline.</strong> Construction year, earthquake regulation, title deed type and the building's legal status (iskân) decide resale value.</li>
-<li><strong>Budget for all costs.</strong> The 4% title deed fee, the agent's fee (legally capped at 4% plus VAT in total), the valuation report and yearly property tax.</li>
+<li><strong>Budget for all costs.</strong> The 4% title deed fee, the agent's fee (legally capped at 4% plus VAT in total), a valuation report only if you are buying for citizenship, and yearly property tax.</li>
 <li><strong>Plan the exit.</strong> Selling within five years can mean capital gains tax; check it with our <a href="/tax-calculator/">capital gains tax calculator</a>.</li>
 <li><strong>Use a licensed agent.</strong> Check the licence on the Ministry of Trade's system before you sign anything; our <a href="/blog/how-to-choose-a-reliable-real-estate-agent-in-istanbul-a-foreign-buyer-s-guide/">guide to choosing an agent in Istanbul</a> explains how.</li>
 </ul>
