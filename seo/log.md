@@ -1161,3 +1161,52 @@
   - Lead sheet: leads file and partner tab checked (count only here; no lead data in this repo).
   - Next: Yalova article Mon 21 Dec (owner request; link this Bursa guide); TÜİK December data mid-January; January 2027
     exemption and brackets once the Gelir Vergisi tebliği is in the Resmî Gazete.
+- 2026-12-18 (afternoon run, Friday, commit 6e013ba, deployed, status ok, errors [], 84 pages from 28 files; status log shows only
+  the posts/regenerate lines again (second, no-op installer run), legacy trends post v3 confirmed in `_private/legacy-overrides.json`;
+  live title deed fee guide has the new H3, live `/free-property-valuation/` FAQ schema has the corrected answer): jobs 1 (refresh of
+  the valuation report guide, which turned into a site-wide fact correction, PLAYBOOK 9.6) + metadata (Russian descriptions) + 2 (one
+  link). GBP post for the week of 21 Dec not drafted yet (Sunday/Monday run, tie it to the Yalova guide or this correction).
+  - Intent check: "Turkish citizenship valuation report" / SERP = agency and law-firm guides (propertyturkey 1 Oct 2026, emlakplatform
+    updated 10 Nov 2026, realestateallturkey 21 Aug 2026, restproperty 30 Sep 2026, Mondaq, globallawexperts) / winnable yes / refresh
+    `/blog/turkish-citizenship-valuation-report/` (5 Dec, never refreshed), no new URL. Gaps vs the results: emlakplatform still says
+    6 months and realestateallturkey "GEDAŞ only"; none gives the 2026 fee floor; realestateallturkey answers "do all foreign buyers
+    need a report?" (no), which we did not. No change after 5 Dec found (Batın Yılmaz updated 16 Dec 2026: nothing new identified).
+  - Finding (official text): TKGM Circular 2024/4, version in force 9 Dec 2024 (tkgm.gov.tr PDF "Değişik-1"): "yabancıların taraf olduğu
+    vatandaşlık kazanımı içeren işlemler dışındaki diğer işlemlerde taşınmaz değerleme raporu aranılmayacak"; citizenship purchases are
+    confirmed by the TTB; the TTB amount has no binding effect on the title deed fee. Delil Hukuk (updated 31 Oct 2026): unchanged by the
+    28 Sep 2026 amendment; Veryansın column 18 Mar 2025 and realestateallturkey Aug 2026 agree. Circular 2024/2 (memurlar PDF) itself is
+    scoped to citizenship determinations "ve diğer bazı tapu işlemleri" and has no declared-price rule. Our pages said since 3–10 Dec that
+    a report is "required for every sale to a foreigner since 4 March 2019" and that the declared price "should not be lower" than it:
+    both wrong since Dec 2024. Not read: TKGM news/announcement pages and cms-api 2024/4 text (server error / fetch refused), Lexology,
+    çelik taş, cinashukuk.
+  - Corrected (EN/AR/RU): apartment pillar (intro, rules row, step, costs row, help, 2 FAQ), sell pillar (intro, table, step, costs row,
+    help, FAQ), title deed fee guide (intro; H2 "its floor"; H3 "The floor: the municipal tax value"; old "Floor 2" H3 → "The valuation
+    report: only for citizenship purchases" with the 2024/4 history and the TTB-not-binding rule; under-declaration paragraph; costs
+    row; step; other-costs bullet; help; FAQ 0/2/5), land guide (2 rows, 2 bullets, help, FAQ; a licensed valuation is now "optional"
+    advice), agricultural guide, Saudi guide, inherited guide, sell-after-citizenship guide (bullet + 2 table rows), Bursa guide (step,
+    price paragraph, FAQ), Başakşehir FAQ, Secure Payment bullet, Esenyurt paragraph, non-resident tax bullet, POA guide (2 bullets).
+    `updated` → 2026-12-18 on the posts where a section, table or FAQ answer changed (apartment, sell, title deed fee, land, agricultural,
+    Saudi, sell-after-citizenship, valuation guide); one-clause fixes left their dates. Sources added: TKGM 2024/4 PDF (+ Delil Hukuk on
+    the pillars, land and valuation guides). Infographics regenerated: title deed fee, apartment pillar, Bursa, land.
+  - Tool pages: valuation.php (FAQ "Do I need an official valuation report to sell to a foreign buyer?" → only for a citizenship buyer;
+    "sales to foreign buyers" removed from the official-report FAQ; guide anchors EN/AR/RU), proptax.php (extras + FAQ + sources, 3
+    languages), countries.php (shared step "Valuation and payment" → "Payment", EN + AR: this also changes the Saudi AR country page on
+    its 9.4 watch — a fact correction, logged here). Legacy trends post: costs bullet, `version` 3 (date kept 17 Dec).
+  - Left on purpose (watch until ~8 Jan 2027): closed-areas guide "How we help" still says "we coordinate the valuation report" (not a
+    legal claim). Tax-number guide's name-matching sentence and the residence-renewal guide's inheritance/gift remark are correct as is.
+  - Valuation guide (EN/AR/RU, `updated` 2026-12-18): new H2 "Do foreigners need a valuation report if they are not applying for
+    citizenship?" after the CTA (2024/4 link, link to the apartment pillar), FAQ 7 replaced (GYO question → this question; GYO stays in
+    the table, the changes list and the off-plan section); fee paragraph + FAQ: SPK 2026 minimum fee tariff ₺17,622 up to 250 m², ₺20,217
+    for 251–500 m² (Resmî Gazete 1 Jan 2026 via Ekonomi Gazetesi and AA/Uzmanpara, 1 Jan 2026; alomaliye's KDV/Birlik/GBM add-ons not
+    confirmed, not used).
+  - seo/facts.md: valuation rows rewritten (when a foreigner needs a report; no valuation floor on the declared price, with patterns that
+    catch the old wording: 0 hits now) and new row "Valuation fee: SPK minimum tariff" (re-check in January).
+  - Russian descriptions (≤ 985 px, 131–136 characters): valuation guide (1,129 → 942 px), apartment pillar (no longer lists "оценка"),
+    sell pillar, Secure Payment, Saudi, land guide. Backlog: 17 posts + 4 tool pages (validate/check_titles notes).
+  - Mock outside the repo (/home/claude/mock, stub homepage + sitemap + stub blog-data from legacy-posts, IndexNow disabled in the copy):
+    ok, errors [], legacy v3 applied, 84 pages; check_titles 119 pages, only error = stub homepage without meta description; 23 edited
+    pages: 1 H1 each, FAQ schema present, no missing internal targets. claude-seo page_checks not run (Monday job).
+  - Lead sheet: checked (count only here; no lead data in this repo).
+  - Next runs: GBP post for the week of 21 Dec; Yalova article Mon 21 Dec (morning: write the valuation rule as corrected today);
+    Monday technical check; TÜİK December data mid-January; January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK 2027
+    valuation tariff (facts.md row); closed-areas and Saudi AR watches end ~8 Jan 2027.
