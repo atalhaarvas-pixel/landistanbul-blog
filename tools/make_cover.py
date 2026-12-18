@@ -7,7 +7,7 @@ Usage:
     python3 tools/make_cover.py posts/x.json --style coast --palette teal   # force a style / palette
 
 Every post gets a DIFFERENT cover. The tool picks an illustration style that fits the topic (passport,
-facade, isometric, aerial_land, farmland, chart, window, coast, keys, skyline, floorplan, appraisal, seismic) and that none of the last 4 posts
+facade, isometric, aerial_land, farmland, chart, window, coast, keys, skyline, floorplan, appraisal, seismic, mountain_city) and that none of the last 4 posts
 used, plus a palette never used before with that style, and records the choice in the post JSON
 ("cover": {"style", "palette"}). Re-running keeps the recorded choice. Then it writes:
     images/<group>-hero.jpg          1600x900, no text  (hero + blog cards)
@@ -434,7 +434,7 @@ def render_og(scene, title, lang, segment):
 
 SEGMENT_STYLES = {
     "citizenship": ["passport", "window", "isometric", "skyline", "chart", "keys", "appraisal"],
-    "apartment": ["floorplan", "facade", "window", "isometric", "keys", "construction", "skyline", "coast", "seismic"],
+    "apartment": ["floorplan", "facade", "window", "isometric", "keys", "construction", "skyline", "coast", "seismic", "mountain_city"],
     "sell": ["keys", "facade", "chart", "window", "isometric", "skyline", "appraisal"],
     "land": ["aerial_land", "farmland", "construction", "isometric", "chart", "coast", "skyline"],
     "general": ["chart", "skyline", "isometric", "coast", "facade"],
@@ -442,6 +442,7 @@ SEGMENT_STYLES = {
 KEYWORD_STYLES = [
     (("valuation", "appraisal", "ekspertiz", "degerleme"), "appraisal"),
     (("iraq", "pakistan", "saudi", "emirat", "uae", "qatar", "kuwait", "german", "british", "-uk-", "nationals", "expat", "from-abroad", "gulf"), "route"),
+    (("bursa", "uludag", "mountain", "green-city"), "mountain_city"),
     (("antalya", "alanya", "bodrum", "fethiye", "mersin", "kas-", "kalkan", "coast", "beach", "seaside", "mediterranean", "aegean"), "coast"),
     (("earthquake", "seismic", "deprem", "risky-building-check", "building-safety"), "seismic"),
     (("urban-transformation", "kentsel", "transformation", "construction", "renovation", "risky-building", "new-build", "off-plan"), "construction"),

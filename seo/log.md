@@ -1121,3 +1121,43 @@
     Saudi, Başakşehir…, skip title deed fee and tax-calculator RU); TÜİK December 2026 data mid-January (use the facts.md
     pattern; trends post → v3); late Dec / January: 2027 exemption and brackets, 2027 TKGM fee, DKV threshold, tool-page
     titles; Saudi AR country page watch ends ~8 Jan 2027.
+- 2026-12-18 (daily autopilot, Friday): owner request (plan/topics.md, 16 Dec) — new apartment spoke *Buying Property in Bursa as
+  a Foreigner (2026): Living Between Uludağ and the Sea* (`/blog/buy-property-in-bursa-as-a-foreigner/`, EN/AR/RU, segment
+  apartment; rotation: sell 16 Dec, no post 17 Dec). News check (Resmî Gazete Aralık 2026 yabancı/ikamet, citizenship by
+  investment December 2026, 2027 tapu harcı/değerli konut): nothing to publish — Yeni Şafak "sell forex to central bank" is a
+  7 Jan 2022 article; the 2027 exemption ₺191,745 (yenibakishaber 24 Nov 2026) is a projection from the 27.83% rate, not the
+  official Gelir Vergisi tebliği, so tax-data.json waits for January (AUTOPILOT 7).
+  Intent check: "buy property in Bursa as a foreigner" / SERP = general Turkey guides (Global Property Guide 2026, Wise,
+  expat.com), investropa Bursa blog posts, turkeyhomes "why Bursa", tekce, homesoverseas / winnable yes / new URL (no Bursa page on
+  the site). "living in Bursa" = expat.com guide + forums, expatarrivals, Global Citizen Solutions "best places" → secondary phrase.
+  Information gain: none of the top results has dated official Bursa figures — TÜİK Jan–Sep 2026 permits/iskan, the municipality's
+  July 2026 JICA risk list, AFAD's 14 active faults, the BUDO winter timetable, KGM road times, the minister's 27 Nov 2026 rail
+  statement — or the closed-neighbourhood status for Bursa. Titles considered: 10; picked the one with the phrase and the owner's
+  "place to live" angle. Rubric (EN): content 27, SEO 23, E-E-A-T 14, technical 14, AI citation 13 = 91, zero P0.
+  EN 1,830 words incl. tables, 8 H2, 2 tables, 6 steps, 7 FAQ, 14 sources.
+  - Owner's rules kept: Numbeo line in the owner's wording (first among the Turkish cities, 116th in the world; health care 77.5,
+    safety 70.6, cost of living 40.4; Ekonomi Gazetesi + Karar/İHA 2 Dec 2026), user-contributed and five Turkish cities only;
+    no other Turkish city ranks, no Istanbul rank or comparison, Istanbul only as the easy neighbour; no TÜİK foreign-sales line;
+    "How Land Istanbul helps" says Beylikdüzü office, no office or listings in Bursa; no prices.
+  - Facts sourced today: Numbeo's own Bursa page loaded only as a July 2024 copy (QoL 162.91), so not used. Bursa Hakimiyet
+    16 Dec 2026 (TÜİK + HGM): Osmangazi 886,111, Yıldırım 654,589, Nilüfer 578,059, Mudanya 112,225, 17 districts 3,263,011,
+    central three 64.93%, densities 1,427 / 5,951 / 1,047 per km². Bursadabugun 24 Nov 2026 (TÜİK): Jan–Sep 2026 permits 17,140
+    dwellings (+28.1% vs 13,384), iskan 10,120 (−4.7%). Not used: the yearly Bursa permit series (BTSO Ekonomi / Bursadabugun May
+    2026 give ~15k for 2025, the Nov article 21,978: they disagree, probably permit vs iskan mixed up). KTB Uludağ page (Kara Tepe
+    2,543 m, national park, 36 km, late Dec–late Mar, cable car ~25 min to Sarıalan). UNESCO 1452 (2014, eight components).
+    Bursa Hakimiyet 14 Jul 2026 (BBB–JICA: M7.6 İznik–Gemlik scenario; top-10 risk neighbourhoods 8 Osmangazi, 1 Yıldırım,
+    1 Nilüfer; most buildings pre-1980 or 1980–2000). Posta/İHA 22 Apr 2023 (AFAD İRAP: 14 active faults; 1999: 286 deaths in
+    Bursa, damage in Mudanya and Güzelyalı). FeribotSeferleri (updated 17 Nov 2026): BUDO Mudanya–Kabataş 1 h 50 min, winter
+    14 Sep 2026–31 May 2027, 4/5 departures; BUDO's own site did not load. KGM: Osmangazi Bridge completed 1 Jul 2016, motorway
+    open 4 Aug 2019, Istanbul–Bursa 3 h → 1 h. Milliyet Uzmanpara 27 Nov 2026: Osmaneli–Bursa construction complete, tests,
+    services "2027 ilk yarısı", no date → one sentence, no travel-time projection (owner: rail only with an official date).
+    Closed neighbourhoods: no Bursa-specific list or reopening report found (turk.estate 11 Nov 2026 and Uludağ University's
+    notice of 16 Dec 2025 say nothing about Bursa) → the article says so and sends readers to the closed-areas guide.
+  - Cover: new style `mountain_city` in tools/scenes.py (snow-capped mountain, forested slope with a red cable car, white houses
+    with terracotta roofs, generic domed mosque with two minarets, sea bus by a pier), cream palette; registered in make_cover.py
+    (keywords bursa/uludag/mountain, apartment list) and AUTOPILOT 5. Differs from route/terracotta (16 Dec); validator ok.
+  - Links to the new post (EN/AR/RU, wording only, no `updated` bump): apartment pillar (where-to-buy paragraph), earthquake guide
+    (official-figures section, after the Başakşehir link), closed-areas guide (buyers paragraph).
+  - Lead sheet: leads file and partner tab checked (count only here; no lead data in this repo).
+  - Next: Yalova article Mon 21 Dec (owner request; link this Bursa guide); TÜİK December data mid-January; January 2027
+    exemption and brackets once the Gelir Vergisi tebliği is in the Resmî Gazete.

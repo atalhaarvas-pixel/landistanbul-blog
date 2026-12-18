@@ -24,7 +24,7 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - **Residence** — money page: `/blog/turkey-residence-permit-150000-investor-2026/`. Published: closed areas
   residence permit Istanbul (2026-12-01), renewing a property-based permit (2026-12-13, linked from the money page, closed areas
   and the Saudi guide). Next: Turkey 20-year foreign income exemption, Pakistani families residence first.
-- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08), off-plan for citizenship (2026-12-09, linked from the pillar), earthquake-resistant apartments (2026-12-12, linked from the pillar, Başakşehir and urban transformation). Next: kat mülkiyeti vs kat irtifakı, best districts by budget, mortgage for foreigners (SERP checked 2026-12-09, see queue).
+- **Buying (apartment)** — pillar: `/blog/buy-apartment-in-istanbul-as-a-foreigner/` (2026-12-04) + eligibility check. Spokes: Başakşehir, Saudi/Iraqi guides, title deed fee, closed areas, tax number + bank account (2026-12-08), off-plan for citizenship (2026-12-09, linked from the pillar), earthquake-resistant apartments (2026-12-12, linked from the pillar, Başakşehir and urban transformation), Bursa for foreign buyers (2026-12-18, owner request; linked from the pillar, earthquake and closed-areas guides; the Yalova article of 21 Dec links it). Next: kat mülkiyeti vs kat irtifakı, best districts by budget, mortgage for foreigners (SERP checked 2026-12-09, see queue).
 - **Buying costs and taxes** — money page: `/turkey-property-tax-calculator/`. Published: title deed fee (2026-11-30), Turkish tax number for foreigners (2026-12-08). Next:
   full cost of buying.
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
@@ -51,7 +51,8 @@ agency. Give no Istanbul rank or score, write no "better than Istanbul" / "escap
 lines, use no comparison headline. Where Istanbul appears, it is the neighbour you can reach easily, or the
 choice for buyers who want the big city: two good options, each with its own strengths.
 
-- [ ] **Fri 18 Dec 2026, segment apartment:** Buying a home in Bursa as a foreigner (2026). Owner's angle
+- [x] **Fri 18 Dec 2026, segment apartment:** Buying a home in Bursa as a foreigner (2026). Published 2026-12-18 as
+  `/blog/buy-property-in-bursa-as-a-foreigner/` (EN/AR/RU; cover style mountain_city, new). Owner's angle
   (second message, 16 Dec 2026): Bursa as a place to LIVE. It came first among Turkish cities for quality of life,
   its housing stock is growing and modernising, and it is a green city between Mount Uludağ and the Mudanya coast.
   Homes first; land only as a short section that links our land guides. Do NOT build the article around how many
@@ -176,7 +177,7 @@ vary inside the area. No invented prices: quote only sourced figures.
 - [ ] apartment — Kağıthane and Şişli: buying near Istanbul's business districts — *Kağıthane apartments*
 - [ ] apartment — Buying property in Antalya as a foreigner: districts, rules and residence checks — *buy property in Antalya as a foreigner*
 - [ ] apartment — Alanya for foreign buyers: Mahmutlar, Kestel, Avsallar and residence-permit checks — *buy property in Alanya*
-- [ ] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa* (moved to "Owner requests" on 16 Dec 2026: homes in Bursa, quality-of-life angle; mark `[x]` there and here when published)
+- [x] apartment — Buying property in Bursa as a foreigner: Nilüfer, Mudanya and the Istanbul commute — *buy property in Bursa* (owner request; published 2026-12-18 as *buy property in Bursa as a foreigner*, secondary *living in Bursa*)
 - [ ] apartment — Buying property in Trabzon as a foreigner: rules, areas and pitfalls — *buy property in Trabzon*
 - [x] sell — Selling an apartment in Esenyurt or Beylikdüzü: pricing in a crowded resale market — *sell apartment in Esenyurt* (2026-11-26)
 - [ ] sell — Selling a holiday home in Antalya or Alanya from abroad — *sell property in Alanya*

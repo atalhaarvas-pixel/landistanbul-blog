@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1328,7 +1328,114 @@ def style_seismic(p, rng, W=1600, H=900):
     return finish(base.convert("RGB"), W, H)
 
 
+# ───────────────────────── 15. mountain city (green city between a mountain and the sea) ─────────────────────────
+
+def style_mountain_city(p, rng, W=1600, H=900):
+    """A green city at the foot of a snow-capped mountain, with a cable car up the slope and a strip of sea
+    with a sea bus in the foreground (made for the Bursa guide; generic, no real landmark)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    sky_top = mix(p["bg2"], (118, 170, 214), 0.55)
+    vgrad(d, [0, 0, W * S, 560 * S], sky_top, mix(p["light"], (236, 240, 236), 0.5))
+    sx, sr = rng.uniform(0.12, 0.3) * W, 58
+    d.ellipse([(sx - sr) * S, (110 - sr) * S, (sx + sr) * S, (110 + sr) * S], fill=mix(p["a"], (255, 240, 200), 0.5))
+    # far ridge (left) and the main massif (right)
+    far = [(0, 520), (120, 400), (260, 330), (400, 380), (520, 300), (640, 420), (760, 470), (760, 620), (0, 620)]
+    d.polygon([(x * S, y * S) for x, y in far], fill=mix((150, 168, 190), p["bg2"], 0.3))
+    peak = (1080, 120)
+    massif = [(420, 560), (620, 430), (760, 360), (880, 250), (980, 190), peak, (1160, 175), (1250, 230),
+              (1360, 260), (1470, 330), (1600, 300), (1600, 560)]
+    d.polygon([(x * S, y * S) for x, y in massif], fill=mix((112, 128, 150), p["c"], 0.2))
+    # shaded face
+    face = [peak, (1160, 175), (1250, 230), (1360, 260), (1470, 330), (1600, 300), (1600, 560), (1180, 560)]
+    d.polygon([(x * S, y * S) for x, y in face], fill=mix((92, 106, 128), p["ink"], 0.15))
+    # snow cap with a jagged lower edge
+    snow = [(930, 225), (980, 190), peak, (1160, 175), (1250, 230), (1300, 246), (1262, 262), (1228, 250),
+            (1196, 276), (1160, 250), (1128, 282), (1094, 252), (1060, 290), (1028, 258), (996, 284), (962, 254)]
+    d.polygon([(x * S, y * S) for x, y in snow], fill=(250, 252, 255))
+    d.polygon([(x * S, y * S) for x, y in [peak, (1160, 175), (1250, 230), (1300, 246), (1262, 262), (1228, 250), (1196, 276), (1160, 250), (1128, 282), (1094, 252)]],
+              fill=(222, 230, 240))
+    # forested slopes
+    slope = [(0, 600), (200, 560), (420, 520), (640, 470), (860, 410), (1060, 360), (1260, 380), (1450, 420),
+             (1600, 430), (1600, 640), (0, 640)]
+    d.polygon([(x * S, y * S) for x, y in slope], fill=mix((70, 120, 78), p["b"], 0.2))
+    for _ in range(170):
+        x = rng.uniform(0, W)
+        top = 600 - 0.16 * x if x < 1060 else 360 + (x - 1060) * 0.13
+        y = rng.uniform(top + 10, 640)
+        r = rng.uniform(9, 17)
+        col = rng.choice([(46, 96, 58), (58, 112, 66), (40, 84, 52), mix((84, 140, 88), p["b"], 0.3)])
+        d.polygon([(x * S, (y - 2.2 * r) * S), ((x - r) * S, y * S), ((x + r) * S, y * S)], fill=col)
+    # cable car: line from the city up the slope, pylons and cabins
+    c0, c1 = (720, 640), (1150, 372)
+    for off in (0, 7):
+        d.line([(c0[0] * S, (c0[1] + off) * S), (c1[0] * S, (c1[1] + off) * S)], fill=(52, 52, 58), width=2 * S)
+    for t in (0.3, 0.62, 0.92):
+        px, py = c0[0] + (c1[0] - c0[0]) * t, c0[1] + (c1[1] - c0[1]) * t
+        d.rectangle([(px - 3) * S, py * S, (px + 3) * S, (py + 70) * S], fill=(70, 70, 76))
+        d.line([((px - 12) * S, py * S), ((px + 12) * S, py * S)], fill=(70, 70, 76), width=3 * S)
+    for t in (0.16, 0.47, 0.78):
+        px, py = c0[0] + (c1[0] - c0[0]) * t, c0[1] + (c1[1] - c0[1]) * t
+        d.line([(px * S, py * S), (px * S, (py + 16) * S)], fill=(52, 52, 58), width=2 * S)
+        rrect(d, [(px - 13) * S, (py + 16) * S, (px + 13) * S, (py + 38) * S], 4 * S, fill=RED)
+        d.rectangle([(px - 9) * S, (py + 21) * S, (px + 9) * S, (py + 29) * S], fill=(220, 236, 246))
+    # city band: low houses with terracotta roofs
+    base_y = 760
+    d.rectangle([0, 630 * S, W * S, base_y * S], fill=mix((206, 200, 176), p["bg"], 0.3))
+    for row, (y0, n, hmin, hmax) in enumerate([(700, 34, 40, 70), (740, 30, 46, 84)]):
+        xs = sorted(rng.uniform(-40, 1600) for _ in range(int(n * 1.5)))
+        for x in xs:
+            w, h = rng.uniform(48, 84), rng.uniform(hmin, hmax)
+            wall = rng.choice([(250, 246, 236), (244, 232, 212), (236, 226, 214), mix(p["a"], (255, 255, 255), 0.65)])
+            d.rectangle([x * S, (y0 - h) * S, (x + w) * S, y0 * S], fill=wall)
+            d.polygon([((x - 4) * S, (y0 - h) * S), ((x + w / 2) * S, (y0 - h - 16) * S), ((x + w + 4) * S, (y0 - h) * S)], fill=(184, 86, 56))
+            for k in range(int(w // 18)):
+                wx = x + 6 + k * 18
+                d.rectangle([wx * S, (y0 - h + 12) * S, (wx + 8) * S, (y0 - h + 24) * S], fill=mix((70, 96, 124), p["glass"], 0.4))
+        for _ in range(24):
+            tx, ty, tr = rng.uniform(0, 1600), y0 + rng.uniform(-6, 6), rng.uniform(10, 18)
+            d.ellipse([(tx - tr) * S, (ty - tr) * S, (tx + tr) * S, (ty + tr) * S], fill=rng.choice([(64, 124, 72), (78, 140, 84)]))
+    # domed mosque with two minarets (generic)
+    mx, my = 1010, 744
+    stone = mix((232, 224, 208), p["light"], 0.3)
+    d.rectangle([(mx - 120) * S, (my - 90) * S, (mx + 120) * S, my * S], fill=stone)
+    for k, (dx, r) in enumerate([(-80, 30), (0, 62), (80, 30)]):
+        cy = my - 90
+        d.pieslice([(mx + dx - r) * S, (cy - r) * S, (mx + dx + r) * S, (cy + r) * S], 180, 360, fill=mix((120, 150, 160), p["c"], 0.35))
+    d.line([(mx * S, (my - 152) * S), (mx * S, (my - 176) * S)], fill=(210, 176, 90), width=3 * S)
+    for k in range(5):
+        ax = mx - 96 + k * 48
+        d.rounded_rectangle([(ax - 9) * S, (my - 60) * S, (ax + 9) * S, (my - 18) * S], radius=9 * S, fill=mix((70, 96, 124), p["glass"], 0.4))
+    for side in (-1, 1):
+        tx = mx + side * 150
+        d.rectangle([(tx - 8) * S, (my - 230) * S, (tx + 8) * S, my * S], fill=stone)
+        d.rectangle([(tx - 12) * S, (my - 176) * S, (tx + 12) * S, (my - 168) * S], fill=shade(stone, 0.85))
+        d.polygon([((tx - 9) * S, (my - 230) * S), (tx * S, (my - 270) * S), ((tx + 9) * S, (my - 230) * S)], fill=mix((120, 150, 160), p["c"], 0.35))
+    # foreground: green park on the right, sea with a sea bus on the left
+    d.rectangle([0, base_y * S, W * S, H * S], fill=mix((86, 138, 84), p["b"], 0.25))
+    sea = [(0, 770), (360, 760), (700, 790), (760, 900), (0, 900)]
+    d.polygon([(x * S, y * S) for x, y in sea], fill=mix((44, 128, 160), p["c"], 0.2))
+    for k in range(16):
+        y = 790 + k * 7
+        x = rng.uniform(0, 560)
+        d.line([(x * S, y * S), ((x + rng.uniform(30, 110)) * S, y * S)], fill=(196, 228, 238), width=2 * S)
+    bx, by = 300, 836
+    d.polygon([((bx - 120) * S, by * S), ((bx + 130) * S, by * S), ((bx + 104) * S, (by + 26) * S), ((bx - 104) * S, (by + 26) * S)], fill=(250, 250, 250))
+    rrect(d, [(bx - 88) * S, (by - 30) * S, (bx + 76) * S, by * S], 10 * S, fill=(244, 244, 244))
+    d.rectangle([(bx - 78) * S, (by - 22) * S, (bx + 64) * S, (by - 10) * S], fill=mix((40, 60, 90), p["ink"], 0.3))
+    d.rectangle([(bx - 120) * S, (by + 8) * S, (bx + 120) * S, (by + 13) * S], fill=RED)
+    d.rectangle([520 * S, 772 * S, 640 * S, 784 * S], fill=(150, 120, 92))
+    for k in range(4):
+        d.rectangle([(530 + k * 34) * S, 784 * S, (534 + k * 34) * S, 806 * S], fill=(120, 96, 74))
+    for _ in range(14):
+        tx, ty, tr = rng.uniform(820, 1580), rng.uniform(800, 880), rng.uniform(16, 30)
+        d.line([(tx * S, ty * S), (tx * S, (ty + tr + 12) * S)], fill=(96, 70, 48), width=4 * S)
+        d.ellipse([(tx - tr) * S, (ty - tr) * S, (tx + tr) * S, (ty + tr) * S], fill=rng.choice([(54, 112, 64), (70, 130, 76), (90, 148, 88)]))
+    return finish(img, W, H)
+
+
 STYLES = {
+    "mountain_city": style_mountain_city,
     "seismic": style_seismic,
     "appraisal": style_appraisal,
     "floorplan": style_floorplan,
