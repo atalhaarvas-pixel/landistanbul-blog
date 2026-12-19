@@ -1210,3 +1210,36 @@
   - Next runs: GBP post for the week of 21 Dec; Yalova article Mon 21 Dec (morning: write the valuation rule as corrected today);
     Monday technical check; TÜİK December data mid-January; January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK 2027
     valuation tariff (facts.md row); closed-areas and Saudi AR watches end ~8 Jan 2027.
+- 2026-12-19 (afternoon run, Saturday, commit 6d56266, deployed, status ok, errors [], 84 pages from 28 files, IndexNow 16 URLs
+  (HTTP 200); live POA guide checked: new Esenyurt link present): jobs 2 (internal links) + 5 (quality pass, Esenyurt selling
+  guide) + metadata (Russian descriptions) + GBP draft for the week of 21 Dec. No `updated` bumps (wording, links and metadata only).
+  - News checks, nothing to publish: investor permit (Decision 11994) procedure still not found (searches today return only the
+    18 Nov decision coverage); Secure Payment System: no change after 2 Dec in today's results; 2027 figures: no official 2027
+    valuable-housing threshold, TKGM fee, capital gains exemption or income tax brackets yet — Milli Gazete 4 Nov 2026 gives a
+    projected DKV threshold (~₺22.6m from 17,711,000 × 1.2783, "kesin tutar Resmî Gazete'de yayımlanmasıyla netleşecek"),
+    Hisse.net 27 Nov 2026 only the 27.83% revaluation (already on the site) and an adviser's estimate; Habermeydan/İnegöl Online
+    (6 Aug 2026) are building cost tables, not the threshold. Wait for the end-December / January Resmî Gazete (AUTOPILOT 7).
+  - Job 2 (incoming-link audit, EN/AR/RU post bodies): lowest were Bursa 3 (new, launch minimum met), Esenyurt selling guide 4,
+    Iraqi 4/4/3 and Saudi 4/4/3 (RU 3: the investor-permit RU version leaves out the Iraq/Saudi sentence on purpose, Russian
+    audience, left as is). Esenyurt guide is a sell money page next to our office, so it got 3 contextual links, EN/AR/RU: POA guide
+    ("How Land Istanbul helps", flats near our office: who buys, prices by neighbourhood, selling with a tenant), inherited guide
+    ("The sale itself" intro), urban transformation guide (option "Sell your flat before the process": the building documents buyers
+    in western Istanbul ask for first). Now 7 per language. Not linked from the sell-after-citizenship guide ($400k flats; the
+    Esenyurt guide does not fit that reader).
+  - Job 5 (Esenyurt selling guide, wording only): EN "a 38% rise in lira … is not a 37% gain" → "38% gain" (AR/RU already said 38%);
+    table row "Rail" / "النقل السككي" / "Рельсовый транспорт" → "Public transport" / "النقل العام" / "Общественный транспорт" (the
+    row lists the metrobus, which is not rail). Figures re-read against the sources: 7,668 / 65,232 = 11.8% correct; alt texts in
+    all three languages describe the images.
+  - Russian descriptions (≤ 985 px, 130–140 characters): Esenyurt (1,055 → 940 px), Iraqi (1,077 → 917), Başakşehir (1,099 → 932;
+    no longer says "closed addresses"), investor permit (990 → 944), non-resident tax (1,039 → 977), POA (1,070 → 950), urban
+    transformation (1,070 → 977), inherited (1,106 → 950). Backlog now 9 posts (agricultural, title deed fee [watch until ~8 Jan],
+    tax number, off-plan, Canal, sell after citizenship, earthquake, renewal, build a house) + 4 tool pages.
+  - GBP draft for the week of 21 Dec in seo/gbp-posts.md: selling a flat in Esenyurt or Beylikdüzü (Q3 2026 district sales from
+    the guide's sources, the documents buyers ask for, Secure Payment System), button → the Esenyurt guide, photo = its steps image.
+  - Mock outside the repo (fresh /home/claude/mock, stub homepage + sitemap + empty blog-data, IndexNow pointed at 127.0.0.1 in the
+    copy): ok, errors [], 84 pages; 16 edited pages: 1 H1 each, new descriptions in the head, 0 missing /blog/ targets;
+    check_titles 116 pages, only error = stub homepage without meta description.
+  - Lead sheet: checked (count only here; no lead data in this repo).
+  - Next runs: Monday 21 Dec technical check (claude-seo page_checks on the mock) + Yalova article in the morning; more Russian
+    descriptions (tool pages: valuation, property-tax calculator, eligibility; tax-calculator RU stays in the "do not touch" group);
+    January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK valuation tariff; closed-areas and Saudi AR watches ~8 Jan.
