@@ -43,3 +43,19 @@ buildings checked at residents' request, not a citywide sample.
 The guide explains what each check proves and what it does not, in English, Arabic and Russian.
 Questions about a specific building? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 21 Dec 2026 — selling a flat in Esenyurt or Beylikdüzü
+**Photo:** https://landistanbul.com/blog-images/auto/sell-apartment-in-esenyurt-beylikduzu-steps-en.jpg
+**Button:** Learn more → https://landistanbul.com/blog/sell-apartment-in-esenyurt-beylikduzu/
+
+Selling a flat in Esenyurt or Beylikdüzü? Have the building's documents ready before the first viewing.
+Esenyurt was Istanbul's busiest district for home sales in July–September 2026 with 7,668 sales, and Beylikdüzü was
+fifth with 2,473 (Türkiye Gazetesi figures, reported 21 October 2026). Most buyers today are Turkish families and
+local investors, and they ask about the building first: the building permit and its date, the occupancy permit
+(iskan) and a full condominium title, the building-inspection file, a clean title record and a valid DASK policy.
+Since 1 December 2026 the buyer can pay through the Ministry of Trade's Secure Payment System, optional in its first
+phase: the bank releases the money after the title is registered in the buyer's name.
+Our guide covers asking prices by neighbourhood, selling with a tenant, the rules for foreign buyers and selling from
+abroad, in English, Arabic and Russian.
+Questions about your flat? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
