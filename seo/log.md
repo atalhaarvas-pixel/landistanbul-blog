@@ -1248,3 +1248,5 @@
   section rewritten (head office Beylikdüzü + team on the ground in Bursa; projects/neighbourhoods, viewings, document checks,
   valuation, land registry, residence/citizenship file; no promised outcomes). Wording only, no `updated` bump. plan/topics.md
   owner-request note updated so the Yalova article (21 Dec) does the same.
+- 2026-12-20 (owner): made the "our team in that city" rule permanent in AUTOPILOT section 4 (teams confirmed: Istanbul,
+  Bursa, Yalova; other cities only after the owner confirms).
