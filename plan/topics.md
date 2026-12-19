@@ -44,8 +44,10 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 ## Owner requests (come before news, rotation and the scored picks; AUTOPILOT section 2)
 
 The owner asked on 16 Dec 2026 for these two articles next, in this order. Both are outside Istanbul. The
-"How Land Istanbul helps" section must say only what is true: our office is in Beylikdüzü, Istanbul. Name no office,
-listings or partners in Bursa or Yalova unless the owner confirms them in seo/log.md or here.
+"How Land Istanbul helps" section: the owner confirmed on 20 Dec 2026 that we have a team in Bursa and in Yalova and
+guide buyers confidently to the project and location they want. Say so (head office Beylikdüzü, Istanbul + a team on the
+ground in Bursa / Yalova: shortlist projects and neighbourhoods, viewings, document checks, valuation, land registry,
+residence/citizenship file). Name no specific office address, listings or partner firms there, and promise no outcomes.
 Owner (third message, 16 Dec 2026): praise Bursa (and Yalova) without running down Istanbul. We are an Istanbul
 agency. Give no Istanbul rank or score, write no "better than Istanbul" / "escape Istanbul's traffic or pollution"
 lines, use no comparison headline. Where Istanbul appears, it is the neighbour you can reach easily, or the

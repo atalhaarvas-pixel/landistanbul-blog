@@ -1243,3 +1243,8 @@
   - Next runs: Monday 21 Dec technical check (claude-seo page_checks on the mock) + Yalova article in the morning; more Russian
     descriptions (tool pages: valuation, property-tax calculator, eligibility; tax-calculator RU stays in the "do not touch" group);
     January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK valuation tariff; closed-areas and Saudi AR watches ~8 Jan.
+- 2026-12-20 (owner's live request): the owner confirmed we have a team in Bursa (and Yalova) and asked that "How Land
+  Istanbul helps" say so and that we guide buyers to the project and location they want. Bursa guide (EN/AR/RU): closing
+  section rewritten (head office Beylikdüzü + team on the ground in Bursa; projects/neighbourhoods, viewings, document checks,
+  valuation, land registry, residence/citizenship file; no promised outcomes). Wording only, no `updated` bump. plan/topics.md
+  owner-request note updated so the Yalova article (21 Dec) does the same.
