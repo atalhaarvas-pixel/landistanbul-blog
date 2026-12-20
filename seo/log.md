@@ -1278,3 +1278,15 @@
   - Next runs: Monday 21 Dec technical check (claude-seo page_checks) + Yalova article in the morning; Russian description backlog;
     January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK valuation tariff, property-tax tool to 2027 values;
     closed-areas and Saudi AR watches end ~8 Jan 2027.
+- 2026-12-20 (owner sent a Search Console Performance export, web, 19 Sep–18 Dec 2026; commit 21052a5, deployed, status ok,
+  errors [], IndexNow 3 URLs (HTTP 200)): facts recorded in SEO.md "Update 20 Dec 2026" (totals, last 28 days 88 clicks / 1,400
+  impr vs 1 / 206, weekly trend, per language EN/AR/RU, queries, page start values, countries, devices).
+  - 9.4 decisions: closed areas EN (39 impr, pos 12.4) / SERP = turk.estate (12 Jun, updated 11 Nov 2026), Türkiye Today (6 Jun
+    2026), RestProperty (16 Jan 2026, district tables, pre-June) / no gap we can name (our page has the timeline, district table,
+    address check and FAQ; no new official text: NTV's Göç İdaresi statement is 16 Jul 2023) → no change. Inherited guide: new
+    FAQ 2 "Can foreigners inherit property in Turkey?" (EN/AR/RU) for "inheritance of foreigners in turkey" (8 impr, pos 10.9),
+    built from the page's Article 35 paragraph (IBA/Ülken 9 Jun 2026, Kulaçoğlu); no `updated` bump. Sell pillar (158 impr,
+    pos 37.9) and property-tax calculator (126, pos 40.4) are outside 8–20 and already linked from the strongest pages: no change.
+    Canal EN pos 5.0 with 22 impr: too few to judge CTR. Watches (closed areas AR, title deed fee, Saudi AR) untouched.
+  - Mock outside the repo: ok, errors [], new FAQ visible + in FAQPage schema in all three languages, 1 H1 each.
+  - Ask the owner for the Generative AI features export next time (not in this file).
