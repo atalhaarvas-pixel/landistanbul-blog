@@ -191,6 +191,10 @@
      "a": "Yes. The heirs first need a Turkish certificate of inheritance (from the civil court of peace when an heir or the deceased is foreign), an inheritance tax return and the property registered in their names at the land registry. Then all heirs sign the sale, in person or through a power of attorney."
     },
     {
+     "q": "Can foreigners inherit property in Turkey?",
+     "a": "Yes. Foreign heirs inherit Turkish property under Turkish law, but the limits on foreign ownership in Article 35 of the Land Registry Law apply to them too: up to 30 hectares per person across Turkey, no more than 10% of a district's private land for all foreigners together, no property in military and security zones, and a nationality whose citizens may own property in Turkey (most may). If an heir cannot legally hold the property, they remain an heir, but the property must, as a rule, be sold and the proceeds paid to them."
+    },
+    {
      "q": "Do you pay capital gains tax when selling an inherited house in Turkey?",
      "a": "No. Under Article 80 of the Income Tax Law, gains on property acquired by inheritance are not taxed as capital gains, even if you sell within five years. The seller still pays his share of the title deed fee, and the inheritance tax on the property must be paid before the sale."
     },
@@ -238,6 +242,10 @@
      "a": "نعم. يحتاج الورثة أولاً إلى وثيقة حصر إرث تركية (من محكمة الصلح الحقوقية إذا كان أحد الورثة أو المتوفى أجنبياً)، وإلى إقرار ضريبة الميراث، وإلى تسجيل العقار بأسمائهم في الطابو. ثم يوقّع جميع الورثة البيع، شخصياً أو بوكالة."
     },
     {
+     "q": "هل يحق للأجانب أن يرثوا عقاراً في تركيا؟",
+     "a": "نعم. يرث الورثة الأجانب العقار التركي وفق القانون التركي، لكن قيود تملك الأجانب في المادة 35 من قانون الطابو تسري عليهم أيضاً: حتى 30 هكتاراً للشخص في عموم تركيا، وألا تتجاوز ملكية الأجانب مجتمعين 10% من الأراضي الخاصة في القضاء، ولا عقار في المناطق العسكرية والأمنية، وأن يكون الوارث من دولة يحق لمواطنيها التملك في تركيا (وهي معظم الدول). وإذا لم يحق للوارث تملّك العقار قانوناً، تبقى صفته كوارث، لكن يجب كقاعدة بيع العقار ودفع ثمنه إليه."
+    },
+    {
      "q": "هل تُدفع ضريبة أرباح رأسمالية عند بيع بيت موروث في تركيا؟",
      "a": "لا. بموجب المادة 80 من قانون ضريبة الدخل لا تخضع أرباح العقار المكتسب بالإرث لضريبة الأرباح الرأسمالية، حتى لو بيع خلال خمس سنوات. لكن البائع يدفع حصته من رسوم الطابو، ويجب دفع ضريبة الميراث على العقار قبل البيع."
     },
@@ -283,6 +291,10 @@
     {
      "q": "Может ли иностранец продать унаследованную недвижимость в Турции?",
      "a": "Да. Сначала наследникам нужны турецкое свидетельство о наследниках (через мировой гражданский суд, если наследник или умерший — иностранец), декларация по налогу на наследство и регистрация объекта на их имена в кадастре. После этого все наследники подписывают продажу лично или по доверенности."
+    },
+    {
+     "q": "Могут ли иностранцы наследовать недвижимость в Турции?",
+     "a": "Да. Иностранные наследники получают турецкую недвижимость по турецкому праву, но на них распространяются ограничения статьи 35 Закона о земельном кадастре: до 30 гектаров на одного иностранца по всей Турции, не более 10% частной земли района на всех иностранцев вместе, никаких объектов в военных зонах и зонах безопасности, а гражданство наследника должно относиться к странам, гражданам которых разрешено владеть недвижимостью в Турции (таких большинство). Если наследник по закону не может владеть объектом, он остаётся наследником, но объект, как правило, должен быть продан, а выручка передана ему."
     },
     {
      "q": "Нужно ли платить налог на прирост капитала при продаже унаследованного дома в Турции?",

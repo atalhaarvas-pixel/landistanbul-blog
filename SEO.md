@@ -10,6 +10,34 @@ findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), 
 Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
 Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
 
+## Update 20 Dec 2026 (GSC Performance export, web, 19 Sep–18 Dec; no Generative AI export this time)
+- Totals: 94 clicks, 2,495 impressions. Last 28 days (21 Nov–18 Dec) 88 clicks / 1,400 impressions / avg pos 27.3 vs
+  1 / 206 / 33.5 the 28 days before. Weekly impressions 132 (23 Nov) → 336 → 526 (7 Dec) → 399 in the 5 days 14–18 Dec,
+  weekly avg position 30.4 (7 Dec) → 18.1 (14 Dec); 17 Dec pos 15.2, 18 Dec pos 13.2 (117 impressions). Clicks still ~all
+  brand: "land istanbul" 56 clicks, 161 impr, **pos 6.67** (unchanged, must be #1); "landistanbul" 29 impr, pos 4.0, 1 click
+  (3.4% CTR on our own name: entity/GBP work, PLAYBOOK 7). Mobile 70 clicks / 1,189 impr pos 12.7; desktop 24 / 1,299 pos 31.8.
+- Per language (9.7): EN 87 clicks / 2,284 impr (pos 23.3); AR 6 / 222 (pos 15.7, was 2 / 102); RU 1 / 64 (pos 9.6, was 0 / 31).
+- Non-brand queries: "property tax calculator turkey" 479 impr pos 9.9 (September); "turkey capital gains tax" 222 pos 65.7;
+  "selling property in turkey" 113 pos 47.8 + "sell property in turkey" 57 pos 43.0 (sell pillar 158 impr pos 37.9: already
+  linked from the homepage FAQ block and `/tax-calculator/`, the limit is authority); "property tax in turkey" 41 pos 51.9
+  (`/turkey-property-tax-calculator/` 126 impr pos 40.4); "istanbul land" 14 pos 9.1; "buy land in istanbul" 11 pos 21;
+  "turkey citizenship by investment 2026" 11 pos 24.8; "inheritance of foreigners in turkey" 8 pos 10.9, "inheritance tax
+  turkey 2026" 3 pos 11.7 (inherited guide EN 26 impr pos 26.2). AR: "سحب الجنسية التركية" 2 clicks, 5 impr, pos 4.2;
+  "المناطق المغلقة للاجانب في اسطنبول" 5 pos 24.6; "الاماكن المغلقة في اسطنبول" 4 pos 26.5.
+- Pages, start values for the watch list: closed areas AR 3 clicks / 98 impr / pos 12.2 (was 30 / 9.7 on 9 Dec; on watch since
+  11 Dec, leave until ~8 Jan); title deed fee EN 2 / 57 / 20.3 (watch); closed areas EN 1 / 39 / 12.4; urban transformation EN
+  1 / 42 / 7.1; citizenship 2026 EN 0 / 102 / 28.0, AR 0 / 26 / 24.1; non-resident tax 0 / 79 / 52.6; $150k permit 0 / 20 / 15.9;
+  canal EN 0 / 22 / 5.0 (top 5, too few impressions to judge CTR); revoked AR 2 / 16 / 7.5, EN 0 / 9 / 13.7; `/tax-calculator/`
+  4 / 1,035 / 23.2, `/ru/` 13 / 4.6, `/ar/` 9 / 13.1; property-tax calculator AR 12 / 7.9, RU 7 / 9.4; Saudi AR country 10 / 5.1
+  (watch); emsal EN 5 / 14.2; renewal EN 6 / 12.0; `/about-us/` 4 clicks / 10 / 6.7.
+- Countries: Türkiye 847 impr (86 clicks), US 339 (pos 39.5), UK 299 (pos 36.8), France 148 (pos 9.6), Spain 86, Germany 85,
+  Netherlands 40 (4 clicks); Gulf/region: Saudi 37, Egypt 28, Iraq 20, Pakistan 17, UAE 15, Qatar 11 (1 click), Russia 20 (1 click).
+- Acted on 20 Dec (9.4): closed areas EN (pos 12.4) — top results (turk.estate 12 Jun/11 Nov 2026, Türkiye Today 6 Jun 2026,
+  RestProperty 16 Jan 2026) have nothing our page lacks (timeline, district table, address check, FAQ) and no new official
+  text exists, so no change (authority/freshness; AR sibling is on watch). Inherited guide: FAQ "Can foreigners inherit property
+  in Turkey?" (EN/AR/RU) answering "inheritance of foreigners in turkey" (pos 10.9) from the Article 35 paragraph already on the
+  page; no `updated` bump. Leave both 3–4 weeks.
+
 ## Update 11 Dec 2026 (GSC exports 10 Sep–9 Dec: Performance + Generative AI features)
 - Totals: 68 clicks, 1,867 impressions. Last 28 days (12 Nov–9 Dec) 59 clicks / 755 impressions vs 1 / 328 the 28 days
   before. Weekly impressions 25 (16 Nov) → 132 → 336 → 233 in the 3 days 7–9 Dec. Clicks still ~all brand:
