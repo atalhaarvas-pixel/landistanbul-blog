@@ -10,6 +10,12 @@ findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), 
 Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
 Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
 
+## Owner's roadmap (adopted 20 Dec 2026): `seo/roadmap.md`
+The owner's 90-day plan (20 Dec 2026 → 20 Mar 2027). **Every afternoon run does at least one open "Site" task of the current
+phase first** (then 1–3 of the jobs below), ticks it in `seo/roadmap.md` with date and commit, and mentions in the Turkish report
+any "Owner" task that is due. Owner tasks (GBP, reviews, Bing/Apple/Yandex, portals, outreach, author approval, brand name) are
+never done by us.
+
 ## Update 20 Dec 2026 (GSC exports, web, 19 Sep–18 Dec: Performance + Generative AI features)
 - Totals: 94 clicks, 2,495 impressions. Last 28 days (21 Nov–18 Dec) 88 clicks / 1,400 impressions / avg pos 27.3 vs
   1 / 206 / 33.5 the 28 days before. Weekly impressions 132 (23 Nov) → 336 → 526 (7 Dec) → 399 in the 5 days 14–18 Dec,

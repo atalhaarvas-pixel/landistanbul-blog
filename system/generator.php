@@ -328,12 +328,32 @@ function li_asset($path) {
 function li_nav($lang) {
     $sfx = $lang === 'en' ? '' : $lang . '/';
     $labels = [
-        'en' => ['Home', 'Services', 'Free Valuation', 'Tax Calculator', 'Blogs', 'Contact Us'],
-        'ar' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'حاسبة الضريبة', 'المدونة', 'تواصل معنا'],
-        'ru' => ['Главная', 'Услуги', 'Бесплатная оценка', 'Налоговый калькулятор', 'Блог', 'Связаться'],
+        'en' => ['Home', 'Services', 'Free Valuation', 'Calculators', 'Blogs', 'Contact Us'],
+        'ar' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'الحاسبات', 'المدونة', 'تواصل معنا'],
+        'ru' => ['Главная', 'Услуги', 'Бесплатная оценка', 'Калькуляторы', 'Блог', 'Связаться'],
     ];
     $l = $labels[$lang] ?? $labels['en'];
-    return [['/#home', $l[0]], ['/#services', $l[1]], ['/free-property-valuation/' . $sfx, $l[2]], ['/tax-calculator/' . $sfx, $l[3]], ['/blog/' . $sfx, $l[4]], ['/#contact', $l[5]]];
+    // Owner's roadmap (20 Dec 2026): both calculators linked from every page, each with its own name.
+    return [['/#home', $l[0]], ['/#services', $l[1]], ['/free-property-valuation/' . $sfx, $l[2]], ['', $l[3], li_calc_links($lang)], ['/blog/' . $sfx, $l[4]], ['/#contact', $l[5]]];
+}
+
+/** The two calculators, for the "Calculators" menu (shared by generated pages, the tax calculator and the homepage patch). */
+function li_calc_links($lang) {
+    $sfx = $lang === 'en' ? '' : $lang . '/';
+    $l = [
+        'en' => ['Property tax calculator', 'Capital gains tax calculator'],
+        'ar' => ['حاسبة ضريبة العقار ورسوم الطابو', 'حاسبة ضريبة أرباح بيع العقار'],
+        'ru' => ['Калькулятор налога на недвижимость', 'Калькулятор налога с продажи'],
+    ][$lang] ?? ['Property tax calculator', 'Capital gains tax calculator'];
+    return [['/turkey-property-tax-calculator/' . $sfx, $l[0]], ['/tax-calculator/' . $sfx, $l[1]]];
+}
+
+/** "Calculators" menu item: a dropdown on desktop (CSS in site-boost.css), plain links in the mobile menu. */
+function li_calc_dd_html($label, $links) {
+    $h = function ($x) { return htmlspecialchars($x, ENT_QUOTES, 'UTF-8'); };
+    $o = '<span class="li-dd"><span class="li-dd-top" tabindex="0" aria-haspopup="true">' . $h($label) . '</span><span class="li-dd-menu">';
+    foreach ($links as $k) $o .= '<a href="' . $h($k[0]) . '">' . $h($k[1]) . '</a>';
+    return $o . '</span></span>';
 }
 
 /** Estimated width in px of a text in Google results at 20 px Arial (system/serp-widths.json; descriptions: x 0.7). */
@@ -415,16 +435,17 @@ function page_head($title, $description, $canonical, $ogImage, array $opts = [])
 <nav>
   <a class="logo" href="/" aria-label="Land Istanbul by Math Investment"><?= li_logo_html() ?></a>
   <div class="nav-links">
-<?php foreach ($nv as $i => $n): ?>    <a href="<?= htmlspecialchars($n[0]) ?>"<?= $i === 2 ? ' class="nav-val"' : ($i === 5 ? ' class="nav-btn"' : '') ?>><?= htmlspecialchars($n[1]) ?></a>
-<?php endforeach; ?>
+<?php foreach ($nv as $i => $n): ?><?php if (!empty($n[2])): ?>    <?= li_calc_dd_html($n[1], $n[2]) ?>
+<?php else: ?>    <a href="<?= htmlspecialchars($n[0]) ?>"<?= $i === 2 ? ' class="nav-val"' : ($i === 5 ? ' class="nav-btn"' : '') ?>><?= htmlspecialchars($n[1]) ?></a>
+<?php endif; ?><?php endforeach; ?>
   </div>
   <button class="menu-toggle" onclick="document.getElementById('mobile-menu').classList.toggle('open')" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
 <div id="mobile-menu">
-<?php foreach ($nv as $n): ?>  <a href="<?= htmlspecialchars($n[0]) ?>"><?= htmlspecialchars($n[1]) ?></a>
-<?php endforeach; ?>
+<?php foreach ($nv as $n): ?><?php foreach (!empty($n[2]) ? $n[2] : [[$n[0], $n[1]]] as $m): ?>  <a href="<?= htmlspecialchars($m[0]) ?>"><?= htmlspecialchars($m[1]) ?></a>
+<?php endforeach; ?><?php endforeach; ?>
 </div>
 <?php
     return ob_get_clean();

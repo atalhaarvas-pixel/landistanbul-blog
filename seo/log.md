@@ -1293,3 +1293,15 @@
 - 2026-12-20 (owner sent the Generative AI features export, 19 Sep–18 Dec 2026): recorded in SEO.md "Update 20 Dec 2026"
   (495 impr / 5 clicks vs 334 / 1 on 11 Dec; weekly 64 → 104 → 110; closed areas AR 55 impr, 2 clicks; AR share 20% of AI vs 9%
   of web impressions). No page change from this report (monitoring, PLAYBOOK 9.8); no deploy needed.
+- 2026-12-20 (owner sent his PDF "landistanbul.com SEO yol haritası", 20 Dec 2026): adopted as `seo/roadmap.md` (90 days,
+  Site vs Owner tasks, measures with 28-day start values); SEO.md now has every afternoon run do one open Site task of the
+  current phase first; plan/topics.md notes that the roadmap confirms the morning order (mortgaged → Beylikdüzü living →
+  selling from Germany). Roadmap claims checked against the repo: GA4 (G-168L11FS04) + `generate_lead` events already exist
+  (lead measurement = an owner-side GA4 setting); the homepage nav linked only "Tax Calculator" → `/tax-calculator/`.
+  - Phase 1 task done: "Calculators" menu (desktop dropdown, mobile = two links) on the homepage (install.php, bounded regex,
+    re-run safe: second installer run left the homepage unchanged), generated pages (generator.php) and the tax calculator
+    (taxcalc.php, also `/tax-calculator/ru/`: nav only, no title/content change); EN/AR/RU labels; fourth homepage band tile for
+    the property-tax calculator (site-boost.js v3, 4 columns / 2×2 under 1,180 px); homepage site-boost assets hashed.
+  - Checks on the mock (stub homepage with the live nav markup + live nav CSS): dropdown opens on hover/focus at 1,280 px (EN,
+    AR RTL, RU), mobile menus readable at 375 px (RU long labels wrap), footer "Tax Calculator" link elsewhere untouched;
+    validate 0 errors; check_titles 116 pages, only the stub-homepage error; every checked page has 1 H1 and both calculator links.

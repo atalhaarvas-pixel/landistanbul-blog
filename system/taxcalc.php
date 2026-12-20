@@ -38,7 +38,7 @@ function tc_t($lang) {
         'og_title' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
         'og_desc' => 'Selling property in Turkey? See in 30 seconds whether you owe capital gains tax, how much, and when your sale becomes tax-free.',
         'app' => 'Turkey Capital Gains Tax Calculator for Property Sales',
-        'nav' => ['Home', 'Services', 'Free Valuation', 'Tax Calculator', 'Blog', 'Contact Us'],
+        'nav' => ['Home', 'Services', 'Free Valuation', 'Calculators', 'Blog', 'Contact Us'], 'nav_calc' => ['Property tax calculator', 'Capital gains tax calculator'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'Tax Calculator',
         'h1' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
         'lead' => 'Selling an apartment, villa or land in Turkey? See in 30 seconds whether you owe tax, how much, and the date your sale becomes tax-free. Enter the prices in Turkish lira, as written on your title deed and sale contract.',
@@ -126,7 +126,7 @@ function tc_t($lang) {
         'og_title' => 'حاسبة ضريبة بيع العقار في تركيا 2026',
         'og_desc' => 'تبيع عقاراً في تركيا؟ اعرف خلال 30 ثانية هل عليك ضريبة، وكم تبلغ، ومتى يصبح البيع معفى منها.',
         'app' => 'حاسبة ضريبة أرباح بيع العقار في تركيا',
-        'nav' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'حاسبة الضريبة', 'المدونة', 'تواصل معنا'],
+        'nav' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'الحاسبات', 'المدونة', 'تواصل معنا'], 'nav_calc' => ['حاسبة ضريبة العقار ورسوم الطابو', 'حاسبة ضريبة أرباح بيع العقار'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'حاسبة الضريبة',
         'h1' => 'حاسبة ضريبة أرباح بيع العقار في تركيا 2026',
         'lead' => 'تبيع شقة أو فيلا أو أرضاً في تركيا؟ اعرف خلال 30 ثانية هل عليك ضريبة، وكم تبلغ، والتاريخ الذي يصبح فيه البيع معفى منها. أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع.',
@@ -214,7 +214,7 @@ function tc_t($lang) {
         'og_title' => 'Калькулятор налога с продажи недвижимости в Турции 2026',
         'og_desc' => 'Продаёте недвижимость в Турции? За 30 секунд узнайте, нужно ли платить налог, сколько и с какой даты продажа освобождается от налога.',
         'app' => 'Калькулятор налога с продажи недвижимости в Турции',
-        'nav' => ['Главная', 'Услуги', 'Бесплатная оценка', 'Налоговый калькулятор', 'Блог', 'Связаться'],
+        'nav' => ['Главная', 'Услуги', 'Бесплатная оценка', 'Калькуляторы', 'Блог', 'Связаться'], 'nav_calc' => ['Калькулятор налога на недвижимость', 'Калькулятор налога с продажи'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'Налоговый калькулятор',
         'h1' => 'Калькулятор налога с продажи недвижимости в Турции 2026',
         'lead' => 'Продаёте квартиру, виллу или землю в Турции? За 30 секунд узнайте, нужно ли платить налог, сколько и с какой даты продажа освобождается от налога. Вводите цены в турецких лирах, как они указаны в тапу и договоре купли-продажи.',
@@ -384,11 +384,21 @@ function build_taxcalc_page_html($lang, array $data) {
     $o .= '<link rel="stylesheet" href="' . tc_asset('site-boost.css') . '">' . "\n<style>" . tc_css() . "</style>\n</head>\n<body>\n";
 
     // navigation
-    $links = [['/', $t['nav'][0], ''], ['/#services', $t['nav'][1], ''], [$val, $t['nav'][2], 'nav-val'], [tc_path($lang), $t['nav'][3], 'active'], [$blog, $t['nav'][4], ''], ['/#contact', $t['nav'][5], 'nav-btn']];
+    // Owner's roadmap (20 Dec 2026): a "Calculators" menu with both calculators, each under its own name.
+    $calc = [[tc_loc('/turkey-property-tax-calculator/', $lang), $t['nav_calc'][0], ''], [tc_path($lang), $t['nav_calc'][1], 'active']];
+    $links = [['/', $t['nav'][0], ''], ['/#services', $t['nav'][1], ''], [$val, $t['nav'][2], 'nav-val'], ['', $t['nav'][3], '', $calc], [$blog, $t['nav'][4], ''], ['/#contact', $t['nav'][5], 'nav-btn']];
     $o .= '<div id="mobile-menu">';
-    foreach ($links as $l) $o .= '<a href="' . $h($l[0]) . '">' . $h($l[1]) . '</a>';
+    foreach ($links as $l) foreach (isset($l[3]) ? $l[3] : [$l] as $m) $o .= '<a href="' . $h($m[0]) . '">' . $h($m[1]) . '</a>';
     $o .= "</div>\n<nav class=\"top\"><a class=\"logo\" href=\"/\" aria-label=\"Land Istanbul by Math Investment\">" . tc_logo() . "</a><div class=\"nav-links\">";
-    foreach ($links as $l) $o .= '<a href="' . $h($l[0]) . '"' . ($l[2] ? ' class="' . $l[2] . '"' : '') . '>' . $h($l[1]) . '</a>';
+    foreach ($links as $l) {
+        if (isset($l[3])) {
+            $o .= '<span class="li-dd"><span class="li-dd-top" tabindex="0" aria-haspopup="true">' . $h($l[1]) . '</span><span class="li-dd-menu">';
+            foreach ($l[3] as $m) $o .= '<a href="' . $h($m[0]) . '"' . ($m[2] ? ' class="' . $m[2] . '"' : '') . '>' . $h($m[1]) . '</a>';
+            $o .= '</span></span>';
+            continue;
+        }
+        $o .= '<a href="' . $h($l[0]) . '"' . ($l[2] ? ' class="' . $l[2] . '"' : '') . '>' . $h($l[1]) . '</a>';
+    }
     $o .= "</div><button class=\"menu-toggle\" onclick=\"document.getElementById('mobile-menu').classList.toggle('open')\" aria-label=\"Menu\"><span></span><span></span><span></span></button></nav>\n";
 
     // hero

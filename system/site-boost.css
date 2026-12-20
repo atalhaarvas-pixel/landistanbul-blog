@@ -21,6 +21,8 @@
 }
 .lb-band { background: #171717; color: #fff; padding: 0; }
 .lb-band-in { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lb-band-in.lb-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1180px) and (min-width: 981px) { .lb-band-in.lb-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lb-4 .lb-tile:nth-child(3) { border-left: 0; } .lb-4 .lb-tile:nth-child(n+3) { border-top: 1px solid #333; } }
 .lb-tile { padding: 32px 34px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #fff; position: relative; overflow: hidden; }
 .lb-tile + .lb-tile { border-left: 1px solid #333; }
 .lb-tile.lb-red { background: #e70000; }
@@ -218,3 +220,16 @@ html.li-3d .services-grid.fade-up { opacity: 1; transform: none; }
 /* Contrast (Lighthouse 15 Dec 2026): the homepage footer used #555 on #0a0a0a (2.6:1). */
 #main-page > footer p, #main-page > footer .social-links a { color: #a3a3a3; }
 #main-page > footer .social-links a:hover, #main-page > footer p a:hover { color: #fff; }
+/* "Calculators" menu (owner's roadmap, 20 Dec 2026): both calculators under one item; dropdown on desktop, plain links on mobile. */
+.li-dd { position: relative; display: inline-flex; align-items: center; }
+.li-dd-top { font-size: .78rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: #171717; cursor: pointer; white-space: nowrap; outline-offset: 4px; }
+.li-dd-top::after { content: ''; display: inline-block; width: 5px; height: 5px; margin: 0 0 3px 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.li-dd::after { content: ''; position: absolute; left: -10px; right: -10px; top: 100%; height: 14px; }
+.li-dd-menu { display: none; position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); z-index: 210; flex-direction: column; gap: 14px; padding: 16px 20px; background: #fff; border: 1px solid #e5e5e5; border-top: 3px solid #e70000; box-shadow: 0 14px 34px rgba(0, 0, 0, .14); }
+.li-dd-menu a { white-space: nowrap; }
+.li-dd:hover .li-dd-top, .li-dd:focus-within .li-dd-top { color: #e70000; }
+.li-dd:hover .li-dd-menu, .li-dd:focus-within .li-dd-menu { display: flex; }
+.lang-ar .li-dd-top, [dir="rtl"] .li-dd-top { letter-spacing: 0; text-transform: none; }
+[dir="rtl"] .li-dd-top::after { margin: 0 7px 3px 0; }
+#mobile-menu:has(> a:nth-of-type(7)) { gap: 22px; overflow-y: auto; justify-content: safe center; padding: 24px 0; }
+#mobile-menu:has(> a:nth-of-type(7)) > a { font-size: 1.5rem; text-align: center; max-width: 92vw; line-height: 1.15; }

@@ -1,0 +1,106 @@
+# Owner's SEO roadmap (20 Dec 2026 → 20 Mar 2027)
+
+Source: the owner's PDF "landistanbul.com SEO yol haritası" (Ahmet, 20 Dec 2026), built on the Search Console exports of
+19 Sep–18 Dec 2026 (see SEO.md "Update 20 Dec 2026"). The owner adopted it on 20 Dec 2026. Every afternoon run (SEO.md) does
+at least one open **Site** task of the current phase before its other jobs, and ticks it here with the date and commit.
+Morning runs (AUTOPILOT.md) take their new pages from the "New pages" list below through plan/topics.md.
+**Owner** tasks need his accounts, approval or personal contact: we never do them; we prepare drafts when asked and remind him in
+the report when one is due.
+
+Rules that still apply (PLAYBOOK, SEO.md "Never"): sourced figures only, no fake dates, no slug changes, no doorway pages, no
+Turkish pages, no lead data in the repo. Pages on watch stay untouched until ~8 Jan 2027: closed areas AR, title deed fee guide,
+Saudi AR country page. `/tax-calculator/ru/` (pos 4.6) stays untouched until its own data says otherwise.
+
+## Diagnosis in one line
+Content and technical base are better than most competitors; the limit is off-site trust (links, mentions, GBP) and a young
+domain. 94 clicks in 3 months, at least 57 of them brand. Non-brand demand sits in selling and capital-gains tax (seller leads),
+property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impressions).
+
+## One intent → one URL (no merging; clearer internal signals)
+| Intent | Main queries | Target URL | Now | To do |
+|---|---|---|---|---|
+| Annual property tax + buying costs | property tax calculator turkey, property tax in turkey | `/turkey-property-tax-calculator/` | pos 40 | rate table, payment calendar, full buying-cost table, 2027 revaluation meaning; menu link |
+| Capital gains tax on a sale | turkey capital gains tax, capital gains tax turkey property | `/tax-calculator/` | pos 65 | first two sentences state the rule; "the rules in one table" section |
+| Selling as a foreigner | selling property in turkey, sell property in turkey | `/blog/sell-property-in-turkey-as-a-foreigner/` | pos 38–48 | hub of the seller cluster; every seller post links to it; first target of link earning |
+| Non-resident seller's return | tax on selling property in turkey non resident | `/blog/tax-on-selling-property-in-turkey-non-resident/` | pos 53 | stays separate (15-day return); links to the calculator instead of repeating rates |
+| Citizenship | turkey citizenship by investment 2026 | `/blog/turkish-citizenship-by-investment-2026/` | pos 25–28 | keep official figures current; strengthen the eligibility tool |
+| Inheritance | inheritance of foreigners in turkey | `/blog/sell-inherited-property-in-turkey/` | pos 11 | FAQ added 20 Dec 2026; wait 3–4 weeks |
+
+## Phase 1: 0–30 days (to 20 Jan 2027)
+- [x] **Site** — Menu: split "Tax Calculator" so both calculators are linked site-wide (Property tax calculator / Capital gains
+  tax calculator); a property-tax tile in the homepage tools band. Measure: property-tax calculator pos 40 → 25.
+  Done 20 Dec 2026: "Calculators" dropdown (desktop) + two links (mobile) on the homepage (install.php patch), every generated
+  page (generator.php `li_calc_links`) and the tax calculator (taxcalc.php), EN/AR/RU; fourth homepage band tile → property-tax
+  calculator (site-boost.js); homepage site-boost.css/js now cache-busted by content hash.
+- [ ] **Site** — `/turkey-property-tax-calculator/`: 2026 rate table (home, other building, plot, field; metropolitan vs other),
+  payment calendar (May and November instalments), one table of a foreign buyer's total purchase costs, what the 2027
+  revaluation means; every figure linked to its official source. Measure: page 1,200+ words, all figures sourced.
+- [ ] **Site** — `/tax-calculator/` intro answers "Turkey capital gains tax" in its first two sentences + "the rules in one
+  table" section (EN/AR; RU only after its watch). Measure: "turkey capital gains tax" 65 → 40.
+- [ ] **Site** — January 2027 figures (exemption, brackets, TKGM fee, valuable-housing threshold, SPK tariff) on every page that
+  states them, at most 3 days after the Resmî Gazete publishes them (facts.md, AUTOPILOT 7).
+- [ ] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
+  INP < 200 ms, CLS < 0.1; if the 3D hero hurts mobile, show a static image on mobile.
+- [ ] **Owner** — Google Business Profile complete (primary category "Real estate agency", website, hours, service areas
+  Istanbul/Bursa/Yalova only where there is a real team, 20+ real photos, services) and the weekly post from seo/gbp-posts.md.
+- [ ] **Owner** — Review request after every title transfer (WhatsApp + link; no gifts, no picking only happy clients):
+  22 → 26+ reviews.
+- [ ] **Owner** — Bing Webmaster Tools (import from Search Console), Bing Places, Apple Business Connect, Yandex Business, with
+  the exact NAP: "Land Istanbul by Math Investment · Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü/İstanbul · +90 546 891 63 49".
+- [ ] **Owner** — Search Console "Pages" report: list important URLs in "Crawled/Discovered – currently not indexed" (AR/RU
+  first) and request indexing once.
+- [ ] **Owner** — One brand name everywhere (Math Investment vs Mat Investment / Mat Yatırım; Instagram handle "mathinvestment"
+  vs "landistanbul"). Site follows once he decides.
+- [ ] **Owner → Site** — Send the Google Maps / GBP profile URL (and Facebook / Bing Places once they exist) so the site adds
+  them to the schema `sameAs` list.
+
+## Phase 2: 31–60 days (to 20 Feb 2027)
+- [ ] **Site** — Data page "Turkey property costs and thresholds 2026/2027" (EN/AR/RU) fed by seo/facts.md, every figure with
+  official source and check date (PLAYBOOK 9.9). Targets "turkey property costs 2026", "turkey real estate fees". Must not
+  duplicate the property-tax calculator: costs live on the calculator, the data page lists thresholds and links to it.
+- [ ] **Site** — Monthly TÜİK foreign home sales page, one URL updated on release day (Istanbul + nationalities).
+  (These two data pages are owner-approved exceptions to the afternoon run's no-new-pages rule; one URL each, updated in place.)
+- [ ] **Owner approves, Site builds** — Author page for a real person (name, photo, years of experience, licence number) and
+  bylines on posts. Only with that person's consent and real facts.
+- [ ] **Owner** — Agency profiles with a website link on A Place in the Sun, Rightmove Overseas, Kyero, JamesEdition, Realting,
+  Homesoverseas (5 profiles); website link on sahibinden / hepsiemlak / emlakjet store pages, chamber or association listing.
+- [ ] **Site** — Arabic local wording: AR apartment pillar title + intro with "شروط شراء عقار في تركيا للأجانب" and a
+  requirements table; AR property-tax calculator title with "الضرائب العقارية في تركيا 2026"; AR citizenship page uses
+  "جواز السفر التركي" in the title or first paragraph. RU: "купить участок в стамбуле" in the RU land guide title, "закрытые
+  районы для внж" in the RU closed-areas title (after 8 Jan). Measure: Arabic impressions 400+ per 28 days.
+- [ ] **Site** — Eligibility tool and country guides to 800+ words each with country-specific facts (consulate POA, tax treaty,
+  money transfer, dual nationality). Country pages that cannot be made genuinely different: merge or remove only with the
+  owner's approval.
+- [ ] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9).
+
+## Phase 3: 61–90 days (to 20 Mar 2027)
+- [ ] **Owner** — Pitch the data pages and calculators to journalists and communities (Daily Sabah, Hürriyet Daily News,
+  Türkiye Today; Qwoted / Featured; expat forums and groups he belongs to; partner lawyers, translators, valuers; Arabic
+  media). We draft the texts on request. Never paid links, link swaps or PBNs. Target 10–15 linking domains.
+- [ ] **Owner** — Expert answers on journalist-request platforms, about 2 published quotes a month.
+- [ ] **Site + Owner** — Seller guide as the main link-earning target: "selling property in turkey" 48 → 20.
+- [ ] **Site (morning run)** — Living in Beylikdüzü guide (score 7.5) and selling from Germany guide (score 7.4).
+- [ ] **Site** — Short Arabic and Russian landing pages (services, office, WhatsApp, the most-read guides) instead of the
+  Arabic link going to the country hub and the Russian one to the blog list. Not doorway pages: real, distinct content.
+- [ ] **Owner** — Decide on a "Projects / Land" section with real listings (only way into listing-dominated SERPs such as
+  "buy land in istanbul", "land istanbul").
+
+## Measures (28-day values; start = 21 Nov–18 Dec 2026; targets are the roadmap's estimates)
+| Measure | Start | Day 30 | Day 60 | Day 90 |
+|---|---|---|---|---|
+| Impressions | 1,400 | 2,000 | 3,000 | 4,500 |
+| Clicks | 88 | 110 | 150 | 220 |
+| Non-brand clicks | ~0 | 10 | 30 | 75 |
+| Non-brand queries in the top 10 | 3–4 | 5 | 10 | 20 |
+| AI-feature impressions | 298 | 400 | 500 | 600 |
+| Linking domains | ~0 | 3 | 8 | 15 |
+| Google reviews | 22 | 26 | 30 | 34 |
+| Organic leads (form + WhatsApp, by source page) | not measured | measurement set up | tracked | tracked |
+
+Lead measurement: GA4 (G-168L11FS04) is on the homepage and every generated page, and blog-lead.js already sends a
+`generate_lead` event for each form submission and WhatsApp click, with the page path. The owner marks `generate_lead` as a key
+event in GA4 and reads it by landing page and session source (Organic Search). We never put lead data in this repo.
+
+## Monthly
+First SEO run of each month: 10 primary queries (EN + 2–3 AR and RU) checked for AI answers (PLAYBOOK 9.8); ask the owner for
+both Search Console exports (Performance + Generative AI features) and compare with the measures above.

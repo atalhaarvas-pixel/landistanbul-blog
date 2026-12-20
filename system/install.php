@@ -261,6 +261,15 @@ try {
         if (strpos($html, '/site-boost.js') === false && stripos($html, '</body>') !== false) {
             $html = preg_replace('~</body>~i', "<script src=\"/site-boost.js?v=1\" defer></script>\n</body>", $html, 1);
         }
+        // Cache-busting for the homepage too (generated pages already use content hashes).
+        $html = preg_replace('~/site-boost\.css\?v=[A-Za-z0-9]+~', '/site-boost.css?v=' . substr(md5_file($repo . '/system/site-boost.css'), 0, 10), $html);
+        $html = preg_replace('~/site-boost\.js\?v=[A-Za-z0-9]+~', '/site-boost.js?v=' . substr(md5_file($repo . '/system/site-boost.js'), 0, 10), $html);
+        // Owner's roadmap (20 Dec 2026): the menu names both calculators ("Calculators" dropdown on desktop, two links in the
+        // mobile menu) instead of one "Tax Calculator" link to the capital gains page. Re-run safe: the old link text is gone after.
+        $calcDd = '<span class="li-dd"><span class="li-dd-top" tabindex="0" aria-haspopup="true">Calculators</span><span class="li-dd-menu">'
+            . '<a href="/turkey-property-tax-calculator/">Property tax calculator</a><a href="/tax-calculator/">Capital gains tax calculator</a></span></span>';
+        $html = preg_replace('~(<div class="nav-links">(?:(?!</div>).)*?)<a href="/tax-calculator/">Tax Calculator</a>~s', '$1' . $calcDd, $html, 1);
+        $html = preg_replace('~(<div id="mobile-menu">(?:(?!</div>).)*?)<a href="/tax-calculator/">Tax Calculator</a>~s', '$1<a href="/turkey-property-tax-calculator/">Property tax calculator</a>' . "\n  " . '<a href="/tax-calculator/">Capital gains tax calculator</a>', $html, 1);
         $html = str_replace('<button id="contact-submit" type="submit" id="contact-submit" type="submit" class="send-btn">', '<button id="contact-submit" type="submit" class="send-btn">', $html);
         $html = str_replace('© 2024 LAND ISTANBUL', '© 2026 LAND ISTANBUL', $html);
         $sortJs = "grid.insertBefore(frag, grid.firstChild);\n      /*LI-SORT*/ var all = Array.prototype.slice.call(grid.children); var dt = function(c){ var e = c.querySelector('.blog-date'); var d = e ? Date.parse(e.textContent) : NaN; return isNaN(d) ? 0 : d; }; all.sort(function(x, y){ return dt(y) - dt(x); }); all.forEach(function(c){ grid.appendChild(c); }); grid.style.scrollBehavior = 'auto'; grid.scrollLeft = 0; requestAnimationFrame(function(){ grid.scrollLeft = 0; grid.style.scrollBehavior = ''; });";

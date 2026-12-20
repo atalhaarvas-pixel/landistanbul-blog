@@ -94,6 +94,8 @@ choice for buyers who want the big city: two good options, each with its own str
 ## Next picks (scored with PLAYBOOK 9.2 on 16 Dec 2026; take the top open topic of the segment the rotation needs)
 
 Score = lead impact ×0.4 + fit ×0.3 + search potential ×0.2 + effort ×0.1 (each 1–10). SERP notes in the last column.
+Owner's roadmap (seo/roadmap.md, 20 Dec 2026) confirms this order for the morning run's new pages: the mortgaged-property guide
+(phase 2, by 20 Feb 2027), then living in Beylikdüzü and selling from Germany (phase 3, by 20 Mar 2027).
 Rotation: the owner requests above take Fri 18 Dec (apartment) and Mon 21 Dec (land); after them use this table
 (citizenship or sell next).
 A real news item still beats this table, but not the owner requests (TÜİK November 2026 house sales are due on
