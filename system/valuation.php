@@ -70,11 +70,13 @@ function lv_t($lang) {
         'guides' => [
             ['/blog/sell-property-in-turkey-as-a-foreigner/', 'How to sell property in Turkey as a foreigner: steps, documents, taxes and getting your money out'],
             ['/blog/tax-on-selling-property-in-turkey-non-resident/', 'Tax on selling property in Turkey as a non-resident: the 15-day return and paying from abroad'],
+            ['/blog/power-of-attorney-turkey-property/', 'Selling from abroad with a power of attorney: the consulate, what the document must say and how you get paid'],
             ['/blog/turkey-secure-payment-system-property-sales/', "Turkey's Secure Payment System for property sales: how the money is held and the ₺600 fee"],
             ['/blog/sell-apartment-in-esenyurt-beylikduzu/', 'How to sell an apartment in Esenyurt or Beylikdüzü'],
             ['/blog/sell-inherited-property-in-turkey/', 'How to sell inherited property in Turkey: certificate of inheritance, inheritance tax and co-heirs'],
             ['/blog/sell-property-after-turkish-citizenship/', 'Selling property after Turkish citizenship: the three-year annotation, tax and who can buy'],
             ['/blog/turkish-citizenship-valuation-report/', 'The citizenship valuation report: why the seller orders it on Web Tapu and how long it is valid'],
+            ['/blog/emsal-zoning-turkey/', 'Selling land? How emsal and the zoning status decide what a plot is worth'],
         ],
         'faq_h' => 'Questions owners ask',
         'faq' => [
@@ -151,11 +153,13 @@ function lv_t($lang) {
         'guides' => [
             ['/blog/ar/sell-property-in-turkey-as-a-foreigner/', 'كيف تبيع عقارك في تركيا كأجنبي: الخطوات والأوراق والضرائب وتحويل الأموال'],
             ['/blog/ar/tax-on-selling-property-in-turkey-non-resident/', 'ضريبة بيع العقار في تركيا لغير المقيم: إقرار الـ15 يوماً والدفع من الخارج'],
+            ['/blog/ar/power-of-attorney-turkey-property/', 'البيع من الخارج بالوكالة: تنظيمها في القنصلية وما يجب أن تتضمنه وكيف تستلم الثمن'],
             ['/blog/ar/turkey-secure-payment-system-property-sales/', 'نظام الدفع الآمن لبيع العقارات في تركيا: كيف يُحتجز المال ورسم الـ600 ليرة'],
             ['/blog/ar/sell-apartment-in-esenyurt-beylikduzu/', 'كيف تبيع شقة في إسنيورت أو بيليك دوزو'],
             ['/blog/ar/sell-inherited-property-in-turkey/', 'كيف تبيع عقاراً موروثاً في تركيا: حصر الإرث وضريبة الميراث والورثة الشركاء'],
             ['/blog/ar/sell-property-after-turkish-citizenship/', 'بيع العقار بعد الحصول على الجنسية التركية: شرح السنوات الثلاث والضريبة ومن يحق له الشراء'],
             ['/blog/ar/turkish-citizenship-valuation-report/', 'تقرير التقييم للجنسية: لماذا يطلبه البائع عبر Web Tapu وكم مدة صلاحيته'],
+            ['/blog/ar/emsal-zoning-turkey/', 'تبيع أرضاً؟ كيف يحدد الإمسال والوضع التنظيمي قيمة القطعة'],
         ],
         'faq_h' => 'أسئلة يطرحها الملاك',
         'faq' => [
@@ -173,7 +177,7 @@ function lv_t($lang) {
     ];
     $ru = [
         'seo_title' => 'Бесплатная оценка недвижимости в Турции: сколько стоит?',
-        'description' => 'Узнайте, сколько стоит ваша квартира, вилла или участок в Турции. Бесплатная оценка без обязательств от местных экспертов в любом городе, обычно за 24 часа.',
+        'description' => 'Сколько стоит ваша квартира, вилла или участок в Турции? Бесплатная оценка без обязательств от местных экспертов, обычно за 24 часа.',
         'tag' => 'Бесплатная оценка · Любой город Турции',
         'h1' => 'Сколько стоит ваша недвижимость в Турции?',
         'lead' => 'Местный эксперт сравнит ваш объект с похожими в том же районе и пришлёт реалистичный диапазон цены, обычно в течение 24 часов. Бесплатно, без обязательств, на русском, английском или арабском.',
@@ -232,11 +236,13 @@ function lv_t($lang) {
         'guides' => [
             ['/blog/ru/sell-property-in-turkey-as-a-foreigner/', 'Как продать недвижимость в Турции иностранцу: шаги, документы, налоги и вывод денег'],
             ['/blog/ru/tax-on-selling-property-in-turkey-non-resident/', 'Налог при продаже недвижимости в Турции нерезидентом: декларация за 15 дней и оплата из-за рубежа'],
+            ['/blog/ru/power-of-attorney-turkey-property/', 'Продажа из-за рубежа по доверенности: оформление в консульстве, что в ней указать и как получить деньги'],
             ['/blog/ru/turkey-secure-payment-system-property-sales/', 'Система безопасных платежей при продаже недвижимости в Турции: как удерживаются деньги и сбор ₺600'],
             ['/blog/ru/sell-apartment-in-esenyurt-beylikduzu/', 'Как продать квартиру в Эсеньюрте или Бейликдюзю'],
             ['/blog/ru/sell-inherited-property-in-turkey/', 'Как продать унаследованную недвижимость в Турции: свидетельство о наследстве, налог и сонаследники'],
             ['/blog/ru/sell-property-after-turkish-citizenship/', 'Продажа недвижимости после получения гражданства Турции: отметка на три года, налог и кто может купить'],
             ['/blog/ru/turkish-citizenship-valuation-report/', 'Отчёт об оценке для гражданства: почему его заказывает продавец через Web Tapu и сколько он действует'],
+            ['/blog/ru/emsal-zoning-turkey/', 'Продаёте землю? Как эмсаль и градостроительный статус определяют цену участка'],
         ],
         'faq_h' => 'Вопросы владельцев',
         'faq' => [
