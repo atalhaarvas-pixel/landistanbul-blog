@@ -1290,3 +1290,6 @@
     Canal EN pos 5.0 with 22 impr: too few to judge CTR. Watches (closed areas AR, title deed fee, Saudi AR) untouched.
   - Mock outside the repo: ok, errors [], new FAQ visible + in FAQPage schema in all three languages, 1 H1 each.
   - Ask the owner for the Generative AI features export next time (not in this file).
+- 2026-12-20 (owner sent the Generative AI features export, 19 Sep–18 Dec 2026): recorded in SEO.md "Update 20 Dec 2026"
+  (495 impr / 5 clicks vs 334 / 1 on 11 Dec; weekly 64 → 104 → 110; closed areas AR 55 impr, 2 clicks; AR share 20% of AI vs 9%
+  of web impressions). No page change from this report (monitoring, PLAYBOOK 9.8); no deploy needed.

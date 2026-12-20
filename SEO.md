@@ -10,7 +10,7 @@ findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), 
 Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
 Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
 
-## Update 20 Dec 2026 (GSC Performance export, web, 19 Sep–18 Dec; no Generative AI export this time)
+## Update 20 Dec 2026 (GSC exports, web, 19 Sep–18 Dec: Performance + Generative AI features)
 - Totals: 94 clicks, 2,495 impressions. Last 28 days (21 Nov–18 Dec) 88 clicks / 1,400 impressions / avg pos 27.3 vs
   1 / 206 / 33.5 the 28 days before. Weekly impressions 132 (23 Nov) → 336 → 526 (7 Dec) → 399 in the 5 days 14–18 Dec,
   weekly avg position 30.4 (7 Dec) → 18.1 (14 Dec); 17 Dec pos 15.2, 18 Dec pos 13.2 (117 impressions). Clicks still ~all
@@ -32,6 +32,16 @@ Each run also drafts this week's Google Business Profile post text into `seo/gbp
   (watch); emsal EN 5 / 14.2; renewal EN 6 / 12.0; `/about-us/` 4 clicks / 10 / 6.7.
 - Countries: Türkiye 847 impr (86 clicks), US 339 (pos 39.5), UK 299 (pos 36.8), France 148 (pos 9.6), Spain 86, Germany 85,
   Netherlands 40 (4 clicks); Gulf/region: Saudi 37, Egypt 28, Iraq 20, Pakistan 17, UAE 15, Qatar 11 (1 click), Russia 20 (1 click).
+- **Generative AI features report** (second export; first was 11 Dec): 495 impressions, 5 clicks (was 334 / 1). Last 28 days
+  298 impr / 4 clicks. Weekly 20 (23 Nov) → 64 → 104 → 110 in the 5 days 14–18 Dec (4 clicks that week). Pages: `/tax-calculator/`
+  183 (2 clicks), **closed areas AR 55 (2 clicks; was 22)**, homepage 48, citizenship-2026 EN 33 (was 17) / AR 15, canal EN 19,
+  canal AR 5 (1 click), urban transformation EN 17, closed areas EN 15, sell pillar 11, property-tax calculator 10, $150k permit 9,
+  `/tax-calculator/ru/` 7, title deed fee 5. By language EN 375 (2 clicks) / AR 99 (3 clicks) / RU 22: Arabic pages are 20% of AI
+  impressions but 9% of web impressions, and the AR closed-areas page gets more than half as many AI impressions as web ones
+  (55 vs 98). Countries: Türkiye 261 (4 clicks), Egypt 19, US 19, Saudi 17, UK 15, Germany 14, Syria 10, Iraq 8, Algeria 8,
+  Russia 8, Qatar 1 (1 click). Mobile 366 (5 clicks), desktop 127.
+  What follows: keep the Arabic versions as complete and current as the English ones (answer-first passages with a dated figure,
+  PLAYBOOK 9.5), because Google's AI answers quote them; no page change from this report alone.
 - Acted on 20 Dec (9.4): closed areas EN (pos 12.4) — top results (turk.estate 12 Jun/11 Nov 2026, Türkiye Today 6 Jun 2026,
   RestProperty 16 Jan 2026) have nothing our page lacks (timeline, district table, address check, FAQ) and no new official
   text exists, so no change (authority/freshness; AR sibling is on watch). Inherited guide: FAQ "Can foreigners inherit property
