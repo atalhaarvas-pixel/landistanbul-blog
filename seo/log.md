@@ -1250,3 +1250,31 @@
   owner-request note updated so the Yalova article (21 Dec) does the same.
 - 2026-12-20 (owner): made the "our team in that city" rule permanent in AUTOPILOT section 4 (teams confirmed: Istanbul,
   Bursa, Yalova; other cities only after the owner confirms).
+- 2026-12-20 (afternoon run, Sunday, commit 7400d3b, deployed, status ok, errors [], 84 pages from 28 files, IndexNow 9 URLs
+  (HTTP 200); live emsal guide checked: new 60% paragraph and July bullet present): jobs 1 (refresh, emsal guide) + 3 (tool pages:
+  Russian descriptions, valuation hub links) + 2 (links). GBP post for the week of 21 Dec already drafted (19 Dec).
+  - Intent check: "emsal Turkey" / "what does emsal mean" / SERP = dictionary pages, deal-tr's emsal/KAKS/TAKS calculator guide,
+    Wikipedia, TKGM procedures guide / winnable yes / refresh `/blog/emsal-zoning-turkey/` (6 Dec, never refreshed), no new URL.
+  - News check (zoning rules after 1 July 2026): no new Planned Areas Zoning Regulation amendment found. 7 Nov 2026 Resmî Gazete =
+    ÇED regulation; 12 Nov 2026 = post-disaster damage-assessment regulation; Mekânsal Planlar Yapım Yönetmeliği change 22 Jan 2026
+    (RG 33145, annexes only, per alomaliye); Aydınlık "imar hakkı aktarımı" piece is 12 Sep 2025 (the Sept 2025 land readjustment
+    amendment already in the guide). Resmî Gazete archive page and the alomaliye consolidated PDF did not load today.
+  - Finding (Hukuki Haber, Av. Gökhan Bilgin, 4 Jul 2026, analysis of the 1 July 2026 amendment): Art. 5(6) rewritten — TAKS 40%
+    default for detached/block layouts kept; parcels with no KAKS, or KAKS but no TAKS, follow the setback distances with TAKS ≤ 60%,
+    "mutlak bir hak" değil; 30% cap on emsal exclusions unchanged. The guide described only the old no-emsal rule.
+  - Emsal guide (EN/AR/RU, `updated` 2026-12-20: a rule was missing): no-emsal paragraph rewritten (setbacks × floors, the 60% ceiling,
+    the 40% default still applies, ask the municipality); new July 2026 bullet on the 60% rule; e-Devlet display example now says
+    "when we checked on 6 December 2026" (the 26 Nov–25 Dec display ends this week) + check again before signing. Source added.
+    Build-a-house guide's 40% sentence (Art. 8(5) + 5(6)) is consistent, left as is.
+  - Russian descriptions (≤ 985 px): property-tax calculator (1,079 → 964 px), valuation (1,079 → 918), eligibility (998 → 893),
+    blog index /blog/ru/ (1,061 → 929, generator.php). Backlog: 9 posts (agricultural, title deed fee [watch until ~8 Jan], tax
+    number, off-plan, Canal, sell after citizenship, earthquake, renewal, build a house); tax-calculator RU stays untouched.
+  - Valuation hub (sell hub, PLAYBOOK 2.2: hub links to all spokes), EN/AR/RU "Guides for sellers": + POA guide (16 Dec spoke, was
+    missing) and + emsal guide for land sellers (the form offers "Land / plot").
+  - Mock outside the repo (fresh /home/claude/mock, stub homepage + sitemap + empty blog-data, IndexNow pointed at 127.0.0.1 in the
+    copy): ok, errors [], 84 pages; edited pages 1 H1 each, 0 missing internal targets; check_titles 116 pages, only error = stub
+    homepage without meta description.
+  - Lead sheet: checked (count only here; no lead data in this repo).
+  - Next runs: Monday 21 Dec technical check (claude-seo page_checks) + Yalova article in the morning; Russian description backlog;
+    January 2027: exemption and brackets, TKGM fee, DKV threshold, SPK valuation tariff, property-tax tool to 2027 values;
+    closed-areas and Saudi AR watches end ~8 Jan 2027.
