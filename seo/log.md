@@ -1316,3 +1316,35 @@
   - Not used: Yalova total house sales for November (Yalova Hayat gives both 1,160 and 1,201 in one article).
   - 10 titles written, self-score 93/100, 0 P0. Links to it: Bursa, land pillar, build-a-house, agricultural land (EN/AR/RU, no `updated`
     bump). New cover style `forest_coast` (tools/scenes.py).
+- 2026-12-21 (afternoon run, Monday, commit 37ce83e, deployed, status ok, errors [], 87 pages from 29 files, IndexNow HTTP 200):
+  roadmap Phase 1 task (property-tax calculator page) + job 1 (cost facts on 4 guides) + job 6 (Monday technical check).
+  - SERP "property tax in Turkey" / "buying costs Turkey foreigners" = guides with rate tables (Global Citizen Solutions 2 Oct 2026, tekce
+    purchase costs 14 Dec 2026, RestProperty 28 Apr 2026, Wise Dec 2025, Emlak Platform 10 Nov 2026). Gaps we fill: none links its
+    official sources, none explains the 2027 full revaluation or the February–August valuable housing instalments, and their fee and
+    VAT figures contradict each other. Same URL, no new page.
+  - `/turkey-property-tax-calculator/` (EN/AR/RU): rate table, total buying-cost table (nine items), 2027 payment calendar, 2027 revaluation
+    table, linked source list, FAQ "total costs of buying property in Turkey as a foreigner", link to the new Yalova guide. Lead form
+    now follows the cost examples. Title, description and slug unchanged (start values: pos 40.4, 126 impressions, 20 Dec export).
+  - ERRORS OF OURS found and fixed: (1) the land registry service fee was given as ₺2,227 × coefficient only; TKGM's 2026 tariff adds a
+    fixed ₺20,868 per property when a foreigner is a party (₺27,549 in total at coefficient 3), so the calculator understated every foreign
+    buyer's cost. Fixed in the calculator, the title deed fee guide, and new rows in the apartment, citizenship and sell guides.
+    (2) "the 2026 tax value was capped at twice the 2025 value" → three times ("iki kat fazlasını geçemez", communiqué 89 example
+    900,000 → 2,700,000). (3) Valuable housing tax: return by 20 February, two instalments in February and August, only home exempt
+    (page said "paid in February"). (4) Threshold source is communiqué 88, not 89. (5) Buyer's notification: three months for October–
+    December purchases. Three new ledger rows in seo/facts.md.
+  - `updated` 2026-12-21 on the four guides (a cost fact was missing). The title deed fee guide was on watch until ~8 Jan: corrected
+    anyway because a wrong cost outweighs the test; read its January numbers with that in mind.
+  - 2027 increase: Treasury minister says increases will follow inflation targets (BD Turkey column, 21 Dec 2026), no presidential decision
+    published (Sabır Gazetesi, 16 Dec 2026). Watch the Resmî Gazete at the end of December: a decision would change the 27.83% on the
+    property-tax page, the title deed fee guide and `PT_DATA['reval_next']`.
+  - Technical check (mock outside the repo, 119 pages, claude-seo page_checks): 0 Critical, 0 High; 1 Medium = a legacy card image that
+    exists only on the live server. check_titles: no errors except the stub homepage; sitemap = built pages; no missing internal targets
+    except the live-only legacy posts; every page has a breadcrumb; live homepage title, H1 and alternateName correct; www → apex 301
+    rule in place. RTL: FAQ accent line now on the reading side. No mobile overflow on the edited page (390 px).
+  - IndexNow: a CSS edit changed the `?v=` suffix in every page and sent 118 URLs as "changed". install.php now compares pages without
+    those suffixes (tested: old state converted silently, CSS-only change 0 URLs, one edited page 1 URL).
+  - Not used: DASK 2026 example labelled 08.01.2026 on dask.gov.tr (its unit value is the August one); we computed from the September
+    unit value and the published rates. VAT 1%/8% figures on some guides are outdated.
+  - Lead sheet: checked (count only here; no lead data in this repo).
+  - Next runs: roadmap Phase 1 "tax calculator intro + rules in one table" (EN/AR); Russian description backlog (9 posts); January 2027
+    figures (exemption, brackets, TKGM fees incl. the foreigner extra, valuable housing threshold, SPK tariff); watches end ~8 Jan.

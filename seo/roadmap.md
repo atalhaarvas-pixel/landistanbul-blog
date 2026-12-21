@@ -32,9 +32,11 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   Done 20 Dec 2026: "Calculators" dropdown (desktop) + two links (mobile) on the homepage (install.php patch), every generated
   page (generator.php `li_calc_links`) and the tax calculator (taxcalc.php), EN/AR/RU; fourth homepage band tile → property-tax
   calculator (site-boost.js); homepage site-boost.css/js now cache-busted by content hash.
-- [ ] **Site** — `/turkey-property-tax-calculator/`: 2026 rate table (home, other building, plot, field; metropolitan vs other),
+- [x] **Site** — `/turkey-property-tax-calculator/`: 2026 rate table (home, other building, plot, field; metropolitan vs other),
   payment calendar (May and November instalments), one table of a foreign buyer's total purchase costs, what the 2027
   revaluation means; every figure linked to its official source. Measure: page 1,200+ words, all figures sourced.
+  Done 21 Dec 2026 (commit 37ce83e, EN/AR/RU, ~1,500–1,700 words): rate table, total buying-cost table, 2027 payment calendar, 2027
+  revaluation table, 15 linked sources, new FAQ on total buying costs, calculator option for the fixed ₺20,868 foreigner extra.
 - [ ] **Site** — `/tax-calculator/` intro answers "Turkey capital gains tax" in its first two sentences + "the rules in one
   table" section (EN/AR; RU only after its watch). Measure: "turkey capital gains tax" 65 → 40.
 - [ ] **Site** — January 2027 figures (exemption, brackets, TKGM fee, valuable-housing threshold, SPK tariff) on every page that

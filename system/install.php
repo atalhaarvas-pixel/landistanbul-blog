@@ -114,14 +114,21 @@ function li_indexnow($site, $priv) {
     $state = file_exists($stateFile) ? (json_decode(file_get_contents($stateFile), true) ?: []) : [];
     $changed = [];
     $now = [];
+    $upgraded = false;
     foreach (array_unique($m[1]) as $url) {
         $path = parse_url($url, PHP_URL_PATH) ?: '/';
         $file = $site . $path . (substr($path, -1) === '/' ? 'index.html' : '');
         if (!is_file($file)) continue;
-        $h = md5_file($file);
+        // Compare without the ?v= cache-busting suffixes: a CSS/JS edit changed every page file and sent all 118 URLs as
+        // "changed" (21 Dec 2026). Old state entries are plain file hashes; matching ones are converted without a resubmission.
+        $h = 'n:' . md5(preg_replace('~\?v=[A-Za-z0-9]+~', '', file_get_contents($file)));
         $now[$url] = $h;
-        if (($state[$url] ?? null) !== $h) $changed[] = $url;
+        $old = $state[$url] ?? null;
+        if ($old === $h) continue;
+        if ($old === md5_file($file)) { $state[$url] = $h; $upgraded = true; continue; }
+        $changed[] = $url;
     }
+    if ($upgraded) file_put_contents($stateFile, json_encode($state, JSON_UNESCAPED_SLASHES));
     if (!$changed) return;
     $changed = array_slice($changed, 0, 1000);
     $body = json_encode(['host' => 'landistanbul.com', 'key' => LI_INDEXNOW_KEY, 'keyLocation' => 'https://landistanbul.com/' . LI_INDEXNOW_KEY . '.txt', 'urlList' => $changed], JSON_UNESCAPED_SLASHES);
