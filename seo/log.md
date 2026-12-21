@@ -1305,3 +1305,14 @@
   - Checks on the mock (stub homepage with the live nav markup + live nav CSS): dropdown opens on hover/focus at 1,280 px (EN,
     AR RTL, RU), mobile menus readable at 375 px (RU long labels wrap), footer "Tax Calculator" link elsewhere untouched;
     validate 0 errors; check_titles 116 pages, only the stub-homepage error; every checked page has 1 H1 and both calculator links.
+- 2026-12-21 (morning run, owner request: Yalova article, segment land): phrase "buy property in Yalova as a foreigner" / SERP = generic
+  agency guides (tekce 14 Dec and 7 Dec 2026, deal-tr 13 Dec 2026), listings and national guides / winnable yes / new URL
+  `/blog/buy-property-in-yalova-as-a-foreigner/`. Information gain (9.1): none of the ranking pages names the zoning plan in force, the
+  half-rate property tax outside metropolitan municipalities, the closed neighbourhoods, a dated earthquake figure, timeshare cases or a
+  dated ferry timetable; deal-tr still quotes the old $75,000 residence minimum.
+  - Sources opened: Yalova 2025 environmental status report (Nov 2026), 2021 amendment report of the 1/50,000 plan, Çınarcık Şenköy
+    1/1000 plan report (Feb 2026), PwC 2026 property tax rates, Yalova Municipality (population, 1999 deaths), FeribotSeferleri, Gazete
+    Gebze, Yalova Gazetesi, JS Vural, AA reports. The 2015 1/25,000 plan notes still online are superseded by the 1/50,000 plan: not used.
+  - Not used: Yalova total house sales for November (Yalova Hayat gives both 1,160 and 1,201 in one article).
+  - 10 titles written, self-score 93/100, 0 P0. Links to it: Bursa, land pillar, build-a-house, agricultural land (EN/AR/RU, no `updated`
+    bump). New cover style `forest_coast` (tools/scenes.py).

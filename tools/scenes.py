@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1434,7 +1434,119 @@ def style_mountain_city(p, rng, W=1600, H=900):
     return finish(img, W, H)
 
 
+def style_forest_coast(p, rng, W=1600, H=900):
+    """Forested hills dropping to a calm sea, terraced villa plots marked with corner pegs, one finished villa and a
+    car ferry (made for the Yalova guide; generic, no real landmark)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+
+    def poly(pts, col):
+        d.polygon([(x * S, y * S) for x, y in pts], fill=col)
+
+    vgrad(d, [0, 0, W * S, 420 * S], mix((150, 196, 222), p["bg2"], 0.35), mix((250, 240, 222), p["light"], 0.4))
+    sx = rng.uniform(0.16, 0.24) * W
+    d.ellipse([(sx - 52) * S, 88 * S, (sx + 52) * S, 192 * S], fill=(255, 224, 150))
+    # far shore across the gulf
+    far = [(0, 372), (140, 350), (300, 362), (470, 338), (640, 356), (820, 346), (1000, 366), (1000, 420), (0, 420)]
+    poly(far, mix((150, 170, 188), p["bg2"], 0.3))
+    # sea
+    vgrad(d, [0, 410 * S, W * S, H * S], mix((92, 168, 184), p["c"], 0.15), mix((24, 92, 120), p["c"], 0.2))
+    for _ in range(46):
+        y = rng.uniform(430, 880)
+        x = rng.uniform(-40, 900)
+        d.line([(x * S, y * S), ((x + rng.uniform(26, 120)) * S, y * S)], fill=(178, 220, 228), width=2 * S)
+    # back hill and front hill, both covered with conifers
+    back = [(640, 420), (780, 330), (930, 250), (1090, 190), (1250, 150), (1420, 176), (1600, 140), (1600, 560), (700, 520)]
+    poly(back, mix((74, 122, 92), p["b"], 0.2))
+    front = [(560, 640), (680, 560), (820, 500), (980, 440), (1160, 400), (1360, 372), (1600, 350), (1600, 900), (470, 900), (500, 760)]
+    greens = [(38, 88, 58), (50, 104, 66), (62, 120, 74), (44, 96, 62)]
+
+    def edge(pts, x):
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            if x0 <= x <= x1:
+                return y0 + (y1 - y0) * (x - x0) / max(1, x1 - x0)
+        return None
+
+    def pine(x, y, r, col):
+        d.rectangle([(x - r * 0.12) * S, y * S, (x + r * 0.12) * S, (y + r * 0.45) * S], fill=(96, 72, 50))
+        for k in range(3):
+            w = r * (1.0 - 0.24 * k)
+            top = y - r * (0.95 + 0.62 * k)
+            poly([(x - w, y - r * 0.55 * k), (x + w, y - r * 0.55 * k), (x, top)], shade(col, 1.0 + 0.07 * k))
+
+    trees = []
+    for _ in range(210):
+        x = rng.uniform(690, 1600)
+        top = edge(back[:7], x)
+        if top is not None:
+            trees.append((x, rng.uniform(top + 14, min(top + 250, 470)), rng.uniform(11, 17)))
+    for x, y, r in sorted(trees, key=lambda t: t[1]):
+        pine(x, y, r, mix(rng.choice(greens), (120, 160, 140), 0.22))
+    poly(front, mix((108, 152, 92), p["b"], 0.15))
+    # terraced plots: four parcels with dashed boundaries and pegs, one with a finished villa
+    rows = [
+        [(850, 560), (1070, 512), (1096, 604), (858, 658)],
+        [(1086, 508), (1322, 468), (1362, 552), (1114, 600)],
+        [(860, 676), (1100, 622), (1130, 728), (866, 790)],
+        [(1118, 618), (1370, 570), (1416, 668), (1150, 724)],
+    ]
+    fills = [(206, 190, 142), (186, 196, 132), (214, 198, 152), (196, 186, 128)]
+    for quad, col in zip(rows, fills):
+        poly(quad, mix(col, p["bg2"], 0.15))
+        for (x0, y0), (x1, y1) in zip(quad, quad[1:] + quad[:1]):
+            n = max(4, int(math.hypot(x1 - x0, y1 - y0) / 18))
+            for k in range(0, n, 2):
+                a, b = k / n, min(1, (k + 1) / n)
+                d.line([((x0 + (x1 - x0) * a) * S, (y0 + (y1 - y0) * a) * S), ((x0 + (x1 - x0) * b) * S, (y0 + (y1 - y0) * b) * S)],
+                       fill=(255, 255, 255), width=4 * S)
+        for x, y in quad:
+            d.rectangle([(x - 4) * S, (y - 22) * S, (x + 4) * S, (y + 3) * S], fill=RED)
+    # access road between the plots and the shore
+    road = [(596, 900), (690, 800), (780, 740), (842, 700), (850, 560), (842, 548), (820, 566), (816, 684), (752, 720), (650, 784), (540, 900)]
+    poly(road, mix((232, 226, 212), p["bg"], 0.3))
+    # villa on the upper right plot
+    vx, vy = 1172, 566
+    d.rectangle([vx * S, (vy - 78) * S, (vx + 128) * S, vy * S], fill=(252, 250, 244))
+    d.rectangle([(vx + 74) * S, (vy - 48) * S, (vx + 176) * S, (vy + 6) * S], fill=(238, 232, 220))
+    poly([(vx - 12, vy - 78), (vx + 64, vy - 122), (vx + 140, vy - 78)], (188, 88, 58))
+    d.rectangle([(vx + 68) * S, (vy - 56) * S, (vx + 182) * S, (vy - 47) * S], fill=(172, 78, 52))
+    glass = mix((70, 110, 140), p["glass"], 0.3)
+    for k in range(3):
+        d.rectangle([(vx + 12 + k * 22) * S, (vy - 66) * S, (vx + 26 + k * 22) * S, (vy - 44) * S], fill=glass)
+    d.rectangle([(vx + 24) * S, (vy - 32) * S, (vx + 44) * S, vy * S], fill=(120, 84, 58))
+    d.rectangle([(vx + 90) * S, (vy - 36) * S, (vx + 164) * S, (vy - 8) * S], fill=glass)
+    # pines around the plots
+    trees = []
+    for _ in range(230):
+        x = rng.uniform(520, 1600)
+        top = edge(front[:7], x)
+        y = rng.uniform((top or 600) + 20, 894)
+        inside = 800 < x < 1440 and (560 - 0.2 * (x - 850)) - 30 < y < (815 - 0.24 * (x - 850)) + 10
+        behind_villa = 1130 < x < 1370 and y < 480
+        on_road = 520 < x < 870 and abs(y - (900 - (x - 570) * 0.72)) < 62
+        if not inside and not behind_villa and not on_road and not (x < 640 and y < 760):
+            trees.append((x, y, rng.uniform(17, 30)))
+    for x, y, r in sorted(trees, key=lambda t: t[1]):
+        pine(x, y, r, rng.choice(greens))
+    # car ferry with an open bow ramp
+    bx, by = 268, 606
+    poly([(bx - 170, by), (bx + 186, by), (bx + 156, by + 40), (bx - 146, by + 40)], (250, 250, 250))
+    d.rectangle([(bx - 164) * S, (by + 12) * S, (bx + 176) * S, (by + 19) * S], fill=RED)
+    d.rectangle([(bx - 120) * S, (by - 34) * S, (bx + 130) * S, by * S], fill=(240, 242, 244))
+    d.rectangle([(bx - 78) * S, (by - 66) * S, (bx + 84) * S, (by - 34) * S], fill=(250, 250, 250))
+    for k in range(9):
+        d.rectangle([(bx - 108 + k * 26) * S, (by - 25) * S, (bx - 92 + k * 26) * S, (by - 12) * S], fill=glass)
+    for k in range(6):
+        d.rectangle([(bx - 66 + k * 25) * S, (by - 58) * S, (bx - 50 + k * 25) * S, (by - 46) * S], fill=glass)
+    d.rectangle([(bx - 14) * S, (by - 100) * S, (bx + 14) * S, (by - 66) * S], fill=RED)
+    d.line([((bx - 190) * S, (by + 44) * S), ((bx + 200) * S, (by + 44) * S)], fill=(224, 242, 246), width=4 * S)
+    for gx, gy, g in [(520, 210, 16), (566, 250, 12), (440, 262, 11)]:
+        d.line([((gx - g) * S, (gy - g * 0.5) * S), (gx * S, gy * S), ((gx + g) * S, (gy - g * 0.5) * S)], fill=(80, 92, 104), width=3 * S)
+    return finish(img, W, H)
+
+
 STYLES = {
+    "forest_coast": style_forest_coast,
     "mountain_city": style_mountain_city,
     "seismic": style_seismic,
     "appraisal": style_appraisal,

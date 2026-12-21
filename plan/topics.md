@@ -36,7 +36,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
 - **Land** — Published: buy land in Istanbul, agricultural land, urban transformation Istanbul (2026-12-02), emsal and zoning (2026-12-06),
   Canal Istanbul land (2026-12-10, covers the Yenişehir neighbourhoods of Arnavutköy/Başakşehir), building a house as a foreigner
-  (2026-12-14, linked from the land pillar, emsal and Canal guides). Next: Silivri–Çatalca, Gulf investors buying land.
+  (2026-12-14, linked from the land pillar, emsal and Canal guides), property and land in Yalova (2026-12-21, owner request; linked from
+  the land pillar, build-a-house, agricultural land and Bursa guides). Next: Silivri–Çatalca, Gulf investors buying land.
   The Arnavutköy topic is narrowed to the airport corridor outside Yenişehir (SERP 10 Dec 2026 for *Arnavutköy land for sale* = listings
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
@@ -80,8 +81,10 @@ choice for buyers who want the big city: two good options, each with its own str
   - Links: apartment pillar, earthquake guide, title deed fee guide, residence $150k and renewal guides,
     eligibility check, `/turkey-property-tax-calculator/`; land section → land pillar, emsal, build-a-house.
   Replaces the queue item "Buying property in Bursa as a foreigner" below.
-- [ ] **Mon 21 Dec 2026, segment land (with an apartment and villa section):** Buying property and land in Yalova
-  as a foreigner. SERP 16 Dec 2026 for *buy property in Yalova as a foreigner* = mostly listings (rightmove,
+- [x] **Mon 21 Dec 2026, segment land (with an apartment and villa section):** Buying property and land in Yalova
+  as a foreigner. Published 2026-12-21 as `/blog/buy-property-in-yalova-as-a-foreigner/` (EN/AR/RU; cover style forest_coast,
+  new). Primary phrase *buy property in Yalova as a foreigner* (SERP re-checked 21 Dec: guide-type posts from tekce and deal-tr
+  now rank, none with official sources), secondary *living in Yalova*, *land in Yalova*. SERP 16 Dec 2026 for *buy property in Yalova as a foreigner* = mostly listings (rightmove,
   tranio, tekce, propertyturkey, zoopla) plus two tekce blog posts; *Yalova land for sale* = listings only. So pick
   a guide-type primary phrase on the day (for example around *living in Yalova*, *Yalova property for foreigners*
   or what to check before buying a plot) and run the SERP check again. Check and source: TÜİK foreign sales for
@@ -187,6 +190,10 @@ vary inside the area. No invented prices: quote only sourced figures.
 - [ ] sell — Selling a holiday home in Antalya or Alanya from abroad — *sell property in Alanya*
 - [ ] land — Silivri and Çatalca: land and villa plots on Istanbul's western edge — *land for sale Silivri*
 - [ ] land — Sapanca and Kartepe: weekend-home land near Istanbul, zoning and limits for foreigners — *Sapanca land for sale*
+
+- [x] land — Buying property and land in Yalova as a foreigner: 1/50,000 plan (28 May 2018) vs the 1/1000 plan, hotel land sold as
+  villa land (Şenköy plan, Feb 2026), non-metropolitan property tax (0.1/0.3/0.1%), closed neighbourhoods, old $50,000 residence
+  minimum, devre mülk cases, Kocaeli–Yalova motorway, ferries — *buy property in Yalova as a foreigner* (owner request; 2026-12-21)
 
 ## Country guides
 
