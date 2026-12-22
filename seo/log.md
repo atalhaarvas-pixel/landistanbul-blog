@@ -1348,3 +1348,39 @@
   - Lead sheet: checked (count only here; no lead data in this repo).
   - Next runs: roadmap Phase 1 "tax calculator intro + rules in one table" (EN/AR); Russian description backlog (9 posts); January 2027
     figures (exemption, brackets, TKGM fees incl. the foreigner extra, valuable housing threshold, SPK tariff); watches end ~8 Jan.
+- 2026-12-22 (afternoon run, Tuesday, commit 31b0488, deployed, status ok, errors [], 87 pages from 29 files, tax calculator pages
+  updated: 2 (EN/AR), IndexNow 7 URLs (HTTP 200); live EN/AR pages checked: new section and lead present): roadmap Phase 1 task
+  (tax calculator intro + rules table) + metadata (Russian descriptions) + January-figures news check. No `updated` bumps.
+  - SERP "turkey capital gains tax" / "capital gains tax property sale 5 years" = guides (Property Turkey 18 Apr 2026, RestProperty
+    3 and 5 Sep 2026, Wise 8 Dec 2025, Global Property Guide), Bloomberg Tax news / winnable: yes (tool + precise answer) / target
+    `/tax-calculator/`, no new URL. Gaps: Property Turkey gives the 2026 exemption as ₺150,588 (unrounded; GİB guide: 150.000 TL),
+    Wise still shows old 13,000/30,000/110,000 bands, RestProperty 5 Sep gives no figures, only RestProperty 3 Sep has the 2026
+    bracket table; none links an official source and none gives the non-resident 15-day return.
+  - Sources opened: GİB "Diğer Kazanç ve İratlar" guide (Şubat 2026, Yayın No 591: 5-year rule, "karşılıksız edinilenler dışında",
+    Yİ-ÜFE "%10 veya üzerinde", months before purchase/sale, "2026 takvim yılı için istisna tutarı 150.000 TL", deductible
+    "satıcının üzerinde kalan giderler ve ödenen vergi ve harçlar", March return + March/July instalments); GİB brochure
+    "Gayrimenkullerin Elden Çıkarılması" (Şubat 2025, Yayın No 548: dar mükellefler not filing an annual return → münferit
+    beyanname at the tax office where the property is, within 15 days, tax paid within the filing period; 5 years counted in
+    calendar days); Communiqué 332 = RG 31 Dec 2025 no. 33124 (5th repeat) via alomaliye.
+  - `/tax-calculator/` (EN/AR): hero lead rewritten answer-first (EN "Turkey's capital gains tax on property applies only when you
+    sell within five years of acquiring it: after five years, and for inherited or gifted property, the gain is tax-free. Within
+    five years, the inflation-indexed gain above ₺150,000 a year (2026) is taxed at 15% to 40%, for foreigners and Turkish
+    citizens alike."); new section under the calculator "Turkey capital gains tax on property: the rules in one table (2026)":
+    which sales, inherited/gift, foreign sellers, cost + Yİ-ÜFE, deductible costs, exemption, rates, residents, non-residents,
+    each row with linked official source. Mobile: rows stack under 700 px (checked at 390 px EN/AR, no overflow; desktop 1,280 px).
+    Title, description, H1 and slug unchanged. RU page byte-identical (watch). Leave the page alone 3–4 weeks except the January
+    figures.
+  - Russian descriptions (≤ 985 px): tax number (1,063 → 947 px), off-plan (1,031 → 939), sell after citizenship (1,060 → 977),
+    renewal (1,080 → 972), earthquake (1,074 → 981). Backlog: agricultural, Canal, build a house, title deed fee [watch until
+    ~8 Jan]; `/tax-calculator/ru/` stays untouched.
+  - January figures: not published yet. News (CNBC-e and Finanshatti 3 Nov 2026, Milliyet Uzmanpara 24 Nov 2026) give the 2027
+    exemption as ₺191,745 = 150,000 × 1.2783, framed as "bekleniyor"; no communiqué number or RG date; no 2027 brackets anywhere.
+    Note for January: past exemptions were rounded down to the full thousand (2023 55,000 from 25,000 × 2.2293; 2024 87,000; 2026
+    150,000 from 120,000 × 1.2549 = 150,588), so the official 2027 amount may be ₺191,000, not ₺191,745. Our non-resident and
+    sell-after-citizenship guides quote ₺191,745 as "news calculations": replace with the communiqué figure when it is out
+    (facts.md row, tax-data.json, tax calculator strings). The RG item of 18 Dec 2026 could not be opened (robots).
+  - Mock outside the repo (fresh /home/claude/mock, stub homepage + sitemap, IndexNow pointed at 127.0.0.1 in the copy): ok,
+    errors [], 87 pages; tax calculator EN/AR 1 H1 each; check_titles 119 pages, only error = stub homepage without description.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: Phase 1 left: January 2027 figures (≤ 3 days after the RG), PageSpeed check (Site or Owner); GBP post for the week
+    of 28 Dec; Russian description backlog; watches end ~8 Jan 2027.

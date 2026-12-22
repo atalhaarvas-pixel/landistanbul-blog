@@ -37,8 +37,12 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   revaluation means; every figure linked to its official source. Measure: page 1,200+ words, all figures sourced.
   Done 21 Dec 2026 (commit 37ce83e, EN/AR/RU, ~1,500–1,700 words): rate table, total buying-cost table, 2027 payment calendar, 2027
   revaluation table, 15 linked sources, new FAQ on total buying costs, calculator option for the fixed ₺20,868 foreigner extra.
-- [ ] **Site** — `/tax-calculator/` intro answers "Turkey capital gains tax" in its first two sentences + "the rules in one
+- [x] **Site** — `/tax-calculator/` intro answers "Turkey capital gains tax" in its first two sentences + "the rules in one
   table" section (EN/AR; RU only after its watch). Measure: "turkey capital gains tax" 65 → 40.
+  Done 22 Dec 2026 (commit 31b0488): hero lead now states the rule (5 years, inheritance/gift, ₺150,000, 15–40%, foreigners
+  alike); new section "the rules in one table (2026)" right under the calculator, 9 rows, each linked to GİB's February 2026
+  guide, GİB's selling-real-estate brochure or Communiqué 332. RU page byte-identical (table CSS only where the table is).
+  Start values (20 Dec export): query pos 65.7 / 222 impr; `/tax-calculator/` 4 clicks / 1,035 impr / pos 23.2; AR 7 impr pos 14.7.
 - [ ] **Site** — January 2027 figures (exemption, brackets, TKGM fee, valuable-housing threshold, SPK tariff) on every page that
   states them, at most 3 days after the Resmî Gazete publishes them (facts.md, AUTOPILOT 7).
 - [ ] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
