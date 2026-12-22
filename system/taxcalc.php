@@ -41,7 +41,23 @@ function tc_t($lang) {
         'nav' => ['Home', 'Services', 'Free Valuation', 'Calculators', 'Blog', 'Contact Us'], 'nav_calc' => ['Property tax calculator', 'Capital gains tax calculator'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'Tax Calculator',
         'h1' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
-        'lead' => 'Selling an apartment, villa or land in Turkey? See in 30 seconds whether you owe tax, how much, and the date your sale becomes tax-free. Enter the prices in Turkish lira, as written on your title deed and sale contract.',
+        'lead' => "Turkey's capital gains tax on property applies only when you sell within five years of acquiring it: after five years, and for inherited or gifted property, the gain is tax-free. Within five years, the inflation-indexed gain above ₺150,000 a year (2026) is taxed at 15% to 40%, for foreigners and Turkish citizens alike. Enter your prices in Turkish lira, as written on your title deed and sale contract, to see what you owe and the date your sale becomes tax-free.",
+        // Owner's roadmap (20 Dec 2026), Phase 1: "the rules in one table" for the query "turkey capital gains tax" (EN/AR; RU after its watch).
+        'tbl_h' => 'Turkey capital gains tax on property: the rules in one table (2026)',
+        'tbl_p' => "Turkey's capital gains tax on property (değer artış kazancı) is income tax on the gain from a sale within five years of acquisition. For sales in 2026 the first ₺150,000 of gains a year is exempt and the rest is taxed at 15% to 40%. The rules are the same for foreign and Turkish sellers; a non-resident declares the gain within 15 days of the sale.",
+        'tbl_cols' => ['Question', 'Rule for sales in 2026', 'Official source'],
+        'tbl_src' => ['gib' => 'GİB guide on other income (February 2026)', 'bro' => 'GİB brochure on selling real estate (February 2025)', '332' => 'Income Tax Communiqué No. 332 (Resmî Gazete, 31 December 2025)'],
+        'tbl' => [
+            ['Which sales are taxed?', 'A property sold within five years of its acquisition date, the date it was registered in your name at the land registry, counted in calendar days. Sold five years or more after that date, the gain is not taxed, whatever the amount.', ['gib', 'bro']],
+            ['Inherited or gifted property', 'Not taxed as a capital gain, even if sold within five years: the rule covers only property acquired for a price.', ['gib', 'bro']],
+            ['Foreign sellers', 'The same rules as for Turkish citizens. What matters is tax residence, which decides how the gain is declared (last two rows).', ['bro']],
+            ['Purchase cost and inflation', 'The purchase price in lira is raised by the rise in the domestic producer price index (Yİ-ÜFE) from the month before the purchase to the month before the sale, but only if that rise is 10% or more.', ['gib', 'bro']],
+            ['Costs you can deduct', "Selling costs borne by the seller and the taxes and fees paid, such as the seller's 2% title deed fee and a documented agent's commission.", ['gib']],
+            ['Annual exemption', '₺150,000 of all your property gains in the calendar year 2026 (₺120,000 in 2025). A new amount applies every January.', ['gib', '332']],
+            ['Tax rates', 'Non-wage income tariff 2026: 15% up to ₺190,000, 20% up to ₺400,000, 27% up to ₺1,000,000, 35% up to ₺5,300,000 and 40% above.', ['332']],
+            ['Residents: when to declare and pay', 'On the annual income tax return in March of the year after the sale (gains from 2026: March 2027); the tax is paid in two equal instalments, in March and July.', ['gib']],
+            ['Non-residents: when to declare and pay', 'If you do not file an annual Turkish return: a one-off return (münferit beyanname) at the tax office where the property is located, within 15 days, with the tax paid within the same 15 days.', ['bro']],
+        ],
         'badges' => ['Official GİB method', 'PPI data to <b id="ppi-latest"></b>', '2026 exemption <b>₺150,000</b>', 'All figures in Turkish lira'],
         'your_sale' => 'Your sale', 'example' => 'Example figures: replace them with yours', 'yours' => 'Your figures',
         'how' => 'How did you get the property?', 'bought' => 'I bought it', 'gift' => 'Inherited or gift',
@@ -129,7 +145,22 @@ function tc_t($lang) {
         'nav' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'الحاسبات', 'المدونة', 'تواصل معنا'], 'nav_calc' => ['حاسبة ضريبة العقار ورسوم الطابو', 'حاسبة ضريبة أرباح بيع العقار'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'حاسبة الضريبة',
         'h1' => 'حاسبة ضريبة أرباح بيع العقار في تركيا 2026',
-        'lead' => 'تبيع شقة أو فيلا أو أرضاً في تركيا؟ اعرف خلال 30 ثانية هل عليك ضريبة، وكم تبلغ، والتاريخ الذي يصبح فيه البيع معفى منها. أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع.',
+        'lead' => 'تفرض تركيا ضريبة أرباح بيع العقار فقط إذا بعته خلال خمس سنوات من تملّكه؛ أما بعد خمس سنوات، أو إذا كان العقار موروثاً أو هبة، فالربح معفى من الضريبة. وخلال السنوات الخمس يخضع الربح المعدَّل وفق التضخم لضريبة من 15% إلى 40% فيما يتجاوز 150,000 ليرة في السنة (2026)، على الأجانب والمواطنين الأتراك على حد سواء. أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع لتعرف المبلغ المستحق وتاريخ إعفاء البيع.',
+        'tbl_h' => 'ضريبة أرباح بيع العقار في تركيا: القواعد في جدول واحد (2026)',
+        'tbl_p' => 'ضريبة أرباح بيع العقار في تركيا (değer artış kazancı) هي ضريبة دخل على الربح من بيع عقار خلال خمس سنوات من تملّكه. في مبيعات 2026 تُعفى أول 150,000 ليرة من الأرباح في السنة، ويخضع الباقي لنسب من 15% إلى 40%. القواعد واحدة للبائع الأجنبي والتركي، لكن غير المقيم يصرّح بالربح خلال 15 يوماً من البيع.',
+        'tbl_cols' => ['السؤال', 'القاعدة لمبيعات 2026', 'المصدر الرسمي'],
+        'tbl_src' => ['gib' => 'دليل إدارة الإيرادات للدخول الأخرى (فبراير 2026)', 'bro' => 'نشرة إدارة الإيرادات عن بيع العقار (فبراير 2025)', '332' => 'البيان العام لضريبة الدخل رقم 332 (الجريدة الرسمية، 31 ديسمبر 2025)'],
+        'tbl' => [
+            ['أي البيوع تخضع للضريبة؟', 'العقار الذي يُباع خلال خمس سنوات من تاريخ تملّكه، أي تاريخ تسجيله باسمك في دائرة الطابو، وتُحسب المدة بالأيام. إذا بِيع بعد خمس سنوات أو أكثر من ذلك التاريخ فلا ضريبة على الربح مهما بلغ.', ['gib', 'bro']],
+            ['العقار الموروث أو الموهوب', 'لا يخضع لضريبة أرباح البيع حتى لو بِيع خلال خمس سنوات، لأن القاعدة تشمل فقط العقار الذي اشتُري بمقابل.', ['gib', 'bro']],
+            ['البائع الأجنبي', 'تنطبق عليه القواعد نفسها المطبقة على المواطن التركي. المهم هو الإقامة الضريبية، وهي التي تحدد طريقة التصريح بالربح (الصفان الأخيران).', ['bro']],
+            ['تكلفة الشراء والتضخم', 'يُرفع سعر الشراء بالليرة بنسبة ارتفاع مؤشر أسعار المنتجين المحلي (Yİ-ÜFE) من الشهر السابق للشراء إلى الشهر السابق للبيع، بشرط أن يبلغ الارتفاع 10% أو أكثر.', ['gib', 'bro']],
+            ['التكاليف القابلة للخصم', 'تكاليف البيع التي يتحملها البائع والضرائب والرسوم المدفوعة، مثل رسوم الطابو على البائع (2%) وعمولة الوسيط الموثقة.', ['gib']],
+            ['الإعفاء السنوي', '150,000 ليرة من مجموع أرباحك العقارية في سنة 2026 (120,000 ليرة في 2025)، ويتغير المبلغ كل يناير.', ['gib', '332']],
+            ['نسب الضريبة', 'جدول ضريبة الدخل لغير الأجور لعام 2026: 15% حتى 190,000 ليرة، و20% حتى 400,000، و27% حتى 1,000,000، و35% حتى 5,300,000، و40% لما يزيد على ذلك.', ['332']],
+            ['المقيم: متى يصرّح ويدفع؟', 'في إقرار ضريبة الدخل السنوي في مارس من السنة التالية للبيع (أرباح 2026: مارس 2027)، وتُدفع الضريبة على قسطين متساويين في مارس ويوليو.', ['gib']],
+            ['غير المقيم: متى يصرّح ويدفع؟', 'إذا كنت لا تقدّم إقراراً سنوياً في تركيا: إقرار منفرد (münferit beyanname) لدى مكتب الضرائب التابع لمكان العقار خلال 15 يوماً، وتُدفع الضريبة خلال المدة نفسها.', ['bro']],
+        ],
         'badges' => ['الطريقة الرسمية لإدارة الإيرادات (GİB)', 'بيانات المؤشر حتى <b id="ppi-latest"></b>', 'إعفاء 2026: <b dir="ltr">₺150,000</b>', 'كل المبالغ بالليرة التركية'],
         'your_sale' => 'بيانات البيع', 'example' => 'أرقام توضيحية: استبدلها بأرقامك', 'yours' => 'أرقامك',
         'how' => 'كيف حصلت على العقار؟', 'bought' => 'اشتريته', 'gift' => 'ميراث أو هبة',
@@ -381,7 +412,7 @@ function build_taxcalc_page_html($lang, array $data) {
     $o .= '<script type="application/ld+json">' . json_encode($schema, $J) . "</script>\n";
     $o .= '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
     $o .= '<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;700;900' . ($rtl ? '&family=Cairo:wght@400;600;700;900' : '') . '&display=swap" rel="stylesheet">' . "\n";
-    $o .= '<link rel="stylesheet" href="' . tc_asset('site-boost.css') . '">' . "\n<style>" . tc_css() . "</style>\n</head>\n<body>\n";
+    $o .= '<link rel="stylesheet" href="' . tc_asset('site-boost.css') . '">' . "\n<style>" . tc_css() . (!empty($t['tbl']) ? tc_rt_css() : '') . "</style>\n</head>\n<body>\n";
 
     // navigation
     // Owner's roadmap (20 Dec 2026): a "Calculators" menu with both calculators, each under its own name.
@@ -435,6 +466,23 @@ function build_taxcalc_page_html($lang, array $data) {
     $o .= '<button type="submit" class="li-submit">' . $h($t['send']) . '</button><p class="li-status" role="status"></p><p class="li-privacy">' . $h($t['privacy']) . '</p></form></div>';
     $o .= '<details class="breakdown"><summary>' . $h($t['show_calc']) . '</summary><div id="bd"></div></details><p class="note" id="note">' . $h($t['note']) . '</p></div>';
     $o .= "</div></section>\n";
+
+    // the rules in one table (EN/AR; the RU page has no 'tbl' strings and stays as it was)
+    if (!empty($t['tbl'])) {
+        $srcUrl = [
+            'gib' => 'https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_Diger_Kazanc_ve_Iratlar_2026.pdf',
+            'bro' => 'https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/gayrimenkulEldenCikarilmasiBrosuru2025.pdf',
+            '332' => 'https://www.alomaliye.com/2025/12/31/gelir-vergisi-genel-tebligi-seri-no-332-gvk-332/',
+        ];
+        $o .= '<section class="band alt rt" id="rules"><div class="wrap"><h2>' . $h($t['tbl_h']) . '</h2><p>' . $h($t['tbl_p']) . '</p>';
+        $o .= '<div class="rt-wrap"><table><thead><tr><th>' . $h($t['tbl_cols'][0]) . '</th><th>' . $h($t['tbl_cols'][1]) . '</th><th>' . $h($t['tbl_cols'][2]) . '</th></tr></thead><tbody>';
+        foreach ($t['tbl'] as $r) {
+            $src = [];
+            foreach ($r[2] as $k) $src[] = '<a href="' . $h($srcUrl[$k]) . '" target="_blank" rel="noopener">' . $h($t['tbl_src'][$k]) . '</a>';
+            $o .= '<tr><th scope="row">' . $h($r[0]) . '</th><td>' . $h($r[1]) . '</td><td class="rt-src">' . implode('<br>', $src) . '</td></tr>';
+        }
+        $o .= "</tbody></table></div></div></section>\n";
+    }
 
     // how it works
     $o .= '<section class="band"><div class="wrap"><h2>' . $h($t['how_h']) . '</h2><p>' . $h($t['how_p']) . '</p><ol class="steps">';
@@ -518,6 +566,10 @@ function write_taxcalc_pages($site, array $data) {
         }
     }
     return $n;
+}
+
+function tc_rt_css() {
+    return '.rt-wrap{margin-top:14px}.rt table{font-size:.95rem}.rt tbody th{background:#fff;color:var(--ink);font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:700;vertical-align:top;width:24%}.rt td{vertical-align:top}.rt td.rt-src{width:24%;font-size:.82rem;line-height:1.45}.rt td.rt-src a{color:var(--fourth)}@media(max-width:700px){.rt thead{display:none}.rt tr{display:block;border-bottom:1px solid #e3e3e3;background:#fff}.rt tbody th,.rt td,.rt td.rt-src{display:block;width:auto;border:0;padding:4px 14px}.rt tbody th{padding-top:14px}.rt td.rt-src{padding-bottom:14px}}';
 }
 
 function tc_css() {
