@@ -45,8 +45,12 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   Start values (20 Dec export): query pos 65.7 / 222 impr; `/tax-calculator/` 4 clicks / 1,035 impr / pos 23.2; AR 7 impr pos 14.7.
 - [ ] **Site** — January 2027 figures (exemption, brackets, TKGM fee, valuable-housing threshold, SPK tariff) on every page that
   states them, at most 3 days after the Resmî Gazete publishes them (facts.md, AUTOPILOT 7).
-- [ ] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
+- [x] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
   INP < 200 ms, CLS < 0.1; if the 3D hero hurts mobile, show a static image on mobile.
+  Done 23 Dec 2026 (commit b7700a5; homepage 15 Dec): measured on a local copy with a throttled phone (150 ms, 1.6 Mbps, CPU 4x),
+  because the PageSpeed API is not reachable from here. CLS was over the target: guides 0.21, `/tax-calculator/` 0.14, AR 0.17;
+  now 0.00 on all. First paint 0.94 → 0.64 s (guide), 0.95 → 0.50 s (tax calculator); `/blog/` cards 2.7 MB → 0.4 MB in total.
+  Owner: run PageSpeed Insights once for these three URLs and send the screenshots (real network + Google's own numbers).
 - [ ] **Owner** — Google Business Profile complete (primary category "Real estate agency", website, hours, service areas
   Istanbul/Bursa/Yalova only where there is a real team, 20+ real photos, services) and the weekly post from seo/gbp-posts.md.
 - [ ] **Owner** — Review request after every title transfer (WhatsApp + link; no gifts, no picking only happy clients):

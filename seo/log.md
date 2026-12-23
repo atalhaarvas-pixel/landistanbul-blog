@@ -1399,3 +1399,52 @@
   - 10 titles written, self-score 93/100, 0 P0. Links to it: sell pillar (wording corrected: a mortgage does not forbid a sale; `updated`
     2026-12-23), POA, Esenyurt/Beylikdüzü, after-citizenship, Secure Payment (EN/AR/RU, links only) and the valuation hub. New cover style
     `unlock`. Two new ledger rows in seo/facts.md. Mock outside the repo: ok, errors [], 90 pages, 1 H1 each, no missing targets.
+- 2026-12-23 (afternoon run, Wednesday, commit b7700a5, deployed, status ok, errors [], 90 pages from 30 files, IndexNow 43 URLs
+  (HTTP 200)): roadmap Phase 1 task (mobile speed) + job 1 (legal error corrected on the residence pages) + metadata (3 Russian
+  descriptions) + GBP draft (week of 28 Dec) + January-figures news check.
+  - ERROR OF OURS found and fixed: the renewal guide, the $150k investor guide, the Saudi guide and 12 country pages said that Law
+    No. 6458 Art. 33(1)(c) bars renewal after more than 120 days abroad in a year "as in force in December 2026". The clause was
+    repealed by Law No. 6735 Art. 27(10)(d), in force 13 Aug 2016. Göç İdaresi's own copy of the law (YUKK-TURKCE.pdf) shows
+    "c) (Mülga: 28/7/2016-6735/27 md.)" and Art. 33(2) "İkamet izninin yurt dışında kalış süresi bakımından iptaline ilişkin usul ve
+    esaslar yönetmelikle düzenlenir". Cause: on 13 Dec we read Lexpera, which prints the old text beside its Mülga note; on 16 Dec
+    we noted that IMI Daily / Property Turkey said "abolished in 2016" and kept ours. Rule added to PLAYBOOK section 4.
+  - What is still open, stated on the pages: the Implementing Regulation (17 Mar 2016) Art. 29(1)(c) still names 120 days. IMI Daily
+    (18 Nov 2026) reports Göç İdaresi saying the limit was abolished; SKF Vision Law (law as of 17 Nov 2026) and Nil Hukuk (26 Sep
+    2026) still list it as a ground for cancellation; Yayla Law (22 Dec 2026), Av. Çetin Sazak (2 Jul 2026) and BAL (Sep 2016) say the
+    statutory limit is gone. We call 120 days a warning line and send readers to the directorate. Added the rule that does apply:
+    Art. 28 (more than 6 months abroad in one year, or 1 year in five, interrupts residence).
+  - Renewal guide (EN/AR/RU, `updated` 2026-12-23): title, description, excerpt, intro, table row, section rewritten under the question
+    people search ("Is the 120-day rule still in force..."), FAQ, step infographic, five linked sources, visible correction note.
+    Also dropped our unsourced claim that time abroad "sinks more renewals than the property value". Investor guide (`updated`
+    2026-12-23): new FAQ "Is there a minimum stay in Turkey for the investor permit?" (Decision 11994 sets none). Saudi guide
+    (`updated` 2026-12-23): bullet corrected. Closed areas: link wording only, no bump (AR on watch). Country pages EN/AR: two FAQ
+    answers and two sources; the Saudi AR page only changed one link label (watch). Ledger row rewritten in seo/facts.md.
+  - Not touched, for the social task: the 15 Dec post and spec (social/specs/2026-12-15-residence-permit-renewal-rules.json) say more
+    than 120 days abroad "can cost you a short-term permit", without saying the law clause was repealed.
+  - Investor permit procedure: six pages read (Property Turkey, IMI, IDEAL, Hukukçular Evi, Mizan, Müşavirler Kulübü updated 21 Dec): none
+    reports a published Interior Ministry procedure. Müşavirler Kulübü contradicts the decision text (company routes, conformity
+    certificate, Gazette number): not used. "Checked on 16 December" wording left as it is.
+  - Speed (generated pages; homepage done 15 Dec): the Google Fonts stylesheet blocked the first paint and the font swap moved the page.
+    New system/fonts.php + system/fonts/ (Roboto Condensed and Cairo, OFL, subset to our characters: 34 + 4 KB EN, +21 KB RU, 45 KB
+    AR), @font-face inline, metric-matched fallback fonts so lines wrap the same before and after the swap; preload only for Arabic
+    (for EN/RU it delayed the cover image). Blog and related cards use 720 px WebP copies (/blog-images/cards/, made by the
+    installer from auto/*-hero.jpg). Breadcrumb stays on one line on phones. Menu contact button: white text (contrast 3.75 → 4.78).
+    Median of 5 throttled runs, before → after: title deed guide FCP 0.94 → 0.64 s, LCP 0.98 → 0.96, CLS 0.21 → 0.00; AR closed areas
+    CLS 0.21 → 0.00 but LCP 1.07 → 1.42 s; /tax-calculator/ FCP 0.95 → 0.50, CLS 0.14 → 0.00; AR 0.17 → 0.00; /blog/ LCP 1.08 → 0.63.
+    The "before" runs simulate Google's servers with fixed delays, so read them as a comparison, not as field data. Local
+    Lighthouse mobile: 100 on /tax-calculator/, the renewal guide and /blog/. `/tax-calculator/ru/` changed only in its font tags.
+  - IndexNow compares pages with the old font and card tags, so 43 really changed URLs were sent, not 120.
+  - January figures: still not published. 27.83% is official (Communiqué 599, RG 24 Nov 2026). News of 21–22 Dec 2026 (Bursa Hakimiyet,
+    Gerçek Gündem, Millî Gazete, all from Türkiye Gazetesi) expect a presidential decision by year-end cutting the increase to about
+    21% for MTV, passport, notary and TITLE DEED fees: expectation only, nothing in the Resmî Gazete, so nothing on our pages. Check
+    daily from 29 Dec: it would change the TKGM service fee and maybe the property-tax page, the title deed guide and `reval_next`.
+  - Russian descriptions (≤ 985 px): agricultural (1,124 → 924 px), Canal (1,115 → 926), build a house (1,117 → 924). Backlog: title deed fee
+    [watch until ~8 Jan]; `/tax-calculator/ru/` stays untouched.
+  - Mocks outside the repo (/home/claude/mock0 = old, /home/claude/mock = new): ok, errors [], 1 H1 on every generated page, missing
+    targets only for live-only files; no mobile overflow at 412 px (EN, AR), 1,280 px checked (RU blog index, tax calculator).
+  - Live check: status file, server file list (fonts, 30 card images) and the live HTML of the renewal guide and tax calculator read through
+    the connector. Not checked: the HTTP response of the font files (the fetch tool was not allowed to open them today). If one failed, the
+    matched system font would show instead.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: last Phase 1 site task = January 2027 figures (≤ 3 days after the RG); then Phase 2 (eligibility tool and country guides to
+    800+ words, data page of thresholds); watches end ~8 Jan 2027; homepage could use the same self-hosted fonts.
