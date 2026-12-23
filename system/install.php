@@ -79,7 +79,7 @@ function li_git_head($repo) {
 
 function li_inputs_hash($repo, $site) {
     $files = array_merge(glob($repo . '/posts/*.json') ?: [], glob($repo . '/images/*') ?: [], glob($repo . '/media/*') ?: [], glob($repo . '/system/*') ?: [],
-        glob($repo . '/system/pages/*/*') ?: [], glob($repo . '/data/*') ?: []);
+        glob($repo . '/system/pages/*/*') ?: [], glob($repo . '/system/fonts/*') ?: [], glob($repo . '/data/*') ?: []);
     sort($files);
     $h = '';
     foreach ($files as $f) if (is_file($f)) $h .= basename($f) . md5_file($f);
@@ -121,7 +121,12 @@ function li_indexnow($site, $priv) {
         if (!is_file($file)) continue;
         // Compare without the ?v= cache-busting suffixes: a CSS/JS edit changed every page file and sent all 118 URLs as
         // "changed" (21 Dec 2026). Old state entries are plain file hashes; matching ones are converted without a resubmission.
-        $h = 'n:' . md5(preg_replace('~\?v=[A-Za-z0-9]+~', '', file_get_contents($file)));
+        // Font tags are compared in their old form (li_fonts_head_old), so moving the fonts to our domain (23 Dec 2026) is no change.
+        $fl = strpos($path, '/ar/') !== false ? 'ar' : (strpos($path, '/ru/') !== false ? 'ru' : 'en');
+        // The same for the light card images: the old form of the card's <img> is compared.
+        $cmp = str_replace([li_fonts_head($fl), "'LI Condensed','LI Condensed R',"], [li_fonts_head_old($fl, strpos($path, '/tax-calculator/') === 0 ? 'tax' : 'page'), ''], file_get_contents($file));
+        $cmp = preg_replace('~/blog-images/cards/([A-Za-z0-9_-]+)\.webp(\?v=\w+)?(" alt="[^"]*") width="720" height="405"~', '/blog-images/auto/$1.jpg$3 width="1600" height="900"', $cmp);
+        $h = 'n:' . md5(preg_replace('~\?v=[A-Za-z0-9]+~', '', $cmp));
         $now[$url] = $h;
         $old = $state[$url] ?? null;
         if ($old === $h) continue;
@@ -175,6 +180,30 @@ function li_home_webp($site) {
         if ($ok && filesize($tmp) > 0) { rename($tmp, $webp); $n++; li_log('webp: ' . $nm . ' ' . round(filesize($png) / 1024) . 'KB → ' . round(filesize($webp) / 1024) . 'KB'); }
         else @unlink($tmp);
     }
+    return $n;
+}
+
+/** 720 px WebP copies of the article covers for the blog cards (1600 px JPEG covers were sent for ~380 px cards). */
+function li_card_images($site) {
+    if (!function_exists('imagewebp') || !function_exists('imagecreatefromjpeg')) return 0;
+    $dir = $site . '/blog-images/cards';
+    if (!is_dir($dir)) mkdir($dir, 0755, true);
+    $n = 0;
+    foreach (glob($site . '/blog-images/auto/*-hero*.jpg') ?: [] as $jpg) {
+        $webp = $dir . '/' . basename($jpg, '.jpg') . '.webp';
+        if (is_file($webp) && filemtime($webp) >= filemtime($jpg)) continue;
+        $src = @imagecreatefromjpeg($jpg);
+        if (!$src) continue;
+        $w = imagesx($src); $h = imagesy($src);
+        $nw = min(720, $w); $nh = (int)round($h * $nw / $w);
+        $dst = imagecreatetruecolor($nw, $nh);
+        imagecopyresampled($dst, $src, 0, 0, 0, 0, $nw, $nh, $w, $h);
+        $tmp = $webp . '.tmp-' . getmypid();
+        $ok = @imagewebp($dst, $tmp, 78);
+        imagedestroy($src); imagedestroy($dst);
+        if ($ok && filesize($tmp) > 0) { rename($tmp, $webp); $n++; } else @unlink($tmp);
+    }
+    if ($n) li_log("card images: $n");
     return $n;
 }
 
@@ -238,6 +267,12 @@ try {
         $site . '/tax-calculator/index.html' => $priv . '/backups/tax-calculator.html.orig',
     ];
     foreach ($backups as $src => $dst) li_backup_once($src, $dst);
+
+    // 1b) Web fonts on our own domain (system/fonts.php), before any page that preloads them is written.
+    require_once $repo . '/system/fonts.php';
+    foreach (glob($repo . '/system/fonts/*') ?: [] as $f) {
+        if (li_copy_if_changed($f, $site . '/fonts/' . basename($f))) li_log('font: ' . basename($f));
+    }
 
     // 2) Tax calculator pages, EN/AR/RU, all amounts in lira (cheap; runs on every install).
     $taxData = $repo . '/data/tax-data.json';
@@ -501,6 +536,7 @@ try {
 
     // 4) System files.
     $systemFiles = [
+        $repo . '/system/fonts.php' => $site . '/admin/includes/fonts.php',
         $repo . '/system/generator.php' => $site . '/admin/includes/generator.php',
         $repo . '/system/valuation.php' => $site . '/admin/includes/valuation.php',
         $repo . '/system/eligibility.php' => $site . '/admin/includes/eligibility.php',
@@ -528,6 +564,7 @@ try {
         if (li_copy_if_changed($img, $imgDir . '/' . basename($img))) $copied++;
     }
     if ($copied) li_log("images copied: $copied");
+    li_card_images($site);
 
     // 5b) Social videos (Reels) -> /media/ so Buffer can fetch them by URL.
     $mediaDir = $site . '/media';

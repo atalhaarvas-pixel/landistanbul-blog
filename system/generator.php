@@ -17,6 +17,7 @@ define('SITE_URL', 'https://landistanbul.com');
 define('AUTO_DATA_FILE', SITE_ROOT . '/_private/blog-auto.json');
 define('AUTO_PAGES_FILE', SITE_ROOT . '/_private/auto-pages.json');
 define('WHATSAPP_NUMBER', '905468916349');
+if (!function_exists('li_fonts_head')) require_once __DIR__ . '/fonts.php';
 if (file_exists(__DIR__ . '/valuation.php')) require_once __DIR__ . '/valuation.php';
 if (file_exists(__DIR__ . '/eligibility.php')) require_once __DIR__ . '/eligibility.php';
 if (file_exists(__DIR__ . '/countries.php')) require_once __DIR__ . '/countries.php';
@@ -230,6 +231,14 @@ function li_img_dims($src) {
     return $cache[$path] = $d ? ' width="' . (int)$d[0] . '" height="' . (int)$d[1] . '"' : '';
 }
 
+/** Cards show covers ~380 px wide: the installer writes a light 720 px WebP copy of each article cover (li_card_images in
+ *  install.php, 23 Dec 2026). Falls back to the cover itself. */
+function li_card_img($src) {
+    if (!preg_match('~^/blog-images/auto/([A-Za-z0-9_-]+)\.jpg(?:\?.*)?$~', $src, $m)) return $src;
+    $webp = '/blog-images/cards/' . $m[1] . '.webp';
+    return is_file(SITE_ROOT . $webp) ? $webp . '?v=' . substr(md5_file(SITE_ROOT . $webp), 0, 8) : $src;
+}
+
 function li_abs($path) {
     return (strpos($path, 'http') === 0) ? $path : SITE_URL . $path;
 }
@@ -421,10 +430,7 @@ function page_head($title, $description, $canonical, $ogImage, array $opts = [])
 <meta name="twitter:title" content="<?= htmlspecialchars($title) ?>" />
 <meta name="twitter:description" content="<?= htmlspecialchars($description) ?>" />
 <meta name="twitter:image" content="<?= htmlspecialchars($ogImage) ?>" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700;900&display=swap" rel="stylesheet">
-<?php if ($lang === 'ar'): ?><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<?php endif; ?>
+<?= li_fonts_head($lang) ?>
 <link rel="stylesheet" href="/blog-style.css">
 <link rel="stylesheet" href="<?= li_asset('/blog-extra.css') ?>">
 <link rel="stylesheet" href="<?= li_asset('/site-boost.css') ?>">
@@ -557,7 +563,7 @@ function related_posts_html(array $post, $lang) {
     $h = '<section class="li-related"><h2>' . htmlspecialchars($t['related']) . '</h2><div class="li-related-grid">';
     foreach ($pool as $p) {
         $h .= '<a class="blog-card" href="/blog/' . htmlspecialchars($p['id']) . '/">'
-            . '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($p['image']) . ' loading="lazy"></div>'
+            . '<div class="blog-card-img"><img src="' . htmlspecialchars($ci = li_card_img($p['image'])) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($ci) . ' loading="lazy"></div>'
             . '<h3>' . htmlspecialchars($p['title']) . '</h3>'
             . '<div class="read-more">' . htmlspecialchars($t['read_more']) . '</div></a>';
     }
@@ -787,7 +793,7 @@ function blog_card_html(array $p, $lang, $first = false) {
     $load = $first ? ' fetchpriority="high"' : ' loading="lazy"';
     $date = !empty($p['published']) ? li_format_date($p['published'], $lang) : $p['date'];
     return '<a class="blog-card" href="' . htmlspecialchars($p['url']) . '">' .
-        '<div class="blog-card-img"><img src="' . htmlspecialchars($p['image']) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($p['image']) . $load . '><div class="blog-date">' . htmlspecialchars($date) . '</div></div>' .
+        '<div class="blog-card-img"><img src="' . htmlspecialchars($ci = li_card_img($p['image'])) . '" alt="' . htmlspecialchars($p['imageAlt'] ?? $p['title']) . '"' . li_img_dims($ci) . $load . '><div class="blog-date">' . htmlspecialchars($date) . '</div></div>' .
         '<h2>' . htmlspecialchars($p['title']) . '</h2>' .
         '<p>' . htmlspecialchars($p['excerpt']) . '</p>' .
         '<div class="read-more">' . htmlspecialchars($t['read_more']) . '</div>' .

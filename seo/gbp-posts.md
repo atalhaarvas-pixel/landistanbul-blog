@@ -59,3 +59,18 @@ Our guide covers asking prices by neighbourhood, selling with a tenant, the rule
 abroad, in English, Arabic and Russian.
 Questions about your flat? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 28 Dec 2026 — selling a home that still has a mortgage
+**Photo:** https://landistanbul.com/blog-images/auto/sell-mortgaged-property-in-turkey-hero.jpg
+**Button:** Learn more → https://landistanbul.com/blog/sell-mortgaged-property-in-turkey/
+
+Still paying a home loan on your property in Turkey? You can sell before it is paid off.
+The mortgage stays on the title until the debt is closed, so most sales use part of the buyer's money to pay the bank
+first. The bank then sends an electronic release, and the land registry tells its offices to complete it on the same
+day. Early repayment of a fixed-rate home loan costs at most 1% of the amount repaid (36 months or less left) or 2%
+(more than 36 months), and nothing on a variable rate. Under the Central Bank's consumer fee rules, updated on
+18 December 2026, the bank may pass on third-party costs but may not add a release fee of its own.
+Our guide shows the three ways to sell, the payoff letter to ask for and which liens really stop a sale, in English,
+Arabic and Russian.
+Questions about your property? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

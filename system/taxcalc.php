@@ -3,6 +3,7 @@
  * Capital gains tax calculator pages: /tax-calculator/ (+ /ar/, /ru/). All amounts in Turkish lira.
  * Built by system/install.php from data/tax-data.json (Yİ-ÜFE, exemptions, non-wage brackets).
  */
+if (!function_exists('li_fonts_head')) require_once __DIR__ . '/fonts.php';
 
 function tc_logo() { return '<span class="li-logo-main">LAND ISTANBUL</span><span class="li-logo-by">by Math Investment</span>'; }
 function tc_footer_line() {
@@ -410,8 +411,7 @@ function build_taxcalc_page_html($lang, array $data) {
     $o .= '<meta property="og:url" content="' . $url . '" /><meta property="og:image" content="https://landistanbul.com/og-image.png" /><meta property="og:locale" content="' . $t['locale'] . '" />' . "\n";
     $o .= '<meta name="twitter:card" content="summary_large_image" />' . "\n";
     $o .= '<script type="application/ld+json">' . json_encode($schema, $J) . "</script>\n";
-    $o .= '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
-    $o .= '<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;700;900' . ($rtl ? '&family=Cairo:wght@400;600;700;900' : '') . '&display=swap" rel="stylesheet">' . "\n";
+    $o .= li_fonts_head($lang);
     $o .= '<link rel="stylesheet" href="' . tc_asset('site-boost.css') . '">' . "\n<style>" . tc_css() . (!empty($t['tbl']) ? tc_rt_css() : '') . "</style>\n</head>\n<body>\n";
 
     // navigation
@@ -577,7 +577,7 @@ function tc_css() {
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--first:#fffdef;--second:#f1f1f1;--third:#e70000;--fourth:#c50000;--ink:#171717;--muted:#666;--line:#e6e1d6;--ok:#11734b}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Roboto Condensed',system-ui,sans-serif;background:var(--second);color:var(--ink);overflow-x:hidden;font-size:16px;line-height:1.55}
+body{font-family:'Roboto Condensed','LI Condensed','LI Condensed R',system-ui,sans-serif;background:var(--second);color:var(--ink);overflow-x:hidden;font-size:16px;line-height:1.55}
 a{color:inherit}
 nav.top{position:fixed;top:0;width:100%;z-index:100;background:rgba(241,241,241,.9);backdrop-filter:blur(12px);border-bottom:1px solid #e5e5e5;padding:16px 40px;display:flex;justify-content:space-between;align-items:center}
 .logo{font-size:1.5rem;font-weight:900;letter-spacing:-.05em;color:var(--fourth);text-decoration:none}

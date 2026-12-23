@@ -1,4 +1,8 @@
 /* Land Istanbul — styles for rich articles, lead forms, FAQ, languages (v2). Loaded after blog-style.css. */
+/* 'LI Condensed (R)' = Arial / Roboto at the width of Roboto Condensed (system/fonts.php): no layout jump when the web font arrives. */
+body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-serif; }
+/* The red menu button took the dark link colour from ".nav-links a" (contrast 3.75:1): white, as on the tax calculator. */
+.nav-links a.nav-btn, .nav-links a.nav-btn:hover { color: #fff; }
 
 /* ─── Article body typography ─── */
 .blog-body h2 {
@@ -456,7 +460,14 @@ nav.li-crumbs { position: static; top: auto; width: auto; z-index: auto; backgro
 .li-crumbs a:hover { opacity: 1; text-decoration: underline; }
 .li-crumbs li[aria-current] span { opacity: .65; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 46ch; display: inline-block; vertical-align: bottom; }
 .crumb-bar .li-crumbs { margin: 0; flex: 1 1 320px; }
-@media (max-width: 600px) { .li-crumbs li[aria-current] span { max-width: 22ch; } }
+/* Phones: the trail stays on one line (the current page is cut with "…"). It used to wrap or not depending on the font, which moved the whole page. */
+@media (max-width: 600px) {
+  .li-crumbs ol { flex-wrap: nowrap; }
+  .li-crumbs li { flex: 0 0 auto; max-width: 48%; }
+  .li-crumbs li a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .li-crumbs li[aria-current] { flex: 1 1 0; max-width: none; }
+  .li-crumbs li[aria-current] span { max-width: 100%; }
+}
 .crumb-bar .li-crumbs li[aria-current] span { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777; opacity: .75; }
 .blog-index-header .li-crumbs ol { justify-content: center; }
 [dir="rtl"] nav.li-crumbs { direction: rtl; }

@@ -104,6 +104,9 @@ This "answer-first" structure is what Google's AI answers and other AI assistant
 **Evidence.**
 - Every material number, rate or rule links to its source, official first: Resmî Gazete, GİB, TKGM, Göç İdaresi, Ticaret Bakanlığı, TÜİK, TCMB.
 - Use 3–8 outbound links to tier-1–3 sources.
+- Laws: check the amendment notes before citing an article. Lexpera prints a repealed clause next to a small "Mülga" note, and
+  regulations can keep wording the law has dropped (our 120-day error, found 23 Dec 2026). The Göç İdaresi, GİB or TKGM copy shows
+  "(Mülga: date-law no.)". If a competitor says a rule "was abolished", verify it the same day, do not dismiss it.
 - No unsourced statistics, no invented examples presented as real cases. Worked examples are labelled "example".
 
 **Structure.**
