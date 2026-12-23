@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast, unlock (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1545,7 +1545,137 @@ def style_forest_coast(p, rng, W=1600, H=900):
     return finish(img, W, H)
 
 
+# ───────────────────────── 17. unlock: a title deed freed from its chain ─────────────────────────
+
+def style_unlock(p, rng, W=1600, H=900):
+    """A title deed with a house on it, wrapped in a chain whose red padlock has just been opened, beside a stack
+    of coins with a small key on top (mortgage release, liens, payoff and debt-clearance posts)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    vgrad(d, [0, 0, W * S, H * S], p["bg"], mix(p["bg"], p["bg2"], 0.8))
+    deco_circles(d, W, H, p, rng, 4)
+    base = img.convert("RGBA")
+    dark_bg = sum(p["bg"]) < 400
+    ink, paper = p["ink"], p["light"]
+    gold, gold_d = (232, 190, 96), (184, 138, 54)
+    steel, steel_d, steel_l = (150, 160, 172), (92, 102, 116), (206, 214, 222)
+
+    # the deed sheet, slightly turned
+    dx0, dy0, dx1, dy1 = 250, 120, 1010, 760
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    rrect(ld, [dx0 * S, dy0 * S, dx1 * S, dy1 * S], 14 * S, fill=paper)
+    frame = p["b"]
+    rrect(ld, [(dx0 + 22) * S, (dy0 + 22) * S, (dx1 - 22) * S, (dy1 - 22) * S], 8 * S, outline=frame, width=6 * S)
+    rrect(ld, [(dx0 + 36) * S, (dy0 + 36) * S, (dx1 - 36) * S, (dy1 - 36) * S], 6 * S, outline=mix(paper, frame, 0.5), width=2 * S)
+    ld.rounded_rectangle([(dx0 + 250) * S, (dy0 + 62) * S, (dx1 - 250) * S, (dy0 + 88) * S], radius=12 * S, fill=mix(paper, ink, 0.6))
+    ld.rounded_rectangle([(dx0 + 310) * S, (dy0 + 104) * S, (dx1 - 310) * S, (dy0 + 118) * S], radius=6 * S, fill=mix(paper, ink, 0.25))
+    # house picture on the deed
+    fx0, fy0, fx1, fy1 = dx0 + 70, dy0 + 150, dx0 + 400, dy0 + 430
+    vgrad(ld, [fx0 * S, fy0 * S, fx1 * S, fy1 * S], mix(p["b"], paper, 0.45), mix(p["a"], paper, 0.6))
+    ld.rectangle([fx0 * S, (fy1 - 46) * S, fx1 * S, fy1 * S], fill=mix(p["b"], (92, 140, 96), 0.6))
+    hx0, hx1, hy0, hy1 = fx0 + 78, fx0 + 252, fy0 + 120, fy1 - 30
+    ld.rectangle([hx0 * S, hy0 * S, hx1 * S, hy1 * S], fill=(250, 240, 222))
+    ld.polygon([((hx0 - 26) * S, hy0 * S), ((hx0 + hx1) / 2 * S, (fy0 + 38) * S), ((hx1 + 26) * S, hy0 * S)], fill=RED)
+    for wx in (hx0 + 18, hx1 - 58):
+        ld.rectangle([wx * S, (hy0 + 28) * S, (wx + 40) * S, (hy0 + 66) * S], fill=p["glass"])
+    ld.rectangle([(hx0 + 68) * S, (hy1 - 74) * S, (hx0 + 106) * S, hy1 * S], fill=shade(p["c"], 0.7) if sum(p["c"]) < 600 else ink)
+    # text rows and a plot sketch beside the picture
+    for k in range(7):
+        y = fy0 + 6 + k * 40
+        w = 230 - (k * 37) % 90
+        ld.rounded_rectangle([(fx1 + 34) * S, y * S, (fx1 + 34 + w) * S, (y + 15) * S], radius=7 * S, fill=mix(paper, ink, 0.5 if k in (0, 4) else 0.2))
+    for k in range(3):
+        y = fy1 + 40 + k * 32
+        ld.rounded_rectangle([fx0 * S, y * S, (dx1 - 90 - k * 110) * S, (y + 13) * S], radius=6 * S, fill=mix(paper, ink, 0.18))
+    lay = lay.rotate(4, resample=Image.BICUBIC, center=((dx0 + dx1) / 2 * S, (dy0 + dy1) / 2 * S))
+    soft_shadow(base, lay, (20, 28), 24, 120)
+
+    # chain links along a path (each second link seen edge-on)
+    def chain(points):
+        lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        n = len(points)
+        for i in range(n):
+            x, y, ang = points[i]
+            tile = Image.new("RGBA", (150 * S, 150 * S), (0, 0, 0, 0))
+            td = ImageDraw.Draw(tile)
+            c = 75
+            if i % 2 == 0:
+                td.rounded_rectangle([(c - 44) * S, (c - 25) * S, (c + 44) * S, (c + 25) * S], radius=25 * S, outline=steel_d, width=16 * S)
+                td.rounded_rectangle([(c - 42) * S, (c - 23) * S, (c + 42) * S, (c + 23) * S], radius=23 * S, outline=steel, width=10 * S)
+                td.line([((c - 22) * S, (c - 19) * S), ((c + 22) * S, (c - 19) * S)], fill=steel_l, width=4 * S)
+            else:
+                td.rounded_rectangle([(c - 40) * S, (c - 9) * S, (c + 40) * S, (c + 9) * S], radius=9 * S, fill=steel_d)
+                td.rounded_rectangle([(c - 36) * S, (c - 6) * S, (c + 36) * S, (c + 2) * S], radius=4 * S, fill=steel_l)
+            tile = tile.rotate(-ang, resample=Image.BICUBIC)
+            lay.alpha_composite(tile, (int(x * S - tile.width / 2), int(y * S - tile.height / 2)))
+        soft_shadow(base, lay, (8, 14), 9, 130)
+
+    def path(fn, count):
+        pts = []
+        for i in range(count):
+            t = i / (count - 1)
+            x, y = fn(t)
+            x2, y2 = fn(min(1, t + 0.01))
+            x1, y1 = fn(max(0, t - 0.01))
+            pts.append((x, y, math.degrees(math.atan2(y2 - y1, x2 - x1))))
+        return pts
+
+    # upper chain runs over the deed to the lock; lower chain has dropped to the desk
+    chain(path(lambda t: (150 + 960 * t, 640 - 250 * t + 70 * math.sin(math.pi * t)), 17))
+    chain(path(lambda t: (190 + 800 * t, 800 + 26 * math.sin(2.2 * math.pi * t)), 14))
+
+    # the open padlock
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    kd = ImageDraw.Draw(lay)
+    lx, ly = 1165, 420
+    # shackle: right leg still in the body, left leg swung up and free
+    sh = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sh)
+    sd.arc([(lx - 88) * S, (ly - 235) * S, (lx + 88) * S, (ly - 59) * S], 180, 360, fill=steel_d, width=36 * S)
+    sd.arc([(lx - 83) * S, (ly - 230) * S, (lx + 83) * S, (ly - 64) * S], 180, 360, fill=steel_l, width=14 * S)
+    for x0, y1 in ((lx - 88, ly - 70), (lx + 52, ly + 30)):
+        sd.rectangle([x0 * S, (ly - 150) * S, (x0 + 36) * S, y1 * S], fill=steel_d)
+        sd.rectangle([(x0 + 5) * S, (ly - 150) * S, (x0 + 19) * S, y1 * S], fill=steel_l)
+    sh = sh.rotate(-16, resample=Image.BICUBIC, center=((lx + 70) * S, ly * S))
+    lay.alpha_composite(sh)
+    rrect(kd, [(lx - 130) * S, (ly - 8) * S, (lx + 130) * S, (ly + 214) * S], 30 * S, fill=shade(RED, 0.72))
+    rrect(kd, [(lx - 130) * S, (ly - 8) * S, (lx + 130) * S, (ly + 196) * S], 30 * S, fill=RED)
+    rrect(kd, [(lx - 108) * S, (ly + 12) * S, (lx - 84) * S, (ly + 170) * S], 12 * S, fill=mix(RED, (255, 255, 255), 0.35))
+    kd.ellipse([(lx - 28) * S, (ly + 56) * S, (lx + 28) * S, (ly + 112) * S], fill=ink)
+    kd.polygon([((lx - 12) * S, (ly + 100) * S), ((lx + 12) * S, (ly + 100) * S), ((lx + 20) * S, (ly + 156) * S), ((lx - 20) * S, (ly + 156) * S)], fill=ink)
+    soft_shadow(base, lay, (16, 22), 18, 130)
+
+    # coin stacks and a small key
+    lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    cd = ImageDraw.Draw(lay)
+    for x0, n in ((1090, 3), (1210, 6), (1330, 4)):
+        for k in range(n):
+            y = 800 - k * 24
+            cd.ellipse([x0 * S, (y - 2) * S, (x0 + 108) * S, (y + 32) * S], fill=gold_d)
+            cd.ellipse([x0 * S, (y - 12) * S, (x0 + 108) * S, (y + 22) * S], fill=gold)
+        top = 800 - (n - 1) * 24
+        cd.ellipse([(x0 + 18) * S, (top - 6) * S, (x0 + 90) * S, (top + 16) * S], outline=gold_d, width=4 * S)
+    soft_shadow(base, lay, (10, 12), 10, 100)
+    lay = Image.new("RGBA", (300 * S, 130 * S), (0, 0, 0, 0))
+    kd = ImageDraw.Draw(lay)
+    key = p["a"] if not dark_bg else (244, 214, 140)
+    if not dark_bg:
+        key = shade(gold_d, 0.9)
+    kd.ellipse([10 * S, 24 * S, 92 * S, 106 * S], fill=key)
+    kd.ellipse([36 * S, 50 * S, 66 * S, 80 * S], fill=(0, 0, 0, 0))
+    kd.rectangle([86 * S, 56 * S, 270 * S, 74 * S], fill=key)
+    for x, h in ((206, 26), (236, 34)):
+        kd.rectangle([x * S, 74 * S, (x + 16) * S, (74 + h) * S], fill=key)
+    lay = lay.rotate(24, resample=Image.BICUBIC, expand=True)
+    full = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    full.paste(lay, (1290 * S, 170 * S), lay)
+    soft_shadow(base, full, (10, 14), 10, 100)
+    return finish(base.convert("RGB"), W, H)
+
+
 STYLES = {
+    "unlock": style_unlock,
     "forest_coast": style_forest_coast,
     "mountain_city": style_mountain_city,
     "seismic": style_seismic,

@@ -1384,3 +1384,18 @@
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
   - Next runs: Phase 1 left: January 2027 figures (≤ 3 days after the RG), PageSpeed check (Site or Owner); GBP post for the week
     of 28 Dec; Russian description backlog; watches end ~8 Jan 2027.
+- 2026-12-23 (morning run, segment sell, roadmap phase 2 page): phrase "sell mortgaged property in Turkey" / SERP = one buyer-side guide
+  (RestProperty 22 Jul 2026), a glossary page (2base), general selling guides (Wise Dec 2025, tekce), foreclosure notes, bank and mortgage
+  pages / winnable yes / new URL `/blog/sell-mortgaged-property-in-turkey/`. Information gain (9.1): none of them gives the official
+  same-day e-release rule (TKGM 9 Aug 2017), the bank-fee limits in the version of 18 Dec 2026 (RG 33464), the 1%/2% cap with a lira
+  example, Civil Code Art. 888, the difference between haciz, kamu haczi and ihtiyati tedbir, or what TKGM's citizenship guide says about
+  mortgaged property. RestProperty writes that every haciz blocks registration: our page corrects that with sources.
+  - News check: no new decision on foreigners, residence or citizenship found; Secure Payment System still optional (Hukukçular Evi,
+    updated 16 Dec 2026). New on 18 Dec: CBRT Communiqué 2026/15 (consumer fee rules), used in the article.
+  - Not used: a tapu release duty of ₺504.80 quoted by one law office (KPMG's 2026 table shows that amount as an enforcement-office fee);
+    HesapKurdu's claim that the Secure Payment System pays the seller's loan first (not in the ministry's announcement).
+  - Not opened today: the Civil Code and Enforcement Law on mevzuat.gov.tr (robots), so Arts. 883, 884, 888 and İİK 106, 110, 153 are cited from law-office
+    pages that carry the text; the ministry's Secure Payment guide PDF (announcement text used instead).
+  - 10 titles written, self-score 93/100, 0 P0. Links to it: sell pillar (wording corrected: a mortgage does not forbid a sale; `updated`
+    2026-12-23), POA, Esenyurt/Beylikdüzü, after-citizenship, Secure Payment (EN/AR/RU, links only) and the valuation hub. New cover style
+    `unlock`. Two new ledger rows in seo/facts.md. Mock outside the repo: ok, errors [], 90 pages, 1 H1 each, no missing targets.

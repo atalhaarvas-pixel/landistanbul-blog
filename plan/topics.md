@@ -30,7 +30,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
 - **Selling** — money pages: `/tax-calculator/`, `/free-property-valuation/`. Published: Secure Payment System, Esenyurt/Beylikdüzü, non-resident tax (15-day return), pillar *sell property in Turkey as a foreigner* (2026-12-03).
   Published: inherited property (2026-12-07), selling after Turkish citizenship (2026-12-11, linked from the sell pillar and the citizenship pillar).
   Power of attorney from abroad (2026-12-16, merged buy/sell topic; linked from the sell pillar, inherited and after-citizenship guides).
-  Next: sell mortgaged property. *Documents to sell* gets NO separate URL: the SERP (9 Dec 2026) ranks the same general
+  Mortgaged property and liens (2026-12-23; linked from the sell pillar, POA, Esenyurt/Beylikdüzü, after-citizenship, Secure Payment guides and the valuation hub).
+  Next: selling from Germany. *Documents to sell* gets NO separate URL: the SERP (9 Dec 2026) ranks the same general
   selling guides (Wise, TKGM procedures guide, Mondaq) for it, so it is one intent with the sell pillar — improve the pillar's documents
   section instead. Country pieces (*sell from Iraq / Germany*) must stay country-specific (that country's POA/apostille route, home-country
   tax, transfer) and link the pillar and the non-resident tax guide for the Turkish tax rules instead of repeating them.
@@ -98,7 +99,7 @@ choice for buyers who want the big city: two good options, each with its own str
 
 Score = lead impact ×0.4 + fit ×0.3 + search potential ×0.2 + effort ×0.1 (each 1–10). SERP notes in the last column.
 Owner's roadmap (seo/roadmap.md, 20 Dec 2026) confirms this order for the morning run's new pages: the mortgaged-property guide
-(phase 2, by 20 Feb 2027), then living in Beylikdüzü and selling from Germany (phase 3, by 20 Mar 2027).
+(phase 2; published 23 Dec 2026), then living in Beylikdüzü and selling from Germany (phase 3, by 20 Mar 2027).
 Rotation: the owner requests above take Fri 18 Dec (apartment) and Mon 21 Dec (land); after them use this table
 (citizenship or sell next).
 A real news item still beats this table, but not the owner requests (TÜİK November 2026 house sales are due on
@@ -107,7 +108,6 @@ Istanbul figures into the existing pages, see seo/log.md).
 
 | Segment | Topic (primary phrase) | Lead | Fit | Search | Effort | Score | SERP note (16 Dec 2026) |
 |---|---|---|---|---|---|---|---|
-| sell | Selling a property with a mortgage or lien in Turkey (*sell mortgaged property Turkey*) | 9 | 8 | 6 | 7 | **7.9** | No dedicated guide in the top 10: Wise general selling guide, law-firm mortgage-enforcement notes (Gürülkan, Mondaq), Chambers PDFs, mortgage-for-foreigners pages, TKGM procedures guide. Gap: payoff letter, lien release (ipotek fekki) and sale on the same day, Secure Payment rule for the financed part |
 | apartment | Beylikdüzü area guide for foreign buyers (*living in Beylikdüzü*; NOT *buy apartment in Beylikdüzü*) | 8 | 9 | 5 | 6 | **7.5** | "buy apartment in Beylikdüzü as a foreigner" = listings only (rightmove, zoopla, realting, homesoverseas, propertyturkey listings): skip that phrase. "living in Beylikdüzü" = area guides (propertyturkey blog, istanbulhomes, istanbulproperty, skylineholding 2025, emlakplatform). Our office is in Beylikdüzü: local, sourced facts (metrobus, closed-address status, building age, İBB risk data), no invented prices; link the Esenyurt/Beylikdüzü selling guide |
 | sell | Selling property in Turkey from Germany (*sell property in Turkey from Germany*) | 8 | 8 | 6 | 6 | **7.4** | No Germany-specific guide in the top 10 (Wise, advocateabroad, propertyturkey taxes, German-property pages). Needs German-side facts from primary texts (§ 23 EStG, the 2011 Germany–Turkey tax treaty) plus consulates in Germany for the POA; link the POA guide, non-resident tax guide and `/buy-property-in-turkey/germany/` |
 | land | Silivri and Çatalca land on Istanbul's western edge | 8 | 9 | 3 | 6 | **7.1** | "buy land in Silivri Istanbul" = listings only (propertyturkey, tolerance-homes); "can foreigners buy land in Silivri Çatalca" = generic land guides. Write only for a guide-type phrase (zoning/protected basins/what to check) and link the land pillar, emsal and build-a-house guides |
@@ -158,7 +158,7 @@ Istanbul figures into the existing pages, see seo/log.md).
 - [ ] citizenship — Turkey's 20-year foreign income tax exemption for new residents — *Turkey 20 year tax exemption*
 - [x] sell — Power of attorney for property in Turkey: selling (and buying) from abroad — TKGM 2015/5 three accepted forms (consulate; foreign notary + apostille; foreign notary + Turkish consulate confirmation), photo sealed/embossed (TKGM 2016 letter, 2010/7), identity documents, notarised Turkish translation, consulate steps and fees (New York 2025, Chicago QR copy, London), 2010/7 wording (sale power includes receiving the price unless excluded; no expiry by age), Secure Payment seller steps, 15-day non-resident return, revocation under TKGM 2025/6 (Türkiye Azil Sistemi, Web Tapu) — *power of attorney Turkey property* (2026-12-16) (merged 2026-12-09 from "buy remotely" + "sell from abroad": SERP shows consulate POA templates and POA guides (propertyturkey, antalyahomes, realestateallturkey) as one intent; link the sell and apartment pillars)
 - [x] land — Emsal and zoning in Turkey: reading an imar durumu, emsal/TAKS worked examples, 30% exclusion cap, Art. 18 DOP 45%, e-Devlet/İBB E-Plan checks, Jan + Jul 2026 regulation changes, price per buildable m² — *emsal zoning Turkey* (2026-12-06)
-- [ ] sell — Selling a property with a mortgage or lien in Turkey — *sell mortgaged property Turkey*
+- [x] sell — Selling a property with a mortgage or lien in Turkey: three routes (Civil Code Art. 888), payoff letter, e-terkin same-day rule (TKGM 9 Aug 2017), CBRT fee communiqué 2020/7 as updated 18 Dec 2026 (RG 33464), early repayment 1%/2%, haciz vs kamu haczi (Law 6183 Art. 73) vs ihtiyati tedbir, citizenship buyers (TKGM guide 9 Dec 2024), developer and old private mortgages (Arts. 883–884, İİK 153) — *sell mortgaged property in Turkey* (2026-12-23)
 - [ ] citizenship — Bank deposit vs property: comparing Turkish citizenship routes — *Turkish citizenship bank deposit*
 - [ ] apartment — Sea-view apartments in Istanbul: Bosphorus vs Marmara vs Golden Horn — *sea view apartment Istanbul*
 - [ ] sell — ~~Documents you need to sell property in Turkey~~ — do not publish: same intent as the sell pillar (SERP 9 Dec 2026); the afternoon run improves the pillar's documents section instead

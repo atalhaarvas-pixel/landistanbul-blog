@@ -77,7 +77,8 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
 - [ ] **Site** — Eligibility tool and country guides to 800+ words each with country-specific facts (consulate POA, tax treaty,
   money transfer, dual nationality). Country pages that cannot be made genuinely different: merge or remove only with the
   owner's approval.
-- [ ] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9).
+- [x] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9). Done 23 Dec 2026:
+  `/blog/sell-mortgaged-property-in-turkey/` (EN/AR/RU).
 
 ## Phase 3: 61–90 days (to 20 Mar 2027)
 - [ ] **Owner** — Pitch the data pages and calculators to journalists and communities (Daily Sabah, Hürriyet Daily News,
