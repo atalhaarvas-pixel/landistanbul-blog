@@ -74,3 +74,16 @@ Our guide shows the three ways to sell, the payoff letter to ask for and which l
 Arabic and Russian.
 Questions about your property? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 4 Jan 2027 — the papers a foreign buyer needs
+**Photo:** https://landistanbul.com/blog-images/auto/buy-apartment-in-istanbul-as-a-foreigner-steps-en.jpg
+**Button:** Learn more → https://landistanbul.com/blog/buy-apartment-in-istanbul-as-a-foreigner/
+
+Buying a home in Istanbul as a foreigner? You need fewer papers than most people expect.
+The Turkish Presidency's Investment and Finance Office lists them (page updated 11 August 2026): a passport or identity
+document from your country, two photos, the property papers with earthquake insurance (DASK), and a certified interpreter
+at the signing if you do not speak Turkish. You also need a Turkish tax number. A residence permit is not required to buy.
+Cannot travel? A power of attorney made at a Turkish consulate, or before a notary with an apostille, lets someone sign for you.
+Our guide lists the documents, the eight steps and which nationalities can buy, in English, Arabic and Russian.
+Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

@@ -78,6 +78,10 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   requirements table; AR property-tax calculator title with "الضرائب العقارية في تركيا 2026"; AR citizenship page uses
   "جواز السفر التركي" in the title or first paragraph. RU: "купить участок в стамбуле" in the RU land guide title, "закрытые
   районы для внж" in the RU closed-areas title (after 8 Jan). Measure: Arabic impressions 400+ per 28 days.
+  Partly done 24 Dec 2026: AR apartment pillar (title, H1, excerpt, conditions section, nationalities and documents), AR property-tax
+  calculator (title, H1, description), AR citizenship lead ("جواز السفر التركي"), RU land guide (title, H1, description, first sentence).
+  Left: RU closed-areas title after 8 Jan. Start values (20 Dec export): AR pillar 7 impr pos 22.9 (9 Dec), AR calculator 12 / 7.9,
+  AR citizenship 26 / 24.1.
 - [ ] **Site** — Eligibility tool and country guides to 800+ words each with country-specific facts (consulate POA, tax treaty,
   money transfer, dual nationality). Country pages that cannot be made genuinely different: merge or remove only with the
   owner's approval.

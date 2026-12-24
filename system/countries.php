@@ -21,6 +21,7 @@ function lc_t($lang) {
         'hub_lead' => 'The rules that matter most depend on your passport: whether you need a visa, whether your country lets you keep a second nationality, and how you can send money. Pick your country for a guide written for you.',
         'hub_other_h' => 'Your country is not listed?',
         'hub_other_p' => 'We work with buyers from many countries. Send us your nationality and plans, and we will check the rules for you.',
+        'hub_nat' => ['/blog/buy-apartment-in-istanbul-as-a-foreigner/#nationalities', 'Which nationalities can and cannot buy property in Turkey', 'Citizens of most countries can buy in their own name; a few, Syria above all, cannot. See the list and its sources:'],
         'title' => 'Buying Property in Turkey From %s: 2026 Guide',
         'desc' => 'Visa, property rights, dual citizenship, residence, citizenship and money transfers for %s buyers of property in Turkey, updated %s.',
         'tag' => 'Guide for buyers from %s',
@@ -78,6 +79,7 @@ function lc_t($lang) {
         'hub_lead' => 'القواعد الأهم تعتمد على جواز سفرك: هل تحتاج إلى تأشيرة، وهل يسمح بلدك بجنسية ثانية، وكيف تحوّل الأموال. اختر بلدك لتقرأ دليلاً كُتب لك.',
         'hub_other_h' => 'بلدك غير موجود في القائمة؟',
         'hub_other_p' => 'نعمل مع مشترين من دول كثيرة. أرسل لنا جنسيتك وخططك وسنتحقق من القواعد لك.',
+        'hub_nat' => ['/blog/ar/buy-apartment-in-istanbul-as-a-foreigner/#nationalities', 'الجنسيات المسموح لها والممنوعة من التملك في تركيا', 'يحق لمواطني معظم الدول الشراء بأسمائهم، باستثناء جنسيات قليلة أبرزها السورية. اطّلع على القائمة ومصادرها:'],
         'title' => 'شراء عقار في تركيا من %s: دليل 2026',
         'desc' => 'التأشيرة وحق التملك والجنسية المزدوجة وخيارات الإقامة والجنسية وتحويل الأموال للمشترين من %s، محدَّث %s.',
         'tag' => 'دليل للمشترين من %s',
@@ -628,7 +630,7 @@ function build_country_hub_html($lang) {
         $o .= '<p>' . $h(lc_field($c, $lang, 'dual')) . '</p><em>' . $h($t['read']) . '</em></a>';
     }
     $o .= '</div></div></section>';
-    $o .= '<section class="lv-band lv-alt"><div class="lv-wrap lc-other"><div><h2>' . $h($t['hub_other_h']) . '</h2><p class="lv-p">' . $h($t['hub_other_p']) . '</p></div>';
+    $o .= '<section class="lv-band lv-alt"><div class="lv-wrap lc-other"><div><h2>' . $h($t['hub_other_h']) . '</h2><p class="lv-p">' . $h($t['hub_other_p']) . '</p><p class="lv-p">' . $h($t['hub_nat'][2]) . ' <a href="' . $h($t['hub_nat'][0]) . '">' . $h($t['hub_nat'][1]) . '</a></p></div>';
     $o .= '<div class="lv-card" id="get-offer">' . lc_form_html($lang, null, $url) . '</div></div></section>';
     $o .= '</main>' . page_footer();
     return $o;

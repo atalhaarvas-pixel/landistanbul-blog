@@ -5,6 +5,7 @@ body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-s
 .nav-links a.nav-btn, .nav-links a.nav-btn:hover { color: #fff; }
 
 /* ─── Article body typography ─── */
+.blog-body h2[id] { scroll-margin-top: 96px; } /* anchors stop below the fixed menu */
 .blog-body h2 {
   font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 900; text-transform: uppercase;
   letter-spacing: -0.01em; line-height: 1.1; margin: 44px 0 16px; color: #171717;
