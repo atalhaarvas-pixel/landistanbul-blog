@@ -1448,3 +1448,41 @@
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
   - Next runs: last Phase 1 site task = January 2027 figures (≤ 3 days after the RG); then Phase 2 (eligibility tool and country guides to
     800+ words, data page of thresholds); watches end ~8 Jan 2027; homepage could use the same self-hosted fonts.
+- 2026-12-24 (afternoon run, Thursday, commit 23ba969, deployed, status ok, errors [], 90 pages from 30 files, IndexNow 20 URLs
+  (HTTP 200)): roadmap Phase 2 task (Arabic and Russian local wording) + job 1 (apartment guide refreshed) + job 2 (links) + GBP
+  draft (week of 4 Jan) + January-figures news check.
+  - SERP "شروط شراء عقار في تركيا للأجانب 2026" = guides by agencies (Ramzy, Akarat Istanbul, Dalil Arab TR, Emlak Platform, Lale Group
+    on "الجنسيات الممنوعة") / winnable: yes / target: AR apartment guide, no new URL. Gap (9.4): the results above us answer "who may
+    not buy" and "which papers"; our guide only said "most countries". Three of them still call the valuation report compulsory for every
+    foreign buyer (wrong since 9 Dec 2024). None links the official document list or says the sources disagree on Turks of Syrian origin.
+  - Apartment guide (EN/AR/RU, `updated` 2026-12-24): new sections "Which nationalities can buy property in Turkey?" (table by passport,
+    each row with its basis) and "What documents does a foreigner need...", one new FAQ, 7 new sources. AR also: title, H1, description,
+    excerpt and a section "شروط شراء عقار في تركيا للأجانب في 2026" above the rules table.
+  - Sources opened: TKGM procedures guide in English (December 2020: 184 countries p. 12, Art. 35 p. 20, documents p. 24); invest.gov.tr
+    (updated 11 Aug 2026: document list, no residence permit needed); Sayıştay Dergisi 95 (2014: reciprocity abolished 2012); Lexpera Blog
+    21 Mar 2023 and Çitil 2021 (Syria: decree 6/7104, Law 1062); AEK 22 Dec 2026, Bayraktar 14 Dec 2026, Emir Law 22 Feb 2026; Ayaturk
+    30 Sep 2026. No 2025–2026 decision changing the rule for Syrians found. Only law firms name Armenia, Cyprus, Cuba and North Korea:
+    the page says so.
+  - Corrected before publishing: a first reading said Palestinian passports need a residence certificate; the full sentence covers only
+    refugee and travel documents issued by other countries. Ask for the complete sentence, not a cut quote.
+  - Not used: Emir Law's "foreigners cannot buy agricultural land" (contradicts TKGM); Konya guide (old USD 1 million threshold);
+    Emlak Platform's tax-clearance and 3-month report claims. Not opened: yourkeyturkiye.gov.tr FAQ, Arıkan Salim (site refused).
+  - Wording only, no `updated` bump: AR property-tax calculator title, H1, description ("الضرائب العقارية في تركيا 2026"); AR citizenship
+    lead ("جواز السفر التركي"); RU land guide title, H1, description, lead ("купить участок в Стамбуле").
+  - Links to #nationalities from the land, Bursa and inheritance guides (EN/AR/RU) and the country hub (EN/AR). Anchored H2s now stop
+    below the fixed menu (scroll-margin in blog-extra.css).
+  - Start values (20 Dec export, 9 Dec for the AR guide): AR apartment guide 7 impr pos 22.9; AR property-tax calculator 12 / 7.9; AR
+    citizenship 26 / 24.1. Leave these pages alone until ~21 Jan except January figures.
+  - January figures: still not published. Kamudanhaber and Haber3 (21 Dec 2026) and Demokrat Gündem (22 Dec) say the presidential decision
+    (about 21% instead of 27.83% for MTV and fees) is expected by 31 Dec; nothing in the Resmî Gazete by then. No official 2027
+    brackets, capital gains exemption or valuable-housing threshold yet.
+  - Roadmap item "eligibility tool and country guides to 800+ words": measured on the mock, all are 869–1,233 words (eligibility
+    1,091–1,147) except Saudi AR (728, on watch) and the two hub pages. What is still missing is country-specific content: tax treaty,
+    tax at home, consulate POA. Start with Germany and the UK.
+  - Mock outside the repo (/home/claude/mock0 = before, /home/claude/mock = after): ok, errors [], 1 H1 on every page, new anchors resolve;
+    missing targets only for live-only files. 20 page files changed, all intended (cards and related lists included).
+  - `hosting_files_website-content` answered "File does not exist" for both _private files today; `hosting_files_read` with the same path
+    works. Use it first.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Germany and UK country guides (tax treaty, tax at home,
+    POA); watches end ~8 Jan 2027 (then RU closed-areas title, RU title deed fee description).
