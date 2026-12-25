@@ -63,19 +63,26 @@
       tiles[i].querySelector('.lb-go').textContent = c[3];
       tiles[i].addEventListener('click', function () { track('select_promotion', { promotion_name: tiles[i].dataset.p }); });
     });
-    var anchor = document.getElementById('about') || document.getElementById('services');
+    // The band stays above both the blog cards and About, whichever comes first in the page.
+    var anchor = document.getElementById('about') || document.getElementById('services'), blogsEl = document.getElementById('blogs');
+    if (blogsEl && anchor && (blogsEl.compareDocumentPosition(anchor) & 4)) anchor = blogsEl;
     var home = document.getElementById('home');
     if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(band, anchor);
     else if (home && home.parentNode) home.parentNode.insertBefore(band, home.nextSibling);
-    // International buyers strip under the band
-    var intl = document.createElement('section');
-    intl.className = 'lb-intl';
-    var cs = [['pakistan', 'PK', 'Pakistan'], ['saudi-arabia', 'SA', 'Saudi Arabia'], ['uae', 'AE', 'UAE'], ['qatar', 'QA', 'Qatar'], ['kuwait', 'KW', 'Kuwait'], ['iraq', 'IQ', 'Iraq'], ['germany', 'DE', 'Germany'], ['united-kingdom', 'GB', 'United Kingdom']];
-    intl.innerHTML = '<div class="lb-intl-in"><div class="lb-intl-h"><span>International buyers</span><b>Buying from abroad? Read the guide for your country</b></div><div class="lb-intl-list">' +
-      cs.map(function (c) { return '<a href="/buy-property-in-turkey/' + c[0] + '/" data-c="' + c[0] + '"><i>' + c[1] + '</i>' + c[2] + '</a>'; }).join('') +
-      '<a class="lb-intl-all" href="/buy-property-in-turkey/">All countries →</a></div></div>';
-    intl.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { track('select_promotion', { promotion_name: 'home_country_' + (a.dataset.c || 'all') }); }); });
-    band.parentNode && band.parentNode.insertBefore(intl, band.nextSibling);
+    // Country links of the "International buyers" strip (static HTML from system/home-countries.html)
+    document.querySelectorAll('.lb-intl a').forEach(function (a) { a.addEventListener('click', function () { track('select_promotion', { promotion_name: 'home_country_' + (a.dataset.c || 'all') }); }); });
+    // The floating "Free valuation" button steps aside where the page already shows that offer or the contact form, and on
+    // short screens (small phones, landscape) while the hero is up: it covered their text and buttons (owner, 25 Dec 2026).
+    if ('IntersectionObserver' in window) {
+      var seen = {}, near = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { seen[e.target.className + '#' + e.target.id] = [e.isIntersecting, e.target.id === 'home']; });
+        var quiet = false, hero = false;
+        Object.keys(seen).forEach(function (k) { if (seen[k][0]) { if (seen[k][1]) hero = true; else quiet = true; } });
+        document.body.classList.toggle('lb-quiet', quiet);
+        document.body.classList.toggle('lb-hero', hero);
+      }, { rootMargin: '0px 0px -40px 0px' });
+      [band, home, document.querySelector('.lp-cta'), document.getElementById('contact')].forEach(function (el) { if (el) near.observe(el); });
+    }
   }
 
   // 4. Slide-in card (desktop, homepage and blog), once a week at most

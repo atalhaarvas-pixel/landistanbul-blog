@@ -349,6 +349,16 @@ try {
         $proc = @file_get_contents($repo . '/system/home-process.html');
         $html = preg_replace('~<!--LI-REVIEWS-->.*?<!--/LI-REVIEWS-->\s*~s', '', $html);
         $html = preg_replace('~<!--LI-PROCESS-->.*?<!--/LI-PROCESS-->\s*~s', '', $html);
+        // Owner, 25 Dec 2026: "International buyers" and "Blogs" swap places. The blog cards now come right under the tools band
+        // (before About); the country strip takes the old blog slot (after About). The strip used to be built by site-boost.js;
+        // it is plain HTML now, so its nine country links are in the page source for every crawler.
+        $intl = @file_get_contents($repo . '/system/home-countries.html');
+        $html = preg_replace('~<!--LI-INTL-->.*?<!--/LI-INTL-->\s*~s', '', $html);
+        if (preg_match('~(?:<!-- BLOGS -->\s*)?<section id="blogs">.*?</section>\s*~s', $html, $bm, PREG_OFFSET_CAPTURE)
+            && preg_match('~(?:<!-- ABOUT -->\s*)?<section id="about">~', $html, $am, PREG_OFFSET_CAPTURE) && $bm[0][1] > $am[0][1]) {
+            $html = substr_replace($html, '', $bm[0][1], strlen($bm[0][0]));
+            $html = substr_replace($html, trim($bm[0][0]) . "\n\n  ", $am[0][1], 0);
+        }
         $svc = '';
         if (preg_match('~(?:<!-- SERVICES -->\s*)?<section id="services">.*?</section>\s*~s', $html, $m)) {
             $svc = trim($m[0]);
@@ -358,7 +368,7 @@ try {
         if ($rev && strpos($html, '<!--LI-SVC-SLOT-->') !== false) {
             $html = str_replace('<!--LI-SVC-SLOT-->', "<!--LI-SVC-SLOT-->\n  " . trim($rev), $html);
         }
-        $before = trim(($svc ? $svc . "\n\n  " : '') . ($proc ? trim($proc) : ''));
+        $before = trim(($intl ? trim($intl) . "\n\n  " : '') . ($svc ? $svc . "\n\n  " : '') . ($proc ? trim($proc) : ''));
         if ($before !== '') {
             $html = preg_replace_callback('~(?:<!-- [^>]*-->\s*)?<section id="contact">~', function ($m) use ($before) { return $before . "\n\n  " . $m[0]; }, $html, 1);
         }

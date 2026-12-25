@@ -196,6 +196,9 @@ Each afternoon SEO run picks the page with the best mix of high impressions and 
    - `www.` still 301-redirects;
    - images carry width/height;
    - the LCP image is not lazy-loaded;
+   - homepage on a phone: after any change to `system/site-boost.*`, `hero-3d.*` or the homepage patches in `install.php`, build the
+     mock with the LIVE `index.html` (hosting_files_read; the answer stops near line 1,490, read the rest with `offset`), not the stub,
+     and look at screenshots at 390, 820, 844×390 and 1,280 px. The stub homepage hid the crushed tools band of 20–25 Dec 2026;
    - every page except the homepage has a BreadcrumbList whose names equal its visible `li-crumbs` trail (build both from
      `li_crumbs_ld()` / `li_crumbs_html()` in any new template), and the homepage WebSite schema keeps its `alternateName`.
 
