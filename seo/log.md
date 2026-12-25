@@ -1486,3 +1486,20 @@
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
   - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Germany and UK country guides (tax treaty, tax at home,
     POA); watches end ~8 Jan 2027 (then RU closed-areas title, RU title deed fee description).
+- 2026-12-25 (morning run, Friday): new post `/blog/turkey-20-year-tax-exemption/` (EN/AR/RU, citizenship segment, cover skyline/dawn).
+  - NOT DEPLOYED in this run: the Hostinger connector refused the connection (sign-in expired). The status file and `leads.jsonl` could not
+    be read either. After the owner signs in again: deploy, check the status file, then add any new leads to the sheet.
+  - Rotation: last posts were sell (23), land (21), apartment (18); citizenship was last on 13 Dec. Top open citizenship topic by score was
+    Pakistani dual nationality (6.9); the 20-year exemption (6.7) went first because its certificate deadline is 31 December 2026 and it
+    matters to Arabic and Russian readers too.
+  - SERP "Turkey 20 year tax exemption" = tax-firm alerts and agency guides (Property Turkey, Real Estate All Turkey, Antalya Homes, tekce) /
+    winnable: yes for the home-buyer angle / no page of ours targets it (one bullet in the citizenship pillar). Information gain: one table of what
+    each step with a Turkish home (buy, let before, let after, sell) does to the exemption, by communiqué example, plus the conflict
+    between a property residence permit (home used as residence) and "no domicile in Turkey".
+  - Sources opened: Communiqué 333 (TÜRMOB archive, Lexpera), Income Tax Law (Lexpera), Nişancı, Rödl, Narcon, Grant Thornton, BDTurkey,
+    vergi.org, OZM, EY, Wolters Kluwer. Not opened: resmigazete.gov.tr and gib.gov.tr copies (the fetch tool could not read them).
+  - Not used: "183 days" (the law says more than six months), "100% exemption on global wealth" (Antalya Homes, wrong), GİB guide details known
+    only second-hand.
+  - Links added (no `updated` bump) from the $150k permit, renewal and non-resident tax guides (EN/AR/RU) and the citizenship pillar (EN, RU;
+    AR left alone until ~21 Jan).
+  - Self-review score 93/100, no P0. Mock installer: ok, 93 pages from 31 files, all new internal links resolve.
