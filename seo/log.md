@@ -1503,3 +1503,15 @@
   - Links added (no `updated` bump) from the $150k permit, renewal and non-resident tax guides (EN/AR/RU) and the citizenship pillar (EN, RU;
     AR left alone until ~21 Jan).
   - Self-review score 93/100, no P0. Mock installer: ok, 93 pages from 31 files, all new internal links resolve.
+- 2026-12-25 (owner request with a phone screenshot, commit eada1d5, deployed, status ok, errors [], 93 pages from 31 files, IndexNow 31
+  URLs (HTTP 200)): homepage on phones + Blogs and International buyers swapped.
+  - ERROR OF OURS: the tools band showed four crushed columns on phones and tablets from 20 to 25 Dec. The rule for the fourth tile
+    (`.lb-band-in.lb-4`) was more specific than the phone rule (`.lb-band-in`). Missed because the mock used a stub homepage; PLAYBOOK
+    section 6 now asks for the live homepage and screenshots at 390, 820, 844×390 and 1,280 px.
+  - Also fixed: 769–1,000 px (tablets, phones on their side) the menu ran over the logo and "Contact Us" left the screen, on every page:
+    the menu button now shows up to 1,000 px; the full-screen menu started under the top bar on short screens; FAQ "+" on its own line;
+    default-blue licence link; the floating "Free valuation" button hides over the band, the process CTA, the contact form, the open menu
+    and the hero on short screens; tighter service cards on phones.
+  - Homepage order now: hero, reviews, calculator teaser, licence strip, tools band, Blogs, About, International buyers, Services, How we
+    work + FAQ, Contact. The country strip is plain HTML (system/home-countries.html), no longer built by site-boost.js.
+  - Checked on a local copy of the live homepage and all 124 sitemap URLs at 390 and 820 px: no sideways scroll. Not checked on a real iPhone.
