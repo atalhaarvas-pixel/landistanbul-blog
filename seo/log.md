@@ -1515,3 +1515,26 @@
   - Homepage order now: hero, reviews, calculator teaser, licence strip, tools band, Blogs, About, International buyers, Services, How we
     work + FAQ, Contact. The country strip is plain HTML (system/home-countries.html), no longer built by site-boost.js.
   - Checked on a local copy of the live homepage and all 124 sitemap URLs at 390 and 820 px: no sideways scroll. Not checked on a real iPhone.
+- 2026-12-25 (afternoon run, Friday, commit c09592d, deployed, status ok, errors [], 93 pages from 31 files, IndexNow 8 URLs (HTTP 200)):
+  roadmap Phase 2 task (country guides, part 1: Germany and the UK) + job 2 (links) + GBP draft (week of 11 Jan) + January-figures news check.
+  - Germany guide: new sections on tax at home (treaty Article 22(2): exempt, counted for the rate), the Bundesbank report above €50,000 and the
+    power of attorney from Germany; 1 new FAQ, 2 rewritten, 10 new sources; 1,047 → about 2,000 words. UK guide: tax at home (credit under Article 23, CGT
+    still due after Turkey's five years), power of attorney with the FCDO apostille; 2 new FAQ, 9 new sources; 982 → about 1,800 words.
+    English only: these two pages have no other language. New renderer hook `lc_country_sections()` for the next countries.
+  - Information gain: one table per country showing what letting, selling before and selling after five years does in BOTH countries.
+  - Non-resident tax guide and POA guide (EN/AR/RU, `updated` 2026-12-25): UK/Germany tax examples; Berlin consulate's ID rule for land registry
+    powers (its sheet asks for a Turkish ID card and does not say what foreigners do: the page tells readers to ask first). Both link to the two
+    country guides, which until now were linked only from the hub, each other and the homepage strip.
+  - Sources opened: NWB (treaty Art. 22), Bundestag 17/8841 (Art. 6, memorandum), § 23 EStG, § 67 AWV, Bundesbank, Lohnsteuer kompakt, Haufe,
+    taxout, SI 1988/932, HS263 and SA106 notes 2026, GOV.UK (CGT rates, overseas property, reporting, legalisation), consulates in London and
+    Berlin, Tahancı. Not opened: the finance ministry's treaty PDF, gov.uk/tax-foreign-income, and gov.uk dual-citizenship and entry-requirements
+    (those two rows of the UK page were NOT re-checked today).
+  - Not used: taxout's "no court has decided" (it is about EU homes), the FCDO buying guide's military-permission step (page of 15 Feb 2024),
+    Tahancı's TKGM/foreign ministry conflict on foreign notary powers (second-hand).
+  - January figures: still not published in anything we opened. Milli Gazete (22 Dec 2026): the presidential decision (about 21%, title deed fees
+    among them) is expected by 31 Dec. The Resmî Gazete itself was not opened.
+  - Mock outside the repo (before and after): ok, errors [], 9 files changed, all intended, new anchors resolve, no sideways scroll at 390 and 1,280 px
+    (without the live blog-style.css).
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Monday 28 Dec technical check; Pakistan and Iraq country guides
+    (tax at home, POA, treaty); Russia–Turkey treaty line for the RU non-resident tax guide; watches end ~8 Jan 2027. Leave Germany/UK alone until ~22 Jan.
