@@ -314,6 +314,26 @@ body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-s
 .lc-fit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .lc-fit p { background: var(--first); border-top: 4px solid var(--third); padding: 20px; line-height: 1.6; color: #333; margin: 0; }
 .lc-fit p.lc-first { background: #171717; color: #fff; border-color: #171717; }
+.lc-sec h2 { scroll-margin-top: 96px; }
+.lc-sec h2:not(:first-child) { margin-top: 48px; }
+.lc-sec p, .lc-sec li { font-size: 1.05rem; line-height: 1.65; color: #333; max-width: 860px; }
+.lc-sec p { margin: 0 0 16px; }
+.lc-sec ul { margin: 0 0 18px; padding: 0; padding-inline-start: 1.3em; }
+.lc-sec li { margin-bottom: 12px; }
+.lc-sec a { color: var(--fourth); }
+.lc-sec .li-table-wrap { margin: 22px 0; }
+.lc-sec table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e6e1d6; }
+.lc-sec th, .lc-sec td { padding: 14px 16px; border-bottom: 1px solid #ece7dc; text-align: start; vertical-align: top; line-height: 1.5; }
+.lc-sec th { background: #171717; color: #fff; font-size: .85rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lc-sec td:first-child { font-weight: 700; color: #171717; width: 22%; }
+.lc-sec td:nth-child(2) { width: 34%; }
+@media (max-width: 760px) {
+  .lc-sec thead { display: none; }
+  .lc-sec table, .lc-sec tbody, .lc-sec tr, .lc-sec td { display: block; }
+  .lc-sec td, .lc-sec td:first-child, .lc-sec td:nth-child(2) { width: auto; }
+  .lc-sec td:first-child { background: #171717; color: #fff; }
+  .lc-sec td[data-l]::before { content: attr(data-l); display: block; font-size: .8rem; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; color: #171717; margin-bottom: 4px; }
+}
 .lc-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .lc-tool { display: block; background: #fff; border: 1.5px solid #171717; padding: 22px; text-decoration: none; color: #171717; transition: transform .15s, box-shadow .15s; }
 .lc-tool:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(0,0,0,.08); }

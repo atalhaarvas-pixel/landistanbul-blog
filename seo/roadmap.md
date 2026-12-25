@@ -85,6 +85,9 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
 - [ ] **Site** — Eligibility tool and country guides to 800+ words each with country-specific facts (consulate POA, tax treaty,
   money transfer, dual nationality). Country pages that cannot be made genuinely different: merge or remove only with the
   owner's approval.
+  Partly done 25 Dec 2026: Germany (tax treaty, Progressionsvorbehalt, Bundesbank report above €50,000, POA from Germany) and the UK
+  (treaty credit, Capital Gains Tax after Turkey's five years, POA with FCDO apostille); 1,047 → about 2,000 and 982 → about 1,800
+  words. Word counts of all pages already pass 800 (24 Dec) except Saudi AR (watch). Next: Pakistan and Iraq, then the Gulf pages.
 - [x] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9). Done 23 Dec 2026:
   `/blog/sell-mortgaged-property-in-turkey/` (EN/AR/RU).
 

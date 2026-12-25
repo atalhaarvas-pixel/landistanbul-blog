@@ -41,7 +41,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   the land pillar, build-a-house, agricultural land and Bursa guides). Next: Silivri–Çatalca, Gulf investors buying land.
   The Arnavutköy topic is narrowed to the airport corridor outside Yenişehir (SERP 10 Dec 2026 for *Arnavutköy land for sale* = listings
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
-- **Country guides** — Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
+- **Country guides** — (25 Dec 2026: the German and UK country pages now cover tax at home and the power of attorney route; the planned
+  *selling from Germany* article must go deeper on the sale itself and link there, not repeat them.) Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
 ## Owner requests (come before news, rotation and the scored picks; AUTOPILOT section 2)
 

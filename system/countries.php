@@ -398,11 +398,11 @@ function lc_countries() {
             'code' => 'DE', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'Germany', 'from' => 'Germany', 'buyers' => 'Germany',
-                'meta' => 'Buying property in Turkey from Germany in 2026: visa-free visits, property rights, dual citizenship since the 2024 reform, residence, citizenship, transfers.',
+                'meta' => 'Buying property in Turkey from Germany in 2026: dual citizenship, how Germany treats Turkish rent and sale gains, the Bundesbank report, power of attorney.',
                 'visa' => 'German citizens can visit Turkey without a visa for up to 90 days. Longer stays need a residence permit.',
                 'buy' => 'Yes. German citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Since 27 June 2024 Germans who acquire another nationality no longer lose German citizenship and no longer need permission to keep it, so Turkish citizenship by investment no longer forces a choice.',
-                'money' => 'SEPA and international transfers go bank to bank. Turkish banks ask for documents showing the source of the funds.',
+                'money' => 'Transfers go bank to bank, and Turkish banks ask for documents showing the source of the funds. If you live in Germany, report payments above €50,000 to the Bundesbank.',
                 'fit' => [
                     'Most German buyers look for a home they will use for part of the year, on the coast or in Istanbul, or for a rental apartment in a city with strong year-round demand.',
                     'Germany\'s 2024 nationality reform changed the picture: a German can now take Turkish citizenship through the $400,000 property route and keep the German passport.',
@@ -410,14 +410,25 @@ function lc_countries() {
                 ],
                 'faq' => [
                     ['Can Germans keep German citizenship if they become Turkish citizens?', 'Yes, for acquisitions on or after 27 June 2024, when Germany\'s new nationality law took effect.'],
-                    ['Do I need to be in Turkey to complete the purchase?', 'No. A notarised power of attorney lets a lawyer complete the tax number, bank account and title deed for you.'],
-                    ['Can I rent the apartment out when I am in Germany?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. Rental income is declared in Turkey, and your German tax adviser will tell you how it is treated in Germany.'],
+                    ['Do I need to be in Turkey to complete the purchase?', 'No. A power of attorney made at a Turkish consulate, or as a full notarial deed before a German notary with an apostille, lets a lawyer complete the tax number, bank account and title deed for you.'],
+                    ['Can I rent the apartment out when I am in Germany?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. The rent is declared in Turkey. Under Article 22(2) of the tax treaty Germany exempts it but counts it when it sets the tax rate on your other income.'],
+                    ['Do I pay German tax when I sell my property in Turkey?', 'The gain on a privately held home is exempt in Germany under Article 22(2)(a) of the Germany–Turkey tax treaty, because Turkey may tax it. If you sell within ten years of buying, the gain can still raise the rate on your other income. Turkey taxes the gain only if you sell within five years of the title deed date.'],
                 ],
                 'sources' => [
                     ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Germany: ordinary passports visa-free up to 90 days; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['German Federal Foreign Office: Germany\'s nationality law, significant changes (27 June 2024)', 'https://www.auswaertiges-amt.de/en/-/2664574'],
                     ['Federal Ministry of the Interior: New law on nationality takes effect', 'https://bmi.bund.de/SharedDocs/kurzmeldungen/EN/2024/06/mod-staatsangehoerigkeitsrecht.html'],
                     ['German Federal Foreign Office FAQ (27 June 2024): Germans acquiring a foreign nationality no longer have to give up German nationality; retention permit abolished', 'https://www.auswaertiges-amt.de/en/-/2664476'],
+                    ['Germany–Turkey tax treaty of 19 September 2011, Article 22: exemption with progression for income Turkey may tax (NWB; read 25 December 2026)', 'https://datenbank.nwb.de/Dokument/95096_22/'],
+                    ['Bundestag paper 17/8841: treaty text and explanatory memorandum (Articles 6 and 13, applied from 1 January 2011)', 'https://dserver.bundestag.de/btd/17/088/1708841.pdf'],
+                    ['§ 23 EStG: private sales of real estate within ten years, own-use exception', 'https://www.gesetze-im-internet.de/estg/__23.html'],
+                    ['Haufe: gains on foreign real estate and § 32b EStG', 'https://www.haufe.de/id/beitrag/internationales-steuerrecht-grundbesitz-und-grundstuecks-8-behandlung-von-veraeusserungsgewinnen-HI9217599.html'],
+                    ['Lohnsteuer kompakt: rent from outside the EU and EEA counts fully for the tax rate (Anlage AUS)', 'https://www.lohnsteuer-kompakt.de/fag/2024/2841/was_gilt_fuer_vermietungseinkuenfte_aus_dem_ausland'],
+                    ['taxout: German tax on property abroad, table with Turkey (10 September 2026)', 'https://taxout.ag/auslandsimmobilie-deutsche-steuer'],
+                    ['§ 67 AWV: reporting payments above €50,000', 'https://www.gesetze-im-internet.de/awv_2013/__67.html'],
+                    ['Deutsche Bundesbank: payment reports by private individuals (limit since 1 January 2025)', 'https://www.bundesbank.de/de/service/meldewesen/aussenwirtschaft/erlaeuterungen-zum-meldewesen/zahlungsmeldungen-von-privatpersonen-991092'],
+                    ['Turkish Consulate General in Berlin: notary services and powers of attorney (19 June 2025)', 'https://berlin-bk.mfa.gov.tr/Mission/ShowInfoNote/413739'],
+                    ['Tahancı law office: power of attorney from Germany, notary and apostille route (30 September 2026)', 'https://www.tahanci.av.tr/almanyadan-turkiyedeki-avukata-vekalet/'],
                 ],
             ],
         ],
@@ -425,7 +436,7 @@ function lc_countries() {
             'code' => 'GB', 'langs' => ['en'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UK', 'from' => 'the UK', 'buyers' => 'the UK', 'title_name' => 'the UK',
-                'meta' => 'Buying property in Turkey from the UK in 2026: 90 visa-free days, property rights, keeping your British passport with Turkish citizenship, residence, transfers.',
+                'meta' => 'Buying property in Turkey from the UK in 2026: 90 visa-free days, dual nationality, UK tax on Turkish rent and gains, power of attorney and FCDO apostille.',
                 'visa' => 'British citizens can visit Turkey without a visa for up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. British citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'The UK allows dual nationality, so British buyers can take Turkish citizenship through investment and keep their British passport.',
@@ -439,15 +450,104 @@ function lc_countries() {
                     ['How long can I stay in Turkey without a residence permit?', 'Up to 90 days in any 180-day period. Beyond that you need a short-term residence permit before your 90 days end.'],
                     ['Can I keep my British passport if I become a Turkish citizen?', 'Yes. The UK allows dual nationality.'],
                     ['Do I need a Turkish bank account to buy?', 'Yes. You need a Turkish tax number and bank account; both can be arranged with a power of attorney.'],
+                    ['Do I pay UK tax when I sell a property in Turkey?', 'Yes, if you are UK resident. The gain falls under Capital Gains Tax at 18% or 24% above the £3,000 allowance (2026 to 2027), and Turkish tax paid on the same gain is credited under Article 23 of the UK–Turkey tax treaty. After five years of ownership Turkey no longer taxes the gain, but the UK still does.'],
+                    ['Do I have to declare Turkish rent in the UK?', 'Yes. HMRC taxes UK residents on overseas rent even if the money stays in Turkey. Up to £1,000 of property income a year is exempt, and Turkish tax on the same rent can be credited.'],
                 ],
                 'sources' => [
                     ['GOV.UK: Turkey travel advice, entry requirements', 'https://gov.uk/foreign-travel-advice/turkey/entry-requirements'],
                     ['GOV.UK: Living in Turkey', 'https://gov.uk/living-in-turkey'],
                     ['GOV.UK: Dual citizenship ("Dual citizenship (also known as dual nationality) is allowed in the UK")', 'https://www.gov.uk/dual-citizenship'],
+                    ['UK–Turkey Double Taxation Agreement, SI 1988/932: Articles 6, 13 and 23 (read 25 December 2026)', 'https://www.legislation.gov.uk/uksi/1988/932/pdfs/uksi_19880932_en.pdf'],
+                    ['GOV.UK: Turkey tax treaties (in force since 26 October 1988)', 'https://www.gov.uk/government/publications/turkey-tax-treaties'],
+                    ['HMRC helpsheet HS263 (2026): relief for foreign tax paid', 'https://www.gov.uk/government/publications/calculating-foreign-tax-credit-relief-on-income-hs263-self-assessment-helpsheet/relief-for-foreign-tax-paid-2026-hs263'],
+                    ['HMRC SA106 notes 2026: income from land and property abroad, £1,000 allowance', 'https://assets.publishing.service.gov.uk/media/69bbd6144c478213a823ce14/SA106_Notes_2026.pdf'],
+                    ['GOV.UK: Capital Gains Tax rates and allowances (2026 to 2027)', 'https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances'],
+                    ['GOV.UK: selling overseas property', 'https://www.gov.uk/tax-sell-property/selling-overseas-property'],
+                    ['GOV.UK: reporting other capital gains (updated 14 December 2026)', 'https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-have-other-capital-gains-to-report'],
+                    ['GOV.UK: get your document legalised (updated 15 December 2026)', 'https://www.gov.uk/get-document-legalised'],
+                    ['Turkish Consulate General in London: notary services', 'https://londra-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/0f9e091f-e301-498f-b3fd-b5720b46691c.pdf'],
                 ],
             ],
         ],
     ];
+}
+
+/**
+ * Longer sections that only make sense for one country: tax at home, reporting rules, the power of attorney route.
+ * Checked on 25 December 2026. Never copy a section to another country with the name swapped: every rule needs its own source.
+ */
+function lc_country_sections($slug, $lang) {
+    $s = [];
+    $s['germany']['en'] = [
+        [
+            'id' => 'tax-in-germany',
+            'h' => 'How Germany taxes a home in Turkey',
+            'html' => <<<'HTML'
+<p>If you live in Germany, rent and sale gains from your private home in Turkey are taxed in Turkey and exempt in Germany, but Germany counts them when it sets the tax rate on your other income. Article 22(2) of the Germany–Turkey tax treaty of 19 September 2011, applied since 1 January 2011, says so: letter a exempts income that Turkey may tax, and letter d keeps Germany's right to use it for your rate, the <em>Progressionsvorbehalt</em> (<a href="https://datenbank.nwb.de/Dokument/95096_22/" target="_blank" rel="noopener">Article 22, treaty text at NWB</a>; <a href="https://dserver.bundestag.de/btd/17/088/1708841.pdf" target="_blank" rel="noopener">Bundestag paper 17/8841</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In Germany</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">The rent is declared in Turkey.</td><td data-l="In Germany">Exempt, but it can raise the rate on your other income. The exception for rent from EU and EEA countries does not cover Turkey. You enter it in <em>Anlage AUS</em> (<a href="https://www.lohnsteuer-kompakt.de/fag/2024/2841/was_gilt_fuer_vermietungseinkuenfte_aus_dem_ausland" target="_blank" rel="noopener">Lohnsteuer kompakt</a>; <a href="https://taxout.ag/auslandsimmobilie-deutsche-steuer" target="_blank" rel="noopener">taxout on Turkey, 10 September 2026</a>).</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Germany">Exempt. A sale within ten years of buying falls under <a href="https://www.gesetze-im-internet.de/estg/__23.html" target="_blank" rel="noopener">§ 23 EStG</a>, so the gain can raise your rate, unless you used the home only to live in it yourself.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Germany">Exempt. Until the ten years are over, the gain can still raise your rate.</td></tr>
+</tbody></table></div>
+<p>The table covers a home you own privately; property that belongs to a business in Turkey follows Article 22(2)(c). Keep the Turkish tax return and the payment receipt, because your <em>Steuerberater</em> will ask for both. Our guide to <a href="/blog/tax-on-selling-property-in-turkey-non-resident/">tax on selling property in Turkey as a non-resident</a> explains the 15-day return, and the <a href="/tax-calculator/">capital gains tax calculator</a> shows the Turkish side in lira.</p>
+HTML
+        ],
+        [
+            'id' => 'bundesbank-report',
+            'h' => 'Paying from Germany: report transfers above €50,000',
+            'html' => <<<'HTML'
+<p>Anyone resident in Germany who pays more than €50,000 to a seller in Turkey must report the payment to the Bundesbank. This is a reporting duty for statistics, not a tax. It applies whatever your nationality, and the exceptions in § 67 of the Foreign Trade and Payments Ordinance (AWV), such as payments for imported goods, do not include a property purchase (<a href="https://www.gesetze-im-internet.de/awv_2013/__67.html" target="_blank" rel="noopener">§ 67 AWV</a>).</p>
+<p>The €50,000 limit has applied since 1 January 2025. Private individuals can report a single payment by phone, and transfers between your own accounts are not reported (<a href="https://www.bundesbank.de/de/service/meldewesen/aussenwirtschaft/erlaeuterungen-zum-meldewesen/zahlungsmeldungen-von-privatpersonen-991092" target="_blank" rel="noopener">Bundesbank, payment reports by private individuals</a>). If you first move the money to your own account in Turkey and pay the seller from there, ask the Bundesbank how to report the second step. The price is only one part of the budget: our <a href="/turkey-property-tax-calculator/">property tax calculator</a> lists what a foreign buyer pays on top of it.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-germany',
+            'h' => 'Power of attorney from Germany: consulate or notary',
+            'html' => <<<'HTML'
+<p>You can buy or sell without travelling if someone you trust signs for you under a power of attorney. From Germany there are two routes, and the Turkish land registry refuses a document that is only a certified signature.</p>
+<ul>
+<li><strong>Turkish consulate:</strong> the deed is drawn up in Turkish, so it needs no apostille. The Berlin consulate works by appointment through konsolosluk.gov.tr and in person. For land registry matters it asks for two colour photos from the last six months, the title deed details, and your attorney's full name, Turkish ID number and date of birth. German citizens show a German ID card or passport with a Turkish translation by a sworn translator registered with the consulate, and bring such a translator if they do not speak Turkish (<a href="https://berlin-bk.mfa.gov.tr/Mission/ShowInfoNote/413739" target="_blank" rel="noopener">Turkish Consulate General in Berlin, 19 June 2025</a>).</li>
+<li><strong>Ask before you book:</strong> the same Berlin sheet says powers of attorney for land registry transactions are made only with a Turkish identity card. It does not say what this means for people who are not Turkish citizens, so get the consulate's answer in writing first.</li>
+<li><strong>German notary and apostille:</strong> ask for a full notarial deed (<em>Beurkundung</em>), not a certified signature (<em>Unterschriftsbeglaubigung</em>), with your photo sealed on the document. The president of the regional court (<em>Landgericht</em>) adds the apostille, and a Turkish notary certifies the translation (<a href="https://www.tahanci.av.tr/almanyadan-turkiyedeki-avukata-vekalet/" target="_blank" rel="noopener">Tahancı law office, 30 September 2026</a>).</li>
+</ul>
+<p>What the document must say, and how to keep control of the money, is in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>.</p>
+HTML
+        ],
+    ];
+    $s['united-kingdom']['en'] = [
+        [
+            'id' => 'tax-in-the-uk',
+            'h' => 'How the UK taxes a home in Turkey',
+            'html' => <<<'HTML'
+<p>If you are tax resident in the UK, you pay UK tax on the rent and the sale gain from a home in Turkey, and the Turkish tax you paid on the same income is deducted. Article 23 of the UK–Turkey tax treaty, in force since 26 October 1988, allows Turkish tax "as credit against any United Kingdom tax" on the same income or gain (<a href="https://www.legislation.gov.uk/uksi/1988/932/pdfs/uksi_19880932_en.pdf" target="_blank" rel="noopener">treaty text, SI 1988/932</a>). The credit is the lower of the Turkish tax and the UK tax on that income (<a href="https://www.gov.uk/government/publications/calculating-foreign-tax-credit-relief-on-income-hs263-self-assessment-helpsheet/relief-for-foreign-tax-paid-2026-hs263" target="_blank" rel="noopener">HMRC helpsheet HS263, 2026</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In the UK</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">The rent is declared in Turkey.</td><td data-l="In the UK">Taxable "even if you do not bring that income to the UK". Up to £1,000 of property income a year, UK and overseas together, is exempt (<a href="https://assets.publishing.service.gov.uk/media/69bbd6144c478213a823ce14/SA106_Notes_2026.pdf" target="_blank" rel="noopener">HMRC, SA106 notes 2026</a>).</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In the UK">Capital Gains Tax at 18% or 24% on gains above £3,000 (2026 to 2027), minus the credit for Turkish tax (<a href="https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances" target="_blank" rel="noopener">GOV.UK, rates and allowances</a>).</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In the UK">Capital Gains Tax is still due (<a href="https://www.gov.uk/tax-sell-property/selling-overseas-property" target="_blank" rel="noopener">GOV.UK, selling overseas property</a>). With no Turkish tax on the gain, there is nothing to credit.</td></tr>
+</tbody></table></div>
+<p>The last row is easy to miss: Turkey's five-year rule ends the Turkish tax, not the British one. Report the sale in a Self Assessment return if you claim the credit, because HMRC's faster "real time" service cannot be used for foreign tax credit relief on overseas property (<a href="https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-have-other-capital-gains-to-report" target="_blank" rel="noopener">GOV.UK, 14 December 2026</a>). If you moved to the UK in the last four years after at least ten tax years abroad, ask an adviser about the relief for new residents before you file.</p>
+<p>Keep the Turkish return and the payment receipt as proof of the tax paid. Our guide to <a href="/blog/tax-on-selling-property-in-turkey-non-resident/">tax on selling property in Turkey as a non-resident</a> explains the 15-day return, and the <a href="/tax-calculator/">capital gains tax calculator</a> shows the Turkish side in lira.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-uk',
+            'h' => 'Power of attorney from the UK: consulate or apostille',
+            'html' => <<<'HTML'
+<p>You can buy or sell without travelling if someone you trust signs for you under a power of attorney. From the UK there are two routes: the Turkish consulate, or a UK notary with an apostille from the Foreign, Commonwealth & Development Office (FCDO).</p>
+<ul>
+<li><strong>Turkish consulate:</strong> the deed is drawn up in Turkish, so it needs no apostille. The London consulate sees people by online appointment only. Foreign nationals come in person with their original passport and a sworn Turkish translator, and bring the title deed details. One of its sheets also asks for two recent photos, and it puts the average cost at £30–40 per A4 page (<a href="https://londra-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/0f9e091f-e301-498f-b3fd-b5720b46691c.pdf" target="_blank" rel="noopener">Turkish Consulate General in London, notary services</a>).</li>
+<li><strong>UK notary and apostille:</strong> a UK notary prepares a full notarial deed with your photo sealed on it, the FCDO adds the apostille, and a Turkish notary certifies the translation. The paper apostille costs £45 plus courier and usually takes up to 25 working days (<a href="https://www.gov.uk/get-document-legalised" target="_blank" rel="noopener">GOV.UK, 15 December 2026</a>).</li>
+<li><strong>Before you choose the e-Apostille:</strong> it is cheaper (£35) and faster (up to two working days), but it is issued on a PDF, while the Turkish land registry wants your photo sealed on the document. Ask the land registry office or your lawyer whether they will accept it.</li>
+</ul>
+<p>What the document must say, and how to keep control of the money, is in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>. The costs a foreign buyer pays on top of the price are listed under our <a href="/turkey-property-tax-calculator/">property tax calculator</a>.</p>
+HTML
+        ],
+    ];
+    return $s[$slug][$lang] ?? [];
 }
 
 /** Blog guides linked from a country page: the country's own guide first (if any), then the general guides. */
@@ -564,6 +664,14 @@ function build_country_page_html($slug, $lang) {
     $o .= '<div class="pt-rel lc-guides"><h3>' . $h($t['guides_h']) . '</h3><ul>';
     foreach (lc_guides($slug, $lang) as $g) $o .= '<li><a href="' . $h($g[0]) . '">' . $h($g[1]) . '</a></li>';
     $o .= '</ul></div></div></section>';
+
+    // Country-specific sections (tax at home, payments, power of attorney): own HTML from lc_country_sections(), not escaped.
+    $sections = lc_country_sections($slug, $lang);
+    if ($sections) {
+        $o .= '<section class="lv-band lv-alt lc-sec"><div class="lv-wrap">';
+        foreach ($sections as $sec) $o .= '<h2 id="' . $h($sec['id']) . '">' . $h($sec['h']) . '</h2>' . $sec['html'];
+        $o .= '</div></section>';
+    }
 
     $o .= '<section class="lv-band lv-dark"><div class="lv-wrap"><h2>' . $h($t['steps_h']) . '</h2><ol class="lv-how">';
     foreach ($t['steps'] as $s) $o .= '<li><h3>' . $h($s[0]) . '</h3><p>' . $h($s[1]) . '</p></li>';

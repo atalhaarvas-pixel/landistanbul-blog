@@ -87,3 +87,17 @@ Cannot travel? A power of attorney made at a Turkish consulate, or before a nota
 Our guide lists the documents, the eight steps and which nationalities can buy, in English, Arabic and Russian.
 Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 11 Jan 2027 — living in the UK or Germany, owning in Turkey
+**Photo:** a real photo of the Beylikdüzü office or team (no page picture fits)
+**Button:** Learn more → https://landistanbul.com/buy-property-in-turkey/
+
+Live in the UK or Germany and own, or plan to buy, a home in Turkey? Tax works differently in each country.
+UK: HMRC taxes rent and sale gains from Turkey and deducts the Turkish tax you paid. After five years of ownership Turkey
+no longer taxes the gain, but the UK still does.
+Germany: the tax treaty exempts rent and gains from a private home in Turkey, but Germany counts them when it sets the tax
+rate on your other income. Payments above €50,000 from Germany must also be reported to the Bundesbank.
+Our country guides explain both, with the official sources, and show how to sign by power of attorney without travelling.
+General information, not tax advice.
+Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
