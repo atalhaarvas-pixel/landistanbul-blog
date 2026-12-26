@@ -1538,3 +1538,31 @@
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
   - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Monday 28 Dec technical check; Pakistan and Iraq country guides
     (tax at home, POA, treaty); Russia–Turkey treaty line for the RU non-resident tax guide; watches end ~8 Jan 2027. Leave Germany/UK alone until ~22 Jan.
+- 2026-12-26 (afternoon run, Saturday, commit 275aea5, deployed, status ok, errors [], 93 pages from 31 files, IndexNow 13 URLs (HTTP 200)):
+  roadmap Phase 2 task (country guides, part 2: Pakistan and Iraq) + job 2 (links) + GBP draft (week of 18 Jan) + January-figures news check.
+  - Pakistan guide (EN; the page has no other language): tax at home (worldwide income, treaty credit, still taxable after Turkey's five years),
+    FBR foreign-assets statement (section 116A; 1% Capital Value Tax abolished), State Bank rules for sending the price, power of attorney
+    (missions, apostille). 3 new FAQ, 2 rows updated, 16 new sources; 1,243 → 2,633 words. Iraq guide (EN/AR): tax by Law No. 113 of 1982,
+    tax treaty signed but not in force, Central Bank transfers for homes abroad, power of attorney without an apostille. 2 new FAQ, 9 new
+    sources; 1,202 → 2,310 (EN), 1,051 → 2,045 (AR).
+  - SERP: agency handbooks for Pakistani and Iraqi buyers (deal-tr, antalyahomes, besthouseturkey, emlakplatform). Judged from titles, the pages
+    were not opened. Information gain: Turkey against home-country table, the FBR and State Bank texts, Article 21 of the 1989
+    Turkey–Iraq agreement (officially sealed documents need no certification), Iraq outside the Apostille Convention.
+  - POA guide and non-resident tax guide (EN/AR/RU, `updated` 2026-12-26): one paragraph each on Iraq and Pakistan, new sources. Iraqi buyers guide
+    (EN/AR/RU): 2 links each, no `updated` bump.
+  - Always say both sides: PwC reads Iraq's tax on foreign income more narrowly than the law; the 1989 agreement does not name powers of
+    attorney, so the reader must ask the land registry office in writing.
+  - Not confirmed: first tax year without Pakistan's Capital Value Tax; whether the State Bank's 2016 draft ban on homes abroad was ever adopted
+    (not on the page); power-of-attorney document lists of the Turkish missions in Pakistan and Iraq (Baghdad and Erbil sites did not
+    open; the Iraq list comes from a law office checked 30 Sep 2026); GİB treaty list, DGIP dual-nationality page and TKGM circular 2015/5
+    (not opened today). Visa rows NOT re-checked today. Practice in the Kurdistan Region not covered.
+  - Reading note: summaries of long PDFs were wrong several times (said an article was missing when it was there). Ask for verbatim text and
+    the second part of the document.
+  - January figures: still not published in anything we opened. Milli Gazete (22 Dec 2026): the presidential decision (about 21%, title deed fees
+    among them) is expected by 31 Dec. The Resmî Gazete itself was not opened.
+  - Mock outside the repo (before and after): ok, errors [], 13 pages changed, all intended; 1 H1, new anchors resolve, no sideways scroll at 390 and
+    1,280 px (without the live blog-style.css). The web-call limit of the run (100) was used up: plan fewer, longer fetches.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Monday 28 Dec technical check; UAE, Qatar, Kuwait country guides (tax at
+    home, treaty, apostille status of each); Russia–Turkey treaty line for the RU non-resident tax guide; first run of January: AI search check
+    (PLAYBOOK 9.8) and ask for both Search Console exports; watches end ~8 Jan. Leave Pakistan/Iraq alone until ~23 Jan.
