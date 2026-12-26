@@ -42,7 +42,8 @@ Each money page needs 4–6 supporting articles that link to it and to each othe
   The Arnavutköy topic is narrowed to the airport corridor outside Yenişehir (SERP 10 Dec 2026 for *Arnavutköy land for sale* = listings
   only: rightmove, aplaceinthesun, tekce, emlakjet): write it only for a guide-type phrase and link the Canal Istanbul guide for Yenişehir.
 - **Country guides** — (25 Dec 2026: the German and UK country pages now cover tax at home and the power of attorney route; the planned
-  *selling from Germany* article must go deeper on the sale itself and link there, not repeat them.) Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
+  *selling from Germany* article must go deeper on the sale itself and link there, not repeat them. 26 Dec 2026: the same for Pakistan (tax, FBR statement,
+  State Bank rules, apostille) and Iraq (tax, no treaty in force, no apostille, 1989 agreement); *selling from Iraq* links there.) Published: Iraq, Saudi Arabia. Next: Pakistan, Germany, UK (each links its `/buy-property-in-turkey/<country>/`).
 
 ## Owner requests (come before news, rotation and the scored picks; AUTOPILOT section 2)
 
@@ -120,7 +121,7 @@ Istanbul figures into the existing pages, see seo/log.md).
 | sell | Selling to a foreign buyer vs a local buyer | 7 | 7 | 4 | 7 | 6.4 | not checked today |
 | citizenship | Bank deposit vs property for Turkish citizenship | 6 | 7 | 5 | 8 | 6.3 | propertyturkey ranks one article in 6 languages; Mondaq, restproperty 2026, Global Citizen Solutions. Hard to beat; narrow angle only |
 | land | Gulf investors buying land in Turkey | 7 | 7 | 4 | 6 | 6.3 | not checked today |
-| sell | Selling property in Turkey from Iraq | 7 | 7 | 4 | 5 | 6.2 | Must stay Iraq-specific (Turkish consulates in Baghdad/Erbil, Iraqi transfer rules): the POA guide of 16 Dec now covers the Turkish side |
+| sell | Selling property in Turkey from Iraq | 7 | 7 | 4 | 5 | 6.2 | Must stay Iraq-specific: the POA guide of 16 Dec covers the Turkish side and the Iraq country guide (26 Dec 2026) already covers the consulates, the missing apostille and Iraqi tax. Only worth a page with new facts on the sale itself |
 | apartment | Monthly foreign home sales in Turkey (TÜİK), one URL updated each month (PLAYBOOK 9.9) | 5 | 7 | 6 | 9 | 6.2 | link-earning data page; start once the November 2026 release is out |
 | apartment | New-build vs resale; best districts by budget; Esenyurt for buyers; Kuwaiti / Qatari buyers | 6 | 7 | 4–5 | 4–6 | 5.7–6.1 | not checked today |
 | citizenship | Germans after the 2024 reform; Pakistani residence first | 6 | 7 | 4–5 | 7 | 6.0–6.2 | not checked today |

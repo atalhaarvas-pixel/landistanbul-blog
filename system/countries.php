@@ -134,11 +134,11 @@ function lc_countries() {
             'code' => 'PK', 'langs' => ['en'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Pakistan', 'from' => 'Pakistan', 'buyers' => 'Pakistan',
-                'meta' => 'Buying property in Turkey from Pakistan in 2026: visa and e-Visa rules, property rights, the dual-nationality question, residence first and money transfers.',
+                'meta' => 'Buying property in Turkey from Pakistan in 2026: visa, dual nationality, tax in Pakistan on Turkish rent and gains, State Bank rules, power of attorney.',
                 'visa' => 'A visa is required. A single-entry e-Visa for up to 30 days is available if you hold a valid US, UK, Ireland or Schengen visa or residence permit; otherwise apply for a sticker visa at a Turkish mission.',
                 'buy' => 'Yes. Pakistani citizens can buy homes, commercial units and land, within the limits that apply to all foreigners (no military or security zones, area caps per person and per district).',
-                'dual' => 'Pakistan allows dual nationality only with the countries on its official list (22 in Pakistani press reports of April 2025). Türkiye is not on it: the same reports said work on an arrangement with Türkiye had only begun, and we found no announced agreement when we checked on 13 December 2026. Check with the Directorate General of Immigration & Passports before applying for Turkish citizenship.',
-                'money' => 'Residents of Pakistan must follow State Bank of Pakistan foreign-exchange rules for sending money abroad, so speak to your bank first. Overseas Pakistanis usually pay from accounts abroad.',
+                'dual' => 'Pakistan allows dual nationality only with the countries on its official list (22 in Pakistani press reports of April 2025). Türkiye is not on it: the same reports said work on an arrangement with Türkiye had only begun, and we found no announced agreement when we checked on 26 December 2026. Check with the Directorate General of Immigration & Passports before applying for Turkish citizenship.',
+                'money' => 'If you live in Pakistan, ask your bank in writing before you sign: the State Bank\'s general permission for individuals covers listed foreign shares up to $25,000 a year, not homes. Overseas Pakistanis usually pay from accounts abroad.',
                 'fit' => [
                     'For many Pakistani families the first question is not the property but the passport: until Türkiye is added to Pakistan\'s dual-nationality list, taking Turkish citizenship may mean giving up Pakistani nationality. We check this with you before anything else.',
                     'Because of that, many buyers start with residence: a home worth at least $200,000 gives a residence permit for the family, and since 18 November 2026 a $150,000 investment in Turkish deposits, bonds or funds gives a 3-year investor permit.',
@@ -146,9 +146,12 @@ function lc_countries() {
                 ],
                 'faq' => [
                     ['Can Pakistani nationals get Turkish citizenship by investment?', 'Yes. The $400,000 property route is open to Pakistani nationals. The open question is on the Pakistani side: Türkiye is not yet on Pakistan\'s dual-nationality list, so confirm with the Directorate General of Immigration & Passports whether you would need to give up Pakistani nationality.'],
-                    ['Do I have to travel to Turkey to buy?', 'No. You can view properties by video and sign a power of attorney at a Turkish consulate or before a notary, so that a lawyer completes the tax number, bank account and title deed for you.'],
+                    ['Do I have to travel to Turkey to buy?', 'No. You can view properties by video and give a power of attorney at a Turkish mission in Pakistan, or before a Pakistani notary with an apostille from the Ministry of Foreign Affairs, so that a lawyer completes the tax number, bank account and title deed for you.'],
                     ['Can I get a residence permit if I buy a home?', 'Yes, if the home is worth at least $200,000 at purchase, is residential and you use it as your home. The permit is issued for up to two years at a time and renewed while the conditions are met.'],
                     ['How do I enter Turkey to view properties?', 'With a Turkish visa. If you hold a valid US, UK, Ireland or Schengen visa or residence permit, you can apply online for a conditional e-Visa; otherwise apply at a Turkish mission.'],
+                    ['Do I pay tax in Pakistan on a property in Turkey?', 'Yes, if you are tax resident in Pakistan. Rent and sale gains from abroad are part of your taxable income there, and Turkish tax paid on the same income is credited under Article 22 of the Turkey–Pakistan tax treaty. After five years of ownership Turkey no longer taxes the gain, but Pakistan still does.'],
+                    ['Do I have to declare a home in Turkey to the FBR?', 'Yes, if you are resident in Pakistan and your foreign assets are worth $100,000 or more, or your foreign income is $10,000 or more a year. The statement under section 116A of the Income Tax Ordinance is filed with your yearly return.'],
+                    ['Can I send money from Pakistan to buy a home in Turkey?', 'Not without asking first. The State Bank\'s manual gives individuals a general permission for listed foreign shares up to $25,000 a year and says nothing about homes; other private transfers need an application on Form M. Ask your bank in writing before you pay a deposit.'],
                 ],
                 'sources' => [
                     ['Gulf News (26 April 2025): Pakistan expands dual nationality to 22 countries; work begun on Türkiye', 'https://gulfnews.com/world/asia/pakistan/new-citizenship-law-pakistan-expands-dual-nationality-to-22-additional-countries-1.500107051'],
@@ -156,6 +159,22 @@ function lc_countries() {
                     ['DGIP Pakistan: Dual nationality', 'https://dgip.gov.pk/immigration/dual_nationality.php'],
                     ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Pakistan: ordinary passports need a visa; one-month single-entry e-Visa with a valid Schengen, US, UK or Ireland visa or residence permit; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['My Turkey Adventure: Turkey visa for Pakistani citizens 2026', 'https://myturkeyadventure.com/s/turkey-visa-for-pakistan'],
+                    ['ilmpoints: dual nationality of Pakistan, 22 countries without Türkiye, draft under review (updated 26 November 2026)', 'https://ilmpoints.com/dual-nationality-pakistan-2026/'],
+                    ['Turkey–Pakistan tax treaty of 14 November 1985, Articles 6, 13 and 22 (Law No. 3457, Official Gazette 1 June 1988, in Turkish; read 26 December 2026)', 'https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc071/kanuntbmmc071/kanuntbmmc07103457.pdf'],
+                    ['PwC Pakistan: taxes on personal income, worldwide income of residents (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/taxes-on-personal-income'],
+                    ['PwC Pakistan: residence test (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/residence'],
+                    ['PwC Pakistan: income determination, gains on property outside Pakistan (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/income-determination'],
+                    ['PwC Pakistan: foreign tax relief and treaties (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/foreign-tax-relief-and-tax-treaties'],
+                    ['PwC Pakistan: tax administration, 30 September return and foreign assets statement (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/tax-administration'],
+                    ['PwC Pakistan: significant developments, Capital Value Tax on foreign assets abolished (24 August 2026)', 'https://taxsummaries.pwc.com/pakistan/individual/significant-developments'],
+                    ['Federal Board of Revenue: section 116A, foreign income and assets statement', 'https://www.fbr.gov.pk/section-116A/152720'],
+                    ['ProPakistani: Pakistani-owned homes in Turkey and the tax authorities (31 October 2022)', 'https://propakistani.pk/2022/10/31/fbr-to-tax-pakistani-owned-properties-in-turkey/'],
+                    ['State Bank of Pakistan: Foreign Exchange Manual, Chapter 16, private remittances (read 26 December 2026)', 'https://www.sbp.org.pk/assets/document/Chapter-16-foreign-exchange-manual.pdf'],
+                    ['State Bank of Pakistan: Foreign Exchange Manual, Chapter 20, investment abroad by residents (read 26 December 2026)', 'https://www.sbp.org.pk/assets/document/Chapter-20-foreign-exchange-manual.pdf'],
+                    ['Turkish Consulate General in Karachi: Apostille Convention (20 October 2025)', 'https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/415170'],
+                    ['Turkish Consulate General in Karachi: sworn translators (20 October 2025)', 'https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/415171'],
+                    ['Turkish Embassy in Islamabad: area of responsibility, consulates in Pakistan', 'https://islamabad-emb.mfa.gov.tr/Mission/About'],
+                    ['Ministry of Foreign Affairs of Pakistan: apostille offices, fees and online registration (read 26 December 2026)', 'https://mofa.gov.pk/consular-service-attestation-of-documents'],
                 ],
             ],
         ],
@@ -351,7 +370,7 @@ function lc_countries() {
             'code' => 'IQ', 'langs' => ['en', 'ar'], 'stay' => 'visa',
             'en' => [
                 'name' => 'Iraq', 'from' => 'Iraq', 'buyers' => 'Iraq',
-                'meta' => 'Buying property in Turkey from Iraq in 2026: visa rules by age, keeping Iraqi nationality, residence or citizenship by investment and paying with a DAB.',
+                'meta' => 'Buying property in Turkey from Iraq in 2026: visa rules by age, keeping Iraqi nationality, tax in Iraq, paying by bank transfer, power of attorney rules.',
                 'visa' => 'It depends on age. With an ordinary passport, Iraqis under 15 and over 50 need no visa for up to 90 days in any 180-day period (since 1 September 2024). Ages 15 to 50 need a visa: a one-month, single-entry e-Visa if you hold a valid Schengen, US, UK or Irish visa or residence permit, otherwise a visa from a Turkish embassy or consulate.',
                 'buy' => 'Yes. Iraqi citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Iraq recognises dual nationality (Constitution, Article 18), although anyone who takes a senior, security or sovereign position must give up any other acquired citizenship. Turkish citizenship by investment is therefore a realistic option for most Iraqi families.',
@@ -366,17 +385,28 @@ function lc_countries() {
                     ['Do Iraqis need a visa to view property?', 'Iraqis aged 15 to 50 do. Children under 15 and adults over 50 with ordinary passports can visit visa-free for up to 90 days in any 180-day period. If you hold a valid Schengen, US, UK or Irish visa or residence permit you can apply for an e-Visa; otherwise apply at a Turkish mission. You can also buy without travelling, through a power of attorney.'],
                     ['Can I pay in cash?', 'No. Payments must go through a bank; for citizenship the currency is converted at a Turkish bank and documented with a DAB certificate.'],
                     ['Which areas do Iraqi families choose in Istanbul?', 'It depends on schools, budget and whether you want to live there or rent it out. Tell us your plans and we will shortlist areas with the reasons.'],
+                    ['Do I pay tax in Iraq on rent from a home in Turkey?', 'By the wording of Article 5(1) of Income Tax Law No. 113 of 1982, yes: a resident Iraqi is taxed on income from inside and outside Iraq, and the Turkish tax can be deducted under Article 5(4). PwC\'s 2026 summary reads the rule more narrowly, and the tax treaty signed in 2020 was not in force in the latest Turkish government note, so ask the tax office in Iraq.'],
+                    ['Is a power of attorney from an Iraqi notary valid in Turkey?', 'It can be, but not through an apostille, because Iraq is outside the Apostille Convention. The Turkish consulate confirms the notary\'s signature and seal, and a Turkish notary certifies the translation. A power of attorney made at a Turkish mission in Iraq avoids both steps.'],
                 ],
                 'sources' => [
                     ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Iraq: under 15 and over 50 visa-free; e-Visa conditions)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['Shafaq News: Iraqis remain subject to visa procedures; top Arab visitors to Turkey', 'https://shafaq.com/en/World/Ignoring-Iraq-Turkey-issues-visa-waivers-to-six-states-including-US-KSA'],
                     ['Constitution of the Republic of Iraq 2005, Article 18 (UN Women)', 'https://constitutions.unwomen.org/en/countries/asia/iraq'],
                     ['Constitute Project: Constitution of Iraq 2005, Article 18 Fourth ("An Iraqi may have multiple citizenships"; senior, security or sovereign positions excepted)', 'https://www.constituteproject.org/constitution/Iraq_2005'],
+                    ['General Commission for Taxes, Iraq: Income Tax Law No. 113 of 1982, Article 5 (in Arabic; read 26 December 2026)', 'https://tax.mof.gov.iq/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D8%B1%D9%82%D9%85-113-%D9%84%D8%B3%D9%86%D8%A9-1982-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87/'],
+                    ['General Commission for Taxes, Iraq: Resolution No. 120 of 2002, tax on property transfers (in Arabic)', 'https://tax.mof.gov.iq/%D9%82%D8%B1%D8%A7%D8%B1-120-%D9%84%D8%B3%D9%86%D8%A9-2002-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%86%D9%82%D9%84-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1/'],
+                    ['PwC Iraq: taxes on personal income (24 June 2026)', 'https://taxsummaries.pwc.com/iraq/individual/taxes-on-personal-income'],
+                    ['Turkish Ministry of Trade: Iraq market information 2026, tax treaty signed 17 December 2020 and not yet in force (in Turkish, p. 9)', 'https://ticaret.gov.tr/data/5f5b64a413b876dbfc5d2770/IRAK%20pazar%20bilgileri%202026.pdf'],
+                    ['Central Bank of Iraq: statement of 3 February 2023, transfers for buying real estate abroad (in Arabic)', 'https://cbi.iq/news/print_news/2219'],
+                    ['HCCH: Apostille Convention status table (read 26 December 2026)', 'https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41'],
+                    ['Turkey–Iraq agreement on legal and judicial cooperation, 19 September 1989, Article 21 (Law No. 3638, in Turkish)', 'https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc073/kanuntbmmc073/kanuntbmmc07303638.pdf'],
+                    ['Bakırcı & Keskin law office: Turkish missions in Iraq and powers of attorney (updated 11 October 2026, in Turkish)', 'https://halilbakirci.av.tr/irak-turk-konsolosluklari-vekaletname/'],
+                    ['Turkish Consulate General in Karachi: purchasing property in Turkey, powers of attorney from countries outside the Hague Convention (15 July 2014)', 'https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/214499'],
                 ],
             ],
             'ar' => [
                 'name' => 'العراق', 'from' => 'العراق', 'buyers' => 'العراق',
-                'meta' => 'شراء عقار في تركيا من العراق 2026: التأشيرة حسب العمر، والاحتفاظ بالجنسية العراقية، والإقامة أو الجنسية التركية بالاستثمار، والدفع عبر البنك بشهادة DAB.',
+                'meta' => 'شراء عقار في تركيا من العراق 2026: التأشيرة حسب العمر، والاحتفاظ بالجنسية العراقية، والضريبة في العراق، والتحويل المصرفي، والوكالة من العراق دون أبوستيل.',
                 'visa' => 'يعتمد ذلك على العمر. حاملو الجوازات العادية من العراقيين دون 15 عاماً وفوق 50 عاماً لا يحتاجون إلى تأشيرة لإقامة حتى 90 يوماً خلال كل 180 يوماً (منذ 1 سبتمبر 2024). أما من تتراوح أعمارهم بين 15 و50 عاماً فيحتاجون إلى تأشيرة: تأشيرة إلكترونية لدخول واحد مدتها شهر إذا كنت تحمل تأشيرة أو إقامة سارية من دول شنغن أو الولايات المتحدة أو بريطانيا أو أيرلندا، وإلا فتأشيرة من سفارة أو قنصلية تركية.',
                 'buy' => 'نعم. يمكن للمواطنين العراقيين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'يعترف العراق بالجنسية المزدوجة (الدستور، المادة 18)، باستثناء من يتولى منصباً رفيعاً أو أمنياً أو سيادياً، إذ عليه التخلي عن أي جنسية أخرى مكتسبة. لذا فالجنسية التركية عبر الاستثمار خيار واقعي لمعظم العائلات العراقية.',
@@ -391,6 +421,8 @@ function lc_countries() {
                     ['هل يحتاج العراقيون إلى تأشيرة لمعاينة العقارات؟', 'من تتراوح أعمارهم بين 15 و50 عاماً نعم. أما الأطفال دون 15 عاماً والبالغون فوق 50 عاماً بجوازات عادية فيمكنهم الزيارة دون تأشيرة حتى 90 يوماً خلال كل 180 يوماً. إذا كنت تحمل تأشيرة أو إقامة سارية من شنغن أو الولايات المتحدة أو بريطانيا أو أيرلندا فيمكنك طلب تأشيرة إلكترونية، وإلا فقدّم طلبك لدى بعثة تركية. ويمكنك أيضاً الشراء دون سفر عبر وكالة رسمية.'],
                     ['هل يمكنني الدفع نقداً؟', 'لا. يجب أن تمر المدفوعات عبر بنك؛ وفي حالة الجنسية تُحوَّل العملة في بنك تركي وتُوثَّق بشهادة DAB.'],
                     ['ما المناطق التي تختارها العائلات العراقية في إسطنبول؟', 'يعتمد ذلك على المدارس والميزانية وهل تريد السكن أم التأجير. أخبرنا بخططك وسنرشح لك مناطق مع الأسباب.'],
+                    ['هل أدفع ضريبة في العراق على إيجار منزل في تركيا؟', 'بحسب نص المادة 5(1) من قانون ضريبة الدخل رقم 113 لسنة 1982، نعم: يخضع العراقي المقيم للضريبة على دخله داخل العراق وخارجه، ويمكن خصم الضريبة التركية بموجب المادة 5(4). لكن ملخص PwC لعام 2026 يفسّر القاعدة تفسيراً أضيق، والاتفاقية الضريبية الموقّعة عام 2020 لم تكن نافذة بحسب أحدث نشرة حكومية تركية، لذلك اسأل دائرة الضرائب في العراق.'],
+                    ['هل الوكالة من كاتب عدل عراقي مقبولة في تركيا؟', 'يمكن أن تُقبل، لكن ليس عن طريق الأبوستيل، لأن العراق ليس طرفاً في اتفاقيته. تصادق القنصلية التركية على توقيع كاتب العدل وختمه، ثم يصدّق كاتب عدل تركي على الترجمة. أما الوكالة المنظَّمة في بعثة تركية في العراق فتغنيك عن الخطوتين.'],
                 ],
             ],
         ],
@@ -474,7 +506,7 @@ function lc_countries() {
 
 /**
  * Longer sections that only make sense for one country: tax at home, reporting rules, the power of attorney route.
- * Checked on 25 December 2026. Never copy a section to another country with the name swapped: every rule needs its own source.
+ * Checked on 25 December 2026 (Germany, UK) and 26 December 2026 (Pakistan, Iraq). Never copy a section to another country with the name swapped: every rule needs its own source.
  */
 function lc_country_sections($slug, $lang) {
     $s = [];
@@ -544,6 +576,139 @@ HTML
 <li><strong>Before you choose the e-Apostille:</strong> it is cheaper (£35) and faster (up to two working days), but it is issued on a PDF, while the Turkish land registry wants your photo sealed on the document. Ask the land registry office or your lawyer whether they will accept it.</li>
 </ul>
 <p>What the document must say, and how to keep control of the money, is in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>. The costs a foreign buyer pays on top of the price are listed under our <a href="/turkey-property-tax-calculator/">property tax calculator</a>.</p>
+HTML
+        ],
+    ];
+    $s['pakistan']['en'] = [
+        [
+            'id' => 'tax-in-pakistan',
+            'h' => 'How Pakistan taxes a home in Turkey',
+            'html' => <<<'HTML'
+<p>If you are tax resident in Pakistan, rent and sale gains from a home in Turkey are taxed in Pakistan as well as in Turkey, and the Turkish tax is credited. "Pakistan levies tax on its residents on their worldwide income" (<a href="https://taxsummaries.pwc.com/pakistan/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC, 24 August 2026</a>). Article 22(2) of the Turkey–Pakistan tax treaty, signed on 14 November 1985, lets you deduct the Turkish tax, up to the Pakistani tax on the same income (<a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc071/kanuntbmmc071/kanuntbmmc07103457.pdf" target="_blank" rel="noopener">treaty text in Turkish, Law No. 3457</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In Pakistan</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">The rent is declared in Turkey.</td><td data-l="In Pakistan">Taxable as part of your worldwide income. The credit is the lower of the Turkish tax paid and the Pakistani tax on that income (<a href="https://taxsummaries.pwc.com/pakistan/individual/foreign-tax-relief-and-tax-treaties" target="_blank" rel="noopener">PwC, foreign tax relief</a>).</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Pakistan">A gain on property outside Pakistan is taxed at the normal slab rates "irrespective of holding period" (<a href="https://taxsummaries.pwc.com/pakistan/individual/income-determination" target="_blank" rel="noopener">PwC, income determination</a>), minus the credit for Turkish tax.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Pakistan">Still taxable. With no Turkish tax on the gain, there is nothing to credit.</td></tr>
+</tbody></table></div>
+<p>Check first whether Pakistan treats you as resident. You are resident if you spend 183 days or more there in a tax year (1 July to 30 June). A Pakistani citizen can also count as resident without those days, for example by not being a resident taxpayer of any other country (<a href="https://taxsummaries.pwc.com/pakistan/individual/residence" target="_blank" rel="noopener">PwC, residence</a>). If you live abroad, keep proof of your tax residence there.</p>
+<p>Keep the Turkish return and the payment receipt for the credit. Our guide to <a href="/blog/tax-on-selling-property-in-turkey-non-resident/">tax on selling property in Turkey as a non-resident</a> explains the 15-day return, and the <a href="/tax-calculator/">capital gains tax calculator</a> shows the Turkish side in lira.</p>
+HTML
+        ],
+        [
+            'id' => 'fbr-foreign-assets',
+            'h' => 'Declaring a Turkish home to the FBR',
+            'html' => <<<'HTML'
+<p>A resident of Pakistan who owns foreign assets worth $100,000 or more, or has foreign income of $10,000 or more a year, must file a foreign income and assets statement. The duty is in <a href="https://www.fbr.gov.pk/section-116A/152720" target="_blank" rel="noopener">section 116A of the Income Tax Ordinance</a>, and the assets are counted as they stand on the last day of the tax year. A home bought for the $200,000 residence route or the $400,000 citizenship route is always above that line.</p>
+<ul>
+<li><strong>When:</strong> with your yearly tax return. Individuals file by 30 September for the year that ended on 30 June (<a href="https://taxsummaries.pwc.com/pakistan/individual/tax-administration" target="_blank" rel="noopener">PwC, tax administration</a>).</li>
+<li><strong>The 1% Capital Value Tax is gone:</strong> older guides still warn about 1% a year on foreign assets above Rs 100 million. PwC lists that tax as abolished among the changes made by the Finance Act 2026 (<a href="https://taxsummaries.pwc.com/pakistan/individual/significant-developments" target="_blank" rel="noopener">PwC, 24 August 2026</a>). Ask your adviser which tax year is the first without it.</li>
+<li><strong>Do not count on nobody asking:</strong> in October 2022 a Pakistani finance ministry official said the tax authorities had approached the Turkish Revenue Administration about homes owned by residents of Pakistan (<a href="https://propakistani.pk/2022/10/31/fbr-to-tax-pakistani-owned-properties-in-turkey/" target="_blank" rel="noopener">ProPakistani</a>). The report does not say whether Turkey shared any data.</li>
+</ul>
+HTML
+        ],
+        [
+            'id' => 'money-from-pakistan',
+            'h' => 'Sending the price from Pakistan: get permission first',
+            'html' => <<<'HTML'
+<p>We found no State Bank of Pakistan rule that lets a resident send the price of a home abroad without permission, so ask your bank in writing before you pay a deposit. We read two chapters of the State Bank's Foreign Exchange Manual on 26 December 2026:</p>
+<ul>
+<li><strong>Private transfers:</strong> for purposes the chapter does not list, individuals apply to the SBP Banking Services Corporation on Form M. Buying a home abroad is not among the listed purposes (<a href="https://www.sbp.org.pk/assets/document/Chapter-16-foreign-exchange-manual.pdf" target="_blank" rel="noopener">Chapter 16, paragraph 19</a>).</li>
+<li><strong>Investment abroad:</strong> the general permission for resident individuals covers shares in listed foreign companies, up to $25,000 in a calendar year. The investment rules do not mention real estate at all (<a href="https://www.sbp.org.pk/assets/document/Chapter-20-foreign-exchange-manual.pdf" target="_blank" rel="noopener">Chapter 20, paragraph 13</a>).</li>
+</ul>
+<p>Overseas Pakistanis are in a simpler position when they pay from income earned and banked outside Pakistan. Whoever pays, avoid hundi or hawala: it leaves no bank record, and a Turkish citizenship file needs the foreign currency sold to a Turkish bank with a certificate (DAB). The price is only one part of the budget: our <a href="/turkey-property-tax-calculator/">property tax calculator</a> lists what a foreign buyer pays on top of it.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-pakistan',
+            'h' => 'Power of attorney from Pakistan: Turkish mission or apostille',
+            'html' => <<<'HTML'
+<p>You can buy or sell without travelling if someone you trust signs for you under a power of attorney. From Pakistan there are two routes, because the Apostille Convention has been in force for Pakistan since 9 March 2023 (<a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/415170" target="_blank" rel="noopener">Turkish Consulate General in Karachi, 20 October 2025</a>).</p>
+<ul>
+<li><strong>Turkish mission:</strong> the deed is drawn up in Turkish, so it needs no apostille. The Consulate General in Karachi covers Sindh and Balochistan and the Embassy in Islamabad covers the rest of the country; the embassy also lists a consulate general in Lahore (<a href="https://islamabad-emb.mfa.gov.tr/Mission/About" target="_blank" rel="noopener">Turkish Embassy in Islamabad</a>). Karachi publishes <a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/415171" target="_blank" rel="noopener">its sworn translators</a>. We found no document list for property powers on these sites, so ask for it before you book.</li>
+<li><strong>Pakistani notary and apostille:</strong> the Ministry of Foreign Affairs adds the apostille in Islamabad or at its offices in Lahore, Karachi, Peshawar, Quetta and Gujrat. A legal document costs Rs 4,500, and since 27 July 2026 you must register online first (<a href="https://mofa.gov.pk/consular-service-attestation-of-documents" target="_blank" rel="noopener">Ministry of Foreign Affairs of Pakistan</a>). A Turkish notary then certifies the Turkish translation.</li>
+<li><strong>The usual reason for refusal:</strong> the Turkish land registry wants a full notarial deed with your photo sealed on it. A paper that only attests your signature is not enough, even with an apostille.</li>
+</ul>
+<p>What the document must say, and how to keep control of the money, is in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>.</p>
+HTML
+        ],
+    ];
+    $s['iraq']['en'] = [
+        [
+            'id' => 'tax-in-iraq',
+            'h' => 'Does Iraq tax a home in Turkey?',
+            'html' => <<<'HTML'
+<p>By the wording of the law, yes for rent: Article 5(1) of Iraq's Income Tax Law No. 113 of 1982 taxes a resident Iraqi on income obtained "in Iraq or outside it", wherever it is received (<a href="https://tax.mof.gov.iq/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D8%B1%D9%82%D9%85-113-%D9%84%D8%B3%D9%86%D8%A9-1982-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87/" target="_blank" rel="noopener">General Commission for Taxes, Arabic text</a>). Article 5(4) lets you deduct the tax paid abroad on that income, up to the Iraqi tax on it.</p>
+<p>Sources do not agree on how far this goes. PwC's summary of 24 June 2026 is narrower: it describes foreign income as taxable when it comes from funds and deposits held in Iraq (<a href="https://taxsummaries.pwc.com/iraq/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC, Iraq</a>). Neither text mentions a home abroad, so ask the tax office or an accountant in Iraq before you let the property.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In Iraq</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">The rent is declared in Turkey.</td><td data-l="In Iraq">Covered by the wording of Article 5(1) if you are an Iraqi resident in Iraq; Turkish tax is deductible under Article 5(4). Residents who are not Iraqi are not taxed on income from abroad (Article 5(3)).</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Iraq">Not addressed in the texts we read. Iraq's own tax on property transfers (<a href="https://tax.mof.gov.iq/%D9%82%D8%B1%D8%A7%D8%B1-120-%D9%84%D8%B3%D9%86%D8%A9-2002-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%86%D9%82%D9%84-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1/" target="_blank" rel="noopener">Resolution No. 120 of 2002</a>) works through Iraqi land registration offices.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Iraq">The same open question: ask before you sell.</td></tr>
+</tbody></table></div>
+<p>There is no tax treaty to rely on yet. Turkey and Iraq signed one on 17 December 2020 and Turkey has completed its approval, but Iraq had not when Turkey's Ministry of Trade published its 2026 note on the Iraqi market (<a href="https://ticaret.gov.tr/data/5f5b64a413b876dbfc5d2770/IRAK%20pazar%20bilgileri%202026.pdf" target="_blank" rel="noopener">Ministry of Trade, in Turkish, page 9</a>). Keep the Turkish return and receipt: they are your proof for the deduction in Iraq. Our guide to <a href="/blog/tax-on-selling-property-in-turkey-non-resident/">tax on selling property in Turkey as a non-resident</a> explains the 15-day return, and the <a href="/tax-calculator/">capital gains tax calculator</a> shows the Turkish side in lira.</p>
+HTML
+        ],
+        [
+            'id' => 'paying-from-iraq',
+            'h' => 'Paying from Iraq: a bank transfer, not the travel allowance',
+            'html' => <<<'HTML'
+<p>Buying property abroad is one of the purposes the Central Bank of Iraq named for foreign-currency transfers in its statement of 3 February 2023: "transfers for legitimate transactions to buy real estate abroad" (<a href="https://cbi.iq/news/print_news/2219" target="_blank" rel="noopener">Central Bank of Iraq, in Arabic</a>). The statement gives no limit and no list of documents for such a transfer, and Iraq's dollar rules changed several times in 2026.</p>
+<p>Ask your bank in Iraq two questions before you sign or pay a deposit: which documents it needs for a home abroad, and how long the transfer takes. The cash-dollar allowance for travellers is a separate thing and is not meant for a purchase. Our full guide covers <a href="/blog/iraqis-buying-property-in-turkey-2026/">moving money from Iraq, the DAB certificate and the Secure Payment System</a>, and the <a href="/turkey-property-tax-calculator/">property tax calculator</a> lists what a foreign buyer pays on top of the price.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-iraq',
+            'h' => 'Power of attorney from Iraq: there is no apostille',
+            'html' => <<<'HTML'
+<p>Iraq is not a party to the Apostille Convention (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">HCCH status table</a>, read 26 December 2026), so advice that says "just get an apostille" does not work for Iraqi papers. You can still buy or sell without travelling, by one of two routes.</p>
+<ul>
+<li><strong>Turkish mission in Iraq, the simpler route:</strong> the deed is drawn up in Turkish and needs no translation or further certification. A Turkish law office that checked the official pages on 30 September 2026 lists notary services at the embassy in Baghdad and the consulates general in Erbil, Mosul and Basra; it could not confirm them for Najaf (<a href="https://halilbakirci.av.tr/irak-turk-konsolosluklari-vekaletname/" target="_blank" rel="noopener">Bakırcı & Keskin, in Turkish</a>). Book with the mission itself and ask for its document list.</li>
+<li><strong>Iraqi notary (<em>katib al-adl</em>):</strong> the Turkish land registry accepts a foreign notary's deed without an apostille if the Turkish consulate confirms the notary's signature and seal. For countries outside the Convention, the competent authority of that country certifies the notary's signature first (<a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/214499" target="_blank" rel="noopener">Turkish consulate guidance on buying property, 2014</a>). A Turkish notary then certifies the translation.</li>
+</ul>
+<p>A treaty may shorten the second route. Article 21 of the 1989 Turkey–Iraq agreement on legal and judicial cooperation exempts documents issued by a competent authority and bearing an official seal from certification in the other country (<a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc073/kanuntbmmc073/kanuntbmmc07303638.pdf" target="_blank" rel="noopener">Law No. 3638, in Turkish</a>). It does not name powers of attorney, so do not rely on it alone: ask the land registry office that will handle the deed, in writing, whether it accepts your document without the consulate's confirmation.</p>
+<p>Whichever route you take, the document must be a full notarial deed with your photo sealed on it, not just a certified signature. The wording, and how to keep control of the money, are in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>.</p>
+HTML
+        ],
+    ];
+    $s['iraq']['ar'] = [
+        [
+            'id' => 'tax-in-iraq',
+            'h' => 'هل يفرض العراق ضريبة على منزلك في تركيا؟',
+            'html' => <<<'HTML'
+<p>بحسب نص القانون، نعم في حالة الإيجار: فالمادة 5(1) من قانون ضريبة الدخل العراقي رقم 113 لسنة 1982 تفرض الضريبة على دخل العراقي المقيم «الذي يحصل عليه في العراق أو خارجه بصرف النظر عن محل تسلمه» (<a href="https://tax.mof.gov.iq/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D8%B1%D9%82%D9%85-113-%D9%84%D8%B3%D9%86%D8%A9-1982-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87/" target="_blank" rel="noopener">الهيئة العامة للضرائب، نص القانون</a>). وتجيز المادة 5(4) خصم الضريبة المدفوعة لبلد أجنبي عن ذلك الدخل، على ألا يتجاوز الخصم مقدار الضريبة العراقية عليه.</p>
+<p>غير أن المصادر لا تتفق على مدى تطبيق ذلك. فملخص PwC المراجَع في 24 يونيو 2026 أضيق نطاقاً، إذ يذكر أن الدخل الأجنبي يخضع للضريبة إذا نشأ عن أموال وودائع موجودة في العراق (<a href="https://taxsummaries.pwc.com/iraq/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC عن العراق، بالإنجليزية</a>). ولا يذكر أيٌّ من النصين العقار الموجود خارج العراق، لذلك اسأل دائرة الضرائب أو محاسباً في العراق قبل أن تؤجّر العقار.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>ما تفعله</th><th>في تركيا</th><th>في العراق</th></tr></thead>
+<tbody>
+<tr><td>تأجير المنزل</td><td data-l="في تركيا">يُصرَّح بالإيجار في تركيا.</td><td data-l="في العراق">يشمله نص المادة 5(1) إذا كنت عراقياً مقيماً في العراق، ويمكن خصم الضريبة التركية بموجب المادة 5(4). أما المقيمون في العراق من غير العراقيين فلا يخضع دخلهم الناجم خارج العراق للضريبة (المادة 5(3)).</td></tr>
+<tr><td>البيع خلال خمس سنوات من تاريخ الطابو</td><td data-l="في تركيا">تُفرض الضريبة على الربح الذي يتجاوز 150,000 ليرة في السنة (2026) بعد تعديل سعر الشراء حسب التضخم، ويقدّم غير المقيم الإقرار خلال 15 يوماً من البيع.</td><td data-l="في العراق">لا تتناوله النصوص التي قرأناها. أما ضريبة نقل ملكية العقار العراقية (<a href="https://tax.mof.gov.iq/%D9%82%D8%B1%D8%A7%D8%B1-120-%D9%84%D8%B3%D9%86%D8%A9-2002-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%86%D9%82%D9%84-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1/" target="_blank" rel="noopener">القرار 120 لسنة 2002</a>) فتُستوفى عبر دوائر التسجيل العقاري العراقية.</td></tr>
+<tr><td>البيع بعد خمس سنوات</td><td data-l="في تركيا">لا ضريبة دخل على الربح.</td><td data-l="في العراق">السؤال نفسه ما زال مفتوحاً: اسأل قبل أن تبيع.</td></tr>
+</tbody></table></div>
+<p>ولا توجد حتى الآن اتفاقية ضريبية نافذة يمكن الاعتماد عليها. فقد وقّعت تركيا والعراق اتفاقية لمنع الازدواج الضريبي في 17 ديسمبر 2020، وأتمّت تركيا إجراءات المصادقة عليها، لكن العراق لم يكن قد أتمّها عند صدور نشرة وزارة التجارة التركية عن السوق العراقية لعام 2026 (<a href="https://ticaret.gov.tr/data/5f5b64a413b876dbfc5d2770/IRAK%20pazar%20bilgileri%202026.pdf" target="_blank" rel="noopener">وزارة التجارة التركية، بالتركية، الصفحة 9</a>). احتفظ بالإقرار الضريبي التركي وإيصال الدفع، فهما دليلك عند طلب الخصم في العراق. يشرح دليلنا عن <a href="/blog/ar/tax-on-selling-property-in-turkey-non-resident/">ضريبة بيع العقار في تركيا لغير المقيمين</a> إقرار الـ15 يوماً، وتحسب لك <a href="/tax-calculator/ar/">حاسبة ضريبة أرباح بيع العقار</a> الجانب التركي بالليرة.</p>
+HTML
+        ],
+        [
+            'id' => 'paying-from-iraq',
+            'h' => 'الدفع من العراق: حوالة مصرفية لا دولار المسافرين',
+            'html' => <<<'HTML'
+<p>شراء العقار في الخارج من الأغراض التي ذكرها البنك المركزي العراقي للتحويل بالعملة الأجنبية في بيانه بتاريخ 3 فبراير 2023: «التحويلات عن المعاملات الأصولية لشراء العقارات في الخارج» (<a href="https://cbi.iq/news/print_news/2219" target="_blank" rel="noopener">البنك المركزي العراقي</a>). ولا يحدد البيان سقفاً لهذه الحوالات ولا قائمة بالمستندات المطلوبة، كما تغيّرت تعليمات الدولار في العراق أكثر من مرة خلال 2026.</p>
+<p>اسأل مصرفك في العراق سؤالين قبل أن توقّع أو تدفع عربوناً: ما المستندات التي يطلبها لتحويل ثمن عقار في الخارج، وكم يستغرق التحويل؟ أما حصة المسافر من الدولار النقدي فأمر مختلف وليست مخصصة لشراء عقار. يشرح دليلنا الكامل <a href="/blog/ar/iraqis-buying-property-in-turkey-2026/">تحويل الأموال من العراق وشهادة DAB ونظام الدفع الآمن</a>، وتعرض <a href="/turkey-property-tax-calculator/ar/">حاسبة الضرائب العقارية في تركيا</a> ما يدفعه المشتري الأجنبي فوق الثمن.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-iraq',
+            'h' => 'الوكالة من العراق: لا يوجد أبوستيل',
+            'html' => <<<'HTML'
+<p>العراق ليس طرفاً في اتفاقية الأبوستيل (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">جدول الدول الأطراف لدى مؤتمر لاهاي</a>، قُرئ في 26 ديسمبر 2026)، ولذلك لا تنطبق على الأوراق العراقية نصيحة «احصل على الأبوستيل فقط». ومع ذلك يمكنك الشراء أو البيع دون سفر بإحدى طريقتين.</p>
+<ul>
+<li><strong>البعثة التركية في العراق، وهي الطريقة الأبسط:</strong> تُنظَّم الوكالة باللغة التركية فلا تحتاج إلى ترجمة ولا إلى تصديق إضافي. ويذكر مكتب محاماة تركي راجع الصفحات الرسمية في 30 سبتمبر 2026 أن خدمات كاتب العدل متاحة في السفارة في بغداد والقنصليات العامة في أربيل والموصل والبصرة، ولم يتمكن من تأكيدها في النجف (<a href="https://halilbakirci.av.tr/irak-turk-konsolosluklari-vekaletname/" target="_blank" rel="noopener">مكتب Bakırcı & Keskin، بالتركية</a>). احجز الموعد لدى البعثة نفسها واطلب منها قائمة المستندات.</li>
+<li><strong>كاتب العدل في العراق:</strong> تقبل دائرة الطابو التركية وكالة كاتب عدل أجنبي من دون أبوستيل إذا صادقت القنصلية التركية على توقيعه وختمه. وفي الدول غير الأطراف في الاتفاقية تصدّق الجهة المختصة في ذلك البلد على توقيع كاتب العدل أولاً (<a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/214499" target="_blank" rel="noopener">إرشادات قنصلية تركية عن شراء العقار، 2014، بالإنجليزية</a>)، ثم يصدّق كاتب عدل تركي (نوتر) على الترجمة.</li>
+</ul>
+<p>وقد تختصر اتفاقيةٌ ثنائية الطريقة الثانية. فالمادة 21 من اتفاقية التعاون القانوني والقضائي بين تركيا والعراق لعام 1989 تعفي الوثائق الصادرة عن جهة مختصة والحاملة ختماً رسمياً من التصديق في البلد الآخر (<a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc073/kanuntbmmc073/kanuntbmmc07303638.pdf" target="_blank" rel="noopener">القانون التركي رقم 3638، بالتركية</a>). لكنها لا تذكر الوكالات بالاسم، فلا تعتمد عليها وحدها: اسأل دائرة الطابو التي ستُجري المعاملة، كتابةً، هل تقبل وكالتك دون مصادقة القنصلية.</p>
+<p>وفي الحالتين يجب أن تكون الوكالة سنداً منظَّماً بالكامل لدى كاتب العدل وعليها صورتك مختومة، لا مجرد تصديق على التوقيع. الصياغة المطلوبة وكيفية إبقاء المال تحت سيطرتك في دليلنا عن <a href="/blog/ar/power-of-attorney-turkey-property/">الوكالة لبيع وشراء عقار في تركيا</a>.</p>
 HTML
         ],
     ];

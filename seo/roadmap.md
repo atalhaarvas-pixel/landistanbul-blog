@@ -87,7 +87,10 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   owner's approval.
   Partly done 25 Dec 2026: Germany (tax treaty, Progressionsvorbehalt, Bundesbank report above €50,000, POA from Germany) and the UK
   (treaty credit, Capital Gains Tax after Turkey's five years, POA with FCDO apostille); 1,047 → about 2,000 and 982 → about 1,800
-  words. Word counts of all pages already pass 800 (24 Dec) except Saudi AR (watch). Next: Pakistan and Iraq, then the Gulf pages.
+  words. Word counts of all pages already pass 800 (24 Dec) except Saudi AR (watch).
+  Partly done 26 Dec 2026: Pakistan (EN: treaty credit, FBR foreign-assets statement, State Bank rules, apostille) and Iraq (EN/AR: Income
+  Tax Law Art. 5, treaty not in force, Central Bank transfers, no apostille + 1989 agreement); 1,243 → 2,633, 1,202 → 2,310, 1,051 → 2,045 words
+  (sources and form texts counted). Next: UAE, Qatar, Kuwait (EN/AR), Saudi EN and AR after 8 Jan; then the eligibility tool.
 - [x] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9). Done 23 Dec 2026:
   `/blog/sell-mortgaged-property-in-turkey/` (EN/AR/RU).
 

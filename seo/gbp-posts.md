@@ -101,3 +101,16 @@ Our country guides explain both, with the official sources, and show how to sign
 General information, not tax advice.
 Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 18 Jan 2027 — signing from Iraq or Pakistan without travelling
+**Photo:** https://landistanbul.com/blog-images/auto/power-of-attorney-turkey-property-steps-en.jpg
+**Button:** Learn more → https://landistanbul.com/blog/power-of-attorney-turkey-property/
+
+Live in Iraq or Pakistan and want to buy or sell a home in Turkey without travelling? The papers are not the same.
+Pakistan has been in the Apostille Convention since March 2023, so a deed made by a Pakistani notary can carry an apostille
+from the Ministry of Foreign Affairs. Iraq is not in the Convention: use a Turkish mission in Iraq, or have the Turkish
+consulate confirm the Iraqi notary's signature.
+In both cases the Turkish land registry wants a full notarial deed with your photo sealed on it, not just a certified signature.
+Our guides explain each route, with the official sources, in English and Arabic.
+Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
