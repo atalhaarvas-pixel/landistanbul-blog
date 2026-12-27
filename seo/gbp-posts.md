@@ -114,3 +114,17 @@ In both cases the Turkish land registry wants a full notarial deed with your pho
 Our guides explain each route, with the official sources, in English and Arabic.
 Questions about your case? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 25 Jan 2027 — rent from a Turkish home: the March tax return
+**Photo:** a real photo of the Beylikdüzü office or an apartment you let (no page picture fits)
+**Button:** Learn more → https://landistanbul.com/buy-property-in-turkey/uae/
+
+Do you live in Dubai, Doha or Kuwait and let a home in Turkey? The rent is tax-free at home, but not in Turkey.
+Turkey exempts the first ₺58,000 of residential rent received in 2026. After that you deduct 15% for expenses, or your real
+costs, and declare the rest in March 2027. Example: a home let for ₺50,000 a month pays about ₺86,900 for the year.
+Rent below the exemption needs no return.
+Our country guides for the UAE, Qatar and Kuwait show the calculation line by line and explain how to sign a power of attorney
+without an apostille, in English and Arabic.
+General information, not tax advice.
+Thinking of selling instead? Message us on WhatsApp for a free valuation: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

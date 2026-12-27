@@ -235,7 +235,7 @@ function lc_countries() {
             'code' => 'AE', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'the UAE', 'from' => 'the UAE', 'buyers' => 'the UAE', 'title_name' => 'the UAE',
-                'meta' => 'Buying property in Turkey from the UAE in 2026: 90 visa-free days, property rights, what UAE law says on a second nationality, residence and money transfers.',
+                'meta' => 'Buying property in Turkey from the UAE in 2026: 90 visa-free days, second nationality, Turkish tax on rent and sale, power of attorney without an apostille.',
                 'visa' => 'No visa needed for UAE citizens: up to 90 days in any 180-day period. If you live in the UAE on another passport, the visa rules of your own nationality apply.',
                 'buy' => 'Yes. UAE citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Under Article 15 of Federal Law No. 17 of 1972, an Emirati who willingly takes a foreign nationality can lose UAE nationality; the 2021 rule that lets some naturalised citizens keep their original nationality covers foreigners nominated for Emirati citizenship (investors, specialists and other talents). Confirm with the UAE authorities before applying for another citizenship. UAE residents of other nationalities follow their own country\'s rules.',
@@ -250,16 +250,26 @@ function lc_countries() {
                     ['Do UAE citizens need a visa for Turkey?', 'No. Ordinary passport holders can stay up to 90 days in any 180-day period without a visa.'],
                     ['Can I rent out my Istanbul apartment while I live in Dubai?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. Rental income is declared in Turkey.'],
                     ['Can I buy for citizenship from the UAE?', 'Yes, if your own nationality allows a second passport. The property must be worth at least $400,000, qualify under the 2026 rules and be kept for three years.'],
+                    ['Do I pay tax in the UAE on rent from a home in Turkey?', 'No personal income tax: the UAE has none. You do pay Turkish income tax on the rent above ₺58,000 (2026), because the tax treaty lets Turkey tax a home that stands in Turkey. The return is due in March of the following year.'],
+                    ['Is a power of attorney from a Dubai notary valid in Turkey?', 'Yes, if the UAE Ministry of Foreign Affairs attests it and the Turkish mission confirms it, because the UAE is outside the Apostille Convention. A power of attorney made at the Turkish consulate in Dubai or the embassy in Abu Dhabi avoids both steps and the translation.'],
                 ],
                 'sources' => [
                     ['Gulf News: Turkey offers visa-free entry for UAE, Saudi and 4 other countries', 'https://gulfnews.com/world/europe/turkey-offers-visa-free-entry-for-uae-saudi-and-citizens-of-4-other-countries-to-boost-tourism-1.100094817'],
                     ['UAE Government portal (u.ae): Emirati nationality, the 2021 amendment letting nominated investors and professionals keep their original nationality (updated 29 October 2026)', 'https://u.ae/en/information-and-services/Passport-and-travel/The-UAE-Passport/Emirati-nationality'],
                     ['UAE Ministry of Justice: Federal Law No. 17 of 1972 on Nationality and Passports, Article 15 (loss of nationality on willingly acquiring a foreign one)', 'https://elaws.moj.gov.ae/UAE-MOJ_LC-En/00_NATIONALITY/UAE-LC-En_1972-11-18_00017_Kait.html?val=EL1'],
+                    ['PwC, United Arab Emirates: taxes on personal income (9 September 2026)', 'https://taxsummaries.pwc.com/united-arab-emirates/individual/taxes-on-personal-income'],
+                    ['Turkey–UAE tax agreement, 29 January 1993, Articles 6 and 13 (English text via CottGroup)', 'https://cottgroup.com/images/ikili-anlasmalar/VERGI/bae-EN.pdf'],
+                    ['UAE Ministry of Finance: Cabinet Decision No. 49 of 2023 on natural persons and corporate tax', 'https://mof.gov.ae/wp-content/uploads/2023/05/Cabinet-Decision-No.-49-of-2023.pdf?fm=pdf'],
+                    ['Turkish Revenue Administration (GİB): rental income guide for people not resident in Turkey, No. 594, February 2026 (₺58,000 exemption for 2026, 15% lump-sum expenses, March return; in Turkish, via Alomaliye)', 'https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf'],
+                    ['HCCH: Apostille Convention status table (UAE not listed; read 27 December 2026)', 'https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41'],
+                    ['Turkish Consulate General in Dubai: online appointments and translators for powers of attorney (28 February 2026)', 'https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/416751'],
+                    ['UAE Ministry of Foreign Affairs: attestation, documents issued in the UAE are attested by the Ministry first', 'https://www.mofa.gov.ae/en/Missions/Doha/Services/Services-for-Individuals/Attestation-Information'],
+                    ['TKGM circular 2015/5 (11 August 2015): powers of attorney made abroad, accepted forms and identity documents (in Turkish, via Lexpera)', 'https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1'],
                 ],
             ],
             'ar' => [
                 'name' => 'الإمارات', 'from' => 'الإمارات', 'buyers' => 'الإمارات',
-                'meta' => 'شراء عقار في تركيا من الإمارات 2026: 90 يوماً دون تأشيرة، وحق التملك، وموقف القانون الإماراتي من الجنسية الثانية، وخيارات الإقامة، وتحويل الأموال.',
+                'meta' => 'شراء عقار في تركيا من الإمارات 2026: 90 يوماً دون تأشيرة، والجنسية الثانية في القانون الإماراتي، وضريبة الإيجار والبيع في تركيا، والوكالة من دبي وأبوظبي.',
                 'visa' => 'لا حاجة إلى تأشيرة لمواطني الإمارات: حتى 90 يوماً خلال كل 180 يوماً. إذا كنت تقيم في الإمارات بجواز آخر فتسري عليك قواعد جنسيتك.',
                 'buy' => 'نعم. يمكن لمواطني الإمارات شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'بموجب المادة 15 من القانون الاتحادي رقم 17 لسنة 1972، قد يفقد المواطن الإماراتي جنسيته إذا تجنّس مختاراً بجنسية دولة أجنبية؛ أما قاعدة 2021 التي تسمح لبعض المتجنسين بالاحتفاظ بجنسيتهم الأصلية فتخص الأجانب المرشحين للجنسية الإماراتية من المستثمرين والمختصين وأصحاب المواهب. تأكد من السلطات الإماراتية قبل التقدم لجنسية أخرى. أما المقيمون من جنسيات أخرى فتسري عليهم قواعد بلدانهم.',
@@ -274,6 +284,8 @@ function lc_countries() {
                     ['هل يحتاج مواطنو الإمارات إلى تأشيرة لتركيا؟', 'لا. يمكن لحاملي الجوازات العادية البقاء حتى 90 يوماً خلال كل 180 يوماً دون تأشيرة.'],
                     ['هل يمكنني تأجير شقتي في إسطنبول وأنا أعيش في دبي؟', 'نعم. الإيجار طويل الأمد مسموح، والإيجار السياحي قصير الأمد يحتاج إلى ترخيص. ويُصرَّح بدخل الإيجار في تركيا.'],
                     ['هل يمكنني الشراء للجنسية من الإمارات؟', 'نعم، إذا كانت جنسيتك تسمح بجواز ثانٍ. يجب ألا تقل قيمة العقار عن 400 ألف دولار وأن يكون مؤهلاً وفق قواعد 2026 وأن يُحتفظ به ثلاث سنوات.'],
+                    ['هل أدفع ضريبة في الإمارات على إيجار منزل في تركيا؟', 'لا، فلا توجد في الإمارات ضريبة على دخل الأفراد. لكنك تدفع ضريبة الدخل التركية على ما يزيد على 58,000 ليرة من إيجار 2026، لأن الاتفاقية الضريبية تجيز لتركيا فرض الضريبة على منزل يقع فيها. ويُقدَّم الإقرار في مارس من السنة التالية.'],
+                    ['هل تُقبل في تركيا وكالة من كاتب عدل في دبي؟', 'نعم، إذا صدّقتها وزارة الخارجية الإماراتية ثم صادقت عليها البعثة التركية، لأن الإمارات ليست طرفاً في اتفاقية الأبوستيل. أما الوكالة المنظَّمة في القنصلية التركية في دبي أو السفارة في أبوظبي فتغنيك عن الخطوتين وعن الترجمة.'],
                 ],
             ],
         ],
@@ -281,7 +293,7 @@ function lc_countries() {
             'code' => 'QA', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Qatar', 'from' => 'Qatar', 'buyers' => 'Qatar',
-                'meta' => 'Buying property in Turkey from Qatar in 2026: visa-free stays, property rights, Qatar\'s dual-nationality ban, residence options and bank transfers explained.',
+                'meta' => 'Buying property in Turkey from Qatar in 2026: visa-free stays, Qatar\'s dual-nationality ban, tax on rent and sale, power of attorney from Doha, land limits.',
                 'visa' => 'No visa needed: Qatari citizens have had visa-free entry to Turkey since 2016, for up to 90 days within six months from the first entry. Longer stays need a residence permit.',
                 'buy' => 'Yes. Qatari citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Qatar does not allow dual nationality: Article 18 of Law No. 38 of 2005 bars holding another nationality except by an Emiri decision, and under Article 11 a Qatari who acquires another nationality can lose Qatari nationality. Qatari buyers therefore buy for use, rent and long-term value.',
@@ -295,16 +307,25 @@ function lc_countries() {
                     ['Do Qatari citizens need a visa for Turkey?', 'No. Qatari citizens have been visa-exempt since 2016 and can stay up to 90 days within six months from the first entry.'],
                     ['Can I buy for Turkish citizenship as a Qatari?', 'Qatar does not allow dual nationality, so taking Turkish citizenship could cost you Qatari nationality. Qatari buyers use property for living, renting and investment instead.'],
                     ['Can my family stay longer than a holiday?', 'Yes, with a short-term residence permit. A residential property worth at least $200,000 that you use as your home is one basis for it.'],
+                    ['Will I pay tax in Qatar if I sell or rent out my home in Turkey?', 'No. Qatar taxes income that arises in Qatar, and this income arises in Turkey. Turkey taxes the rent above ₺58,000 (2026) and the gain on a sale within five years; after five years there is no Turkish income tax on the gain.'],
+                    ['Can I sign a power of attorney for Turkey in Doha?', 'Yes, at the Turkish Embassy in Doha, or before a Qatari notary with the certification of the Qatari authorities and the Turkish embassy. An apostille is not possible because Qatar is outside the Apostille Convention.'],
                 ],
                 'sources' => [
                     ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Qatar: ordinary passports visa-free up to 90 days within six months from the first entry; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['Shafaq News: Turkey visa waivers; Qatar (2016) and Kuwait (2017) already exempt', 'https://shafaq.com/en/World/Ignoring-Iraq-Turkey-issues-visa-waivers-to-six-states-including-US-KSA'],
                     ['Qatar: Law No. 38 of 2005 on the Acquisition of Qatari Nationality, Articles 11 and 18 (Refworld, UNHCR legal database)', 'https://www.refworld.org/legal/legislation/natlegbod/2005/101711'],
+                    ['PwC, Qatar: taxes on personal income, territorial system (17 September 2026)', 'https://taxsummaries.pwc.com/qatar/individual/taxes-on-personal-income'],
+                    ['Orbitax: tax treaty between Qatar and Turkey signed 18 December 2016, in force 31 December 2018, replaces the 2001 treaty', 'https://orbitax.com/news/country/article/Tax-Treaty-between-Qatar-and-T-37496'],
+                    ['CottGroup: Turkey–Qatar double taxation treaty, summary (17 January 2019)', 'https://cottgroup.com/en/legislation/item/turkiye-katar-cifte-vergilemeyi-onleme-anlasmasi'],
+                    ['Turkish Revenue Administration (GİB): rental income guide for people not resident in Turkey, No. 594, February 2026 (₺58,000 exemption for 2026, 15% lump-sum expenses, March return; in Turkish, via Alomaliye)', 'https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf'],
+                    ['HCCH: Apostille Convention status table (Qatar not listed; read 27 December 2026)', 'https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41'],
+                    ['Turkish Embassy in Doha: guidance for Qataris who wish to purchase real estate in Turkey (7 April 2014)', 'https://doha-emb.mfa.gov.tr/Mission/ShowInfoNote/207266'],
+                    ['TKGM circular 2015/5 (11 August 2015): powers of attorney made abroad, accepted forms and identity documents (in Turkish, via Lexpera)', 'https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1'],
                 ],
             ],
             'ar' => [
                 'name' => 'قطر', 'from' => 'قطر', 'buyers' => 'قطر',
-                'meta' => 'شراء عقار في تركيا من قطر 2026: الدخول دون تأشيرة، وحق التملك، وحظر الجنسية المزدوجة في القانون القطري، وخيارات الإقامة، وتحويل الأموال عبر البنوك.',
+                'meta' => 'شراء عقار في تركيا من قطر 2026: الدخول دون تأشيرة، وحظر الجنسية المزدوجة في قطر، وضريبة الإيجار والبيع في تركيا، والوكالة من الدوحة، وحدود المساحة.',
                 'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون القطريون تركيا دون تأشيرة منذ 2016، لمدة تصل إلى 90 يوماً خلال ستة أشهر من تاريخ الدخول الأول. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين القطريين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'لا تسمح قطر بالجنسية المزدوجة: فالمادة 18 من القانون رقم 38 لسنة 2005 تحظر الجمع بين الجنسية القطرية وجنسية أخرى إلا بقرار أميري، وبموجب المادة 11 قد يفقد القطري جنسيته إذا اكتسب جنسية دولة أخرى. لذلك يشتري القطريون للاستخدام والتأجير والقيمة طويلة الأمد.',
@@ -318,6 +339,8 @@ function lc_countries() {
                     ['هل يحتاج المواطن القطري إلى تأشيرة لتركيا؟', 'لا. المواطنون القطريون معفون من التأشيرة منذ 2016، ويمكنهم البقاء حتى 90 يوماً خلال ستة أشهر من تاريخ الدخول الأول.'],
                     ['هل يمكنني الشراء للجنسية التركية بصفتي قطرياً؟', 'قطر لا تسمح بالجنسية المزدوجة، لذا قد يكلفك اكتساب الجنسية التركية جنسيتك القطرية. يستخدم المشترون القطريون العقار للسكن والتأجير والاستثمار.'],
                     ['هل يمكن لعائلتي البقاء أطول من عطلة؟', 'نعم، بتصريح إقامة قصيرة الأمد. والعقار السكني الذي لا تقل قيمته عن 200 ألف دولار وتستخدمه للسكن أحد أسسه.'],
+                    ['هل أدفع ضريبة في قطر إذا بعت منزلي في تركيا أو أجّرته؟', 'لا. تفرض قطر الضريبة على الدخل الناشئ فيها، وهذا الدخل ينشأ في تركيا. وتفرض تركيا الضريبة على ما يزيد على 58,000 ليرة من إيجار 2026 وعلى ربح البيع خلال خمس سنوات، ولا تفرض ضريبة دخل على الربح بعد خمس سنوات.'],
+                    ['هل يمكنني توقيع وكالة لتركيا في الدوحة؟', 'نعم، في السفارة التركية في الدوحة، أو لدى كاتب عدل في قطر مع تصديق الجهات القطرية ومصادقة السفارة التركية. ولا يمكن الحصول على أبوستيل لأن قطر ليست طرفاً في اتفاقيته.'],
                 ],
             ],
         ],
@@ -325,7 +348,7 @@ function lc_countries() {
             'code' => 'KW', 'langs' => ['en', 'ar'], 'stay' => 'free',
             'en' => [
                 'name' => 'Kuwait', 'from' => 'Kuwait', 'buyers' => 'Kuwait',
-                'meta' => 'Buying property in Turkey from Kuwait in 2026: 90 visa-free days, property rights, Kuwait\'s 2026 nationality decree, residence options and money transfers.',
+                'meta' => 'Buying property in Turkey from Kuwait in 2026: 90 visa-free days, the 2026 nationality decree, tax on rent and sale, power of attorney and the 1997 agreement.',
                 'visa' => 'No visa needed: Kuwaiti citizens have had visa-free entry to Turkey since 2017, for up to 90 days in any 180-day period. Longer stays need a residence permit.',
                 'buy' => 'Yes. Kuwaiti citizens can buy homes, commercial units and land, within the limits that apply to all foreigners.',
                 'dual' => 'Kuwait\'s nationality law allows Kuwaiti nationality to be lost when a citizen voluntarily takes a foreign one, and Decree-Law No. 52 of 2026 (in force 13 April 2026) tightened the rules, including a three-month deadline for naturalised citizens to give up any other nationality. Kuwaiti buyers should not plan on Turkish citizenship.',
@@ -339,17 +362,27 @@ function lc_countries() {
                     ['Do Kuwaiti citizens need a visa for Turkey?', 'No. Kuwaiti citizens have been visa-exempt since 2017 and can stay up to 90 days in any 180-day period.'],
                     ['Can a Kuwaiti citizen take Turkish citizenship?', 'Kuwaiti nationality can be lost when a citizen voluntarily takes a foreign one, and Decree-Law No. 52 of 2026 tightened the rules, so Kuwaiti buyers should not plan on a Turkish passport.'],
                     ['Can I rent the apartment out while I am in Kuwait?', 'Yes. Long-term rentals are allowed; short-term holiday letting needs a licence. Rental income is declared in Turkey. Ask us how owners abroad usually organise tenants and payments.'],
+                    ['Does a Kuwaiti power of attorney need an apostille for Turkey?', 'It cannot have one, because Kuwait is outside the Apostille Convention. Use the Turkish Embassy in Kuwait, or a Kuwaiti notary with the embassy\'s confirmation. A 1997 agreement between the two countries drops legalisation for certified documents, but it does not name powers of attorney, so ask the land registry office first.'],
+                    ['Is the rent from my home in Turkey taxed twice?', 'No. Kuwait has no personal income tax. Turkey taxes the rent above ₺58,000 (2026) after expenses, and you declare it in March of the following year.'],
                 ],
                 'sources' => [
                     ['Turkish Ministry of Foreign Affairs: Visa information for foreigners (Kuwait: ordinary passports visa-free up to 90 days within the last 180 days; read 13 December 2026)', 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa?level=1'],
                     ['Shafaq News: Qatar (2016) and Kuwait (2017) visa exemptions', 'https://shafaq.com/en/World/Ignoring-Iraq-Turkey-issues-visa-waivers-to-six-states-including-US-KSA'],
                     ['Gulf News (13 April 2026): Decree-Law No. 52 of 2026 published in Kuwait Al-Youm; nationality may be lost on voluntary acquisition of a foreign citizenship', 'https://gulfnews.com/world/gulf/kuwait/kuwait-issues-major-amendments-to-citizenship-law-under-new-decree-1.500504946'],
                     ['KPMG Flash Alert 2026-111 (23 April 2026): Kuwait Decree-Law No. 52 of 2026, naturalised citizens must renounce other nationalities within three months', 'https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-111.html'],
+                    ['PwC, Kuwait: overview, no personal income tax (22 July 2026)', 'https://taxsummaries.pwc.com/kuwait'],
+                    ['Turkey–Kuwait tax agreement, 6 October 1997, Articles 6 and 13 (English text via CottGroup)', 'https://cottgroup.com/images/ikili-anlasmalar/VERGI/kuveyt-EN.pdf'],
+                    ['Turkish Revenue Administration (GİB): rental income guide for people not resident in Turkey, No. 594, February 2026 (₺58,000 exemption for 2026, 15% lump-sum expenses, March return; in Turkish, via Alomaliye)', 'https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf'],
+                    ['HCCH: Apostille Convention status table (Kuwait not listed; read 27 December 2026)', 'https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41'],
+                    ['Turkey–Kuwait agreement on legal and judicial cooperation in civil, commercial and penal matters, 24 March 1997, Article 7 (Turkish Ministry of Justice)', 'https://diabgm.adalet.gov.tr/arsiv/adli_yardimlasma/adli_isbirligi_ceza/suclularin_iadesi_ek/ikili_anlasmalar/KUVEYT.pdf'],
+                    ['Turkish Ministry of Justice: collection of agreements on judicial cooperation in civil matters, Kuwait listed (June 2020, in Turkish)', 'https://diabgm.adalet.gov.tr/Resimler/SayfaDokuman/2462021114637HUKUK%C3%8E%20KONULARDA%20ULUSLARARASI%20ADL%C4%B0%20%C4%B0%C5%9E%20B%C4%B0RL%C4%B0%C4%9E%C4%B0%20MEVZUATI.pdf'],
+                    ['Turkish Embassy in Kuwait: consular handbook (March 2016, in Turkish)', 'https://kuveyt-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/ef866f94-8d9e-4a41-8356-4b8c778374e9.pdf'],
+                    ['TKGM circular 2015/5 (11 August 2015): powers of attorney made abroad, accepted forms and identity documents (in Turkish, via Lexpera)', 'https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1'],
                 ],
             ],
             'ar' => [
                 'name' => 'الكويت', 'from' => 'الكويت', 'buyers' => 'الكويت',
-                'meta' => 'شراء عقار في تركيا من الكويت 2026: 90 يوماً دون تأشيرة، وحق التملك، ومرسوم الجنسية الكويتي لعام 2026، وخيارات الإقامة، وتحويل الأموال عبر البنوك.',
+                'meta' => 'شراء عقار في تركيا من الكويت 2026: 90 يوماً دون تأشيرة، ومرسوم الجنسية الكويتي لعام 2026، وضريبة الإيجار والبيع في تركيا، والوكالة من الكويت دون أبوستيل.',
                 'visa' => 'لا حاجة إلى تأشيرة: يدخل المواطنون الكويتيون تركيا دون تأشيرة منذ 2017، لمدة تصل إلى 90 يوماً خلال كل 180 يوماً. الإقامة الأطول تتطلب تصريح إقامة.',
                 'buy' => 'نعم. يمكن للمواطنين الكويتيين شراء المنازل والوحدات التجارية والأراضي ضمن القيود التي تسري على جميع الأجانب.',
                 'dual' => 'يجيز قانون الجنسية الكويتي سحب الجنسية ممن يكتسب جنسية أجنبية باختياره، وقد شدّد المرسوم بقانون رقم 52 لسنة 2026 (النافذ منذ 13 أبريل 2026) القواعد، ومنها مهلة ثلاثة أشهر للمتجنسين للتخلي عن أي جنسية أخرى. لا ينبغي للمشترين الكويتيين التخطيط للجنسية التركية.',
@@ -363,6 +396,8 @@ function lc_countries() {
                     ['هل يحتاج المواطن الكويتي إلى تأشيرة لتركيا؟', 'لا. المواطنون الكويتيون معفون من التأشيرة منذ 2017، ويمكنهم البقاء حتى 90 يوماً خلال كل 180 يوماً.'],
                     ['هل يمكن للمواطن الكويتي اكتساب الجنسية التركية؟', 'قد تُسحب الجنسية الكويتية ممن يكتسب جنسية أجنبية باختياره، وقد شدّد المرسوم بقانون رقم 52 لسنة 2026 القواعد، لذا لا ينبغي للمشترين الكويتيين التخطيط لجواز تركي.'],
                     ['هل يمكنني تأجير الشقة وأنا في الكويت؟', 'نعم. الإيجار طويل الأمد مسموح، والإيجار السياحي قصير الأمد يحتاج إلى ترخيص، ويُصرَّح بدخل الإيجار في تركيا. اسألنا كيف ينظّم الملّاك في الخارج عادةً المستأجرين والمدفوعات.'],
+                    ['هل تحتاج الوكالة الكويتية إلى أبوستيل لاستخدامها في تركيا؟', 'لا يمكن أن تحمله، لأن الكويت ليست طرفاً في اتفاقية الأبوستيل. نظّم الوكالة في السفارة التركية في الكويت، أو لدى كاتب عدل كويتي مع مصادقة السفارة. وتُسقط اتفاقية عام 1997 بين البلدين شرط التصديق عن الوثائق المصدَّقة، لكنها لا تذكر الوكالات بالاسم، فاسأل دائرة الطابو أولاً.'],
+                    ['هل يخضع إيجار منزلي في تركيا للضريبة مرتين؟', 'لا. لا توجد في الكويت ضريبة على دخل الأفراد. وتفرض تركيا الضريبة على ما يزيد على 58,000 ليرة من إيجار 2026 بعد خصم المصاريف، وتصرّح به في مارس من السنة التالية.'],
                 ],
             ],
         ],
@@ -506,7 +541,7 @@ function lc_countries() {
 
 /**
  * Longer sections that only make sense for one country: tax at home, reporting rules, the power of attorney route.
- * Checked on 25 December 2026 (Germany, UK) and 26 December 2026 (Pakistan, Iraq). Never copy a section to another country with the name swapped: every rule needs its own source.
+ * Checked on 25 December 2026 (Germany, UK), 26 December 2026 (Pakistan, Iraq) and 27 December 2026 (UAE, Qatar, Kuwait). Never copy a section to another country with the name swapped: every rule needs its own source.
  */
 function lc_country_sections($slug, $lang) {
     $s = [];
@@ -709,6 +744,230 @@ HTML
 </ul>
 <p>وقد تختصر اتفاقيةٌ ثنائية الطريقة الثانية. فالمادة 21 من اتفاقية التعاون القانوني والقضائي بين تركيا والعراق لعام 1989 تعفي الوثائق الصادرة عن جهة مختصة والحاملة ختماً رسمياً من التصديق في البلد الآخر (<a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc073/kanuntbmmc073/kanuntbmmc07303638.pdf" target="_blank" rel="noopener">القانون التركي رقم 3638، بالتركية</a>). لكنها لا تذكر الوكالات بالاسم، فلا تعتمد عليها وحدها: اسأل دائرة الطابو التي ستُجري المعاملة، كتابةً، هل تقبل وكالتك دون مصادقة القنصلية.</p>
 <p>وفي الحالتين يجب أن تكون الوكالة سنداً منظَّماً بالكامل لدى كاتب العدل وعليها صورتك مختومة، لا مجرد تصديق على التوقيع. الصياغة المطلوبة وكيفية إبقاء المال تحت سيطرتك في دليلنا عن <a href="/blog/ar/power-of-attorney-turkey-property/">الوكالة لبيع وشراء عقار في تركيا</a>.</p>
+HTML
+        ],
+    ];
+    $s['uae']['en'] = [
+        [
+            'id' => 'tax-in-the-uae',
+            'h' => 'Tax: nothing in the UAE, but Turkey still taxes the rent',
+            'html' => <<<'HTML'
+<p>The UAE has no personal income tax (<a href="https://taxsummaries.pwc.com/united-arab-emirates/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC, 9 September 2026</a>), so the Turkish tax on a home in Turkey is usually the only income tax you pay. The tax treaty does not remove it. Articles 6 and 13 of the Turkey–UAE agreement of 29 January 1993 let the country where the home stands tax both the rent and the sale gain (<a href="https://cottgroup.com/images/ikili-anlasmalar/VERGI/bae-EN.pdf" target="_blank" rel="noopener">treaty text</a>; <a href="https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/vergi-portali/pratik-bilgiler/hadler-ve-tutarlar/yururlukte-bulunan-cifte-vergilemeyi-onleme-anlasmalari.html" target="_blank" rel="noopener">in force since 26 December 1994</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In the UAE</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">Rent above ₺58,000 (2026) is taxed at 15% to 40% after expenses and declared in March of the next year.</td><td data-l="In the UAE">No personal income tax and no return for an individual.</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In the UAE">No personal income tax on the gain.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In the UAE">No personal income tax on the gain.</td></tr>
+</tbody></table></div>
+<p>UAE corporate tax is a separate question. It reaches an individual only when business turnover passes AED 1 million a year, and Cabinet Decision No. 49 of 2023 leaves out personal investment and real estate investment income that needs no licence (<a href="https://mof.gov.ae/wp-content/uploads/2023/05/Cabinet-Decision-No.-49-of-2023.pdf?fm=pdf" target="_blank" rel="noopener">Ministry of Finance</a>). The decision speaks of property "in the State"; one UAE law firm reads that as covering property inside or outside the country (<a href="https://hadefpartners.com/news-insights/insights/federal-tax-authority-releases-guide-on-real-estate-investment-for-natural-persons-issued-october-2024/" target="_blank" rel="noopener">Hadef & Partners, 1 November 2024</a>). Ask a UAE tax adviser if you own several homes or buy through a company.</p>
+<p>Living in the UAE does not always end your tax ties elsewhere. If another country still treats you as its tax resident, or you plan to move back, that country can tax the Turkish home too: see how <a href="/buy-property-in-turkey/united-kingdom/#tax-in-the-uk">the UK</a>, <a href="/buy-property-in-turkey/germany/#tax-in-germany">Germany</a> and <a href="/buy-property-in-turkey/pakistan/#tax-in-pakistan">Pakistan</a> do it.</p>
+HTML
+        ],
+        [
+            'id' => 'rent-istanbul-or-dubai',
+            'h' => 'Rent from Istanbul or Dubai: what is left after tax',
+            'html' => <<<'HTML'
+<p>Compare the two cities on rent after tax, not on the advertised yield. Example, not a forecast: an Istanbul home let long-term for ₺50,000 a month brings ₺600,000 in 2026, and the Turkish income tax on it is about ₺86,900, or 14.5% of the rent. An individual pays no income tax on the same rent from a home in Dubai.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>Step (rent of 2026, one home, no other income in Turkey)</th><th>Amount</th></tr></thead>
+<tbody>
+<tr><td>Rent received</td><td data-l="Amount">₺600,000</td></tr>
+<tr><td>Residential rent exemption for 2026</td><td data-l="Amount">− ₺58,000</td></tr>
+<tr><td>Lump-sum expenses, 15% of the remaining ₺542,000</td><td data-l="Amount">− ₺81,300</td></tr>
+<tr><td>Taxable rent</td><td data-l="Amount">₺460,700</td></tr>
+<tr><td>Tax: 15% up to ₺190,000, 20% up to ₺400,000, 27% on the rest</td><td data-l="Amount">₺86,889</td></tr>
+</tbody></table></div>
+<p>The exemption, the 15% and the rules for owners who live abroad come from the Turkish Revenue Administration's guide of February 2026 (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">guide No. 594, in Turkish</a>); the brackets are the 2026 tariff in <a href="https://www.alomaliye.com/2025/12/31/gelir-vergisi-genel-tebligi-seri-no-332-gvk-332/" target="_blank" rel="noopener">Communiqué No. 332</a>. You may deduct your real expenses instead of the 15%, and the exemption is lost when your total income passes a yearly limit (₺1,200,000 for 2025 income, rent included). The return goes in during March of the following year, to the tax office where the home is or online in the <em>Hazır Beyan</em> system with a foreigner identity number (<a href="https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/2025THEGUIDEBOOKTAXPAYERS.pdf" target="_blank" rel="noopener">guidebook for non-residents, No. 554, in English</a>). Rent below the exemption needs no return. Expect service charges and the yearly <a href="/turkey-property-tax-calculator/">property tax</a> on top.</p>
+<p>Holding for five years changes the picture at the sale, not for the rent: the <a href="/tax-calculator/">capital gains tax calculator</a> shows what an earlier sale would cost in lira.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-uae',
+            'h' => 'Power of attorney from the UAE: there is no apostille',
+            'html' => <<<'HTML'
+<p>The UAE is not a party to the Apostille Convention (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">HCCH status table</a>, checked 27 December 2026), so an apostille cannot be placed on a power of attorney signed in Dubai or Abu Dhabi. Two routes remain, and you do not need to travel to Turkey for either.</p>
+<ul>
+<li><strong>Turkish Consulate General in Dubai or Turkish Embassy in Abu Dhabi, the shorter route:</strong> the deed is drawn up in Turkish and needs no further certification. The consulate in Dubai works only with online appointments and names the translation firms it uses for powers of attorney (<a href="https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/416751" target="_blank" rel="noopener">notice of 28 February 2026</a>).</li>
+<li><strong>UAE notary:</strong> the notary's deed goes to the UAE Ministry of Foreign Affairs for attestation, then the Turkish mission confirms it, and a Turkish notary certifies the translation. For countries outside the Convention the competent authority of the country certifies the notary's signature first (<a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/214499" target="_blank" rel="noopener">Turkish consulate guidance on buying property, 2014</a>).</li>
+</ul>
+<p>If you live in the UAE on another passport, have the deed made out on that passport and not on your Emirates ID. Turkey's land registry accepts a passport or the identity card of your own state, but not a power of attorney based on a residence card (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">TKGM circular 2015/5</a>).</p>
+<p>A shorter path may come later. Turkey and the UAE signed an agreement on legal assistance in civil and commercial matters on 19 July 2023 that also deals with the validity of documents. It was still before the Turkish parliament in May 2025 (<a href="https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T2/DosyaKomisyonRaporunuVerdi/21edf386-bbe7-4dd1-b342-d19d049be914.pdf" target="_blank" rel="noopener">committee report, in Turkish</a>), and we found no notice that it is in force. The wording that protects your money is in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>.</p>
+HTML
+        ],
+    ];
+    $s['uae']['ar'] = [
+        [
+            'id' => 'tax-in-the-uae',
+            'h' => 'الضريبة: لا شيء في الإمارات، لكن تركيا تفرضها على الإيجار',
+            'html' => <<<'HTML'
+<p>لا تفرض الإمارات ضريبة على دخل الأفراد (<a href="https://taxsummaries.pwc.com/united-arab-emirates/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC، 9 سبتمبر 2026، بالإنجليزية</a>)، ولذلك تكون الضريبة التركية على منزلك في تركيا هي ضريبة الدخل الوحيدة عادةً. والاتفاقية الضريبية بين البلدين لا تلغيها: فالمادتان 6 و13 من اتفاقية 29 يناير 1993 تجيزان للبلد الذي يقع فيه المنزل فرض الضريبة على الإيجار وعلى ربح البيع (<a href="https://cottgroup.com/images/ikili-anlasmalar/VERGI/bae-EN.pdf" target="_blank" rel="noopener">نص الاتفاقية بالإنجليزية</a>؛ <a href="https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/vergi-portali/pratik-bilgiler/hadler-ve-tutarlar/yururlukte-bulunan-cifte-vergilemeyi-onleme-anlasmalari.html" target="_blank" rel="noopener">نافذة منذ 26 ديسمبر 1994</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>ما تفعله</th><th>في تركيا</th><th>في الإمارات</th></tr></thead>
+<tbody>
+<tr><td>تأجير المنزل</td><td data-l="في تركيا">يخضع ما يزيد على 58,000 ليرة من إيجار 2026 لضريبة بين 15% و40% بعد خصم المصاريف، ويُصرَّح به في مارس من السنة التالية.</td><td data-l="في الإمارات">لا ضريبة على دخل الأفراد ولا إقرار.</td></tr>
+<tr><td>البيع خلال خمس سنوات من تاريخ الطابو</td><td data-l="في تركيا">تُفرض الضريبة على الربح الذي يتجاوز 150,000 ليرة في السنة (2026) بعد تعديل سعر الشراء حسب التضخم، ويقدّم غير المقيم الإقرار خلال 15 يوماً من البيع.</td><td data-l="في الإمارات">لا ضريبة دخل على ربح الفرد.</td></tr>
+<tr><td>البيع بعد خمس سنوات</td><td data-l="في تركيا">لا ضريبة دخل على الربح.</td><td data-l="في الإمارات">لا ضريبة دخل على ربح الفرد.</td></tr>
+</tbody></table></div>
+<p>أما ضريبة الشركات الإماراتية فمسألة منفصلة. فهي لا تطال الفرد إلا إذا تجاوزت إيرادات أعماله مليون درهم في السنة، ويستثني قرار مجلس الوزراء رقم 49 لسنة 2023 دخل الاستثمار الشخصي ودخل الاستثمار العقاري الذي لا يحتاج إلى رخصة (<a href="https://mof.gov.ae/wp-content/uploads/2023/05/Cabinet-Decision-No.-49-of-2023.pdf?fm=pdf" target="_blank" rel="noopener">وزارة المالية، بالإنجليزية</a>). ويتحدث القرار عن العقار «في الدولة»، ويفسّر مكتب محاماة إماراتي ذلك بأنه يشمل العقار داخل الدولة وخارجها (<a href="https://hadefpartners.com/news-insights/insights/federal-tax-authority-releases-guide-on-real-estate-investment-for-natural-persons-issued-october-2024/" target="_blank" rel="noopener">Hadef & Partners، 1 نوفمبر 2024</a>). اسأل مستشاراً ضريبياً في الإمارات إذا كنت تملك عدة منازل أو تشتري عن طريق شركة.</p>
+<p>والإقامة في الإمارات لا تنهي دائماً ارتباطك الضريبي ببلد آخر. فإذا كان بلدك ما زال يعدّك مقيماً ضريبياً فيه، أو كنت تنوي العودة إليه، فقد يفرض هو أيضاً ضريبة على منزلك في تركيا. اقرأ مثلاً <a href="/buy-property-in-turkey/iraq/ar/#tax-in-iraq">ما يقوله القانون العراقي</a>، أو <a href="/buy-property-in-turkey/united-kingdom/#tax-in-the-uk">كيف تتعامل بريطانيا مع ذلك (بالإنجليزية)</a>.</p>
+HTML
+        ],
+        [
+            'id' => 'rent-istanbul-or-dubai',
+            'h' => 'الإيجار في إسطنبول أم دبي: ما الذي يبقى بعد الضريبة',
+            'html' => <<<'HTML'
+<p>قارن بين المدينتين بالإيجار بعد الضريبة لا بالعائد المعلن. مثال للتوضيح وليس توقعاً: منزل في إسطنبول مؤجَّر لمدة طويلة بمبلغ 50,000 ليرة شهرياً يحقق 600,000 ليرة في 2026، وتبلغ ضريبة الدخل التركية عليه نحو 86,900 ليرة، أي 14.5% من الإيجار. أما الإيجار نفسه من منزل في دبي فلا يدفع عنه الفرد ضريبة دخل.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>الخطوة (إيجار 2026، منزل واحد، دون دخل آخر في تركيا)</th><th>المبلغ</th></tr></thead>
+<tbody>
+<tr><td>الإيجار المقبوض</td><td data-l="المبلغ">600,000 ليرة</td></tr>
+<tr><td>إعفاء إيجار المساكن لعام 2026</td><td data-l="المبلغ">يُخصم 58,000 ليرة</td></tr>
+<tr><td>مصاريف مقطوعة بنسبة 15% من الباقي (542,000 ليرة)</td><td data-l="المبلغ">يُخصم 81,300 ليرة</td></tr>
+<tr><td>الإيجار الخاضع للضريبة</td><td data-l="المبلغ">460,700 ليرة</td></tr>
+<tr><td>الضريبة: 15% حتى 190,000 ليرة، ثم 20% حتى 400,000، ثم 27% على الباقي</td><td data-l="المبلغ">86,889 ليرة</td></tr>
+</tbody></table></div>
+<p>الإعفاء ونسبة 15% وقواعد المالكين المقيمين في الخارج مأخوذة من دليل إدارة الإيرادات التركية الصادر في فبراير 2026 (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">الدليل رقم 594، بالتركية</a>)، والشرائح من تعرفة 2026 في <a href="https://www.alomaliye.com/2025/12/31/gelir-vergisi-genel-tebligi-seri-no-332-gvk-332/" target="_blank" rel="noopener">البلاغ رقم 332</a>. ويمكنك خصم مصاريفك الفعلية بدلاً من نسبة 15%، ويسقط الإعفاء إذا تجاوز مجموع دخلك حداً سنوياً (1,200,000 ليرة لدخل 2025، بما فيه الإيجار). يُقدَّم الإقرار خلال شهر مارس من السنة التالية إلى دائرة الضرائب التي يتبعها موقع المنزل، أو إلكترونياً عبر نظام Hazır Beyan برقم هوية الأجنبي (<a href="https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/2025THEGUIDEBOOKTAXPAYERS.pdf" target="_blank" rel="noopener">دليل غير المقيمين رقم 554، بالإنجليزية</a>). ولا يلزم إقرار إذا كان الإيجار أقل من الإعفاء. وتُضاف إلى ذلك رسوم خدمات المبنى و<a href="/turkey-property-tax-calculator/ar/">ضريبة العقار السنوية</a>.</p>
+<p>الاحتفاظ بالمنزل خمس سنوات يغيّر الحساب عند البيع لا عند التأجير، وتعرض لك <a href="/tax-calculator/ar/">حاسبة ضريبة أرباح بيع العقار</a> كلفة البيع المبكر بالليرة.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-uae',
+            'h' => 'الوكالة من الإمارات: لا يوجد أبوستيل',
+            'html' => <<<'HTML'
+<p>الإمارات ليست طرفاً في اتفاقية الأبوستيل (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">جدول الدول الأطراف لدى مؤتمر لاهاي</a>، رُوجع في 27 ديسمبر 2026)، فلا يمكن وضع ختم الأبوستيل على وكالة موقّعة في دبي أو أبوظبي. وتبقى أمامك طريقتان، ولا تحتاج في أيٍّ منهما إلى السفر إلى تركيا.</p>
+<ul>
+<li><strong>القنصلية التركية العامة في دبي أو السفارة التركية في أبوظبي، وهي الطريقة الأقصر:</strong> تُنظَّم الوكالة باللغة التركية ولا تحتاج إلى تصديق إضافي. وتعمل قنصلية دبي بالمواعيد الإلكترونية فقط، وتحدد مكاتب الترجمة المعتمدة لديها للوكالات (<a href="https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/416751" target="_blank" rel="noopener">إعلان 28 فبراير 2026</a>).</li>
+<li><strong>كاتب العدل في الإمارات:</strong> تُصدَّق الوكالة لدى وزارة الخارجية الإماراتية، ثم تصادق عليها البعثة التركية، ثم يصدّق كاتب عدل تركي (نوتر) على الترجمة. ففي الدول غير الأطراف في الاتفاقية تصدّق الجهة المختصة في البلد على توقيع كاتب العدل أولاً (<a href="https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/214499" target="_blank" rel="noopener">إرشادات قنصلية تركية عن شراء العقار، 2014، بالإنجليزية</a>).</li>
+</ul>
+<p>إذا كنت تقيم في الإمارات بجواز دولة أخرى فاطلب تنظيم الوكالة بناءً على جوازك لا على الهوية الإماراتية. فدائرة الطابو التركية تقبل جواز السفر أو بطاقة هوية دولتك، ولا تقبل وكالة منظَّمة بناءً على بطاقة إقامة (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">تعميم TKGM رقم 2015/5، بالتركية</a>).</p>
+<p>وقد تصبح الطريق أقصر لاحقاً. فقد وقّعت تركيا والإمارات في 19 يوليو 2023 اتفاقية للمساعدة القضائية في المسائل القانونية والتجارية تتناول أيضاً حجية الوثائق. وكانت لا تزال أمام البرلمان التركي في مايو 2025 (<a href="https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T2/DosyaKomisyonRaporunuVerdi/21edf386-bbe7-4dd1-b342-d19d049be914.pdf" target="_blank" rel="noopener">تقرير اللجنة، بالتركية</a>)، ولم نجد ما يفيد بأنها أصبحت نافذة. أما الصياغة التي تحمي أموالك فتجدها في دليلنا عن <a href="/blog/ar/power-of-attorney-turkey-property/">الوكالة لبيع وشراء عقار في تركيا</a>.</p>
+HTML
+        ],
+    ];
+    $s['qatar']['en'] = [
+        [
+            'id' => 'tax-in-qatar',
+            'h' => 'Does Qatar tax a home in Turkey?',
+            'html' => <<<'HTML'
+<p>No, on the rules published today. Qatar taxes income that arises in Qatar, whoever earns it, so rent and sale gains from a home in Turkey fall outside its income tax (<a href="https://taxsummaries.pwc.com/qatar/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC, 17 September 2026</a>). Turkey does tax them, because the home is there, and that bill is normally final.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In Qatar</th></tr></thead>
+<tbody>
+<tr><td>Keep it as a holiday home</td><td data-l="In Turkey">No income tax. You pay the yearly <a href="/turkey-property-tax-calculator/">property tax</a> and the building's service charges; an expensive second home can also owe the valuable housing tax.</td><td data-l="In Qatar">No income, so no tax.</td></tr>
+<tr><td>Let the home</td><td data-l="In Turkey">Rent above ₺58,000 (2026) is taxed at 15% to 40% after expenses and declared in March of the next year. Example: ₺40,000 a month is ₺480,000 a year, and the tax on it about ₺62,200.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
+</tbody></table></div>
+<p>The example uses the ₺58,000 rent exemption and the 15% lump-sum deduction from the Turkish Revenue Administration's guide for owners abroad (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">guide No. 594, February 2026, in Turkish</a>) and the 2026 brackets; it assumes one home and no other income in Turkey. The steps are set out line by line in our <a href="/buy-property-in-turkey/uae/#rent-istanbul-or-dubai">worked rent example</a>.</p>
+<p>Older articles still quote the 2001 tax treaty. A new one signed on 18 December 2016 replaced it on 31 December 2018 (<a href="https://orbitax.com/news/country/article/Tax-Treaty-between-Qatar-and-T-37496" target="_blank" rel="noopener">Orbitax, quoting the Turkish Revenue Administration</a>), and it too leaves income from real estate to the country where the property is (<a href="https://cottgroup.com/en/legislation/item/turkiye-katar-cifte-vergilemeyi-onleme-anlasmasi" target="_blank" rel="noopener">CottGroup summary, 17 January 2019</a>). For a sale, see our guide to <a href="/blog/tax-on-selling-property-in-turkey-non-resident/">tax on selling property in Turkey as a non-resident</a>.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-qatar',
+            'h' => 'Buying from Doha: the power of attorney and the land limits',
+            'html' => <<<'HTML'
+<p>Qatar is not a party to the Apostille Convention (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">HCCH status table</a>, checked 27 December 2026), so a power of attorney signed in Doha cannot carry an apostille. Two forms are left for the Turkish land registry.</p>
+<ul>
+<li><strong>Turkish Embassy in Doha:</strong> a consular deed is drawn up in Turkish and needs no translation or further certification. Ask the embassy for an appointment and for the interpreter it accepts.</li>
+<li><strong>Qatari notary:</strong> the deed is certified by the competent Qatari authority, then by the Turkish embassy, and a Turkish notary certifies the translation. The land registry accepts a foreign notary's deed without an apostille only if the Turkish mission confirms the notary's signature and seal (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">TKGM circular 2015/5</a>).</li>
+</ul>
+<p>The embassy's own guidance for Qatari buyers says there is no difference between Turkish and Qatari citizens in the documents they need. It also lists the limits: up to 300,000 square metres of land in all of Turkey, a cap of 10% of the area of the district, and a building project within two years for bare land (<a href="https://doha-emb.mfa.gov.tr/Mission/ShowInfoNote/207266" target="_blank" rel="noopener">Turkish Embassy in Doha, 7 April 2014</a>). A flat in Istanbul is nowhere near these limits; a farm or a large plot can be, so read <a href="/blog/buy-land-in-istanbul/">what foreigners should check before buying land in Istanbul</a> first.</p>
+<p>If you live in Qatar on another passport, use that passport for the deed, not your Qatar ID: circular 2015/5 does not accept a power of attorney based on a residence card. Our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a> gives the wording and shows how to keep the money in your own account.</p>
+HTML
+        ],
+    ];
+    $s['qatar']['ar'] = [
+        [
+            'id' => 'tax-in-qatar',
+            'h' => 'هل تفرض قطر ضريبة على منزلك في تركيا؟',
+            'html' => <<<'HTML'
+<p>لا، وفق القواعد المنشورة اليوم. فقطر تفرض الضريبة على الدخل الناشئ في قطر أياً كان صاحبه، ولذلك يقع إيجار منزلك في تركيا وربح بيعه خارج نطاق ضريبة الدخل القطرية (<a href="https://taxsummaries.pwc.com/qatar/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC، 17 سبتمبر 2026، بالإنجليزية</a>). أما تركيا فتفرض الضريبة لأن المنزل يقع فيها، وتكون هذه الضريبة نهائية في العادة.</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>ما تفعله</th><th>في تركيا</th><th>في قطر</th></tr></thead>
+<tbody>
+<tr><td>تحتفظ به بيتاً للعطلات</td><td data-l="في تركيا">لا ضريبة دخل. تدفع <a href="/turkey-property-tax-calculator/ar/">ضريبة العقار السنوية</a> ورسوم خدمات المبنى، وقد تُفرض ضريبة المساكن القيّمة على منزل ثانٍ مرتفع القيمة.</td><td data-l="في قطر">لا دخل، فلا ضريبة.</td></tr>
+<tr><td>تأجير المنزل</td><td data-l="في تركيا">يخضع ما يزيد على 58,000 ليرة من إيجار 2026 لضريبة بين 15% و40% بعد خصم المصاريف، ويُصرَّح به في مارس من السنة التالية. مثال: 40,000 ليرة شهرياً تعني 480,000 ليرة في السنة، وضريبتها نحو 62,200 ليرة.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>
+<tr><td>البيع خلال خمس سنوات من تاريخ الطابو</td><td data-l="في تركيا">تُفرض الضريبة على الربح الذي يتجاوز 150,000 ليرة في السنة (2026) بعد تعديل سعر الشراء حسب التضخم، ويقدّم غير المقيم الإقرار خلال 15 يوماً من البيع.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>
+<tr><td>البيع بعد خمس سنوات</td><td data-l="في تركيا">لا ضريبة دخل على الربح.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>
+</tbody></table></div>
+<p>يعتمد المثال على إعفاء 58,000 ليرة ونسبة المصاريف المقطوعة 15% من دليل إدارة الإيرادات التركية للمالكين المقيمين في الخارج (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">الدليل رقم 594، فبراير 2026، بالتركية</a>) وعلى شرائح 2026، ويفترض منزلاً واحداً دون دخل آخر في تركيا. تجد الخطوات سطراً بسطر في <a href="/buy-property-in-turkey/uae/ar/#rent-istanbul-or-dubai">مثال حساب ضريبة الإيجار</a>.</p>
+<p>ما زالت مقالات قديمة تستشهد باتفاقية 2001 الضريبية. وقد حلّت محلها في 31 ديسمبر 2018 اتفاقية جديدة وُقّعت في 18 ديسمبر 2016 (<a href="https://orbitax.com/news/country/article/Tax-Treaty-between-Qatar-and-T-37496" target="_blank" rel="noopener">Orbitax نقلاً عن إدارة الإيرادات التركية، بالإنجليزية</a>)، وهي أيضاً تترك دخل العقار للبلد الذي يقع فيه (<a href="https://cottgroup.com/en/legislation/item/turkiye-katar-cifte-vergilemeyi-onleme-anlasmasi" target="_blank" rel="noopener">ملخص CottGroup، 17 يناير 2019، بالإنجليزية</a>). وإذا كنت تنوي البيع فاقرأ دليلنا عن <a href="/blog/ar/tax-on-selling-property-in-turkey-non-resident/">ضريبة بيع العقار في تركيا لغير المقيمين</a>.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-qatar',
+            'h' => 'الشراء من الدوحة: الوكالة وحدود المساحة',
+            'html' => <<<'HTML'
+<p>قطر ليست طرفاً في اتفاقية الأبوستيل (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">جدول الدول الأطراف لدى مؤتمر لاهاي</a>، رُوجع في 27 ديسمبر 2026)، فلا يمكن أن تحمل الوكالة الموقّعة في الدوحة ختم الأبوستيل. ويبقى أمامك شكلان تقبلهما دائرة الطابو التركية.</p>
+<ul>
+<li><strong>السفارة التركية في الدوحة:</strong> تُنظَّم الوكالة القنصلية باللغة التركية فلا تحتاج إلى ترجمة ولا إلى تصديق إضافي. اطلب من السفارة موعداً واسأل عن المترجم الذي تعتمده.</li>
+<li><strong>كاتب العدل في قطر:</strong> تصدّق الجهة القطرية المختصة على الوكالة، ثم السفارة التركية، ثم يصدّق كاتب عدل تركي (نوتر) على الترجمة. ولا تقبل دائرة الطابو وكالة كاتب عدل أجنبي من دون أبوستيل إلا إذا صادقت البعثة التركية على توقيعه وختمه (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">تعميم TKGM رقم 2015/5، بالتركية</a>).</li>
+</ul>
+<p>وتقول إرشادات السفارة للمشترين القطريين إنه لا فرق بين المواطن التركي والمواطن القطري في المستندات المطلوبة. وتذكر الحدود أيضاً: 300,000 متر مربع كحد أقصى في تركيا كلها، وسقف 10% من مساحة القضاء (ilçe)، ومشروع بناء خلال سنتين للأرض الخالية (<a href="https://doha-emb.mfa.gov.tr/Mission/ShowInfoNote/207266" target="_blank" rel="noopener">السفارة التركية في الدوحة، 7 أبريل 2014، بالإنجليزية</a>). الشقة في إسطنبول بعيدة جداً عن هذه الحدود، أما المزرعة أو الأرض الكبيرة فقد تقترب منها، فاقرأ أولاً <a href="/blog/ar/buy-land-in-istanbul/">ما يجب أن يتحقق منه الأجنبي قبل شراء أرض في إسطنبول</a>.</p>
+<p>إذا كنت تقيم في قطر بجواز دولة أخرى فاستخدم جوازك في الوكالة لا البطاقة الشخصية القطرية، لأن التعميم 2015/5 لا يقبل وكالة منظَّمة بناءً على بطاقة إقامة. ويقدّم دليلنا عن <a href="/blog/ar/power-of-attorney-turkey-property/">الوكالة لبيع وشراء عقار في تركيا</a> الصياغة المطلوبة وكيف يبقى الثمن في حسابك أنت.</p>
+HTML
+        ],
+    ];
+    $s['kuwait']['en'] = [
+        [
+            'id' => 'tax-in-kuwait',
+            'h' => 'Tax on a home in Turkey when you live in Kuwait',
+            'html' => <<<'HTML'
+<p>Kuwait has no personal income tax (<a href="https://taxsummaries.pwc.com/kuwait" target="_blank" rel="noopener">PwC, 22 July 2026</a>), so what you owe on a home in Turkey is decided in Turkey. The Turkey–Kuwait tax agreement of 6 October 1997 says so directly: rent (Article 6) and gains on a sale (Article 13) may be taxed where the property is (<a href="https://cottgroup.com/images/ikili-anlasmalar/VERGI/kuveyt-EN.pdf" target="_blank" rel="noopener">treaty text</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>What you do</th><th>In Turkey</th><th>In Kuwait</th></tr></thead>
+<tbody>
+<tr><td>Let the home</td><td data-l="In Turkey">Rent above ₺58,000 (2026) is taxed at 15% to 40% after expenses and declared in March of the next year. Example: ₺30,000 a month is ₺360,000 a year, and the tax on it about ₺41,800.</td><td data-l="In Kuwait">No personal income tax.</td></tr>
+<tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺150,000 a year (2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Kuwait">No personal income tax.</td></tr>
+<tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Kuwait">No personal income tax.</td></tr>
+</tbody></table></div>
+<p>The rent example follows the Turkish Revenue Administration's guide for owners who live abroad: ₺58,000 exempt, 15% lump-sum expenses, then the 2026 brackets (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">guide No. 594, February 2026, in Turkish</a>). It assumes one home and no other income in Turkey; the same sum is shown <a href="/buy-property-in-turkey/uae/#rent-istanbul-or-dubai">step by step for a larger rent</a>. If you have owned your home for more than five years, a sale is free of Turkish income tax, and the <a href="/free-property-valuation/">free valuation</a> tells you what it could sell for today.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-kuwait',
+            'h' => 'Power of attorney from Kuwait: no apostille, but a 1997 agreement',
+            'html' => <<<'HTML'
+<p>Kuwait is not a party to the Apostille Convention (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">HCCH status table</a>, checked 27 December 2026). It does have an agreement on legal and judicial cooperation with Turkey, signed in Ankara on 24 March 1997, that drops legalisation between the two countries. Article 7 says a document issued in one country, or certified there by the competent authority, "shall be recognized on the territory of the other Party without further legalization" (<a href="https://diabgm.adalet.gov.tr/arsiv/adli_yardimlasma/adli_isbirligi_ceza/suclularin_iadesi_ek/ikili_anlasmalar/KUVEYT.pdf" target="_blank" rel="noopener">text at the Turkish Ministry of Justice, Official Gazette 30 May 2000</a>).</p>
+<p>Do not rely on Article 7 alone. It does not name powers of attorney, and the land registry's own circular still asks for an apostille or the confirmation of a Turkish mission on a foreign notary's deed. That leaves this order:</p>
+<ul>
+<li><strong>Turkish Embassy in Kuwait, the safest route:</strong> the deed is drawn up in Turkish and needs no further certification. The embassy's handbook of March 2016 said there was no sworn Turkish translator in Kuwait, so ask about interpreting when you book (<a href="https://kuveyt-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/ef866f94-8d9e-4a41-8356-4b8c778374e9.pdf" target="_blank" rel="noopener">embassy handbook, in Turkish</a>).</li>
+<li><strong>Kuwaiti notary with the embassy's confirmation:</strong> the form that circular 2015/5 accepts from any country (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">TKGM circular 2015/5</a>). A Turkish notary certifies the translation.</li>
+<li><strong>Kuwaiti notary under the 1997 agreement:</strong> possible only if the land registry office that will handle the deed agrees. Send it Article 7 and ask for the answer in writing before you pay for the documents.</li>
+</ul>
+<p>In every case the document must be a full notarial deed with your photo sealed on it, not a certified signature. The clauses to include, and how to cancel a power of attorney later, are in our guide to a <a href="/blog/power-of-attorney-turkey-property/">power of attorney for property in Turkey</a>.</p>
+HTML
+        ],
+    ];
+    $s['kuwait']['ar'] = [
+        [
+            'id' => 'tax-in-kuwait',
+            'h' => 'الضريبة على منزلك في تركيا وأنت مقيم في الكويت',
+            'html' => <<<'HTML'
+<p>لا توجد في الكويت ضريبة على دخل الأفراد (<a href="https://taxsummaries.pwc.com/kuwait" target="_blank" rel="noopener">PwC، 22 يوليو 2026، بالإنجليزية</a>)، ولذلك يتحدد ما تدفعه عن منزلك في تركيا وفق القانون التركي وحده. وهذا ما تنص عليه الاتفاقية الضريبية بين تركيا والكويت المؤرخة 6 أكتوبر 1997: يجوز فرض الضريبة على الإيجار (المادة 6) وعلى ربح البيع (المادة 13) في البلد الذي يقع فيه العقار (<a href="https://cottgroup.com/images/ikili-anlasmalar/VERGI/kuveyt-EN.pdf" target="_blank" rel="noopener">نص الاتفاقية بالإنجليزية</a>).</p>
+<div class="li-table-wrap"><table>
+<thead><tr><th>ما تفعله</th><th>في تركيا</th><th>في الكويت</th></tr></thead>
+<tbody>
+<tr><td>تأجير المنزل</td><td data-l="في تركيا">يخضع ما يزيد على 58,000 ليرة من إيجار 2026 لضريبة بين 15% و40% بعد خصم المصاريف، ويُصرَّح به في مارس من السنة التالية. مثال: 30,000 ليرة شهرياً تعني 360,000 ليرة في السنة، وضريبتها نحو 41,800 ليرة.</td><td data-l="في الكويت">لا ضريبة على دخل الأفراد.</td></tr>
+<tr><td>البيع خلال خمس سنوات من تاريخ الطابو</td><td data-l="في تركيا">تُفرض الضريبة على الربح الذي يتجاوز 150,000 ليرة في السنة (2026) بعد تعديل سعر الشراء حسب التضخم، ويقدّم غير المقيم الإقرار خلال 15 يوماً من البيع.</td><td data-l="في الكويت">لا ضريبة على دخل الأفراد.</td></tr>
+<tr><td>البيع بعد خمس سنوات</td><td data-l="في تركيا">لا ضريبة دخل على الربح.</td><td data-l="في الكويت">لا ضريبة على دخل الأفراد.</td></tr>
+</tbody></table></div>
+<p>يتبع مثال الإيجار دليل إدارة الإيرادات التركية للمالكين المقيمين في الخارج: إعفاء 58,000 ليرة، ثم مصاريف مقطوعة بنسبة 15%، ثم شرائح 2026 (<a href="https://www.alomaliye.com/wp-content/uploads/2026/02/dar-mukellef-kira-gelir-rehb.pdf" target="_blank" rel="noopener">الدليل رقم 594، فبراير 2026، بالتركية</a>). وهو يفترض منزلاً واحداً دون دخل آخر في تركيا، وتجد الحساب نفسه <a href="/buy-property-in-turkey/uae/ar/#rent-istanbul-or-dubai">خطوة بخطوة لإيجار أعلى</a>. وإذا مضت على تملّكك أكثر من خمس سنوات كان البيع معفى من ضريبة الدخل التركية، ويخبرك <a href="/free-property-valuation/ar/">التقييم المجاني</a> بالسعر الذي يمكن أن تبيع به اليوم.</p>
+HTML
+        ],
+        [
+            'id' => 'power-of-attorney-kuwait',
+            'h' => 'الوكالة من الكويت: لا أبوستيل، لكن توجد اتفاقية منذ 1997',
+            'html' => <<<'HTML'
+<p>الكويت ليست طرفاً في اتفاقية الأبوستيل (<a href="https://www.hcch.net/en/instruments/conventions/status-table/print?cid=41" target="_blank" rel="noopener">جدول الدول الأطراف لدى مؤتمر لاهاي</a>، رُوجع في 27 ديسمبر 2026). لكن بينها وبين تركيا اتفاقية للتعاون القانوني والقضائي وُقّعت في أنقرة في 24 مارس 1997 وتُسقط شرط التصديق بين البلدين. فالمادة 7 تنص على أن الوثيقة الصادرة في أحد البلدين، أو المصدَّقة فيه من جهة مختصة، يُعترف بها في البلد الآخر دون أي تصديق إضافي (<a href="https://diabgm.adalet.gov.tr/arsiv/adli_yardimlasma/adli_isbirligi_ceza/suclularin_iadesi_ek/ikili_anlasmalar/KUVEYT.pdf" target="_blank" rel="noopener">النص لدى وزارة العدل التركية، الجريدة الرسمية 30 مايو 2000</a>).</p>
+<p>لا تعتمد على المادة 7 وحدها. فهي لا تذكر الوكالات بالاسم، وما زال تعميم الطابو يطلب في وكالة كاتب العدل الأجنبي ختم الأبوستيل أو مصادقة البعثة التركية. ولذلك نرتّب الطرق على النحو الآتي:</p>
+<ul>
+<li><strong>السفارة التركية في الكويت، وهي الطريقة الأكثر أماناً:</strong> تُنظَّم الوكالة باللغة التركية ولا تحتاج إلى تصديق إضافي. وقد ذكر دليل السفارة الصادر في مارس 2016 أنه لا يوجد في الكويت مترجم محلّف إلى التركية، فاسأل عن الترجمة عند حجز الموعد (<a href="https://kuveyt-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/ef866f94-8d9e-4a41-8356-4b8c778374e9.pdf" target="_blank" rel="noopener">دليل السفارة، بالتركية</a>).</li>
+<li><strong>كاتب العدل في الكويت مع مصادقة السفارة:</strong> وهو الشكل الذي يقبله التعميم 2015/5 من أي بلد (<a href="https://www.lexpera.com.tr/resmi-gazete/metin/2015-5-sayili-kurum-genelgesi-20150811-2015-5-1" target="_blank" rel="noopener">تعميم TKGM رقم 2015/5، بالتركية</a>)، ثم يصدّق كاتب عدل تركي (نوتر) على الترجمة.</li>
+<li><strong>كاتب العدل في الكويت استناداً إلى اتفاقية 1997:</strong> لا يصلح هذا الطريق إلا إذا وافقت دائرة الطابو التي ستُجري المعاملة. أرسل إليها نص المادة 7 واطلب الجواب كتابةً قبل أن تدفع رسوم الأوراق.</li>
+</ul>
+<p>وفي كل الأحوال يجب أن تكون الوكالة سنداً منظَّماً بالكامل لدى كاتب العدل وعليها صورتك مختومة، لا مجرد تصديق على التوقيع. البنود المطلوبة وكيفية عزل الوكيل لاحقاً في دليلنا عن <a href="/blog/ar/power-of-attorney-turkey-property/">الوكالة لبيع وشراء عقار في تركيا</a>.</p>
 HTML
         ],
     ];

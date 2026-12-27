@@ -90,7 +90,10 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   words. Word counts of all pages already pass 800 (24 Dec) except Saudi AR (watch).
   Partly done 26 Dec 2026: Pakistan (EN: treaty credit, FBR foreign-assets statement, State Bank rules, apostille) and Iraq (EN/AR: Income
   Tax Law Art. 5, treaty not in force, Central Bank transfers, no apostille + 1989 agreement); 1,243 → 2,633, 1,202 → 2,310, 1,051 → 2,045 words
-  (sources and form texts counted). Next: UAE, Qatar, Kuwait (EN/AR), Saudi EN and AR after 8 Jan; then the eligibility tool.
+  (sources and form texts counted).
+  Partly done 27 Dec 2026: UAE (no personal income tax, corporate tax limit, Istanbul or Dubai rent example, no apostille), Qatar (Qatar-source
+  income only, 2016 treaty, land limits from the embassy) and Kuwait (1997 tax and judicial agreements), all EN/AR: 1,161 → 2,304 / 982 → 2,001,
+  1,089 → 1,917 / 926 → 1,671, 1,126 → 1,913 / 951 → 1,692 words. Next: Saudi EN and AR after 8 Jan; then the eligibility tool.
 - [x] **Site (morning run)** — Selling a mortgaged property in Turkey guide (plan/topics.md, score 7.9). Done 23 Dec 2026:
   `/blog/sell-mortgaged-property-in-turkey/` (EN/AR/RU).
 
