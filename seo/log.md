@@ -1566,3 +1566,30 @@
   - Next runs: January 2027 figures (check the Resmî Gazete daily from 29 Dec); Monday 28 Dec technical check; UAE, Qatar, Kuwait country guides (tax at
     home, treaty, apostille status of each); Russia–Turkey treaty line for the RU non-resident tax guide; first run of January: AI search check
     (PLAYBOOK 9.8) and ask for both Search Console exports; watches end ~8 Jan. Leave Pakistan/Iraq alone until ~23 Jan.
+- 2026-12-27 (afternoon run, Sunday, commit 75ccf1b, deployed, status ok, errors [], 93 pages from 31 files, IndexNow 12 URLs (HTTP 200)):
+  roadmap Phase 2 task (country guides, part 3: UAE, Qatar, Kuwait, EN/AR) + job 2 (links) + GBP draft (week of 25 Jan) + January-figures news check.
+  - UAE: tax at home (no personal income tax, corporate tax only above AED 1 million of business turnover), "Rent from Istanbul or Dubai" with a line-by-line
+    example (₺600,000 → ₺86,889), power of attorney without an apostille; 1,161 → 2,304 (EN), 982 → 2,001 (AR) words. Qatar: only Qatar-source income taxed,
+    2016 treaty replaced the 2001 one, embassy's land limits; 1,089 → 1,917, 926 → 1,671. Kuwait: 1997 tax agreement, Article 7 of the 1997 judicial
+    agreement ("without further legalization"); 1,126 → 1,913, 951 → 1,692. Two new FAQ and 6–8 new sources each, new descriptions.
+  - SERP: "buying property in Turkey from Dubai" = generic buyer guides (globalpropertyguide, Global Citizen Solutions, propertyturkey "after Dubai"); Arabic
+    Kuwait query = emlakplatform (opened, updated 16 Nov 2026: no power of attorney, no rent or sale tax, no sources). Information gain: rent after tax
+    in lira, passport and not Emirates ID / Qatar ID for the power of attorney, Kuwait's Article 7.
+  - POA guide and non-resident tax guide (EN/AR/RU, `updated` 2026-12-27): one paragraph each on the three countries. RU tax guide also: Russian five-year
+    (inheritance or gift: three-year) holding period for property abroad, credit for the Turkish tax, 1997 treaty. Links to the new sections in all three languages.
+  - Always say both sides: Article 7 (Kuwait) does not name powers of attorney, so the reader asks the land registry in writing; the UAE decision on real
+    estate income speaks of property "in the State", only a law firm reads it as covering homes abroad.
+  - Not confirmed: text of the 2016 Qatar treaty (GİB copy did not open; nothing on its gains article is on the page); whether the 2023 Turkey–UAE judicial
+    agreement is in force; notary services and interpreter lists of the embassies in Doha and Kuwait (Kuwait handbook is from March 2016); 2026 total-income
+    limit for the rent exemption; whether Kuwait plans a tax on individuals. HCCH table: read through summaries, twice, plus two guides that quote it.
+    Visa and nationality rows NOT re-checked today.
+  - New topic scored 7.4: rental income tax in Turkey for owners abroad (plan/topics.md); publish in January, before the March 2027 return.
+  - January figures: still not published. Alomaliye (23 Dec 2026): 2027 tariff not yet published. Only the 27.83% rate is official (24 Nov); press expects a
+    presidential decision (about 21%) by 31 Dec. ₺191,745 and ₺74,141 are calculations, not official. The Resmî Gazete itself was not opened.
+  - Mock outside the repo (before and after): ok, errors [], 12 pages changed, all intended (Saudi AR unchanged); 1 H1, no heading skips, new links and anchors
+    resolve, no sideways scroll at 390 and 1,280 px (without the live blog-style.css). 94 web calls used of 100.
+  - `git pull` failed at the start because the clone had a detached HEAD: `git checkout main && git merge --ff-only origin/main` fixes it.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: Monday 28 Dec technical check (PLAYBOOK 6); January 2027 figures (Resmî Gazete daily from 29 Dec); first run of January: AI search check
+    (PLAYBOOK 9.8) and ask for both Search Console exports; watches end ~8 Jan (then Saudi EN/AR guide, RU closed-areas title, RU title deed fee description);
+    eligibility tool. Leave UAE, Qatar and Kuwait alone until ~24 Jan except January figures.
