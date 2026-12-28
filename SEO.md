@@ -10,6 +10,29 @@ findings, the SERP/intent check, the 100-point quality rubric (publish ≥ 90), 
 Monday technical check with claude-seo `page_checks.py`, and the off-site drafts we prepare for the owner (GBP post).
 Each run also drafts this week's Google Business Profile post text into `seo/gbp-posts.md` (one per week, owner posts it).
 
+
+## PRIORITY from 28 Dec 2026 (owner: "clicks are very bad") — do these before any rotating job
+
+Search Console export of 28 Dec (last 3 months, web): 104 clicks (57 brand), 3,081 impressions. Weekly impressions
+~60 (Nov) → ~750 (Dec), average position ~35 → 12.9 in the week of 21 Dec. AI features report: 783 impressions, 9 clicks.
+The problem is clicks, not indexing. Three jobs, in this order, until done (log each in seo/log.md):
+
+1. **CTR on page-1 pages with 0 clicks** (end the watches early for these; owner asked for action). Rewrite
+   `seo_title` and `description` (EN, and AR/RU where the AR/RU page has impressions) so the snippet promises the
+   concrete answer the searcher wants (number, year, who pays, yes/no) and differs from the competitors on the SERP
+   (open it first). Make the first two sentences under the H1 the direct answer. Never change slugs or bump `updated`.
+   Pages (position / impressions / clicks): saudis-buying-property-in-istanbul 5.8/101/0 · canal-istanbul-land 4.5/28/0 ·
+   closed-areas EN 9.2/78/1, AR 11.0/175/4 · urban-transformation 7.6/66/2 · earthquake-resistant 12.7/53/0 ·
+   build-a-house 10.4/18/0 · renew-residence 12.0/32/0 · title-deed-fee 11.6/165/4 · citizenship-2026 18.0/256/0.
+2. **Two money pages from page 3–6 to page 1**: `/tax-calculator/` ("turkey capital gains tax" 244 impr, pos 64;
+   page 594 impr, pos 34) and `/blog/sell-property-in-turkey-as-a-foreigner/` ("selling property in turkey" 154 impr,
+   pos 42; "sell property in turkey" 97, pos 38). For each: SERP check of the top 5, then add what they lack (worked
+   examples in lira, a who-pays table, the 5-year rule and exemptions with GİB sources, step list, visible FAQ from
+   People Also Ask), answer-first intro, and contextual links from every related post (anchors with the exact phrase
+   variants). Title for the calculator must lead with "Turkey Capital Gains Tax on Property (2026)".
+3. **AI answers (783 impressions, 9 clicks)**: on the pages above, add one short self-contained "In short" box under
+   the H1 with the key figure and its source, so AI Overviews quote us and the link earns the click.
+
 ## Owner's roadmap (adopted 20 Dec 2026): `seo/roadmap.md`
 The owner's 90-day plan (20 Dec 2026 → 20 Mar 2027). **Every afternoon run does at least one open "Site" task of the current
 phase first** (then 1–3 of the jobs below), ticks it in `seo/roadmap.md` with date and commit, and mentions in the Turkish report
