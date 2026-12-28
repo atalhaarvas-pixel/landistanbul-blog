@@ -128,3 +128,17 @@ without an apostille, in English and Arabic.
 General information, not tax advice.
 Thinking of selling instead? Message us on WhatsApp for a free valuation: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 1 Feb 2027 — İBB's new rebuilding grant (news: can be posted earlier, e.g. this week instead of the planned one)
+**Photo:** https://landistanbul.com/blog-images/auto/urban-transformation-istanbul-facts-en.jpg
+**Button:** Learn more → https://landistanbul.com/blog/urban-transformation-istanbul/
+
+Do you own an older flat in Beylikdüzü, Büyükçekmece, Avcılar, Küçükçekmece, Bakırköy, Zeytinburnu, Fatih or Silivri?
+In December 2026 the council of the Istanbul Metropolitan Municipality (İBB) approved support of up to ₺1,300,000 per home for
+rebuilding risky buildings, starting in these eight districts. The building needs a high-risk result in İBB's rapid scan, an
+official risky-building decision by the end of 2027 and a new permit after 1 January 2027, and the project runs through KİPTAŞ.
+It cannot be combined with the state's Yarısı Bizden grant.
+Our guide lists the conditions, the 50%+1 rule and what to ask if you live abroad, in English, Arabic and Russian.
+General information from press reports, not legal advice.
+Questions about your flat? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

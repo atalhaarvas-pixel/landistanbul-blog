@@ -656,6 +656,7 @@ try {
                 'seo_title' => $v['seo_title'] ?? $v['title'],
                 'description' => $v['description'],
                 'excerpt' => $v['excerpt'],
+                'in_short' => $v['in_short'] ?? '',
                 'image' => $cover ? '/blog-images/auto/' . basename($cover) . li_img_v($repo . '/' . $cover) : '/og-image.png',
                 'og_image' => $og ? '/blog-images/auto/' . basename($og) . li_img_v($repo . '/' . $og) : null,
                 'imageAlt' => $v['image_alt'] ?? $v['title'],

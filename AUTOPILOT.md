@@ -56,6 +56,9 @@ Copy the structure of `posts/2026-11-24-turkish-citizenship-by-investment-2026.j
   localized keywords in title, first paragraph, one H2 and the description; Russian quotes «…»; Arabic punctuation.
 - `title` contains the primary phrase; `seo_title` ≤ 60 chars; `og_title` ≤ 70 chars; `description` 140–160 chars;
   `excerpt` 2–3 sentences that promise the answer; `image_alt` describes the illustration; `keywords` 4–6.
+- `in_short` (since 28 Dec 2026, every new post, all three languages): the box under the H1 that AI answers quote. Inline HTML
+  (strong, em, a only): bold direct answer first, the key figure, a link to its source, 40–75 words. It replaces the excerpt on
+  the page (the excerpt stays on the cards), so do not repeat its wording in the first H2.
 - `body_html`: 5–8 `<h2>` sections that answer the searcher's real questions in order; first section answers the
   query directly; at least one table (`<div class="li-table-wrap"><table>…`) or numbered steps (`<ol class="li-steps">`);
   one infographic `<figure><img src="/blog-images/auto/<group>-<name>-<lang>.jpg" alt="…" loading="lazy" width="1200"></figure>`;

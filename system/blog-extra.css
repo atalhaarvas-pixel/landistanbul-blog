@@ -29,6 +29,14 @@ body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-s
   content: counter(step); position: absolute; left: 0; top: 0; width: 32px; height: 32px;
   background: var(--third); color: #fff; font-weight: 900; display: flex; align-items: center; justify-content: center;
 }
+/* "In short" box under the H1: the direct answer, its key figure and its source. */
+.li-short { background: #fff; border-left: 4px solid var(--third); padding: 20px 24px 22px; margin: 0 0 32px; }
+.li-short p { font-size: 1.15rem; line-height: 1.6; color: #171717; margin: 0; }
+.li-short p.li-short-h { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #c50000; margin-bottom: 8px; }
+.li-short a { color: #c50000; font-weight: 600; text-decoration: underline; }
+.lang-ar .li-short p { line-height: 1.85; }
+.lang-ar .li-short p.li-short-h { letter-spacing: 0; font-size: 0.95rem; }
+[dir="rtl"] .li-short { border-left: none; border-right: 4px solid var(--third); }
 .li-updated { font-size: 0.85rem; color: #777; margin: -16px 0 24px; }
 
 /* ─── Language switch ─── */

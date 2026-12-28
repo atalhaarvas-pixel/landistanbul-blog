@@ -113,6 +113,21 @@ def check(path, all_slugs, covers=None):
                 warns.append(f"{p} description is {dl} chars, ~{dpx} px (aim 125-145 chars, max ~985 px for Russian)")
         elif not 140 <= dl <= 160:
             warns.append(f"{p} description is {dl} chars (aim 140-160)")
+        # "In short" box (28 Dec 2026): inline HTML only, 35-85 words, a bold direct answer first and at least one source link.
+        short = t.get("in_short", "")
+        if short:
+            tcs = TagChecker()
+            tcs.feed(short)
+            errs += [f"{p} in_short: {e}" for e in tcs.errors + ([f"unclosed {tcs.stack}"] if tcs.stack else [])]
+            if re.findall(r"<(?!/?(?:strong|em|a)\b)", short):
+                errs.append(f"{p} in_short may only contain strong, em and a")
+            if not short.startswith("<strong>") or 'href="https://' not in short:
+                errs.append(f"{p} in_short needs a bold answer first and a source link")
+            sw = len(re.sub(r"<[^>]+>", "", short).split())
+            if not 35 <= sw <= 85:
+                warns.append(f"{p} in_short is {sw} words (aim 40-75)")
+        elif any(x.get("in_short") for x in d["translations"].values()):
+            errs.append(f"{p} in_short missing (another language has it)")
         body = t.get("body_html", "")
         if body.count("<h2") < 4:
             errs.append(f"{p} needs at least 4 <h2> sections")

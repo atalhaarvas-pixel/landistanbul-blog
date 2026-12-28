@@ -734,7 +734,14 @@ function build_auto_post_page_html(array $post) {
     $html .= '<div class="blog-hero-text"><div class="blog-meta"><time class="blog-date-lg" datetime="' . htmlspecialchars($published) . '">' . htmlspecialchars(li_format_date($published, $lang)) . '</time><span class="blog-cat">' . htmlspecialchars($t['cat'][$segment] ?? $t['cat']['general']) . '</span></div><h1>' . htmlspecialchars($post['title']) . '</h1></div>';
     $html .= '</div>';
     $html .= '<article class="blog-content-wrap">';
-    $html .= '<p class="blog-excerpt">' . htmlspecialchars($post['excerpt']) . '</p>';
+    // "In short" box (owner's priority of 28 Dec 2026): the direct answer with its key figure and source, right under the H1.
+    // It replaces the excerpt on the page itself; the excerpt stays on the blog cards.
+    if (!empty($post['in_short'])) {
+        $sh = ['en' => 'In short', 'ar' => 'باختصار', 'ru' => 'Коротко'];
+        $html .= '<section class="li-short" aria-label="' . htmlspecialchars($sh[$lang] ?? $sh['en']) . '"><p class="li-short-h">' . htmlspecialchars($sh[$lang] ?? $sh['en']) . '</p><p>' . $post['in_short'] . '</p></section>';
+    } else {
+        $html .= '<p class="blog-excerpt">' . htmlspecialchars($post['excerpt']) . '</p>';
+    }
     if ($updated !== $published) {
         $html .= '<p class="li-updated">' . htmlspecialchars($t['updated']) . ': <time datetime="' . htmlspecialchars($updated) . '">' . htmlspecialchars(li_format_date($updated, $lang)) . '</time></p>';
     }

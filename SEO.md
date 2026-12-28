@@ -33,6 +33,13 @@ The problem is clicks, not indexing. Three jobs, in this order, until done (log 
 3. **AI answers (783 impressions, 9 clicks)**: on the pages above, add one short self-contained "In short" box under
    the H1 with the key figure and its source, so AI Overviews quote us and the link earns the click.
 
+**Status (28 Dec 2026, afternoon run):** job 1 DONE on all nine pages (new `seo_title` + `description` in EN; AR/RU where the
+page had impressions; "In short" box in EN/AR/RU). Job 3 DONE on the same nine pages. Leave them alone until ~20 Jan 2027, then
+compare clicks and position with the start values above. OPEN: job 2 (`/tax-calculator/` and the sell guide) with a box on both.
+How the box works: field `in_short` in each translation (inline HTML, only strong/em/a; bold direct answer first, key figure,
+source link, 40–75 words; in all three languages or in none). It replaces the excerpt under the H1; the excerpt stays on the
+blog cards. `tools/validate.py` checks it.
+
 ## Owner's roadmap (adopted 20 Dec 2026): `seo/roadmap.md`
 The owner's 90-day plan (20 Dec 2026 → 20 Mar 2027). **Every afternoon run does at least one open "Site" task of the current
 phase first** (then 1–3 of the jobs below), ticks it in `seo/roadmap.md` with date and commit, and mentions in the Turkish report
