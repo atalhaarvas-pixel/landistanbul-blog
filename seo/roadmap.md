@@ -104,6 +104,7 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
 - [ ] **Owner** — Expert answers on journalist-request platforms, about 2 published quotes a month.
 - [ ] **Site + Owner** — Seller guide as the main link-earning target: "selling property in turkey" 48 → 20.
 - [ ] **Site (morning run)** — Living in Beylikdüzü guide (score 7.5) and selling from Germany guide (score 7.4).
+  Partly done 28 Dec 2026: `/blog/living-in-beylikduzu/` (EN/AR/RU). Left: selling from Germany.
 - [ ] **Site** — Short Arabic and Russian landing pages (services, office, WhatsApp, the most-read guides) instead of the
   Arabic link going to the country hub and the Russian one to the blog list. Not doorway pages: real, distinct content.
 - [ ] **Owner** — Decide on a "Projects / Land" section with real listings (only way into listing-dominated SERPs such as

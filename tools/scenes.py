@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast, unlock (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast, unlock, marina (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1674,7 +1674,132 @@ def style_unlock(p, rng, W=1600, H=900):
     return finish(base.convert("RGB"), W, H)
 
 
+# ───────────────────────── 18. marina: apartment towers, a coastal park and moored yachts ─────────────────────────
+
+def style_marina(p, rng, W=1600, H=900):
+    """Apartment towers behind a green coastal strip, a red articulated bus on the road and a marina with moored yachts
+    (made for the Beylikdüzü guide; generic, no real building or operator)."""
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+
+    def poly(pts, col):
+        d.polygon([(x * S, y * S) for x, y in pts], fill=col)
+
+    def rect(x0, y0, x1, y1, col):
+        d.rectangle([x0 * S, y0 * S, x1 * S, y1 * S], fill=col)
+
+    ground = 500
+    vgrad(d, [0, 0, W * S, ground * S], mix(p["bg2"], (120, 176, 214), 0.45), mix(p["light"], (255, 226, 190), 0.45))
+    sx = rng.uniform(0.78, 0.86) * W
+    d.ellipse([(sx - 58) * S, 74 * S, (sx + 58) * S, 190 * S], fill=(255, 232, 176))
+    for cx, cy, s in [(300, 118, 1.0), (760, 82, 0.7), (1130, 150, 0.8)]:
+        for dx, r in [(-52, 22), (-16, 34), (26, 28), (58, 18)]:
+            d.ellipse([(cx + (dx - r) * s) * S, (cy - r * s) * S, (cx + (dx + r) * s) * S, (cy + r * s) * S], fill=mix(p["light"], (255, 255, 255), 0.6))
+        rect(cx - 66 * s, cy + 2 * s, cx + 72 * s, cy + 22 * s, mix(p["light"], (255, 255, 255), 0.6))
+    # far row of towers, pale
+    x = -20
+    while x < W + 20:
+        w, h = rng.uniform(58, 96), rng.uniform(110, 230)
+        rect(x, ground - h, x + w, ground, mix(p["bg2"], (150, 172, 192), 0.55))
+        x += w + rng.uniform(6, 26)
+    # near compounds: balconied blocks in three heights
+    walls = [mix(p["light"], (255, 255, 255), 0.4), mix(p["a"], (255, 250, 240), 0.55), mix(p["c"], (244, 240, 232), 0.68)]
+    glass = mix(p["glass"], (70, 110, 140), 0.35)
+    x = 36
+    k = 0
+    while x < W - 120:
+        w = rng.choice([104, 120, 136])
+        h = [330, 250, 290, 360, 230, 300][k % 6] + rng.uniform(-14, 14)
+        wall = walls[k % 3]
+        top = ground - h
+        rect(x, top, x + w, ground, wall)
+        rect(x + w - 16, top, x + w, ground, shade(wall, 0.88))
+        rect(x - 5, top - 9, x + w + 5, top, shade(wall, 0.72))
+        rect(x + w * 0.36, top - 30, x + w * 0.64, top - 9, shade(wall, 0.82))
+        cols = 3
+        step = (w - 30) / cols
+        y = top + 18
+        while y < ground - 34:
+            for c in range(cols):
+                wx = x + 11 + c * step
+                lit = rng.random() < 0.13
+                rect(wx, y, wx + step - 9, y + 16, (255, 220, 140) if lit else glass)
+            d.line([((x + 7) * S, (y + 20) * S), ((x + w - 20) * S, (y + 20) * S)], fill=shade(wall, 0.66), width=2 * S)
+            y += 30
+        x += w + rng.uniform(20, 44)
+        k += 1
+    # road with a red articulated bus
+    rect(0, ground, W, ground + 46, mix((84, 90, 98), p["ink"], 0.12))
+    for i in range(0, W, 74):
+        rect(i, ground + 22, i + 38, ground + 25, (232, 232, 226))
+    bx, by = 520, ground + 32
+    for ox, ln in [(0, 150), (164, 128)]:
+        rrect(d, [(bx + ox) * S, (by - 48) * S, (bx + ox + ln) * S, by * S], 9 * S, fill=RED)
+        rect(bx + ox + 8, by - 40, bx + ox + ln - 8, by - 20, (214, 232, 240))
+        for q in range(1, 5):
+            rect(bx + ox + 8 + q * (ln - 16) / 5 - 2, by - 40, bx + ox + 8 + q * (ln - 16) / 5 + 2, by - 20, RED)
+        rect(bx + ox, by - 14, bx + ox + ln, by - 10, (255, 255, 255))
+        for wx in (26, ln - 28):
+            d.ellipse([(bx + ox + wx - 11) * S, (by - 11) * S, (bx + ox + wx + 11) * S, (by + 11) * S], fill=(28, 28, 32))
+            d.ellipse([(bx + ox + wx - 4) * S, (by - 4) * S, (bx + ox + wx + 4) * S, (by + 4) * S], fill=(190, 190, 194))
+    rect(bx + 148, by - 42, bx + 166, by - 6, (60, 60, 66))
+    # green coastal strip with trees and a path
+    grass = mix((122, 166, 104), p["b"], 0.15)
+    rect(0, ground + 46, W, ground + 128, grass)
+    poly([(0, ground + 98), (420, ground + 84), (900, ground + 100), (1600, ground + 82), (1600, ground + 98), (900, ground + 116), (420, ground + 100), (0, ground + 114)], mix((236, 222, 190), p["bg"], 0.3))
+    for i in range(27):
+        tx = 24 + i * 60 + rng.uniform(-14, 14)
+        ty = ground + 92 + rng.uniform(-8, 8)
+        r = rng.uniform(19, 28)
+        col = rng.choice([(58, 116, 72), (74, 134, 82), (46, 102, 66)])
+        rect(tx - 3, ty - r * 0.4, tx + 3, ty + 8, (104, 78, 54))
+        d.ellipse([(tx - r) * S, (ty - r * 2.1) * S, (tx + r) * S, (ty - r * 0.2) * S], fill=col)
+        d.ellipse([(tx - r * 0.62) * S, (ty - r * 2.0) * S, (tx + r * 0.3) * S, (ty - r * 1.05) * S], fill=shade(col, 1.16))
+    # stone quay and water
+    rect(0, ground + 128, W, ground + 148, mix((206, 200, 188), p["bg2"], 0.25))
+    rect(0, ground + 146, W, ground + 152, (136, 130, 120))
+    vgrad(d, [0, (ground + 152) * S, W * S, H * S], mix((66, 150, 172), p["c"], 0.18), mix((14, 72, 104), p["ink"], 0.12))
+    for _ in range(70):
+        y = rng.uniform(ground + 162, 884)
+        lx = rng.uniform(-30, W)
+        d.line([(lx * S, y * S), ((lx + rng.uniform(24, 110)) * S, y * S)], fill=(150, 206, 218), width=2 * S)
+
+    def yacht(cx, cy, s, hull, sail=False):
+        mast = 170 * s
+        # reflection
+        for q in range(5):
+            wq = 58 * s * (1 - q * 0.16)
+            d.line([((cx - wq) * S, (cy + (26 + q * 7) * s) * S), ((cx + wq) * S, (cy + (26 + q * 7) * s) * S)], fill=mix(hull, (40, 120, 146), 0.55), width=max(2, int(3 * s)) * S)
+        d.line([(cx * S, (cy - mast) * S), (cx * S, cy * S)], fill=(238, 238, 236), width=max(2, int(5 * s)) * S)
+        d.line([(cx * S, (cy - mast) * S), ((cx + 74 * s) * S, (cy - 2) * S)], fill=(214, 218, 222), width=S)
+        d.line([(cx * S, (cy - mast) * S), ((cx - 68 * s) * S, (cy - 2) * S)], fill=(214, 218, 222), width=S)
+        poly([(cx - 74 * s, cy), (cx + 84 * s, cy - 4 * s), (cx + 58 * s, cy + 24 * s), (cx - 60 * s, cy + 24 * s)], hull)
+        poly([(cx - 71 * s, cy + 8 * s), (cx + 76 * s, cy + 5 * s), (cx + 72 * s, cy + 10 * s), (cx - 69 * s, cy + 13 * s)], RED)
+        poly([(cx - 34 * s, cy), (cx - 26 * s, cy - 18 * s), (cx + 26 * s, cy - 18 * s), (cx + 44 * s, cy - 2 * s)], (246, 246, 244))
+        rect(cx - 18 * s, cy - 13 * s, cx + 20 * s, cy - 6 * s, glass)
+        if sail:
+            poly([(cx + 5 * s, cy - mast * 0.94), (cx + 5 * s, cy - 24 * s), (cx + 66 * s, cy - 24 * s)], (255, 255, 255))
+            poly([(cx - 5 * s, cy - mast * 0.86), (cx - 5 * s, cy - 24 * s), (cx - 52 * s, cy - 24 * s)], mix(p["a"], (255, 255, 255), 0.35))
+        else:
+            rect(cx + 2 * s, cy - 30 * s, cx + 58 * s, cy - 23 * s, mix(p["glass"], (40, 70, 110), 0.4))
+
+    # two floating piers with moored yachts, then one under sail in front
+    wood = mix((190, 154, 112), p["bg2"], 0.15)
+    for py, x0, x1 in [(ground + 206, 90, 1130), (ground + 292, 560, 1600)]:
+        rect(x0, py, x1, py + 12, wood)
+        rect(x0, py + 12, x1, py + 17, shade(wood, 0.7))
+        for q in range(int((x1 - x0) / 80) + 1):
+            rect(x0 + q * 80, py - 8, x0 + 6 + q * 80, py + 24, shade(wood, 0.58))
+    for i, cx in enumerate([190, 356, 522, 688, 854, 1020]):
+        yacht(cx, ground + 196, 0.82 + 0.05 * (i % 3), [(250, 250, 250), (34, 58, 92), (250, 250, 250)][i % 3])
+    for i, cx in enumerate([690, 900, 1110, 1320, 1530]):
+        yacht(cx, ground + 280, 1.06 + 0.05 * (i % 2), [(34, 58, 92), (250, 250, 250)][i % 2])
+    yacht(300, ground + 330, 1.35, (250, 250, 250), sail=True)
+    return finish(img, W, H)
+
+
 STYLES = {
+    "marina": style_marina,
     "unlock": style_unlock,
     "forest_coast": style_forest_coast,
     "mountain_city": style_mountain_city,
