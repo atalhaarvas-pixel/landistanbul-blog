@@ -1593,3 +1593,19 @@
   - Next runs: Monday 28 Dec technical check (PLAYBOOK 6); January 2027 figures (Resmî Gazete daily from 29 Dec); first run of January: AI search check
     (PLAYBOOK 9.8) and ask for both Search Console exports; watches end ~8 Jan (then Saudi EN/AR guide, RU closed-areas title, RU title deed fee description);
     eligibility tool. Leave UAE, Qatar and Kuwait alone until ~24 Jan except January figures.
+- 2026-12-28 (morning run, Monday, commit db62fd0, deployed, status ok, errors [], 96 pages from 32 files, IndexNow 36 URLs (HTTP 200)): new post
+  `/blog/living-in-beylikduzu/` (EN/AR/RU, apartment segment, new cover style marina/navy).
+  - Decision: *living in Beylikdüzü* / area guide / winnable yes / new URL (score 7.5, roadmap phase 3). News check first: no new rule for foreign buyers or
+    sellers found. Title deed fee: bill 2/3758 (first-time buyers) sits in committee since 2 July 2026, the 0.5% proposal is press only (24 Sep 2026): not used.
+  - SERP: deal-tr, istanbulproperty, skylineholding 2025, emlakplatform opened: none links an official source, none covers earthquakes in depth, their metro and
+    price claims contradict each other. AR = propertyturkey, emlakplatform, deal-tr; RU = aviasales, kupibilet, deal-tr, astons (titles only).
+  - Information gain: İBB damage scenario per neighbourhood, the municipality's own list of what is missing (state hospital, university, rail link), Beylikdüzü State
+    Hospital's address in Büyükçekmece, metro status dated 23 Oct 2026, the title-history trap for citizenship buyers.
+  - Title options weighed (10): Living in Beylikdüzü, Istanbul (2026): Neighbourhoods, Transport and What to Check Before You Buy (chosen); ...: A Local Guide for
+    Foreign Buyers; Is Beylikdüzü a Good Place to Live?; Beylikdüzü Area Guide 2026; Beylikdüzü, Istanbul: Ten Neighbourhoods Compared; Living in Beylikdüzü: Pros,
+    Cons and Checks; Moving to Beylikdüzü; What Living in Beylikdüzü Is Really Like; Beylikdüzü for Foreigners; Beylikdüzü Before You Buy. Rubric (EN): 92, no P0.
+  - Links to it: Esenyurt/Beylikdüzü selling, apartment pillar, earthquake, Başakşehir guides (EN/AR/RU, no `updated` bump). Closed-areas guide on watch: add a link after 8 Jan.
+  - Not opened: İBB's own Beylikdüzü booklet (robots.txt unreachable; figures via ZeminPuan, cross-checked with AA and Artı Gerçek), Emlakjet's December
+    prices (November figures used, as on the selling guide), Beylikdüzü 2025 activity report (4xx), istairport.com. About 89 of 100 web calls used.
+  - January figures: nothing official for 2027 found in the results; only the 27.83% rate. Check the Resmî Gazete from 29 Dec.
+  - Lead sheet: no new leads; 4 partner prospects added (Germany 1, Germany–Istanbul 1, UAE 1, UK 1). No lead data in this repo.
