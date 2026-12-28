@@ -1609,3 +1609,42 @@
     prices (November figures used, as on the selling guide), Beylikdüzü 2025 activity report (4xx), istairport.com. About 89 of 100 web calls used.
   - January figures: nothing official for 2027 found in the results; only the 27.83% rate. Check the Resmî Gazete from 29 Dec.
   - Lead sheet: no new leads; 4 partner prospects added (Germany 1, Germany–Istanbul 1, UAE 1, UK 1). No lead data in this repo.
+- 2026-12-28 (afternoon run, Monday, commit be92e56, deployed, status ok, errors [], 96 pages from 32 files, IndexNow 30 URLs (HTTP 200)):
+  owner priority job 1 (CTR on nine page-1 pages) + job 3 ("In short" box on the same pages) + Monday technical check + refresh of the
+  urban transformation guide + job 2 (links) + GBP draft (week of 1 Feb).
+  - Start values (Search Console, 28 Dec export, last 3 months; position / impressions / clicks) and old → new EN title:
+    saudis 5.8/101/0 "Saudis Buying Property in Istanbul: 2026 Guide" → "Can Saudis Buy Property in Istanbul? Yes: 2026 Rules";
+    canal 4.5/28/0 "Canal Istanbul Land in 2026: Facts, Plans and Risks" → "Canal Istanbul Land in 2026: No Canal Yet, 7 Risks to Check";
+    closed areas EN 9.2/78/1 "Closed Areas for Residence Permit in Istanbul (2026)" → "Closed Areas for Residence Permit Istanbul 2026: Now Open?";
+    closed areas AR 11.0/175/4 → "المناطق المغلقة والمفتوحة للأجانب في إسطنبول 2026" (covers "ما هي المناطق المفتوحة في اسطنبول");
+    urban 7.6/66/2 "Urban Transformation in Istanbul: 2026 Guide" → "Urban Transformation Istanbul 2026: 50%+1 Rule and Grants";
+    earthquake 12.7/53/0 "Earthquake-Resistant Apartments in Istanbul: 2026 Checks" → "Is an Istanbul Apartment Earthquake-Resistant? 5 Checks";
+    build 10.4/18/0 "Build a House in Turkey as a Foreigner: 2026 Guide" → "... 2026 Cost per m²";
+    renew 12.0/32/0 "Renew a Turkish Residence Permit as a Property Owner (2026)" → "Turkey Residence Permit Renewal 2026: Property Owner Rules";
+    title deed fee 11.6/165/4 "Title Deed Fee in Turkey 2026–2027: 4% and Who Pays" → "... 4%, Buyer or Seller?";
+    citizenship 18.0/256/0 "Turkish Citizenship by Investment 2026: Rules & Steps" → "Turkey Citizenship by Investment 2026: $400,000 Rules".
+    New descriptions on all nine (EN); AR titles/descriptions also on citizenship and urban, RU on closed areas and urban, RU description on
+    title deed fee. The other AR/RU titles stay (no impressions data for them). H1s and slugs unchanged. Compare after ~20 Jan 2027.
+  - SERP: the pages above ours open with a general sentence and no figure (Antalya Homes, Emlak Platform, Istanbul Property, Skyline, iWorld,
+    TEKCE, Gurcan Partners); only Global Citizen Solutions gives the amount at once. None but Istanbul Property (DASK) links an official source.
+  - "In short" box: new field `in_short` (SEO.md, AUTOPILOT 4), 27 boxes, replaces the excerpt under the H1. `updated` NOT bumped for box/title changes.
+  - Urban transformation (EN/AR/RU, `updated` 2026-12-28): İBB council's own grant, December 2026, up to ₺1,300,000 per home in eight districts
+    incl. Beylikdüzü: new section, table row, FAQ, 4 sources. Press only; İBB's own text not opened; nationality is not mentioned in any report.
+    Gözlem alone calls it non-repayable; gdh says nothing about combining it with Yarısı Bizden, Doviz.com and Gözlem exclude it.
+  - Closed areas (EN/AR/RU, `updated` 2026-12-28): status re-checked, still no official text; new point that online lists contradict each other
+    (turk.estate against Gars and Mikato on Avcılar and Küçükçekmece). Link to the Beylikdüzü guide added; the watch ended early on the owner's priority.
+  - Links: Beylikdüzü guide → urban transformation guide (EN/AR/RU).
+  - Error avoided: a draft box said the sale price "must go through" the Secure Payment System; our guide says it is optional in its first phase. Read the
+    page before summarising it.
+  - Monday technical check: live canonicals and sitemap compared by eye (same pages, 131 URLs in the mock); .htaccess www redirect and robots.txt read. Mock:
+    131 pages, `page_checks.py` 0 Critical, 0 High; no broken internal links or anchors, no heading skips, hreflang returns, JSON-LD valid, breadcrumbs on
+    every page; `check_titles.py` 0 errors (3 length notes). Homepage: stub only (homepage code not changed today). 28 changed pages at 390 and 1,280 px: no
+    sideways scroll.
+  - Not opened: CKAY Law, the e-ikamet explanations page and NVİ FAQ (address needed an approval nobody could give), Evrensel (error), Mondaq (redirect).
+    The MFA line on Saudi visas was read through a summary (agrees with Bloomberg HT, 23 Dec 2023). About 56 of 100 web calls used.
+  - January figures: still only the 27.83% rate. Endeks24 (12 Dec) and Milli Gazete (22 Dec): a presidential decision is possible, not published. The
+    Resmî Gazete itself was not opened.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: job 2 of the owner's priority (`/tax-calculator/` and the sell guide: SERP top 5, worked examples, who-pays table, box); January 2027 figures
+    (Resmî Gazete daily from 29 Dec); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports. Leave today's nine pages
+    alone until ~20 Jan except January figures.
