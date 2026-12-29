@@ -1648,3 +1648,32 @@
   - Next runs: job 2 of the owner's priority (`/tax-calculator/` and the sell guide: SERP top 5, worked examples, who-pays table, box); January 2027 figures
     (Resmî Gazete daily from 29 Dec); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports. Leave today's nine pages
     alone until ~20 Jan except January figures.
+- 2026-12-29 (afternoon run, Tuesday, commit 52b378d, deployed, status ok, errors [], 96 pages from 32 files, IndexNow 31 URLs (HTTP 200)):
+  owner priority job 2 (the two money pages) + job 3 ("In short" box on both) + job 2 of the rotation (links) + January-figures news check.
+  - Start values (Search Console, 28 Dec export, last 3 months): "turkey capital gains tax" 244 impr pos 64, `/tax-calculator/` 594 impr pos 34;
+    "selling property in turkey" 154 impr pos 42, "sell property in turkey" 97 pos 38. Compare after ~26 Jan 2027.
+  - Titles old → new (EN): "Turkey Capital Gains Tax Calculator for Property Sales 2026" → "Turkey Capital Gains Tax on Property (2026): Calculator" (H1
+    "... (2026): Calculator and Rules"); "Sell Property in Turkey as a Foreigner: 2026 Guide" → "Selling Property in Turkey as a Foreigner: 2026 Steps & Tax".
+    AR/RU titles unchanged; new descriptions for the selling guide in all three languages.
+  - `/tax-calculator/` (EN/AR): box, who-pays table (6 costs), "when do the five years start" table with GİB's own examples 6–13 (cooperative, TOKİ,
+    land for flats, building plot, inherited building), four more sales in lira (one is GİB's example 14: our method gives the same ₺2,933,784),
+    FAQ on tax at home and on becoming a trader. `/tax-calculator/ru/` byte-identical on purpose (pos 4.6, roadmap).
+  - Selling guide (EN/AR/RU, `updated` 2026-12-29): box, "how long does it take" table, costs table with who pays, legal cap on commission (4% plus VAT for
+    both sides, Art. 20; the page only said "as agreed"), example of what a seller keeps from ₺16,000,000 (₺14,758,280 within five years, ₺15,267,851
+    after; checked with the live calculator script), tax at home with links to the country guides, 2 FAQ, 6 sources.
+  - SERP: capital gains = propertyturkey (rates of an old tariff shown as 2024; its April 2026 article gives an exemption of 150,588 TL, ours is the official
+    150,000), globalpropertyguide (right brackets, no exemption amount), Wise (old brackets). Selling = Wise, TEKCE (commission "4–6%", above the legal cap),
+    Advocate Abroad (says a valuation report is compulsory: out of date since Dec 2024). None links GİB or the Resmî Gazete, none has a calculator.
+  - Links: eight guides now link to the selling guide (Başakşehir, apartment pillar, tax number, Bursa, Yalova, 20-year exemption, Beylikdüzü, valuation
+    report; EN/AR/RU); Bursa also to the calculator; "Turkey capital gains tax calculator" as anchor in two more EN posts. No `updated` bump. The nine pages of 28 Dec untouched.
+  - Not opened: Resmî Gazete (address needed an approval nobody could give), GİB's 2026 selling brochure and infographic (robots.txt unreachable; the table still
+    cites the 2025 brochure), TKGM service standards (page without content). GİB guide read in full by a reader agent, examples 7–14 quoted twice.
+  - January figures: still only the 27.83% rate (Communiqué 599, RG 24 Nov 2026, No. 33440). Milli Gazete (22 Dec): presidential decision expected, not published.
+    When the new tariff comes: title, H1 and all texts of `/tax-calculator/` say 2026 (see facts.md), and the ₺16,000,000 example stays a 2026 sale.
+  - Mock outside the repo (before and after): ok, errors [], 32 pages changed, all intended; 1 H1, no heading skips, links and anchors resolve, titles 0 errors, no
+    sideways scroll at 390 and 1,280 px. Found and fixed before the push: narrow first column on phones in the two new calculator tables.
+  - Tooling: `hosting_files_website-content` answers "File does not exist" for `public_html/_private/...` although the file is there. Use `hosting_files_read` with
+    the same path, and list `_private` before writing "no leads file".
+  - Lead sheet: 1 new lead added (count only here; no lead data in this repo). It arrived during the run: read the leads file again at the end.
+  - Next runs: January 2027 figures (Resmî Gazete, 30 Dec–3 Jan); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports; GBP
+    drafts are written up to the week of 1 Feb; after 8 Jan Saudi EN/AR guide, RU closed-areas title. Leave both money pages alone until ~26 Jan except January figures.
