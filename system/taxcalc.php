@@ -34,15 +34,53 @@ function tc_loc($base, $lang) { return $base . ($lang === 'en' ? '' : $lang . '/
 function tc_t($lang) {
     $en = [
         'locale' => 'en_US', 'date_locale' => 'en-GB', 'num_locale' => 'en-US', 'lang_name' => 'English',
-        'title' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
-        'desc' => 'Free 2026 calculator: capital gains tax when you sell property in Turkey. 5-year rule, PPI indexing, ₺150,000 exemption and 15–40% rates, in Turkish lira.',
-        'og_title' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
+        'title' => 'Turkey Capital Gains Tax on Property (2026): Calculator',
+        'desc' => 'Selling property in Turkey in 2026? No capital gains tax after five years; before that, 15–40% of the indexed gain above ₺150,000. With lira examples.',
+        'og_title' => 'Turkey Capital Gains Tax on Property (2026): Calculator and Rules',
         'og_desc' => 'Selling property in Turkey? See in 30 seconds whether you owe capital gains tax, how much, and when your sale becomes tax-free.',
         'app' => 'Turkey Capital Gains Tax Calculator for Property Sales',
         'nav' => ['Home', 'Services', 'Free Valuation', 'Calculators', 'Blog', 'Contact Us'], 'nav_calc' => ['Property tax calculator', 'Capital gains tax calculator'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'Tax Calculator',
-        'h1' => 'Turkey Capital Gains Tax Calculator for Property Sales 2026',
-        'lead' => "Turkey's capital gains tax on property applies only when you sell within five years of acquiring it: after five years, and for inherited or gifted property, the gain is tax-free. Within five years, the inflation-indexed gain above ₺150,000 a year (2026) is taxed at 15% to 40%, for foreigners and Turkish citizens alike. Enter your prices in Turkish lira, as written on your title deed and sale contract, to see what you owe and the date your sale becomes tax-free.",
+        'h1' => 'Turkey Capital Gains Tax on Property (2026): Calculator and Rules',
+        // Owner's priority of 28 Dec 2026: "In short" box, who pays what, start of the five years, more lira examples (EN/AR; the RU page is in the top 5 and stays as it is).
+        'short_h' => 'In short',
+        'short' => "<strong>Turkey's capital gains tax on property is due only if you sell within five years of the title deed date. After five years, and on inherited or gifted property, the gain is tax-free</strong> (<a href=\"https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_Diger_Kazanc_ve_Iratlar_2026.pdf\" target=\"_blank\" rel=\"noopener\">Revenue Administration guide, February 2026</a>). Within five years, the inflation-indexed gain above ₺150,000 (2026) is taxed at 15% to 40%. The rules are the same for foreigners and Turkish citizens.",
+        'lead' => 'Enter your prices in Turkish lira, as written on your title deed and sale contract, to see what you owe and the date your sale becomes tax-free.',
+        'who_h' => 'Who pays what when property is sold in Turkey? (2026)',
+        'who_p' => "The seller owes Turkey's capital gains tax; the buyer does not. The 4% title deed fee is split by law, 2% each, but the two sides may agree otherwise, so write every item into the sales contract. The table lists the usual costs of a sale in 2026.",
+        'who_cols' => ['Cost of the sale', 'Amount in 2026', 'Who pays', 'Source'],
+        'who' => [
+            ['Capital gains tax', '15% to 40% of the indexed gain above ₺150,000, only if the seller owned the property for less than five years', 'The seller', 'gib', 'GİB guide on other income (February 2026)'],
+            ['Title deed fee (tapu harcı)', '4% of the declared price', 'By law 2% the seller and 2% the buyer; in many resales the buyer agrees to pay all of it', '/blog/title-deed-fee-turkey/', 'Our title deed fee guide'],
+            ['Land registry service fee', '₺2,227 × the local coefficient (₺6,681 at 3), plus a fixed ₺20,868 per property if the seller or the buyer is a foreigner', 'As agreed in the contract', 'tkgm', 'TKGM tariff 2026'],
+            ["Estate agent's commission", 'At most 4% of the sale price plus VAT, for both sides together', 'Shared equally by seller and buyer unless they agree otherwise', 'a20', 'Regulation on Real Estate Trade, Article 20'],
+            ['Secure Payment System', '₺600 per sale, if you use it', 'The seller: it is deducted from the payout', 'sps', "Ministry of Trade's guide"],
+            ['Property tax for the year of the sale', "The full year's tax", 'The seller; the buyer pays from the following year', '/turkey-property-tax-calculator/', 'Our property tax calculator'],
+        ],
+        'st_h' => 'When do the five years start? Purchase, off-plan, cooperative and land-for-flats',
+        'st_p' => "The five years behind Turkey's capital gains tax start on the day the property was registered in your name at the land registry, not on the day you signed a contract or paid. The Revenue Administration's guide of February 2026 works through the special cases below; the dates are its own examples.",
+        'st_cols' => ['How you got the property', 'The five years start on', "Example in the guide"],
+        'st' => [
+            ['Bought with a completed title deed', 'The registration date at the land registry', 'Bought 10 April 2023, sold 21 October 2025: inside the five years (example 6)'],
+            ['Bought with a sales promise or off-plan contract', 'The registration date, not the contract date', 'Land: contract 11 December 2023, registered 17 November 2025. Counts from 17 November 2025 (example 10)'],
+            ['Through a cooperative', 'The date you actually started using it, if that was before registration and you can prove it (handover record, utility bills)', 'Used from 16 June 2025, registered 10 September 2025. Counts from 16 June 2025 (example 8)'],
+            ['From the state housing agency TOKİ', "In the guide's example, the date of the occupancy permit, which came before registration", 'Permit 12 February 2024, registered 26 May 2025. Counts from 12 February 2024 (example 9)'],
+            ['Flats received from a contractor for your land (kat karşılığı)', 'The registration date of the new flats, or the date you started using them if earlier: they count as a new acquisition', 'Land bought 12 January 2022, flats registered 15 December 2025. Counts from 15 December 2025 (example 11)'],
+            ['Land re-registered as a building plot (cins tashihi)', 'The date it was registered as a building plot, not the purchase date', 'Bought 16 March 2022, registered as a plot 3 November 2025. Counts from 3 November 2025 (example 12)'],
+            ['Inherited building given to a contractor', 'No tax on the gain: the new flat still counts as property received free of charge', 'Inherited wooden house rebuilt by a contractor, the flat sold in the year it was received (example 13)'],
+        ],
+        'st_note' => 'Landowners should check this date before accepting an offer: under these examples, land you bought more than five years ago can still be taxable if it was recently re-registered as a building plot or exchanged for flats.',
+        'st_src' => 'Source: GİB guide on other income, February 2026',
+        'mx_h' => 'Four more sales: no gain after inflation, a quick resale, more than five years, and the official example',
+        'mx_p' => "The same calculation, with the official price indices and the rates of the year of sale. The first three sales are illustrative figures, not market data. The last one is the Revenue Administration's own example (example 14 of its February 2026 guide): our method gives the same tax, ₺2,933,784.",
+        'mx_cols' => ['Sale', 'Bought', 'Sold', 'Indexed purchase cost', 'Taxable base', 'Tax'],
+        'mx' => [
+            'loss' => ['Price rose more slowly than producer prices', 'The price went up by half, but the indexed cost is higher than the sale price: no tax.'],
+            'quick' => ['Resale after four months', 'The index rose by less than 10%, so the purchase price is not indexed.'],
+            'held' => ['Owned for more than five years', 'No tax, whatever the gain.'],
+            'gib' => ["The Revenue Administration's example", 'A 2025 sale: 2025 rates, ₺120,000 exemption, no selling costs deducted.'],
+        ],
+        'mx_na' => 'Not needed',
         // Owner's roadmap (20 Dec 2026), Phase 1: "the rules in one table" for the query "turkey capital gains tax" (EN/AR; RU after its watch).
         'tbl_h' => 'Turkey capital gains tax on property: the rules in one table (2026)',
         'tbl_p' => "Turkey's capital gains tax on property (değer artış kazancı) is income tax on the gain from a sale within five years of acquisition. For sales in 2026 the first ₺150,000 of gains a year is exempt and the rest is taxed at 15% to 40%. The rules are the same for foreign and Turkish sellers; a non-resident declares the gain within 15 days of the sale.",
@@ -105,6 +143,8 @@ function tc_t($lang) {
             ['I got citizenship with this property. Can I sell after 3 years tax-free?', 'The 3-year citizenship lock and the 5-year tax rule are separate. Selling in years 3 to 5 is allowed, but the indexed gain above the exemption is taxed. Use the calculator to compare selling now with waiting until the 5-year date.'],
             ['I bought off-plan. When does the 5-year period start?', "From the date the property is registered in your name at the land registry, not the date of the sales contract. The Revenue Administration's 2026 guide gives the example of a notarised sales promise signed in 2023 and registered in 2025: the 2025 registration date counts. Exceptions apply where you received the home before the title deed, such as cooperative or TOKİ homes: then the date it was actually handed over to you can count, if documents prove it (handover record, utility bills). The five years are counted in calendar days."],
             ['Is the title deed fee affected by the 5-year rule?', "No. The title deed fee (4% of the declared price, 2% paid by the seller and 2% by the buyer) is a transaction fee paid on every sale. The seller's share can be deducted as an expense when the gain is taxable."],
+            ['Do I also pay tax at home when I sell property in Turkey?', "That depends on where you are tax resident, not on your passport. A UK resident, for example, owes UK capital gains tax on a home in Turkey even after Turkey's five years, with the Turkish tax credited. In Germany the gain is exempt under the tax treaty and only counts towards the tax rate on other income, if you sell within ten years of buying. The UAE and Kuwait have no personal income tax. Ask a tax adviser in your country before you fix the sale date.", ['/blog/tax-on-selling-property-in-turkey-non-resident/', 'Selling as a non-resident: the 15-day return and tax at home']],
+            ['How many sales a year make me a property trader?', "Turkish law sets no fixed number. The Revenue Administration's 2026 guide looks at three things: whether you sell repeatedly in one year or in consecutive years, whether you buy and sell for profit or to meet a personal need, and whether there is a business set-up such as an office, employees or a trade-register entry. If the sales count as a business, the gain is taxed as commercial income (ticari kazanç), not under the rules on this page."],
         ],
         'sources' => 'Sources: Revenue Administration (GİB) General Communiqué No. 332 for the 2026 tariff and exemption; GİB guide on other income (Diğer Kazanç ve İratlar, February 2026) for filing deadlines and acquisition dates; TÜİK Yİ-ÜFE (2003=100). Last updated {upd}.',
         'ex_h' => 'Worked example: selling in 2026, before the 5-year date',
@@ -146,7 +186,44 @@ function tc_t($lang) {
         'nav' => ['الرئيسية', 'الخدمات', 'تقييم مجاني', 'الحاسبات', 'المدونة', 'تواصل معنا'], 'nav_calc' => ['حاسبة ضريبة العقار ورسوم الطابو', 'حاسبة ضريبة أرباح بيع العقار'],
         'crumb_home' => 'Land Istanbul', 'crumb' => 'حاسبة الضريبة',
         'h1' => 'حاسبة ضريبة أرباح بيع العقار في تركيا 2026',
-        'lead' => 'تفرض تركيا ضريبة أرباح بيع العقار فقط إذا بعته خلال خمس سنوات من تملّكه؛ أما بعد خمس سنوات، أو إذا كان العقار موروثاً أو هبة، فالربح معفى من الضريبة. وخلال السنوات الخمس يخضع الربح المعدَّل وفق التضخم لضريبة من 15% إلى 40% فيما يتجاوز 150,000 ليرة في السنة (2026)، على الأجانب والمواطنين الأتراك على حد سواء. أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع لتعرف المبلغ المستحق وتاريخ إعفاء البيع.',
+        'short_h' => 'باختصار',
+        'short' => '<strong>لا تُستحق ضريبة أرباح بيع العقار في تركيا إلا إذا بعت خلال خمس سنوات من تاريخ الطابو. وبعد خمس سنوات، أو إذا كان العقار موروثاً أو هبة، فالربح معفى</strong> (<a href="https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_Diger_Kazanc_ve_Iratlar_2026.pdf" target="_blank" rel="noopener">دليل إدارة الإيرادات التركية، فبراير 2026</a>). وخلال السنوات الخمس يخضع الربح المعدَّل وفق التضخم، فيما يتجاوز 150,000 ليرة (2026)، لضريبة من 15% إلى 40%. والقواعد واحدة للأجانب والمواطنين الأتراك.',
+        'lead' => 'أدخل الأسعار بالليرة التركية كما هي مكتوبة في سند الطابو وعقد البيع لتعرف المبلغ المستحق وتاريخ إعفاء البيع.',
+        'who_h' => 'من يدفع ماذا عند بيع عقار في تركيا؟ (2026)',
+        'who_p' => 'ضريبة أرباح بيع العقار في تركيا على البائع لا على المشتري. أما رسوم الطابو البالغة 4% فيقسمها القانون بنسبة 2% على كل طرف، ويجوز للطرفين الاتفاق على غير ذلك، فاكتبا كل بند في عقد البيع. يعرض الجدول التكاليف المعتادة للبيع في 2026.',
+        'who_cols' => ['بند التكلفة', 'المبلغ في 2026', 'من يدفع', 'المصدر'],
+        'who' => [
+            ['ضريبة أرباح البيع', 'من 15% إلى 40% على الربح المعدَّل الذي يتجاوز 150,000 ليرة، فقط إذا امتلك البائع العقار أقل من خمس سنوات', 'البائع', 'gib', 'دليل إدارة الإيرادات للدخول الأخرى (فبراير 2026)'],
+            ['رسوم الطابو (tapu harcı)', '4% من السعر المصرّح به', 'قانوناً 2% على البائع و2% على المشتري؛ وفي كثير من عمليات إعادة البيع يوافق المشتري على دفعها كاملة', '/blog/ar/title-deed-fee-turkey/', 'دليلنا لرسوم الطابو'],
+            ['رسوم خدمة السجل العقاري', '2,227 ليرة × المعامل المحلي (6,681 ليرة عند معامل 3)، ومعها 20,868 ليرة ثابتة لكل عقار إذا كان البائع أو المشتري أجنبياً', 'بحسب الاتفاق في العقد', 'tkgm', 'تعرفة TKGM لعام 2026'],
+            ['عمولة الوسيط العقاري', '4% من ثمن البيع كحد أقصى للطرفين معاً، مضافاً إليها ضريبة القيمة المضافة', 'تُقسم بالتساوي بين البائع والمشتري ما لم يتفقا على غير ذلك', 'a20', 'لائحة تجارة العقارات، المادة 20'],
+            ['نظام الدفع الآمن', '600 ليرة للبيعة الواحدة عند استخدامه', 'البائع: تُخصم من المبلغ المحوَّل إليه', 'sps', 'دليل وزارة التجارة'],
+            ['ضريبة الأملاك عن سنة البيع', 'ضريبة السنة كاملة', 'البائع؛ ويدفع المشتري ابتداءً من السنة التالية', '/turkey-property-tax-calculator/ar/', 'حاسبتنا لضريبة العقار'],
+        ],
+        'st_h' => 'متى تبدأ مدة السنوات الخمس؟ الشراء العادي، وعلى المخطط، والتعاونيات، والأرض مقابل الشقق',
+        'st_p' => 'تبدأ مدة السنوات الخمس في ضريبة أرباح بيع العقار في تركيا من يوم تسجيل العقار باسمك في الطابو، لا من يوم توقيع العقد أو الدفع. ويشرح دليل إدارة الإيرادات الصادر في فبراير 2026 الحالات الخاصة التالية، والتواريخ أدناه من أمثلته.',
+        'st_cols' => ['كيف حصلت على العقار', 'تبدأ السنوات الخمس من', 'المثال في الدليل'],
+        'st' => [
+            ['شراء بسند طابو مكتمل', 'تاريخ التسجيل في دائرة الطابو', 'شراء في 10 أبريل 2023 وبيع في 21 أكتوبر 2025: ضمن السنوات الخمس (المثال 6)'],
+            ['شراء بعقد وعد بالبيع أو على المخطط', 'تاريخ التسجيل، لا تاريخ العقد', 'أرض: العقد في 11 ديسمبر 2023 والتسجيل في 17 نوفمبر 2025. تُحسب من 17 نوفمبر 2025 (المثال 10)'],
+            ['عبر جمعية تعاونية', 'تاريخ بدء الاستخدام الفعلي إذا سبق التسجيل وأمكن إثباته (محضر التسليم، فواتير الخدمات)', 'الاستخدام منذ 16 يونيو 2025 والتسجيل في 10 سبتمبر 2025. تُحسب من 16 يونيو 2025 (المثال 8)'],
+            ['من إدارة الإسكان الحكومية توكي (TOKİ)', 'في مثال الدليل: تاريخ رخصة السكن التي سبقت التسجيل', 'الرخصة في 12 فبراير 2024 والتسجيل في 26 مايو 2025. تُحسب من 12 فبراير 2024 (المثال 9)'],
+            ['شقق من المقاول مقابل أرضك (kat karşılığı)', 'تاريخ تسجيل الشقق الجديدة، أو تاريخ بدء استخدامها إن كان أسبق، لأنها تُعد تملّكاً جديداً', 'شراء الأرض في 12 يناير 2022 وتسجيل الشقق في 15 ديسمبر 2025. تُحسب من 15 ديسمبر 2025 (المثال 11)'],
+            ['أرض أُعيد تسجيلها كأرض بناء (cins tashihi)', 'تاريخ تسجيلها كأرض بناء، لا تاريخ شرائها', 'شراء في 16 مارس 2022 وتسجيلها أرض بناء في 3 نوفمبر 2025. تُحسب من 3 نوفمبر 2025 (المثال 12)'],
+            ['مبنى موروث سُلِّم إلى مقاول', 'لا ضريبة على الربح: تبقى الشقة الجديدة في حكم العقار المكتسب دون مقابل', 'بيت خشبي موروث أعاد المقاول بناءه، وبيعت الشقة في سنة استلامها (المثال 13)'],
+        ],
+        'st_note' => 'على مالك الأرض أن يتحقق من هذا التاريخ قبل قبول أي عرض: فبحسب هذه الأمثلة قد تبقى الأرض التي اشتريتها قبل أكثر من خمس سنوات خاضعة للضريبة إذا أُعيد تسجيلها مؤخراً كأرض بناء أو بودلت بشقق.',
+        'st_src' => 'المصدر: دليل إدارة الإيرادات للدخول الأخرى، فبراير 2026',
+        'mx_h' => 'أربع عمليات بيع أخرى: لا ربح بعد التضخم، وبيع سريع، وتملّك لأكثر من خمس سنوات، والمثال الرسمي',
+        'mx_p' => 'الحساب نفسه وفق المؤشرات الرسمية ونسب سنة البيع. العمليات الثلاث الأولى أرقام توضيحية وليست بيانات سوق، أما الأخيرة فهي مثال إدارة الإيرادات نفسها (المثال 14 في دليل فبراير 2026)، وتعطي طريقتنا الضريبة ذاتها: 2,933,784 ليرة.',
+        'mx_cols' => ['عملية البيع', 'الشراء', 'البيع', 'تكلفة الشراء المعدّلة', 'الوعاء الخاضع للضريبة', 'الضريبة'],
+        'mx' => [
+            'loss' => ['ارتفع السعر أبطأ من أسعار المنتجين', 'زاد السعر بمقدار النصف، لكن التكلفة المعدّلة أعلى من سعر البيع، فلا ضريبة.'],
+            'quick' => ['إعادة بيع بعد أربعة أشهر', 'ارتفع المؤشر أقل من 10%، فلا يُعدَّل سعر الشراء.'],
+            'held' => ['تملّك لأكثر من خمس سنوات', 'لا ضريبة مهما بلغ الربح.'],
+            'gib' => ['مثال إدارة الإيرادات', 'بيع في 2025: نسب 2025 وإعفاء 120,000 ليرة، دون خصم تكاليف بيع.'],
+        ],
+        'mx_na' => 'غير لازمة',
         'tbl_h' => 'ضريبة أرباح بيع العقار في تركيا: القواعد في جدول واحد (2026)',
         'tbl_p' => 'ضريبة أرباح بيع العقار في تركيا (değer artış kazancı) هي ضريبة دخل على الربح من بيع عقار خلال خمس سنوات من تملّكه. في مبيعات 2026 تُعفى أول 150,000 ليرة من الأرباح في السنة، ويخضع الباقي لنسب من 15% إلى 40%. القواعد واحدة للبائع الأجنبي والتركي، لكن غير المقيم يصرّح بالربح خلال 15 يوماً من البيع.',
         'tbl_cols' => ['السؤال', 'القاعدة لمبيعات 2026', 'المصدر الرسمي'],
@@ -208,6 +285,8 @@ function tc_t($lang) {
             ['حصلت على الجنسية بهذا العقار. هل أبيع بعد 3 سنوات دون ضريبة؟', 'شرط الاحتفاظ 3 سنوات للجنسية وقاعدة السنوات الخمس للضريبة أمران منفصلان. يُسمح بالبيع بين السنة الثالثة والخامسة، لكن الربح المعدّل الذي يتجاوز الإعفاء يخضع للضريبة. استخدم الحاسبة لمقارنة البيع الآن بالانتظار حتى تاريخ السنوات الخمس.'],
             ['اشتريت على المخطط. متى تبدأ مدة السنوات الخمس؟', 'من تاريخ تسجيل العقار باسمك في الطابو، لا من تاريخ عقد البيع. يذكر دليل إدارة الإيرادات لعام 2026 مثال عقد وعد بالبيع موثّق لدى الكاتب العدل وُقّع في 2023 وسُجّل في الطابو في 2025: العبرة بتاريخ التسجيل في 2025. وهناك استثناءات إذا استلمت المسكن قبل سند الطابو، مثل مساكن التعاونيات أو توكي (TOKİ): عندها قد يُعتمد تاريخ الاستلام الفعلي إذا أثبتته المستندات (محضر التسليم، فواتير الماء والكهرباء). وتُحسب السنوات الخمس بالأيام التقويمية.'],
             ['هل تتأثر رسوم الطابو بقاعدة السنوات الخمس؟', 'لا. رسوم الطابو (4% من السعر المصرّح به: 2% على البائع و2% على المشتري) رسوم معاملة تُدفع في كل بيع. ويمكن خصم حصة البائع كمصروف عندما يكون الربح خاضعاً للضريبة.'],
+            ['هل أدفع ضريبة في بلدي أيضاً عند بيع عقار في تركيا؟', 'يتوقف ذلك على بلد إقامتك الضريبية لا على جواز سفرك. فالإمارات والكويت لا تفرضان ضريبة دخل على الأفراد، وقطر تفرض الضريبة على الدخل الناشئ فيها فقط. أما المقيم في بريطانيا فيدفع ضريبة أرباح رأسمالية بريطانية على بيته في تركيا حتى بعد السنوات الخمس التركية، مع خصم الضريبة المدفوعة في تركيا. اسأل مستشاراً ضريبياً في بلدك قبل تحديد موعد البيع.', ['/blog/ar/tax-on-selling-property-in-turkey-non-resident/', 'البيع لغير المقيم: إقرار الـ15 يوماً والضريبة في بلدك']],
+            ['كم عملية بيع في السنة تجعلني تاجر عقارات؟', 'لا يحدد القانون التركي عدداً ثابتاً. ينظر دليل إدارة الإيرادات لعام 2026 إلى ثلاثة أمور: هل تبيع مراراً في السنة نفسها أو في سنوات متتالية، وهل تشتري وتبيع بقصد الربح أم لسد حاجة شخصية، وهل لديك تنظيم تجاري مثل مكتب أو موظفين أو قيد في السجل التجاري. فإذا عُدّت المبيعات نشاطاً تجارياً خضع الربح للضريبة بوصفه دخلاً تجارياً (ticari kazanç) لا وفق قواعد هذه الصفحة.'],
         ],
         'sources' => 'المصادر: البيان العام رقم 332 لإدارة الإيرادات (GİB) لجدول 2026 والإعفاء؛ دليل إدارة الإيرادات للدخول الأخرى (Diğer Kazanç ve İratlar، فبراير 2026) لمواعيد التصريح وتاريخ التملك؛ مؤشر Yİ-ÜFE من معهد الإحصاء التركي (TÜİK، أساس 2003=100). آخر تحديث: {upd}.',
         'ex_h' => 'مثال محسوب: البيع في 2026 قبل مرور خمس سنوات',
@@ -348,15 +427,14 @@ function tc_progressive($base, array $br) {
     return $tax;
 }
 
-/** Fixed worked example (same method as the JS calculator), computed from data/tax-data.json. */
-function tc_example(array $data) {
-    $d1 = '2023-03-15'; $d2 = '2026-11-16'; $buy = 4750000; $sell = 16000000;
+/** Worked example (same method as the JS calculator), computed from data/tax-data.json. */
+function tc_example(array $data, $d1 = '2023-03-15', $d2 = '2026-11-16', $buy = 4750000, $sell = 16000000, $deedRate = 0.02) {
     $pm = function ($d) { return date('Y-m', strtotime(substr($d, 0, 7) . '-01 -1 month')); };
     $k1 = $pm($d1); $k2 = $pm($d2); $y = (int)substr($d2, 0, 4);
     if (!isset($data['yiufe'][$k1], $data['yiufe'][$k2], $data['brackets'][$y], $data['exemptions'][$y])) return null;
     $ratio = $data['yiufe'][$k2] / $data['yiufe'][$k1];
     $adj = $ratio - 1 >= 0.10 ? $buy * $ratio : $buy;
-    $deed = $sell * 0.02;
+    $deed = $sell * $deedRate;
     $net = $sell - $adj - $deed;
     $ex = $data['exemptions'][$y];
     $base = max(0, $net - $ex);
@@ -438,7 +516,9 @@ function build_taxcalc_page_html($lang, array $data) {
         $name = tc_t($l)['lang_name'];
         $o .= $l === $lang ? '<span>' . $h($name) . '</span>' : '<a href="' . tc_path($l) . '" hreflang="' . $l . '">' . $h($name) . '</a>';
     }
-    $o .= '</div></div><h1>' . $h($t['h1']) . '</h1><p class="lead">' . $h($t['lead']) . '</p>';
+    $o .= '</div></div><h1>' . $h($t['h1']) . '</h1>';
+    if (!empty($t['short'])) $o .= '<section class="tc-short" aria-label="' . $h($t['short_h']) . '"><p class="tc-short-h">' . $h($t['short_h']) . '</p><p>' . $t['short'] . '</p></section>';
+    $o .= '<p class="lead">' . $h($t['lead']) . '</p>';
     $o .= '<p class="route">' . $h($t['route_q']) . ' <a href="' . tc_loc('/turkey-property-tax-calculator/', $lang) . '">' . $h($t['route_a']) . '</a></p><div class="badges">';
     foreach ($t['badges'] as $b) $o .= '<span class="badge">' . $b . '</span>';
     $o .= "</div></div></header>\n";
@@ -484,6 +564,26 @@ function build_taxcalc_page_html($lang, array $data) {
         $o .= "</tbody></table></div></div></section>\n";
     }
 
+    // who pays what, and when the five years start (EN/AR)
+    if (!empty($t['who'])) {
+        $src = [
+            'gib' => 'https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_Diger_Kazanc_ve_Iratlar_2026.pdf',
+            'tkgm' => 'https://www.tkgm.gov.tr/sites/default/files/2025-12/2026%20tarife%20ctv.pdf',
+            'a20' => 'https://batman.ticaret.gov.tr/data/695f60d413b8762ee8546a60/0f14a0ca0a802fd4976db06108eca4da.pdf',
+            'sps' => 'https://ticaret.gov.tr/data/6b0d5ba6269de175dcc61f7f/Tasinmaz_Guvenli_Odeme_Sistemi_Rehberi.pdf',
+        ];
+        $head = function ($cols) use ($h) { return '<div class="rt-wrap"><table><thead><tr><th>' . implode('</th><th>', array_map($h, $cols)) . '</th></tr></thead><tbody>'; };
+        $o .= '<section class="band rt rt4" id="who-pays"><div class="wrap"><h2>' . $h($t['who_h']) . '</h2><p>' . $h($t['who_p']) . '</p>' . $head($t['who_cols']);
+        foreach ($t['who'] as $r) {
+            $own = $r[3][0] === '/';
+            $o .= '<tr><th scope="row">' . $h($r[0]) . '</th><td data-l="' . $h($t['who_cols'][1]) . '">' . $h($r[1]) . '</td><td data-l="' . $h($t['who_cols'][2]) . '">' . $h($r[2]) . '</td><td class="rt-src"><a href="' . $h($own ? $r[3] : $src[$r[3]]) . '"' . ($own ? '' : ' target="_blank" rel="noopener"') . '>' . $h($r[4]) . '</a></td></tr>';
+        }
+        $o .= "</tbody></table></div></div></section>\n";
+        $o .= '<section class="band alt rt" id="five-years"><div class="wrap"><h2>' . $h($t['st_h']) . '</h2><p>' . $h($t['st_p']) . '</p>' . $head($t['st_cols']);
+        foreach ($t['st'] as $r) $o .= '<tr><th scope="row">' . $h($r[0]) . '</th><td data-l="' . $h($t['st_cols'][1]) . '">' . $h($r[1]) . '</td><td data-l="' . $h($t['st_cols'][2]) . '">' . $h($r[2]) . '</td></tr>';
+        $o .= '</tbody></table></div><p class="rt-note">' . $h($t['st_note']) . '</p><p class="src"><a href="' . $h($src['gib']) . '" target="_blank" rel="noopener">' . $h($t['st_src']) . "</a></p></div></section>\n";
+    }
+
     // how it works
     $o .= '<section class="band"><div class="wrap"><h2>' . $h($t['how_h']) . '</h2><p>' . $h($t['how_p']) . '</p><ol class="steps">';
     foreach ($t['steps'] as $s) $o .= '<li><b>' . $h($s[0]) . '</b>' . $h($s[1]) . '</li>';
@@ -511,7 +611,26 @@ function build_taxcalc_page_html($lang, array $data) {
         foreach ($rows as $r) $o .= '<tr><td>' . $h($r[0]) . '</td><td class="n" dir="ltr">' . $h($r[1]) . '</td></tr>';
         $o .= '<tr class="total"><td>' . $h($J2['bd_tax']) . '</td><td class="n" dir="ltr">' . $h($m($ex['tax'])) . '</td></tr></tbody></table></div>';
         $o .= '<p>' . str_replace(['{g}', '{x}'], ['<bdi>' . $m($ex['raw']) . '</bdi>', '<bdi>' . $m($ex['raw_tax']) . '</bdi>'], $h($t['ex_noidx'])) . '</p>';
-        $o .= '<p><strong>' . str_replace('{d}', '<bdi>' . $h(tc_date($ex['free'], $t)) . '</bdi>', $h($t['ex_5y'])) . "</strong></p></div></section>\n";
+        $o .= '<p><strong>' . str_replace('{d}', '<bdi>' . $h(tc_date($ex['free'], $t)) . '</bdi>', $h($t['ex_5y'])) . '</strong></p>';
+        // more sales side by side (EN/AR), same function, rates of the year of sale
+        if (!empty($t['mx'])) {
+            $cases = [
+                'loss' => tc_example($data, '2024-03-20', '2026-11-16', 6000000, 9000000),
+                'quick' => tc_example($data, '2026-07-15', '2026-11-16', 6000000, 7000000),
+                'held' => ['d1' => '2020-06-10', 'd2' => '2026-11-16', 'buy' => 900000, 'sell' => 9000000, 'adj' => null, 'base' => 0, 'tax' => 0],
+                'gib' => tc_example($data, '2022-09-12', '2025-04-21', 3000000, 15000000, 0),
+            ];
+            $c = $t['mx_cols'];
+            $o .= '<h3 class="mx-h">' . $h($t['mx_h']) . '</h3><p>' . $h($t['mx_p']) . '</p><div class="rt rt-num"><div class="rt-wrap"><table><thead><tr><th>' . implode('</th><th>', array_map($h, $c)) . '</th></tr></thead><tbody>';
+            foreach ($cases as $k => $x) {
+                if (!$x) continue;
+                $o .= '<tr><th scope="row">' . $h($t['mx'][$k][0]) . '<small>' . $h($t['mx'][$k][1]) . '</small></th>'
+                    . '<td data-l="' . $h($c[1]) . '"><bdi>' . $h(tc_date($x['d1'], $t)) . '</bdi>, <bdi>' . $m($x['buy']) . '</bdi></td><td data-l="' . $h($c[2]) . '"><bdi>' . $h(tc_date($x['d2'], $t)) . '</bdi>, <bdi>' . $m($x['sell']) . '</bdi></td>'
+                    . '<td data-l="' . $h($c[3]) . '">' . ($x['adj'] === null ? $h($t['mx_na']) : '<bdi>' . $m($x['adj']) . '</bdi>') . '</td><td data-l="' . $h($c[4]) . '"><bdi>' . $m($x['base']) . '</bdi></td><td data-l="' . $h($c[5]) . '"><strong><bdi>' . $m($x['tax']) . '</bdi></strong></td></tr>';
+            }
+            $o .= '</tbody></table></div></div>';
+        }
+        $o .= "</div></section>\n";
     }
 
     // rates
@@ -535,7 +654,7 @@ function build_taxcalc_page_html($lang, array $data) {
 
     // faq
     $o .= '<section class="band alt faq"><div class="wrap"><h2>' . $h($t['faq_h']) . '</h2>';
-    foreach ($t['faq'] as $f) $o .= '<details><summary>' . $h($f[0]) . '</summary><p>' . $h($f[1]) . '</p></details>';
+    foreach ($t['faq'] as $f) $o .= '<details><summary>' . $h($f[0]) . '</summary><p>' . $h($f[1]) . '</p>' . (isset($f[2]) ? '<p><a href="' . $h($f[2][0]) . '">' . $h($f[2][1]) . '</a></p>' : '') . '</details>';
     $o .= '<p class="src">' . str_replace('{upd}', '<span id="upd"></span>', $h($t['sources'])) . '</p>';
     $o .= '<div class="related"><h3>' . $h($t['rel_h']) . '</h3><ul>';
     foreach ($t['rel'] as $r) $o .= '<li><a href="' . $h($r[0]) . '">' . $h($r[1]) . '</a></li>';
@@ -569,7 +688,9 @@ function write_taxcalc_pages($site, array $data) {
 }
 
 function tc_rt_css() {
-    return '.rt-wrap{margin-top:14px}.rt table{font-size:.95rem}.rt tbody th{background:#fff;color:var(--ink);font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:700;vertical-align:top;width:24%}.rt td{vertical-align:top}.rt td.rt-src{width:24%;font-size:.82rem;line-height:1.45}.rt td.rt-src a{color:var(--fourth)}@media(max-width:700px){.rt thead{display:none}.rt tr{display:block;border-bottom:1px solid #e3e3e3;background:#fff}.rt tbody th,.rt td,.rt td.rt-src{display:block;width:auto;border:0;padding:4px 14px}.rt tbody th{padding-top:14px}.rt td.rt-src{padding-bottom:14px}}';
+    return '.rt-wrap{margin-top:14px}.rt table{font-size:.95rem}.rt tbody th{background:#fff;color:var(--ink);font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:700;vertical-align:top;width:24%}.rt td{vertical-align:top}.rt td.rt-src{width:24%;font-size:.82rem;line-height:1.45}.rt td.rt-src a{color:var(--fourth)}@media(max-width:700px){.rt thead{display:none}.rt tr{display:block;border-bottom:1px solid #e3e3e3;background:#fff}.rt tbody th,.rt td,.rt td.rt-src{display:block;width:auto;border:0;padding:4px 14px}.rt tbody th{padding-top:14px}.rt td.rt-src{padding-bottom:14px}.rt td[data-l]::before{content:attr(data-l) ": ";font-weight:700;color:#666}.rt td:last-child{padding-bottom:14px}}'
+        . '.tc-short{background:#fff;border-inline-start:4px solid var(--third);padding:18px 22px;margin-top:18px;max-width:860px}.tc-short p{font-size:1.1rem;line-height:1.55;color:var(--ink)}.tc-short p.tc-short-h{font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--fourth);margin-bottom:6px}[dir=rtl] .tc-short p{line-height:1.8}[dir=rtl] .tc-short p.tc-short-h{letter-spacing:0;font-size:.95rem}.tc-short a,.faq details p a,.src a{color:var(--fourth);font-weight:600}'
+        . '.rt-note{margin-top:16px;font-weight:700}.mx-h{font-size:1.25rem;font-weight:900;line-height:1.2;margin:28px 0 8px}.rt-num tbody th small{display:block;font-weight:400;font-size:.86rem;color:#555;margin-top:4px;line-height:1.4}@media(min-width:701px){.rt4 tbody th,.rt4 td.rt-src{width:20%}.rt-num tbody th{width:28%}}';
 }
 
 function tc_css() {

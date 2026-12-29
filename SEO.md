@@ -35,7 +35,11 @@ The problem is clicks, not indexing. Three jobs, in this order, until done (log 
 
 **Status (28 Dec 2026, afternoon run):** job 1 DONE on all nine pages (new `seo_title` + `description` in EN; AR/RU where the
 page had impressions; "In short" box in EN/AR/RU). Job 3 DONE on the same nine pages. Leave them alone until ~20 Jan 2027, then
-compare clicks and position with the start values above. OPEN: job 2 (`/tax-calculator/` and the sell guide) with a box on both.
+compare clicks and position with the start values above.
+**Status (29 Dec 2026, afternoon run):** job 2 DONE (content and links): `/tax-calculator/` EN/AR (title, H1, box, who-pays table, start of the five
+years with GİB's examples, four more lira examples, 2 FAQ) and the sell guide EN/AR/RU (title EN, box, how-long table, who-pays table,
+₺16,000,000 example, tax at home, 2 FAQ), links from eight more guides. `/tax-calculator/ru/` (pos 4.6) untouched on purpose. Leave both
+until ~26 Jan 2027 except the January figures. What is left for page 1 is authority (roadmap phase 3: links, mentions), not text.
 How the box works: field `in_short` in each translation (inline HTML, only strong/em/a; bold direct answer first, key figure,
 source link, 40–75 words; in all three languages or in none). It replaces the excerpt under the H1; the excerpt stays on the
 blog cards. `tools/validate.py` checks it.
