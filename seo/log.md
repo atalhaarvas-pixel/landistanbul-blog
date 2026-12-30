@@ -1677,3 +1677,22 @@
   - Lead sheet: 1 new lead added (count only here; no lead data in this repo). It arrived during the run: read the leads file again at the end.
   - Next runs: January 2027 figures (Resmî Gazete, 30 Dec–3 Jan); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports; GBP
     drafts are written up to the week of 1 Feb; after 8 Jan Saudi EN/AR guide, RU closed-areas title. Leave both money pages alone until ~26 Jan except January figures.
+- 2026-12-30 (morning run, Wednesday, commit 0dfaab5, deployed, status ok, errors [], 99 pages from 33 files, IndexNow 30 URLs (HTTP 200)): new post
+  "Shared Title Deed in Turkey (Hisseli Tapu): Buying or Selling a Share in 2026" (`/blog/shared-title-deed-turkey/`, EN/AR/RU, segment land, cover style
+  shared_plot, new).
+  - SERP: *shared title deed Turkey / hisseli tapu* = guide type, winnable yes (ER&GUN&ER law firm, updated Oct 2026: no article links, nothing on citizenship,
+    residence or farmland shares; 2base glossary; Emlak Platform RU: no deadlines). The scored pick Silivri–Çatalca was checked again: listings and project
+    pages only. Score 7.7 (lead 8, fit 8, search 7, effort 7).
+  - Information gain: the one-year limit and market-value price since 25 Dec 2025, its annulment from 6 Aug 2027, the ruling of 17 Dec 2026 on Zoning Law
+    Art. 18/14, no citizenship through a share (TKGM guide 9 Dec 2024), five ways to sell a share. Self-score 93, no P0.
+  - Our own error fixed: the land guide said co-owners buy "at the same price" within "two years", the inherited guide "on the same terms". Both
+    corrected in EN/AR/RU (`updated` 2026-12-30). Three new lines in seo/facts.md.
+  - Links to the post: land pillar, inherited, agricultural land, emsal, Yalova (EN/AR/RU). The nine pages of 28 Dec and the two money pages untouched.
+  - January figures: the 2027 income tax tariff, exemptions and fees are still not official as far as the press shows; the Resmî Gazete itself could not be
+    opened (robots.txt). ₺191,745 (capital gains) and ₺74,141 (rent) in the press are calculations with 27.83%: do not publish them as official.
+  - For the afternoon run (after the watch, or with the January figures): several Turkish sites say a ₺5 million flat will cost ₺255,000 in title deed fee in
+    2027 (they multiply the fee by the revaluation rate; seen in search result titles only, pages not opened). The 4% rate is proportional and is not
+    revalued: check, and answer it in the title deed fee guide.
+  - Next morning run (Fri 1 Jan 2027): sell segment, rental income tax for owners abroad (score 7.4), with the 2027 communiqué if it is out.
+  - Not opened: Resmî Gazete, Mondaq (redirect), TKGM FAQ PDF (site shell), the Constitutional Court's own texts. About 95 of 100 web calls used.
+  - Lead sheet: no new leads; 4 partner prospects added.
