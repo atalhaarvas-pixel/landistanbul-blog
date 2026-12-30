@@ -2,7 +2,7 @@
 Cover illustration styles for Land Istanbul posts (used by tools/make_cover.py).
 
 Each style draws an original flat illustration at 1600x900 (rendered at 2x and downscaled for smooth edges).
-Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast, unlock, marina (plus the Bosphorus "skyline" scene
+Styles: passport, facade, isometric, aerial_land, chart, window, coast, keys, route, farmland, construction, floorplan, appraisal, seismic, mountain_city, forest_coast, unlock, marina, shared_plot (plus the Bosphorus "skyline" scene
 that lives in make_cover.py). Every style accepts any palette from PAL.
 """
 import math
@@ -1798,7 +1798,64 @@ def style_marina(p, rng, W=1600, H=900):
     return finish(img, W, H)
 
 
+# ───────────────────────── 19. shared plot (one parcel, several owners) ─────────────────────────
+
+def style_shared_plot(p, rng, W=1600, H=900):
+    img = new(W, H, p["bg"])
+    d = ImageDraw.Draw(img)
+    vgrad(d, (0, 0, W * S, H * S), mix(p["bg"], p["light"], 0.25), p["bg2"])
+    deco_circles(d, W, H, p, rng, n=4)
+    ox, oy, ux, uy, depth = 800, 235, 0.86, 0.43, 74  # isometric projection of a 560 x 560 parcel
+
+    def iso(x, y, z=0.0):
+        return ((ox + (x - y) * ux) * S, (oy + (x + y) * uy - z) * S)
+
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).polygon([iso(-20, -20, -depth - 46), iso(620, -20, -depth - 46), iso(620, 620, -depth - 46), iso(-20, 620, -depth - 46)], fill=(0, 0, 0, 80))
+    sh = sh.filter(ImageFilter.GaussianBlur(26 * S))
+    img.paste(sh, (0, 0), sh)
+    d = ImageDraw.Draw(img)
+    greens = [(136, 170, 92), (108, 146, 84), (176, 184, 104), (92, 132, 82), (156, 178, 116)]
+    soil = (126, 88, 62)
+    # (x0, y0, x1, y1): five unequal shares, drawn from the back to the front
+    parts = [(0, 0, 330, 235), (360, 0, 600, 300), (0, 265, 180, 600), (210, 265, 330, 600), (360, 330, 600, 600)]
+    pins = [p["a"], (214, 74, 60), (64, 118, 170), (240, 240, 236), (240, 178, 60)]
+    for i, (x0, y0, x1, y1) in enumerate(parts):
+        g = greens[i]
+        d.polygon([iso(x0, y1), iso(x1, y1), iso(x1, y1, -depth), iso(x0, y1, -depth)], fill=shade(soil, 0.98))
+        d.polygon([iso(x1, y0), iso(x1, y1), iso(x1, y1, -depth), iso(x1, y0, -depth)], fill=shade(soil, 0.74))
+        d.polygon([iso(x0, y1), iso(x1, y1), iso(x1, y1, -16), iso(x0, y1, -16)], fill=shade(g, 0.82))
+        d.polygon([iso(x1, y0), iso(x1, y1), iso(x1, y1, -16), iso(x1, y0, -16)], fill=shade(g, 0.66))
+        d.polygon([iso(x0, y0), iso(x1, y0), iso(x1, y1), iso(x0, y1)], fill=g)
+        if i % 2 == 0:  # crop rows on some shares
+            for k in range(1, 9):
+                y = y0 + (y1 - y0) * k / 9
+                d.line([iso(x0 + 12, y), iso(x1 - 12, y)], fill=shade(g, 0.88), width=4 * S)
+        for _ in range(4):  # small trees along the edges
+            tx, ty = rng.choice([x0 + 22, x1 - 22]), rng.uniform(y0 + 24, y1 - 24)
+            cx, cy = iso(tx, ty, 16)
+            r = rng.uniform(13, 20) * S
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(56, 92, 56))
+            d.ellipse([cx - r * 0.7, cy - r * 0.8, cx + r * 0.2, cy], fill=(84, 124, 72))
+    # one dashed red line around the whole parcel
+    ring = [(-34, -34), (634, -34), (634, 634), (-34, 634)]
+    for (ax, ay), (bx, by) in zip(ring, ring[1:] + ring[:1]):
+        for k in range(0, 26, 2):
+            d.line([iso(ax + (bx - ax) * k / 26, ay + (by - ay) * k / 26), iso(ax + (bx - ax) * (k + 1.1) / 26, ay + (by - ay) * (k + 1.1) / 26)], fill=RED, width=9 * S)
+    # one pin per owner, back to front
+    for i, (x0, y0, x1, y1) in enumerate(parts):
+        cx, cy = iso((x0 + x1) / 2, (y0 + y1) / 2)
+        r = (46 if i != 3 else 36) * S
+        d.ellipse([cx - r * 0.5, cy - r * 0.16, cx + r * 0.5, cy + r * 0.16], fill=shade(greens[i], 0.6))
+        top = cy - r * 2.3
+        d.polygon([(cx - r * 0.86, top + r * 0.5), (cx + r * 0.86, top + r * 0.5), (cx, cy)], fill=pins[i])
+        d.ellipse([cx - r, top - r, cx + r, top + r], fill=pins[i])
+        d.ellipse([cx - r * 0.42, top - r * 0.42, cx + r * 0.42, top + r * 0.42], fill=p["ink"])
+    return finish(img, W, H)
+
+
 STYLES = {
+    "shared_plot": style_shared_plot,
     "marina": style_marina,
     "unlock": style_unlock,
     "forest_coast": style_forest_coast,

@@ -436,10 +436,11 @@ SEGMENT_STYLES = {
     "citizenship": ["passport", "window", "isometric", "skyline", "chart", "keys", "appraisal"],
     "apartment": ["floorplan", "facade", "window", "isometric", "keys", "construction", "skyline", "coast", "seismic", "mountain_city", "marina"],
     "sell": ["keys", "facade", "chart", "window", "isometric", "skyline", "appraisal", "unlock"],
-    "land": ["aerial_land", "farmland", "construction", "isometric", "chart", "forest_coast", "coast", "skyline"],
+    "land": ["aerial_land", "farmland", "construction", "isometric", "chart", "forest_coast", "shared_plot", "coast", "skyline"],
     "general": ["chart", "skyline", "isometric", "coast", "facade"],
 }
 KEYWORD_STYLES = [
+    (("shared-title", "hisseli", "co-own", "share-of"), "shared_plot"),
     (("beylikduzu", "marina", "yacht", "seafront-compound"), "marina"),
     (("mortgage", "ipotek", "haciz", "lien", "debt", "payoff"), "unlock"),
     (("valuation", "appraisal", "ekspertiz", "degerleme"), "appraisal"),
