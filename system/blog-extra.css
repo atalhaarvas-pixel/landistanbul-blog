@@ -443,6 +443,7 @@ body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-s
 .pt-ex th { padding: 11px 14px; border-bottom: 1px solid #eee; text-align: start; vertical-align: top; line-height: 1.4; }
 .pt-ex thead th { background: #171717; color: #fff; font-weight: 800; }
 .le-rules td { vertical-align: top; }
+.le-table td a { color: #c50000; font-weight: 700; text-decoration: underline; }
 .pt-ex-dkv h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 800; line-height: 1.35; }
 .pt-ex-dkv p { margin: 0; }
 .le-src ul { margin: 6px 0 8px; padding-inline-start: 18px; line-height: 1.6; }

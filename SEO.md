@@ -40,6 +40,8 @@ compare clicks and position with the start values above.
 years with GİB's examples, four more lira examples, 2 FAQ) and the sell guide EN/AR/RU (title EN, box, how-long table, who-pays table,
 ₺16,000,000 example, tax at home, 2 FAQ), links from eight more guides. `/tax-calculator/ru/` (pos 4.6) untouched on purpose. Leave both
 until ~26 Jan 2027 except the January figures. What is left for page 1 is authority (roadmap phase 3: links, mentions), not text.
+**Status (30 Dec 2026, afternoon run):** Secure Payment System guide rewritten around "is it mandatory?" (EN/AR/RU, box, title, comparison with
+TapuTakas, paying from abroad); eligibility tool: seven checks table. Leave both until ~27 Jan 2027, except a ministry notice on the mandatory phase.
 How the box works: field `in_short` in each translation (inline HTML, only strong/em/a; bold direct answer first, key figure,
 source link, 40–75 words; in all three languages or in none). It replaces the excerpt under the H1; the excerpt stays on the
 blog cards. `tools/validate.py` checks it.
