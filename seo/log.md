@@ -1696,3 +1696,26 @@
   - Next morning run (Fri 1 Jan 2027): sell segment, rental income tax for owners abroad (score 7.4), with the 2027 communiqué if it is out.
   - Not opened: Resmî Gazete, Mondaq (redirect), TKGM FAQ PDF (site shell), the Constitutional Court's own texts. About 95 of 100 web calls used.
   - Lead sheet: no new leads; 4 partner prospects added.
+- 2026-12-30 (afternoon run, Wednesday, commit d8dbdc8, deployed, status ok, errors [], 99 pages from 33 files, IndexNow 12 URLs (HTTP 200)):
+  job 1 (refresh: Secure Payment System guide, untouched since 2 Dec) + roadmap phase 2 (eligibility tool) + job 1 on one 2027 question in the title deed fee guide.
+  - Secure Payment System guide (EN/AR/RU, `updated` 2026-12-30). SERP *turkey secure payment system property sales*: guide type, winnable yes. Türkiye Today (29 Nov),
+    Tekce (updated 28 Dec), Property Turkey (Apr, 30 Sep), RestProperty (Aug), Antalya Homes (Apr) all still say "mandatory" from 1 July, 1 October or 1 December.
+    Information gain: optional on 30 Dec (ministry's own announcement of 30 Nov, opened today, now the first source), table of the three old dates, paying from abroad
+    (account at one of ten banks, foreign bank does not seem possible, DAB and receipt for a citizenship file, open point with the pool account), comparison with
+    TapuTakas / transfer / cash, possible fine once mandatory (one legal site, attributed). Box added; 2 new FAQ; 8 sources.
+    Titles old → new (EN): "Turkey Secure Payment System for Property Sales (2026)" → "Turkey's Secure Payment System for Property: Mandatory?"; AR and RU likewise. No Search
+    Console start value: the page is not in the 28 Dec notes. Self-score 92, no P0.
+  - Eligibility tool (EN/AR/RU): new section "Seven checks that decide whether a purchase counts" with a link to the matching guide in each row; 2 FAQ (two buyers, one home;
+    language and stay); 5 sources (TKGM guide, NVİ directive Art. 8, Bener 22 Dec 2026, Ongur, full text of Decision 11994). Error fixed: the tool said the investor permit
+    covers "children under 18"; the decision says minor or dependent children (the permit guide had it right).
+  - Title deed fee guide (EN/AR/RU, `updated` 2026-12-30): "Will a ₺5 million home cost ₺255,660 in 2027?" (only at the tax value) + FAQ. The press articles raise the base, not the
+    fee, so this morning's reading ("they multiply the fee") was wrong for the ones opened. Title, description and box unchanged (CTR watch until ~20 Jan).
+  - January figures: Alo Maliye's 2027 page (23 Dec, copy read today) and Sporx (28 Dec): 2027 tariff, exemptions and TKGM service fee not published. Look again on 31 Dec–3 Jan.
+  - Not opened: ministry's PDF guide (needed an approval nobody could give; the ₺600 fee still rests on press reports of it), Law 5901 on mevzuat.gov.tr (robots.txt), Alo Maliye's copy of
+    the law, Emlak Kulisi, AEK Hukuk, Marmaris Manşet, netadam. TapuTakas' own FAQ gave no answers, so its rules come from its general manager in the press (Nov 2024). About 58 of 100 web calls.
+  - Mock outside the repo (before and after): ok, errors [], 9 target pages + indexes and sitemap changed; 1 H1, no heading skips, links resolve, FAQ schema = visible FAQ, no sideways
+    scroll at 390 and 1,280 px. Tooling: the mock needs the live `blog-style.css` (hosting_files_read) or every guide seems to scroll sideways.
+  - Tooling: the clone started on a detached HEAD; `git checkout main && git merge --ff-only origin/main` before working.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: January 2027 figures (daily look); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports; refresh the tax number guide (8 Dec) or the
+    off-plan guide (9 Dec); after 8 Jan Saudi EN/AR guide, RU closed-areas title. Leave the Secure Payment guide and the eligibility tool alone until ~27 Jan.
