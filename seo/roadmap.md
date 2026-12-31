@@ -45,6 +45,8 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   Start values (20 Dec export): query pos 65.7 / 222 impr; `/tax-calculator/` 4 clicks / 1,035 impr / pos 23.2; AR 7 impr pos 14.7.
 - [ ] **Site** — January 2027 figures (exemption, brackets, TKGM fee, valuable-housing threshold, SPK tariff) on every page that
   states them, at most 3 days after the Resmî Gazete publishes them (facts.md, AUTOPILOT 7).
+  Checked 31 Dec 2026, about 16:00 Istanbul: not published yet (Türkgün 12:17 and Balıkesir politikam 10:38 say so; last year's tariff came out in the
+  31 December issue). Done early: the 2027 fines for pre-paid home sales (RG 25 Dec 2026) in the off-plan guide. Look first thing on 1 January.
 - [x] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
   INP < 200 ms, CLS < 0.1; if the 3D hero hurts mobile, show a static image on mobile.
   Done 23 Dec 2026 (commit b7700a5; homepage 15 Dec): measured on a local copy with a throttled phone (150 ms, 1.6 Mbps, CPU 4x),

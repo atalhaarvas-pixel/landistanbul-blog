@@ -222,6 +222,7 @@ body { font-family: 'Roboto Condensed', 'LI Condensed', 'LI Condensed R', sans-s
 .lv-how li { counter-increment: h; border-left: 4px solid var(--third); padding: 6px 0 6px 18px; }
 .lv-how li::before { content: '0' counter(h); display: block; font-size: 2.4rem; font-weight: 900; color: var(--third); line-height: 1; margin-bottom: 8px; }
 .lv-dark p { color: #bbb; }
+.lv-dark a.lc-step-link { color: #fff; text-decoration: underline; }
 .lv-after { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .lv-after div { border: 1.5px solid #171717; padding: 20px; }
 .lv-taxlink { display: inline-block; margin-top: 22px; font-weight: 700; color: var(--third); text-decoration: underline; font-size: 1.05rem; }

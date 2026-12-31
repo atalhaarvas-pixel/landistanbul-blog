@@ -34,7 +34,7 @@ function lc_t($lang) {
         'steps_h' => 'How buying works when you live abroad',
         'steps' => [
             ['Shortlist and view remotely', 'We send verified options and run live video viewings, so your first trip is to decide, not to search.'],
-            ['Tax number and bank account', 'You need a Turkish tax number and a Turkish bank account. Both can be arranged with a power of attorney.'],
+            ['Tax number and bank account', 'You need a Turkish tax number and a Turkish bank account. Both can be arranged with a power of attorney.', ['/blog/turkish-tax-number-for-foreigners/', 'How to get a Turkish tax number']],
             ['Power of attorney', 'Sign it at a Turkish consulate or before a notary in your country (legalised or apostilled as required) if you will not be in Turkey for the deed.'],
             ['Checks before you pay', 'Title type, debts and liens on the deed, building and occupancy permits, earthquake-safety record and the price against the market.'],
             ['Payment', 'Payment through the bank. Since 9 December 2024 a valuation report is needed only for a citizenship purchase (TKGM Circular 2024/4). Since 1 December 2026 the price can be paid through the bank-held Secure Payment System, optional in its first phase.'],
@@ -92,7 +92,7 @@ function lc_t($lang) {
         'steps_h' => 'كيف يتم الشراء وأنت تعيش في الخارج',
         'steps' => [
             ['قائمة مختارة ومعاينة عن بُعد', 'نرسل لك خيارات موثّقة ونجري معاينات مباشرة بالفيديو، فتكون رحلتك الأولى لاتخاذ القرار لا للبحث.'],
-            ['الرقم الضريبي والحساب البنكي', 'تحتاج إلى رقم ضريبي تركي وحساب في بنك تركي، ويمكن ترتيبهما بوكالة.'],
+            ['الرقم الضريبي والحساب البنكي', 'تحتاج إلى رقم ضريبي تركي وحساب في بنك تركي، ويمكن ترتيبهما بوكالة.', ['/blog/ar/turkish-tax-number-for-foreigners/', 'كيف تحصل على الرقم الضريبي في تركيا']],
             ['الوكالة', 'وقّعها في قنصلية تركية أو لدى كاتب عدل في بلدك (مع التصديق أو الأبوستيل حسب الحاجة) إذا لم تكن في تركيا يوم نقل الطابو.'],
             ['التحقق قبل الدفع', 'نوع الطابو، والديون والرهون عليه، وتراخيص البناء والإسكان، وسجل السلامة الزلزالية، والسعر مقارنة بالسوق.'],
             ['الدفع', 'الدفع عبر البنك. ومنذ 9 ديسمبر 2024 لا يلزم تقرير التقييم إلا في الشراء بهدف الجنسية (تعميم TKGM رقم 2024/4). ومنذ 1 ديسمبر 2026 يمكن دفع الثمن عبر نظام الدفع الآمن لدى البنوك، واستخدامه اختياري في المرحلة الأولى.'],
@@ -1098,7 +1098,11 @@ function build_country_page_html($slug, $lang) {
     }
 
     $o .= '<section class="lv-band lv-dark"><div class="lv-wrap"><h2>' . $h($t['steps_h']) . '</h2><ol class="lv-how">';
-    foreach ($t['steps'] as $s) $o .= '<li><h3>' . $h($s[0]) . '</h3><p>' . $h($s[1]) . '</p></li>';
+    foreach ($t['steps'] as $s) {
+        // Optional link to the full guide. The Saudi AR page is on watch until 8 Jan 2027 (seo/roadmap.md): drop that exception afterwards.
+        $more = isset($s[2]) && !($slug === 'saudi-arabia' && $lang === 'ar') ? ' <a class="lc-step-link" href="' . $h($s[2][0]) . '">' . $h($s[2][1]) . '</a>.' : '';
+        $o .= '<li><h3>' . $h($s[0]) . '</h3><p>' . $h($s[1]) . $more . '</p></li>';
+    }
     $o .= '</ol></div></section>';
 
     $links = ['elig' => '/turkish-citizenship-eligibility/' . lc_sfx($lang), 'val' => '/free-property-valuation/' . lc_sfx($lang), 'tax' => '/tax-calculator/' . lc_sfx($lang)];
