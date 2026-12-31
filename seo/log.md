@@ -1719,3 +1719,29 @@
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
   - Next runs: January 2027 figures (daily look); first run of January: AI search check (PLAYBOOK 9.8) and ask for both Search Console exports; refresh the tax number guide (8 Dec) or the
     off-plan guide (9 Dec); after 8 Jan Saudi EN/AR guide, RU closed-areas title. Leave the Secure Payment guide and the eligibility tool alone until ~27 Jan.
+- 2026-12-31 (afternoon run, Thursday, commit 7145dde, deployed, status ok, errors [], 99 pages from 33 files, IndexNow 60 URLs (HTTP 200)):
+  job 1 twice (refresh: off-plan citizenship guide of 9 Dec, tax number guide of 8 Dec), job 2 (links), roadmap phase 1 "January figures" checked (not published).
+  - Off-plan guide (EN/AR/RU, `updated` 2026-12-31). SERP *off-plan property Turkish citizenship 2026*: guides (CCT, Liman, SimplyTR, Bosphorus Brokers, Gars, Turkey Daily News,
+    Property Istanbul), winnable yes: three say "the full price" must be paid up front, one that a building permit is enough, one that each unit needs its own contract; none gives
+    the consumer-law side. Information gain: table of nine situations (counts / does not count) from TKGM's own guide with page numbers, why the signing day matters (consumer
+    law bars money before the contract, the land registry ignores money after it: marked as our reading), remaining period at transfer, 2027 fines on developers.
+    Our own error fixed: "paid when the investment is confirmed" → by the date of the notarised contract, DAB included. The adviser source for the one-contract rule (Corpenza)
+    was replaced by the guide. Titles old → new (EN): "... 2026 Rules" → "Off-Plan Property for Turkish Citizenship: What Counts?"; AR and RU likewise. Self-score 94, no P0.
+  - Tax number guide (EN/AR/RU, `updated` 2026-12-31). SERP *Turkish tax number for foreigners*: guide type, nine 2026 guides (law firms, agencies), winnable yes but crowded.
+    Information gain: a petition text to copy (our own wording, labelled so; the only competitor with one is a Turkish text), form fields in one table with the point on which
+    guides disagree (photo upload), applying from abroad with both views, tax residence, new passport, separate numbers for family. Bank part re-checked: no
+    change to the MASAK rule of 27 June found. Titles old → new (EN): "... 2026 Buyer's Guide" → "Turkish Tax Number for Foreigners: 3 Free Ways to Get It". Self-score 91, no P0.
+  - No Search Console start values: neither page is in the 28 Dec notes. Leave both until ~28 Jan.
+  - Links: buying steps on 13 country pages (EN/AR) → tax number guide (`system/countries.php`, optional third element of a step; the Saudi AR page is excepted until 8 Jan,
+    remove the exception then); inherited and Esenyurt guides → tax number guide; Iraqi guide → off-plan guide. No `updated` bump there.
+  - January figures: at about 16:00 Istanbul on 31 Dec the 2027 tariff, exemptions, valuable-housing threshold and TKGM fee were not out. ₺240,000 (first bracket), ₺191,745 and
+    ₺74,141 in the press are estimates. Headlines "2027 tarifesi belli oldu" (Hisse.net, Karar, both November) carry only the 27.83% rate.
+  - Not opened: GİB pages (robots.txt unreachable), Göç İdaresi Istanbul tax-number page (same), Your Key Türkiye FAQ (error), TKGM guide of 9 Dec 2024 (needed an approval nobody could give), so
+    the off-plan rules rest on the edition of 1 Feb 2024 plus an adviser page of 17 Dec 2026; the page says so. About 88 of 100 web calls.
+  - Mock outside the repo (before and after): ok, errors [], 60 pages changed (3 + 3 refreshed, 13 country, 9 linked guides, the rest only through the new titles in "related guides" and
+    indexes); 1 H1, no heading skips, links and anchors resolve, FAQ schema = visible FAQ, titles 0 errors, no sideways scroll at 390 and 1,280 px.
+  - Tooling: `WebFetch` opens only addresses that a search returned in the same session: search the site first (`allowed_domains`), then fetch.
+  - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
+  - Next runs: Fri 1 Jan: January figures first (exemption, brackets, rent exemption, valuable-housing threshold, TKGM fee, SPK tariff; places in seo/facts.md), then the AI search check
+    (PLAYBOOK 9.8) and ask for both Search Console exports; Mon 4 Jan technical check; after 8 Jan Saudi EN/AR guide, Saudi AR country page link, RU closed-areas title; try the TKGM guide
+    of 9 Dec 2024 again and re-check the off-plan table against it.
