@@ -1732,13 +1732,13 @@
     guides disagree (photo upload), applying from abroad with both views, tax residence, new passport, separate numbers for family. Bank part re-checked: no
     change to the MASAK rule of 27 June found. Titles old → new (EN): "... 2026 Buyer's Guide" → "Turkish Tax Number for Foreigners: 3 Free Ways to Get It". Self-score 91, no P0.
   - No Search Console start values: neither page is in the 28 Dec notes. Leave both until ~28 Jan.
-  - Links: buying steps on 13 country pages (EN/AR) → tax number guide (`system/countries.php`, optional third element of a step; the Saudi AR page is excepted until 8 Jan,
+  - Links: buying steps on 12 country pages (EN/AR) → tax number guide (`system/countries.php`, optional third element of a step; the Saudi AR page is excepted until 8 Jan,
     remove the exception then); inherited and Esenyurt guides → tax number guide; Iraqi guide → off-plan guide. No `updated` bump there.
   - January figures: at about 16:00 Istanbul on 31 Dec the 2027 tariff, exemptions, valuable-housing threshold and TKGM fee were not out. ₺240,000 (first bracket), ₺191,745 and
     ₺74,141 in the press are estimates. Headlines "2027 tarifesi belli oldu" (Hisse.net, Karar, both November) carry only the 27.83% rate.
   - Not opened: GİB pages (robots.txt unreachable), Göç İdaresi Istanbul tax-number page (same), Your Key Türkiye FAQ (error), TKGM guide of 9 Dec 2024 (needed an approval nobody could give), so
     the off-plan rules rest on the edition of 1 Feb 2024 plus an adviser page of 17 Dec 2026; the page says so. About 88 of 100 web calls.
-  - Mock outside the repo (before and after): ok, errors [], 60 pages changed (3 + 3 refreshed, 13 country, 9 linked guides, the rest only through the new titles in "related guides" and
+  - Mock outside the repo (before and after): ok, errors [], 60 pages changed (3 + 3 refreshed, 12 country, 9 linked guides, the rest only through the new titles in "related guides" and
     indexes); 1 H1, no heading skips, links and anchors resolve, FAQ schema = visible FAQ, titles 0 errors, no sideways scroll at 390 and 1,280 px.
   - Tooling: `WebFetch` opens only addresses that a search returned in the same session: search the site first (`allowed_domains`), then fetch.
   - Lead sheet: checked, no new leads (count only here; no lead data in this repo).
