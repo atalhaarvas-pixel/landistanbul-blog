@@ -1745,3 +1745,20 @@
   - Next runs: Fri 1 Jan: January figures first (exemption, brackets, rent exemption, valuable-housing threshold, TKGM fee, SPK tariff; places in seo/facts.md), then the AI search check
     (PLAYBOOK 9.8) and ask for both Search Console exports; Mon 4 Jan technical check; after 8 Jan Saudi EN/AR guide, Saudi AR country page link, RU closed-areas title; try the TKGM guide
     of 9 Dec 2024 again and re-check the off-plan table against it.
+- 2027-01-01 (morning run, Friday, commits 5544adb + 1c2baea, deployed, status ok, errors [], 102 pages from 34 files, IndexNow 62 URLs (HTTP 200)): new post
+  "Rental Income Tax in Turkey for Non-Residents: March 2027 Return and New 2027 Figures" (`/blog/rental-income-tax-turkey-non-resident/`, EN/AR/RU, segment sell, cover chart/navy) + January figures.
+  - SERP *rental income tax Turkey non-resident*: guide type, winnable yes. RestProperty (4 Sept 2026: 2026 brackets in the table, 2025 brackets in its example), RealEstateAllTurkey (26 Aug 2026: no tax
+    calculation), Global Property Guide (Sept 2026: USD examples). None links a communiqué, none has 2027 figures. AR and RU: no specific guide for owners abroad found.
+  - Information gain: Communiqué No. 337 one day after publication, side by side with 2026; the income limits (₺1,500,000 / ₺1,900,000); mortgage interest on homes gone since 2025 income; the 5% rule with
+    GİB's formula; file and pay from abroad; keep or sell. Self-score 93, no P0.
+  - January figures: gains exemption ₺190,000 and 2027 brackets in the capital gains calculator (EN/AR/RU, titles and H1 now 2027; the RU page too), 10 guides, 11 country pages; rent exemption ₺74,000; SPK
+    valuation tariff 2027 (new bands: ₺21,450 / ₺22,909 / ₺26,282). The press estimate ₺191,745 is gone from two guides. Worked examples stay sales of 16 Nov 2026.
+  - Left for the afternoon run: TKGM 2027 service fee (not found), valuable-housing 2027 brackets (Emlak Vergisi Kanunu communiqué of 31 Dec) and the 2027 year in `system/proptax.php`; "© 2026" in the footers;
+    AI search check (PLAYBOOK 9.8). Around 4 January: December Yİ-ÜFE (a January sale uses the November index until then, and the calculator says so).
+  - Links to the post: sell pillar, non-resident tax, Esenyurt/Beylikdüzü, 20-year exemption, tax calculator, UAE, Qatar, Kuwait, Germany, UK, Pakistan, Iraq pages (EN/AR/RU where they exist).
+  - Other news, not used yet: regulation of 30 Dec 2026 sends every valuation report to TKGM's Value Information Centre (six months to connect); no change to the title deed fee base. Candidate for the
+    valuation report guide.
+  - Not opened: Resmî Gazete PDF (needed an approval nobody could give; figures read in two full-text copies), the last chapters of GİB's guides No. 554 and 594 (only as a summary). About 84 of 100 web calls.
+  - Mock outside the repo (before and after): ok, errors [], intended pages changed only; links and anchors resolve, titles 0 errors, no sideways scroll at 390 and 1,280 px; calculator tested with a sale on 1 Jan 2027.
+  - Lead sheet: checked before and after, no new leads; 5 partner prospects added (no lead data in this repo).
+  - Next morning run (Mon 4 Jan): citizenship or apartment segment; highest open scores: kat mülkiyeti vs kat irtifakı (7.0), Pakistani families (6.9); selling from Germany (7.4) after that.
