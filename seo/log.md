@@ -1762,3 +1762,27 @@
   - Mock outside the repo (before and after): ok, errors [], intended pages changed only; links and anchors resolve, titles 0 errors, no sideways scroll at 390 and 1,280 px; calculator tested with a sale on 1 Jan 2027.
   - Lead sheet: checked before and after, no new leads; 5 partner prospects added (no lead data in this repo).
   - Next morning run (Mon 4 Jan): citizenship or apartment segment; highest open scores: kat mülkiyeti vs kat irtifakı (7.0), Pakistani families (6.9); selling from Germany (7.4) after that.
+- 2027-01-01 (afternoon run, Friday, commit 4f63ebd, deployed, status ok, errors [], 102 pages from 34 files, IndexNow 113 URLs (HTTP 200)):
+  roadmap phase 1 "January figures" (all but the TKGM service fee) + job 3 (property tax calculator) + job 1 (title deed fee, apartment pillar, valuation report, rental tax guides) + job 8 (AI search check)
+  + GBP draft (week of 8 Feb).
+  - `/turkey-property-tax-calculator/` (EN/AR/RU) is a 2027 page: title, H1, description, lead, FAQ, rate table. New: section "Valuable housing tax in 2027" (bands of both years, who files by 22 February,
+    who is exempt, example in lira), a switch that turns a 2026 tax value into the 2027 one with the communiqué's rounding, 2027 payment calendar, DASK premiums for January, 7 new sources. Start values
+    (20 Dec export): EN pos 40.4 / 126 impr, AR 7.9 / 12, RU 9.4 / 7. Compare after ~29 Jan.
+  - SERP *property tax calculator Turkey 2027*: one Turkish-made calculator with "2026" in its title, guides (Global Property Guide Sept 2026, Global Citizen Solutions, Wise, RestProperty 19 Aug 2026).
+    Of the three opened (Ekolsoft, Global Property Guide, RestProperty) none has the 27.83% rise, the 2027 limits or the February return, and none links an official text. Winnable: yes, the limit is authority.
+  - Our own errors fixed: "an only home is exempt" left out that the lowest-valued of several homes above the limit is exempt too; the source of the 2027 valuation fee was still the 2026 article; ₺6,391,500 is
+    ₺6,391,000 after rounding. A reader agent summed up the 2026 cap as "twice the 2025 value": the communiqué's example (986,000 → 2,958,000) confirms our "three times".
+  - Title deed fee guide (watch until ~20 Jan): only January facts changed (box, 2027 section, one FAQ, tense; the December "should I rush" paragraph replaced by two checks for early 2027). Title unchanged.
+  - Valuation report guide: regulation of 30 Dec 2026 (RG No. 33476, data to TKGM within seven days): no step changes for buyers. Rental tax guide: second instalment is due on 2 August 2027, not in July.
+  - TKGM 2027 service fee: HesapKurdu (1 Jan) gives a base of ₺2,847 and links the official PDF, which the reader could not open (approval needed); no source has the 2027 foreigner extra. All pages keep the
+    2026 tariff, labelled as such. First thing next run: search again, then change every page in facts.md together.
+  - AI search check (first one, 11 searches with our search tool, which is not Google's AI Overviews): landistanbul.com did not appear for any phrase, not even for the brand search. Cited instead: EN property tax =
+    Global Property Guide, Global Citizen Solutions, Wise; capital gains = Global Property Guide, RestProperty, Property Turkey; selling = Wise, TEKCE, Advocate Abroad; title deed fee = GİB, TEKCE, Chambers, CMS;
+    closed areas = turk.estate, Türkiye Today, RestProperty; citizenship = Mondaq, Legal 500, Global Citizen Solutions, Property Turkey; Saudis = Antalya Homes, Emlak Platform; AR closed areas and AR taxes = Emlak
+    Platform, Property Turkey; RU property tax = internationalinvestment.biz, iWorld, Emlak Platform. Reading: third-party mentions decide here (Mondaq, Legal 500, portals), our pages are not yet in that index. Repeat in February.
+  - Templates: footer year now follows the calendar (IndexNow ignores it); calculator tiles say 2027.
+  - Mock outside the repo (before and after): ok, errors []; 1 H1, no heading skips, anchors resolve, FAQ schema = visible FAQ, titles 0 errors, calculator tested in three languages, no sideways scroll at 390 and 1,280 px.
+  - Not opened: Alomaliye's copy of Communiqué No. 91 (error; MuhasebeTR and Tepe YMM agree), the TKGM PDF, DASK's own tariff page (approval), the Resmî Gazete itself. About 56 of 100 web calls.
+  - Lead sheet: checked before and after, no new leads (no lead data in this repo).
+  - Next runs: Mon 4 Jan technical check + December Yİ-ÜFE (TÜİK, around 4 Jan) for the capital gains calculator + TKGM 2027 tariff; ask the owner for both Search Console exports (Performance + Generative AI); after 8 Jan Saudi
+    EN/AR guide, Saudi AR country page link, RU closed-areas title. Leave the property tax calculator alone until ~29 Jan except the TKGM tariff.
