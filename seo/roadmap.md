@@ -49,6 +49,8 @@ property tax, and Arabic pages (20% of AI-feature impressions vs 9% of web impre
   31 December issue). Done early: the 2027 fines for pre-paid home sales (RG 25 Dec 2026) in the off-plan guide. Look first thing on 1 January.
   Mostly done 1 Jan 2027 (morning run): gains exemption ₺190,000, 2027 brackets, rent exemption ₺74,000 and SPK tariff on all pages that state them. Left: TKGM
   service fee (2027 tariff not found on 1 Jan), valuable-housing threshold and brackets in `system/proptax.php` (press figure ₺20,175,000), the 2027 property tax year there.
+  Afternoon run, 1 Jan 2027: property tax calculator moved to 2027 (EN/AR/RU: values +27.83%, new valuable-housing bands from Communiqué No. 91, 2026 values converted by the
+  tool, 2027 calendar), title deed fee guide and apartment pillar updated. ONLY ONE ITEM LEFT: the TKGM 2027 service fee with the foreigner extra (facts.md).
 - [x] **Site or Owner** — PageSpeed Insights (mobile) for `/`, `/tax-calculator/` and one blog post; targets LCP < 2.5 s,
   INP < 200 ms, CLS < 0.1; if the 3D hero hurts mobile, show a static image on mobile.
   Done 23 Dec 2026 (commit b7700a5; homepage 15 Dec): measured on a local copy with a throttled phone (150 ms, 1.6 Mbps, CPU 4x),

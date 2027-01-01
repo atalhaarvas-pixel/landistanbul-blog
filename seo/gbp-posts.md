@@ -142,3 +142,16 @@ Our guide lists the conditions, the 50%+1 rule and what to ask if you live abroa
 General information from press reports, not legal advice.
 Questions about your flat? Message us on WhatsApp: +90 546 891 63 49.
 Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul
+
+## Week of 8 Feb 2027 — valuable housing tax: return by 22 February (post it before that date)
+**Photo:** a real photo of the Beylikdüzü office or team (no page picture fits)
+**Button:** Learn more → https://landistanbul.com/turkey-property-tax-calculator/
+
+Do you own two or more expensive homes in Turkey? Check one date: Monday 22 February 2027.
+Homes with a municipal tax value above ₺17,711,000 in 2026 may owe Turkey's valuable housing tax (değerli konut vergisi), and the
+return is due by that day. An only home in Turkey is exempt, and so is the cheapest of several homes above the limit.
+For 2027 the limit is ₺20,175,000, and every municipal tax value rose by 27.83% on 1 January.
+Our free calculator turns your 2026 tax value into the 2027 one and shows the yearly tax, in English, Arabic and Russian.
+General information, not tax advice. Confirm your own case with the tax office or an accountant.
+Questions? Message us on WhatsApp: +90 546 891 63 49.
+Land Istanbul by Math Investment · licensed real estate broker, licence no. 3408945 · Beylikdüzü, Istanbul

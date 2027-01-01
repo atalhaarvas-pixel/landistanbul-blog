@@ -44,6 +44,8 @@ until ~26 Jan 2027 except the January figures. What is left for page 1 is author
 TapuTakas, paying from abroad); eligibility tool: seven checks table. Leave both until ~27 Jan 2027, except a ministry notice on the mandatory phase.
 **Status (31 Dec 2026, afternoon run):** off-plan citizenship guide (what counts and what does not, deadline corrected to the contract date) and tax number
 guide (form fields, petition text, tax residence) refreshed in EN/AR/RU with new titles and boxes. Leave both until ~28 Jan 2027.
+**Status (1 Jan 2027, afternoon run):** `/turkey-property-tax-calculator/` is a 2027 page now (EN/AR/RU: title, H1, new valuable housing tax section, 2026 → 2027
+converter). Leave it until ~29 Jan 2027 except for the TKGM 2027 tariff. Start values: pos 40.4, 126 impressions (20 Dec export); AR pos 7.9 / 12, RU pos 9.4 / 7.
 How the box works: field `in_short` in each translation (inline HTML, only strong/em/a; bold direct answer first, key figure,
 source link, 40–75 words; in all three languages or in none). It replaces the excerpt under the H1; the excerpt stays on the
 blog cards. `tools/validate.py` checks it.

@@ -126,6 +126,8 @@ function li_indexnow($site, $priv) {
         // The same for the light card images: the old form of the card's <img> is compared.
         $cmp = str_replace([li_fonts_head($fl), "'LI Condensed','LI Condensed R',"], [li_fonts_head_old($fl, strpos($path, '/tax-calculator/') === 0 ? 'tax' : 'page'), ''], file_get_contents($file));
         $cmp = preg_replace('~/blog-images/cards/([A-Za-z0-9_-]+)\.webp(\?v=\w+)?(" alt="[^"]*") width="720" height="405"~', '/blog-images/auto/$1.jpg$3 width="1600" height="900"', $cmp);
+        // The footer year follows the calendar (1 Jan 2027): a new year alone is not a page change.
+        $cmp = preg_replace('~© \d{4} Land Istanbul~', '© 2026 Land Istanbul', $cmp);
         $h = 'n:' . md5(preg_replace('~\?v=[A-Za-z0-9]+~', '', $cmp));
         $now[$url] = $h;
         $old = $state[$url] ?? null;
@@ -322,7 +324,7 @@ try {
             $html = preg_replace('~(<a class="logo"[^>]*>)\s*LAND ISTANBUL\s*(</a>)~', '$1<span class="li-logo-main">LAND ISTANBUL</span><span class="li-logo-by">by Math Investment</span>$2', $html);
         }
         $html = preg_replace('~<span>Office</span>\s*<p>Istanbul, Turkey</p>~', '<span>Office</span> <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58<br>34520 Beylikdüzü / İstanbul</a>', $html);
-        $footLine = '<p class="li-foot-line">© 2026 Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
+        $footLine = '<p class="li-foot-line">© ' . date('Y') . ' Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. 3408945 · Tax ID 0850564655<br><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa181dce03687:0xc7290e74b462666c" target="_blank" rel="noopener">Kavaklı, Olimpiyat Cd. No:58, 34520 Beylikdüzü / İstanbul</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
         $html = str_replace('<p>© 2026 LAND ISTANBUL. ALL RIGHTS RESERVED.</p>', $footLine, $html);
         $html = preg_replace('~<p class="li-foot-line">.*?</p>~s', $footLine, $html);
         $html = str_replace('"parentOrganization": { "@type": "Organization", "name": "Math Investment" },', '"parentOrganization": { "@type": "Organization", "name": "Math Investment", "alternateName": "Mat Yatırım", "taxID": "0850564655" }, "taxID": "0850564655",', $html);

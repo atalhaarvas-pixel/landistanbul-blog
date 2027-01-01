@@ -854,7 +854,7 @@ HTML
 <div class="li-table-wrap"><table>
 <thead><tr><th>What you do</th><th>In Turkey</th><th>In Qatar</th></tr></thead>
 <tbody>
-<tr><td>Keep it as a holiday home</td><td data-l="In Turkey">No income tax. You pay the yearly <a href="/turkey-property-tax-calculator/">property tax</a> and the building's service charges; an expensive second home can also owe the valuable housing tax.</td><td data-l="In Qatar">No income, so no tax.</td></tr>
+<tr><td>Keep it as a holiday home</td><td data-l="In Turkey">No income tax. You pay the yearly <a href="/turkey-property-tax-calculator/">property tax</a> and the building's service charges; an expensive second home can also owe the <a href="/turkey-property-tax-calculator/#valuable-housing-tax">valuable housing tax</a>.</td><td data-l="In Qatar">No income, so no tax.</td></tr>
 <tr><td>Let the home</td><td data-l="In Turkey">Rent above ₺58,000 (collected in 2026; ₺74,000 in 2027) is taxed at 15% to 40% after expenses and declared in March of the next year: see <a href="/blog/rental-income-tax-turkey-non-resident/">rental income tax for non-residents</a>. Example: ₺40,000 a month is ₺480,000 a year, and the tax on it about ₺62,200.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
 <tr><td>Sell within five years of the title deed date</td><td data-l="In Turkey">The gain above ₺190,000 a year (sales in 2027; ₺150,000 in 2026) is taxed after indexing the purchase price for inflation. A non-resident files within 15 days of the sale.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
 <tr><td>Sell after five years</td><td data-l="In Turkey">No income tax on the gain.</td><td data-l="In Qatar">Not Qatar-source income.</td></tr>
@@ -886,7 +886,7 @@ HTML
 <div class="li-table-wrap"><table>
 <thead><tr><th>ما تفعله</th><th>في تركيا</th><th>في قطر</th></tr></thead>
 <tbody>
-<tr><td>تحتفظ به بيتاً للعطلات</td><td data-l="في تركيا">لا ضريبة دخل. تدفع <a href="/turkey-property-tax-calculator/ar/">ضريبة العقار السنوية</a> ورسوم خدمات المبنى، وقد تُفرض ضريبة المساكن القيّمة على منزل ثانٍ مرتفع القيمة.</td><td data-l="في قطر">لا دخل، فلا ضريبة.</td></tr>
+<tr><td>تحتفظ به بيتاً للعطلات</td><td data-l="في تركيا">لا ضريبة دخل. تدفع <a href="/turkey-property-tax-calculator/ar/">ضريبة العقار السنوية</a> ورسوم خدمات المبنى، وقد تُفرض <a href="/turkey-property-tax-calculator/ar/#valuable-housing-tax">ضريبة المساكن عالية القيمة</a> على منزل ثانٍ مرتفع القيمة.</td><td data-l="في قطر">لا دخل، فلا ضريبة.</td></tr>
 <tr><td>تأجير المنزل</td><td data-l="في تركيا">يخضع ما يزيد على 58,000 ليرة من إيجار 2026 (74,000 ليرة لإيجار 2027) لضريبة بين 15% و40% بعد خصم المصاريف، ويُصرَّح به في مارس من السنة التالية: راجع <a href="/blog/ar/rental-income-tax-turkey-non-resident/">ضريبة دخل الإيجار لغير المقيمين</a>. مثال: 40,000 ليرة شهرياً تعني 480,000 ليرة في السنة، وضريبتها نحو 62,200 ليرة.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>
 <tr><td>البيع خلال خمس سنوات من تاريخ الطابو</td><td data-l="في تركيا">تُفرض الضريبة على الربح الذي يتجاوز 190,000 ليرة في السنة (لمبيعات 2027، و150,000 ليرة لمبيعات 2026) بعد تعديل سعر الشراء حسب التضخم، ويقدّم غير المقيم الإقرار خلال 15 يوماً من البيع.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>
 <tr><td>البيع بعد خمس سنوات</td><td data-l="في تركيا">لا ضريبة دخل على الربح.</td><td data-l="في قطر">ليس دخلاً ناشئاً في قطر.</td></tr>

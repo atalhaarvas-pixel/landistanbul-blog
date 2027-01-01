@@ -324,7 +324,7 @@ function li_logo_html() {
 
 /** Footer line with the company and office address. */
 function li_footer_line() {
-    return '<p class="li-foot-line">© 2026 Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
+    return '<p class="li-foot-line">© ' . date('Y') . ' Land Istanbul (landistanbul.com) by Math Investment (Mat Yatırım) · Licence No. ' . LI_LICENCE_NO . ' · Tax ID ' . LI_TAX_ID . '<br><a href="' . LI_MAPS_URL . '" target="_blank" rel="noopener">' . htmlspecialchars(LI_ADDRESS) . '</a> · <a href="/about-us/">About us &amp; editorial policy</a></p>';
 }
 
 /** Asset URL with a content hash, so browsers and caches fetch the new file after every change. */
@@ -466,9 +466,9 @@ function page_footer() {
 function li_tools_html($lang) {
     $sfx = $lang === 'en' ? '' : $lang . '/';
     $L = [
-        'en' => ['Free tools for buyers and sellers', ['Turkey property tax & title deed cost calculator', 'Annual property tax, 4% title deed fee and buying costs, 2026 rates'], ['Capital gains tax calculator', 'How much tax you pay when you sell property in Turkey'], ['Citizenship & residence eligibility check', 'Which route fits your budget, in 60 seconds'], ['Free property valuation', 'What your property in Turkey is worth, within 24 hours']],
-        'ar' => ['أدوات مجانية للمشترين والبائعين', ['حاسبة ضريبة العقار ورسوم الطابو في تركيا', 'الضريبة السنوية ورسوم الطابو 4% وتكاليف الشراء بأسعار 2026'], ['حاسبة ضريبة أرباح بيع العقار', 'كم تدفع من ضريبة عند بيع عقار في تركيا'], ['اختبار أهلية الجنسية والإقامة', 'أي مسار يناسب ميزانيتك خلال 60 ثانية'], ['تقييم مجاني للعقار', 'كم يساوي عقارك في تركيا خلال 24 ساعة']],
-        'ru' => ['Бесплатные инструменты для покупателей и продавцов', ['Калькулятор налога на недвижимость и сбора ТАПУ', 'Ежегодный налог, сбор 4% и расходы на покупку по ставкам 2026'], ['Калькулятор налога с продажи', 'Сколько налога вы заплатите при продаже недвижимости в Турции'], ['Проверка права на гражданство и ВНЖ', 'Какой путь подходит вашему бюджету — за 60 секунд'], ['Бесплатная оценка недвижимости', 'Сколько стоит ваша недвижимость в Турции — за 24 часа']],
+        'en' => ['Free tools for buyers and sellers', ['Turkey property tax & title deed cost calculator', 'Annual property tax, 4% title deed fee and buying costs, 2027 rates'], ['Capital gains tax calculator', 'How much tax you pay when you sell property in Turkey'], ['Citizenship & residence eligibility check', 'Which route fits your budget, in 60 seconds'], ['Free property valuation', 'What your property in Turkey is worth, within 24 hours']],
+        'ar' => ['أدوات مجانية للمشترين والبائعين', ['حاسبة ضريبة العقار ورسوم الطابو في تركيا', 'الضريبة السنوية ورسوم الطابو 4% وتكاليف الشراء بأسعار 2027'], ['حاسبة ضريبة أرباح بيع العقار', 'كم تدفع من ضريبة عند بيع عقار في تركيا'], ['اختبار أهلية الجنسية والإقامة', 'أي مسار يناسب ميزانيتك خلال 60 ثانية'], ['تقييم مجاني للعقار', 'كم يساوي عقارك في تركيا خلال 24 ساعة']],
+        'ru' => ['Бесплатные инструменты для покупателей и продавцов', ['Калькулятор налога на недвижимость и сбора ТАПУ', 'Ежегодный налог, сбор 4% и расходы на покупку по ставкам 2027'], ['Калькулятор налога с продажи', 'Сколько налога вы заплатите при продаже недвижимости в Турции'], ['Проверка права на гражданство и ВНЖ', 'Какой путь подходит вашему бюджету — за 60 секунд'], ['Бесплатная оценка недвижимости', 'Сколько стоит ваша недвижимость в Турции — за 24 часа']],
     ];
     $t = $L[$lang] ?? $L['en'];
     $urls = ['/turkey-property-tax-calculator/' . $sfx, '/tax-calculator/' . $sfx, '/turkish-citizenship-eligibility/' . $sfx, '/free-property-valuation/' . $sfx];
