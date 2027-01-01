@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2027-01-01",
  "notes": {
   "yiufe": "TÜİK domestic PPI (Yİ-ÜFE, 2003=100), monthly. Add each new month after TÜİK publishes it (around the 3rd).",
   "fx": "Monthly average TCMB USD/TRY and EUR/TRY buying rates, used to pre-fill the rate on the purchase/sale month. Current-month rate comes from /fx-rates.json (TCMB, refreshed on every deploy).",
@@ -123,7 +123,8 @@
   "2023": 55000,
   "2024": 87000,
   "2025": 120000,
-  "2026": 150000
+  "2026": 150000,
+  "2027": 190000
  },
  "brackets": {
   "2022": [
@@ -229,6 +230,28 @@
    ],
    [
     5300000,
+    0.35
+   ],
+   [
+    null,
+    0.4
+   ]
+  ],
+  "2027": [
+   [
+    240000,
+    0.15
+   ],
+   [
+    500000,
+    0.2
+   ],
+   [
+    1270000,
+    0.27
+   ],
+   [
+    6700000,
     0.35
    ],
    [
